@@ -27,7 +27,7 @@ async function petList(pages, minRev) {
   if (hit && Date.now() - hit.t < 300000) return hit.v;
   let raw = [];
   for (let page = 1; page <= pages; page++) {
-    const p = new URLSearchParams({ gameId: '201', category: 'CustomItem', searchQuery: '', pageIndex: page, pageSize: 30, includeProduct: 'true' });
+    const p = new URLSearchParams({ gameId: '201', category: 'CustomItem', searchQuery: '', pageIndex: page, pageSize: 24, includeProduct: 'true' });
     const r = await fetch(OFFERS + '?' + p, { headers: HEADERS });
     if (!r.ok) throw new Error('Eldorado answered HTTP ' + r.status);
     const j = await r.json();
@@ -37,19 +37,17 @@ async function petList(pages, minRev) {
       const t = ((tr && tr.values && tr.values[0] && tr.values[0].id) || '').toUpperCase();
       const price = (o.pricePerUnitInUSD || o.pricePerUnit || {}).amount;
       if (o.offerTitle && o.offerState === 'Active' && o.quantity > 0 && price > 0)
-        raw.push({ name: o.offerTitle, traits: t === 'NONE' ? '' : t, price, uid: u.id });
+        raw.push({ name: o.offerTitle, traits: t === 'NONE' ? '' : t, price, uid: u.id, seller: u.username });
     }
     if (page >= (j.totalPages || 1)) break;
   }
   if (minRev > 0) await pool([...new Set(raw.map(o => o.uid).filter(Boolean))], 8, sellerReviews);
-  const items = new Map();
+  // Keep every listing in Eldorado's own order (24 per page, like the website).
+  const v = [];
   for (const o of raw) {
     if (minRev > 0 && !((statsCache.get(o.uid) || {}).v >= minRev)) continue;
-    const k = o.name + '|' + o.traits, it = items.get(k);
-    if (!it) items.set(k, { name: o.name, traits: o.traits, usd: o.price });
-    else if (o.price < it.usd) it.usd = o.price;
+    v.push({ name: o.name, traits: o.traits, usd: o.price, seller: o.seller });
   }
-  const v = [...items.values()];
   listCache.set(key, { t: Date.now(), v });
   return v;
 }
@@ -71,7 +69,7 @@ textarea{width:100%;box-sizing:border-box;height:60vh;padding:10px;border-radius
 <h1>Adopt Me pet list (Eldorado)</h1>
 <div class="c">
 <label>Pages (1-10)<input id="pg" type="number" value="10" min="1" max="10"></label>
-<label>Min seller reviews<input id="mr" type="number" value="50" min="0"></label>
+<label>Hide sellers under this many reviews (0 = show all)<input id="mr" type="number" value="0" min="0"></label>
 <label>Discount %<input id="d" type="number" value="20"></label>
 <label>PHP rate<input id="x" type="number" value="61" step="0.01"></label>
 </div>
@@ -91,7 +89,7 @@ $("go").onclick=function(){
   $("s").textContent="Loading from Eldorado, this can take a minute...";$("o").value="";
   fetch("/api/list?pages="+($("pg").value||10)+"&min="+($("mr").value||0))
    .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||"Failed");return j})})
-   .then(function(j){items=j.items;$("s").textContent=items.length+" pets. Price = Eldorado price minus discount, times PHP rate.";show()})
+   .then(function(j){items=j.items;$("s").textContent=items.length+" listings, in the same order as Eldorado. Price = Eldorado price minus discount, times PHP rate.";show()})
    .catch(function(e){$("s").textContent="Error: "+e.message});
 };
 $("d").oninput=$("x").oninput=show;
