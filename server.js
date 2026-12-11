@@ -22,11 +22,11 @@ async function pool(items, size, fn) {
   await Promise.all(Array.from({ length: Math.min(size, items.length) }, async () => { while (i < items.length) await fn(items[i++]); }));
 }
 
-async function petList(pages, minRev) {
-  const key = pages + '|' + minRev, hit = listCache.get(key);
+async function petList(from, to, minRev) {
+  const key = from + '|' + to + '|' + minRev, hit = listCache.get(key);
   if (hit && Date.now() - hit.t < 300000) return hit.v;
   let raw = [];
-  for (let page = 1; page <= pages; page++) {
+  for (let page = from; page <= to; page++) {
     const p = new URLSearchParams({ gameId: '201', category: 'CustomItem', searchQuery: '', pageIndex: page, pageSize: 24, includeProduct: 'true' });
     const r = await fetch(OFFERS + '?' + p, { headers: HEADERS });
     if (!r.ok) throw new Error('Eldorado answered HTTP ' + r.status);
@@ -36,7 +36,7 @@ async function petList(pages, minRev) {
       const tr = (o.attributes || []).find(a => a.id === 'adopt-me-traits');
       const t = ((tr && tr.values && tr.values[0] && tr.values[0].id) || '').toUpperCase();
       const price = (o.pricePerUnitInUSD || o.pricePerUnit || {}).amount;
-      if (o.offerTitle && o.offerState === 'Active' && o.quantity > 0 && price > 0)
+      if (o.offerTitle && price > 0)
         raw.push({ name: o.offerTitle, traits: t === 'NONE' ? '' : t, price, uid: u.id, seller: u.username });
     }
     if (page >= (j.totalPages || 1)) break;
@@ -68,7 +68,8 @@ textarea{width:100%;box-sizing:border-box;height:60vh;padding:10px;border-radius
 </style></head><body><main>
 <h1>Adopt Me pet list (Eldorado)</h1>
 <div class="c">
-<label>Pages (1-10)<input id="pg" type="number" value="10" min="1" max="10"></label>
+<label>From page<input id="pf" type="number" value="1" min="1"></label>
+<label>To page (max 10 pages at a time)<input id="pt" type="number" value="1" min="1"></label>
 <label>Hide sellers under this many reviews (0 = show all)<input id="mr" type="number" value="0" min="0"></label>
 <label>Discount %<input id="d" type="number" value="20"></label>
 <label>PHP rate<input id="x" type="number" value="61" step="0.01"></label>
@@ -87,7 +88,7 @@ function show(){
 }
 $("go").onclick=function(){
   $("s").textContent="Loading from Eldorado, this can take a minute...";$("o").value="";
-  fetch("/api/list?pages="+($("pg").value||10)+"&min="+($("mr").value||0))
+  fetch("/api/list?from="+($("pf").value||1)+"&to="+($("pt").value||$("pf").value||1)+"&min="+($("mr").value||0))
    .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||"Failed");return j})})
    .then(function(j){items=j.items;$("s").textContent=items.length+" listings, in the same order as Eldorado. Price = Eldorado price minus discount, times PHP rate.";show()})
    .catch(function(e){$("s").textContent="Error: "+e.message});
@@ -100,9 +101,10 @@ http.createServer(async (req, res) => {
   const u = new URL(req.url, 'http://x');
   if (u.pathname === '/api/list') {
     res.setHeader('content-type', 'application/json');
-    const pages = Math.min(Math.max(parseInt(u.searchParams.get('pages')) || 10, 1), 10);
+    const from = Math.max(parseInt(u.searchParams.get('from')) || 1, 1);
+    const to = Math.min(Math.max(parseInt(u.searchParams.get('to')) || from, from), from + 9);
     const min = Math.max(parseInt(u.searchParams.get('min')) || 0, 0);
-    try { res.end(JSON.stringify({ items: await petList(pages, min) })); }
+    try { res.end(JSON.stringify({ items: await petList(from, to, min) })); }
     catch (e) { res.statusCode = 502; res.end(JSON.stringify({ error: e.message })); }
     return;
   }
