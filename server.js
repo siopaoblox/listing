@@ -26,28 +26,31 @@ const PAGE = `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <link rel="icon" type="image/png" href="/icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Adopt Me Prices">
-<meta name="theme-color" content="#7fd4ff">
+<meta name="theme-color" content="#d62839">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 body{font:16px/1.4 Fredoka,"Trebuchet MS",system-ui,sans-serif;margin:0;padding:16px;color:#3b3a5a;min-height:100vh;
-background:radial-gradient(circle at 15% 10%,#fff 0 40px,transparent 41px),radial-gradient(circle at 25% 12%,#fff 0 30px,transparent 31px),radial-gradient(circle at 80% 6%,#fff 0 36px,transparent 37px),radial-gradient(circle at 90% 9%,#fff 0 26px,transparent 27px),linear-gradient(#7fd4ff,#c9f0ff 60%,#d8ffd0)}
-main{max-width:680px;margin:0 auto;background:#fff;border:4px solid #3b3a5a;border-radius:24px;padding:16px;box-shadow:0 8px 0 #3b3a5a}
-h1{font-size:26px;margin:0 0 4px;text-align:center;color:#ff5fa8;text-shadow:2px 2px 0 #ffe0f0}
-.sub{text-align:center;font-size:13px;color:#7a79a0;margin:0 0 14px}
+background:radial-gradient(circle at 15% 10%,#fff 0 40px,transparent 41px),radial-gradient(circle at 25% 12%,#fff 0 30px,transparent 31px),radial-gradient(circle at 80% 6%,#fff 0 36px,transparent 37px),radial-gradient(circle at 90% 9%,#fff 0 26px,transparent 27px),linear-gradient(#9fd8ff,#d9f2ff 55%,#fff)}
+main{max-width:680px;margin:0 auto;background:#fff;border:4px solid #b3202a;border-radius:24px;padding:16px;box-shadow:0 8px 0 #7d1119;position:relative}
+main:before{content:"";display:block;height:12px;margin:-4px -4px 12px;border-radius:20px 20px 0 0;background:repeating-linear-gradient(45deg,#d62839 0 14px,#fff 14px 28px)}
+h1{font-size:26px;margin:0 0 4px;text-align:center;color:#d62839;text-shadow:2px 2px 0 #cdeccf}
+.sub{text-align:center;font-size:13px;color:#2e7d4f;margin:0 0 14px;font-weight:600}
 .c{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
-label{font-size:13px;font-weight:600;color:#6b6a95}
-input{width:100%;margin-top:3px;padding:10px;border-radius:14px;border:3px solid #b9e6ff;background:#f4fbff;color:#3b3a5a;font:inherit;font-weight:600}
-input:focus,textarea:focus{outline:0;border-color:#ff8cc6}
-textarea{width:100%;height:55vh;padding:12px;border-radius:16px;border:3px solid #ffd3ea;background:#fff8fc;color:#3b3a5a;font:15px/1.6 ui-monospace,Menlo,monospace}
+label{font-size:13px;font-weight:600;color:#2e7d4f}
+input{width:100%;margin-top:3px;padding:10px;border-radius:14px;border:3px solid #bfe3c8;background:#f5fff7;color:#3b3a5a;font:inherit;font-weight:600}
+input:focus,textarea:focus{outline:0;border-color:#d62839}
+textarea{width:100%;height:55vh;padding:12px;border-radius:16px;border:3px solid #f3c1c6;background:#fffafa;color:#3b3a5a;font:15px/1.6 ui-monospace,Menlo,monospace}
 button{padding:12px 20px;border:3px solid #3b3a5a;border-radius:16px;color:#fff;font:inherit;font-weight:700;font-size:17px;margin:0 6px 12px 0;cursor:pointer;text-shadow:0 2px 0 rgba(0,0,0,.25);transition:transform .08s,box-shadow .08s}
-#go{background:#2fd45e;box-shadow:0 5px 0 #17863a}
-#cp{background:#3fb6ff;box-shadow:0 5px 0 #1b78b8}
+#go{background:#1f9d55;box-shadow:0 5px 0 #146b39}
+#cp{background:#d62839;box-shadow:0 5px 0 #8f1420}
 button:active{transform:translateY(4px);box-shadow:0 1px 0 #3b3a5a}
-#s{color:#6b6a95;font-size:13px;margin-bottom:10px;padding:8px 12px;border-radius:12px;background:#fff6c9;border:2px dashed #ffd23f}
+#s{color:#2e7d4f;font-size:13px;margin-bottom:10px;padding:8px 12px;border-radius:12px;background:#f1fff4;border:2px dashed #d62839}
+.snow{position:fixed;top:-30px;color:#fff;text-shadow:0 0 4px #7fc4ff;pointer-events:none;z-index:9;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
 </style></head><body><main>
-<h1>&#128062; Adopt Me Price List &#129370;</h1>
-<p class="sub">Eldorado prices &middot; less discount &middot; in PHP</p>
+<h1>&#127876; Adopt Me Christmas Prices &#127877;</h1>
+<p class="sub">&#10052; Merry Christmas! Eldorado prices &middot; less discount &middot; in PHP &#10052;</p>
 <div class="c">
 <label>From page<input id="pf" type="number" value="1" min="1"></label>
 <label>To page<input id="pt" type="number" value="10" min="1"></label>
@@ -77,6 +80,7 @@ $("go").onclick=function(){
 };
 $("d").oninput=$("x").oninput=show;
 $("cp").onclick=function(){$("o").select();document.execCommand("copy");$("s").textContent="Copied."};
+for(var k=0;k<28;k++){var f=document.createElement("span");f.className="snow";f.textContent="\u2744";f.style.left=Math.random()*100+"vw";f.style.fontSize=(10+Math.random()*16)+"px";f.style.animationDuration=(6+Math.random()*8)+"s";f.style.animationDelay=(-Math.random()*10)+"s";f.style.opacity=.5+Math.random()*.5;document.body.appendChild(f)}
 </script></main></body></html>`;
 
 http.createServer(async (req, res) => {
