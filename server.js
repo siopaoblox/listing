@@ -21,18 +21,27 @@ async function getPage(page) {
 const PAGE = `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Adopt Me price list</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-body{font:16px/1.4 system-ui,sans-serif;margin:0;padding:16px;background:#0f1016;color:#f0f0fa}
-main{max-width:680px;margin:0 auto}
-h1{font-size:24px;margin:0 0 12px}
-.c{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
-label{font-size:12px;color:#9a9ab8}
-input{width:100%;box-sizing:border-box;padding:9px;border-radius:8px;border:1px solid #2c2c44;background:#181824;color:#f0f0fa;font:inherit}
-textarea{width:100%;box-sizing:border-box;height:55vh;padding:10px;border-radius:8px;border:1px solid #2c2c44;background:#181824;color:#f0f0fa;font:15px/1.5 ui-monospace,Menlo,monospace}
-button{padding:11px 16px;border:0;border-radius:8px;background:#9d86ff;color:#0f1016;font:inherit;font-weight:700;margin:0 6px 10px 0}
-#s{color:#9a9ab8;font-size:13px;margin-bottom:8px}
+*{box-sizing:border-box}
+body{font:16px/1.4 Fredoka,"Trebuchet MS",system-ui,sans-serif;margin:0;padding:16px;color:#3b3a5a;min-height:100vh;
+background:radial-gradient(circle at 15% 10%,#fff 0 40px,transparent 41px),radial-gradient(circle at 25% 12%,#fff 0 30px,transparent 31px),radial-gradient(circle at 80% 6%,#fff 0 36px,transparent 37px),radial-gradient(circle at 90% 9%,#fff 0 26px,transparent 27px),linear-gradient(#7fd4ff,#c9f0ff 60%,#d8ffd0)}
+main{max-width:680px;margin:0 auto;background:#fff;border:4px solid #3b3a5a;border-radius:24px;padding:16px;box-shadow:0 8px 0 #3b3a5a}
+h1{font-size:26px;margin:0 0 4px;text-align:center;color:#ff5fa8;text-shadow:2px 2px 0 #ffe0f0}
+.sub{text-align:center;font-size:13px;color:#7a79a0;margin:0 0 14px}
+.c{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+label{font-size:13px;font-weight:600;color:#6b6a95}
+input{width:100%;margin-top:3px;padding:10px;border-radius:14px;border:3px solid #b9e6ff;background:#f4fbff;color:#3b3a5a;font:inherit;font-weight:600}
+input:focus,textarea:focus{outline:0;border-color:#ff8cc6}
+textarea{width:100%;height:55vh;padding:12px;border-radius:16px;border:3px solid #ffd3ea;background:#fff8fc;color:#3b3a5a;font:15px/1.6 ui-monospace,Menlo,monospace}
+button{padding:12px 20px;border:3px solid #3b3a5a;border-radius:16px;color:#fff;font:inherit;font-weight:700;font-size:17px;margin:0 6px 12px 0;cursor:pointer;text-shadow:0 2px 0 rgba(0,0,0,.25);transition:transform .08s,box-shadow .08s}
+#go{background:#2fd45e;box-shadow:0 5px 0 #17863a}
+#cp{background:#3fb6ff;box-shadow:0 5px 0 #1b78b8}
+button:active{transform:translateY(4px);box-shadow:0 1px 0 #3b3a5a}
+#s{color:#6b6a95;font-size:13px;margin-bottom:10px;padding:8px 12px;border-radius:12px;background:#fff6c9;border:2px dashed #ffd23f}
 </style></head><body><main>
-<h1>Adopt Me price list (Eldorado)</h1>
+<h1>&#128062; Adopt Me Price List &#129370;</h1>
+<p class="sub">Eldorado prices &middot; less discount &middot; in PHP</p>
 <div class="c">
 <label>From page<input id="pf" type="number" value="1" min="1"></label>
 <label>To page<input id="pt" type="number" value="10" min="1"></label>
