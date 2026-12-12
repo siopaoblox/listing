@@ -38,7 +38,6 @@ button{padding:11px 16px;border:0;border-radius:8px;background:#9d86ff;color:#0f
 <label>To page<input id="pt" type="number" value="10" min="1"></label>
 <label>Discount %<input id="d" type="number" value="20"></label>
 <label>PHP rate<input id="x" type="number" value="61" step="0.01"></label>
-<label>Eldorado rate (SGD per 1 USD)<input id="r" type="number" value="1.3353" step="0.0001"></label>
 </div>
 <button id="go">Make list</button><button id="cp">Copy</button>
 <div id="s"></div>
@@ -47,9 +46,9 @@ button{padding:11px 16px;border:0;border-radius:8px;background:#9d86ff;color:#0f
 var $=function(i){return document.getElementById(i)},items=[];
 function fmt(n){return n>=100?String(Math.round(n)):n>=10?String(Math.round(n*10)/10):n.toFixed(2)}
 function show(){
-  var d=parseFloat($("d").value)||0,x=parseFloat($("x").value)||0,r=parseFloat($("r").value)||1;
+  var d=parseFloat($("d").value)||0,x=parseFloat($("x").value)||0;
   $("o").value=items.map(function(p){
-    var usd=p.amt/r;
+    var usd=p.amt;
     return p.name+" "+fmt(usd*(1-d/100)*x)
   }).join("\\n");
 }
@@ -58,10 +57,10 @@ $("go").onclick=function(){
   var f=parseInt($("pf").value)||1,t=parseInt($("pt").value)||f;
   fetch("/api/items?from="+f+"&to="+t)
    .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||"Failed");return j})})
-   .then(function(j){items=j.items;$("s").textContent=items.length+" items, pages "+j.from+" to "+j.to+" of "+j.totalPages+", in Eldorado's Recommended order. Price = Eldorado price (API currency: "+(items[0]?items[0].cur:"?")+") / rate, minus discount, times PHP rate.";show()})
+   .then(function(j){items=j.items;$("s").textContent=items.length+" items, pages "+j.from+" to "+j.to+" of "+j.totalPages+", in Eldorado's Recommended order. Price = Eldorado USD price minus discount, times PHP rate."+(items.some(function(p){return p.cur!=="USD"})?" WARNING: Eldorado sent "+items[0].cur+" not USD. Deploy this service in a US region.":"");show()})
    .catch(function(e){$("s").textContent="Error: "+e.message});
 };
-$("d").oninput=$("x").oninput=$("r").oninput=show;
+$("d").oninput=$("x").oninput=show;
 $("cp").onclick=function(){$("o").select();document.execCommand("copy");$("s").textContent="Copied."};
 </script></main></body></html>`;
 
