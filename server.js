@@ -3,7 +3,12 @@
 const http = require('http');
 const PORT = process.env.PORT || 3000;
 const PRODUCTS = 'https://www.eldorado.gg/api/v2/item-management/products';
-const HEADERS = { accept: 'application/json', 'user-agent': 'Mozilla/5.0 adoptme-price-list' };
+const BROWSER = {
+  accept: 'application/json, text/plain, */*', 'accept-language': 'en-US,en;q=0.9',
+  'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+  referer: 'https://www.eldorado.gg/adopt-me-pets/i/201-2-0', origin: 'https://www.eldorado.gg'
+};
+const HEADERS = BROWSER;
 const cache = new Map();
 
 async function getPage(page) {
@@ -61,8 +66,35 @@ $("d").oninput=$("x").oninput=show;
 $("cp").onclick=function(){$("o").select();document.execCommand("copy");$("s").textContent="Copied."};
 </script></main></body></html>`;
 
+
+// Debug: shows what price Eldorado gives THIS server for Frost Fury with different request styles.
+async function debug() {
+  const q = new URLSearchParams({ gameId: '201', category: 'CustomItem', pageIndex: 1, pageSize: 24, useOfferAttributeSearch: 'true', includeDeliveryMedians: 'true', useAutoDeliveryScores: 'true' });
+  const variants = {
+    A_plain: { accept: 'application/json', 'user-agent': 'Mozilla/5.0 adoptme-price-list' },
+    B_browser: BROWSER,
+    C_browser_swagger: Object.assign({ swagger: 'true' }, BROWSER)
+  };
+  const out = {};
+  try { out.serverCountry = await (await fetch('https://api.country.is')).json(); } catch (e) { out.serverCountry = 'unknown'; }
+  for (const [k, h] of Object.entries(variants)) {
+    try {
+      const r = await fetch(PRODUCTS + '?' + q, { headers: h });
+      const j = await r.json();
+      const ff = (j.results || []).find(x => x.name === 'Frost Fury');
+      out[k] = { status: r.status, frostFury: ff ? ff.fromPrice : null, firstItem: j.results && j.results[0] ? { name: j.results[0].name, fromPrice: j.results[0].fromPrice } : null };
+    } catch (e) { out[k] = { error: e.message }; }
+  }
+  return out;
+}
+
 http.createServer(async (req, res) => {
   const u = new URL(req.url, 'http://x');
+  if (u.pathname === '/api/debug') {
+    res.setHeader('content-type', 'application/json');
+    try { res.end(JSON.stringify(await debug(), null, 2)); } catch (e) { res.statusCode = 502; res.end(JSON.stringify({ error: e.message })); }
+    return;
+  }
   if (u.pathname === '/api/items') {
     res.setHeader('content-type', 'application/json');
     const from = Math.max(parseInt(u.searchParams.get('from')) || 1, 1);
