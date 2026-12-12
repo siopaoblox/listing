@@ -49,7 +49,7 @@ function fmt(n){return n>=100?String(Math.round(n)):n>=10?String(Math.round(n*10
 function show(){
   var d=parseFloat($("d").value)||0,x=parseFloat($("x").value)||0,r=parseFloat($("r").value)||1;
   $("o").value=items.map(function(p){
-    var usd=p.cur==="USD"?p.amt:p.amt/r;
+    var usd=p.amt/r;
     return p.name+" "+fmt(usd*(1-d/100)*x)
   }).join("\\n");
 }
@@ -58,7 +58,7 @@ $("go").onclick=function(){
   var f=parseInt($("pf").value)||1,t=parseInt($("pt").value)||f;
   fetch("/api/items?from="+f+"&to="+t)
    .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||"Failed");return j})})
-   .then(function(j){items=j.items;$("s").textContent=items.length+" items, pages "+j.from+" to "+j.to+" of "+j.totalPages+", in Eldorado's Recommended order. Price = Eldorado price minus discount, times PHP rate.";show()})
+   .then(function(j){items=j.items;$("s").textContent=items.length+" items, pages "+j.from+" to "+j.to+" of "+j.totalPages+", in Eldorado's Recommended order. Price = Eldorado price (API currency: "+(items[0]?items[0].cur:"?")+") / rate, minus discount, times PHP rate.";show()})
    .catch(function(e){$("s").textContent="Error: "+e.message});
 };
 $("d").oninput=$("x").oninput=$("r").oninput=show;
