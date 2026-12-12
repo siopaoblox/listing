@@ -18,19 +18,6 @@ async function getPage(page) {
   return v;
 }
 
-// Exchange rates (base USD). Eldorado's API answers in the currency of the server's country,
-// so every price is converted back to USD in the page before discount and PHP rate.
-let ratesCache = null;
-async function getRates() {
-  if (ratesCache && Date.now() - ratesCache.t < 3600000) return ratesCache.v;
-  try {
-    const r = await fetch('https://open.er-api.com/v6/latest/USD');
-    const j = await r.json();
-    if (j.rates) { ratesCache = { t: Date.now(), v: j.rates }; return j.rates; }
-  } catch (e) {}
-  return ratesCache ? ratesCache.v : { USD: 1, SGD: 1.29 };
-}
-
 const PAGE = `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Adopt Me price list</title>
@@ -51,17 +38,18 @@ button{padding:11px 16px;border:0;border-radius:8px;background:#9d86ff;color:#0f
 <label>To page<input id="pt" type="number" value="10" min="1"></label>
 <label>Discount %<input id="d" type="number" value="20"></label>
 <label>PHP rate<input id="x" type="number" value="61" step="0.01"></label>
+<label>Eldorado rate (SGD per 1 USD)<input id="r" type="number" value="1.3353" step="0.0001"></label>
 </div>
 <button id="go">Make list</button><button id="cp">Copy</button>
 <div id="s"></div>
 <textarea id="o" readonly placeholder="Name Price"></textarea>
 <script>
-var $=function(i){return document.getElementById(i)},items=[],rates={USD:1};
+var $=function(i){return document.getElementById(i)},items=[];
 function fmt(n){return n>=100?String(Math.round(n)):n>=10?String(Math.round(n*10)/10):n.toFixed(2)}
 function show(){
-  var d=parseFloat($("d").value)||0,x=parseFloat($("x").value)||0;
+  var d=parseFloat($("d").value)||0,x=parseFloat($("x").value)||0,r=parseFloat($("r").value)||1;
   $("o").value=items.map(function(p){
-    var usd=p.amt/(rates[p.cur]||1);
+    var usd=p.cur==="USD"?p.amt:p.amt/r;
     return p.name+" "+fmt(usd*(1-d/100)*x)
   }).join("\\n");
 }
@@ -70,10 +58,10 @@ $("go").onclick=function(){
   var f=parseInt($("pf").value)||1,t=parseInt($("pt").value)||f;
   fetch("/api/items?from="+f+"&to="+t)
    .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||"Failed");return j})})
-   .then(function(j){items=j.items;rates=j.rates||{USD:1};$("s").textContent=items.length+" items, pages "+j.from+" to "+j.to+" of "+j.totalPages+", in Eldorado's Recommended order. Price = Eldorado price minus discount, times PHP rate.";show()})
+   .then(function(j){items=j.items;$("s").textContent=items.length+" items, pages "+j.from+" to "+j.to+" of "+j.totalPages+", in Eldorado's Recommended order. Price = Eldorado price minus discount, times PHP rate.";show()})
    .catch(function(e){$("s").textContent="Error: "+e.message});
 };
-$("d").oninput=$("x").oninput=show;
+$("d").oninput=$("x").oninput=$("r").oninput=show;
 $("cp").onclick=function(){$("o").select();document.execCommand("copy");$("s").textContent="Copied."};
 </script></main></body></html>`;
 
@@ -91,7 +79,7 @@ http.createServer(async (req, res) => {
         items = items.concat(v.items.filter(x => x.name && x.amt > 0));
         if (page >= total) break;
       }
-      res.end(JSON.stringify({ from, to: Math.min(to, total), totalPages: total, items, rates: await getRates() }));
+      res.end(JSON.stringify({ from, to: Math.min(to, total), totalPages: total, items }));
     } catch (e) { res.statusCode = 502; res.end(JSON.stringify({ error: e.message })); }
     return;
   }
