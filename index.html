@@ -64,7 +64,7 @@ button{font:inherit;font-weight:700;cursor:pointer}
   <label><input type="checkbox" id="sim"> Include similar names</label>
   <label>Discount % <input class="num" type="number" id="disc" value="20" min="0" max="100"></label>
   <label>PHP rate <input class="num" type="number" id="rate" value="61" step="0.01"></label>
-  <label>Min reviews <input class="num" type="number" id="minrev" value="50" min="0"></label>
+  <label>Min reviews <input class="num" type="number" id="minrev" value="50" min="1"></label>
 </div>
 <div class="opts"><label>Pages <input class="num" type="number" id="pg" value="10" min="1" max="10"></label><button type="button" class="chip" id="loadlist">Load price list</button><button type="button" class="chip" id="copylist">Copy list</button></div>
 <div id="out"><div class="msg">Search a pet to see the cheapest listings on Eldorado.</div></div>
@@ -244,8 +244,8 @@ function pick() {
   const want = [...sel].filter(k => k !== 'P').sort().join('');
   return data.filter(o => {
     if (!$('#sim').checked && o.title.toLowerCase() !== name.toLowerCase()) return false;
-    const mr = parseInt($('#minrev').value) || 0;
-    if (mr > 0 && !(o.ratings >= mr)) return false;
+    const mr = Math.max(parseInt($('#minrev').value) || 0, 1);
+    if (!(o.ratings >= mr)) return false;
     if (!sel.size) return true;
     if (sel.has('P')) return o.traits === '';
     const t = [...o.traits];
