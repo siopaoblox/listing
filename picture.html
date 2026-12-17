@@ -44,7 +44,7 @@ async function draw(){
     else{g.fillStyle='#333';g.textAlign='center';g.font='bold '+Math.round(16*s)+'px Arial,sans-serif';g.fillText(p.name,x+w/2,y+h/2,w-8*s);g.textAlign='left'}
     g.strokeStyle='#000';g.lineWidth=4;g.strokeRect(x,y,w,h);
     g.font='bold '+Math.round(32*s)+'px Arial,sans-serif';g.lineWidth=5*s;g.strokeStyle='#e7e0d5';g.fillStyle='#1b00aa';
-    g.strokeText(p.price,x+7*s,y+h-9*s);g.fillText(p.price,x+7*s,y+h-9*s)});
+    g.strokeText(p.price,x+7*s,y+h-9*s,w-14*s);g.fillText(p.price,x+7*s,y+h-9*s,w-14*s)});
 }
 function list(){
   const q=$('q').value.trim().toLowerCase();
@@ -80,7 +80,7 @@ $('use').onclick=()=>{
 try{$('mine').value=localStorage.getItem('mine')||''}catch(e){}
 $('mine').oninput=()=>{try{localStorage.setItem('mine',$('mine').value)}catch(e){}};
 const E=new Map(),NM=new Map();let loaded=0,total=Infinity,busy=false;
-const fmt=n=>n.toFixed(2);
+const fmt=n=>String(+n.toFixed(8));
 const strip=k=>k.replace(/^pet/,'').replace(/pet$/,'');
 function find(p){
   const k=norm(p.name);if(!k)return 0;

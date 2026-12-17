@@ -54,7 +54,7 @@ button:active{transform:translateY(4px);box-shadow:0 1px 0 #3b3a5a}
 <textarea id="o" readonly placeholder="Name Price"></textarea>
 <script>
 var $=function(i){return document.getElementById(i)},items=[];
-function fmt(n){return n.toFixed(2)}
+function fmt(n){return String(+n.toFixed(8))}
 function show(){
   var d=parseFloat($("d").value)||0,x=parseFloat($("x").value)||0;
   $("o").value=items.map(function(p){
