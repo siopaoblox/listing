@@ -42,6 +42,7 @@ button:active{transform:translateY(4px);box-shadow:0 1px 0 #3b3a5a}
 </style></head><body><main>
 <h1>&#128062; Adopt Me Price List &#129370;</h1>
 <p class="sub">Eldorado prices &middot; less discount &middot; in PHP</p>
+<p class="sub"><a href="/picture.html">Make a price picture</a></p>
 <div class="c">
 <label>From page<input id="pf" type="number" value="1" min="1"></label>
 <label>To page<input id="pt" type="number" value="10" min="1"></label>
@@ -91,5 +92,7 @@ http.createServer(async (req, res) => {
     } catch (e) { res.statusCode = 502; res.end(JSON.stringify({ error: e.message })); }
     return;
   }
-  res.setHeader('content-type', 'text/html; charset=utf-8'); res.end(PAGE);
+  res.setHeader('content-type', 'text/html; charset=utf-8');
+  if (u.pathname === '/picture.html') return res.end(require('fs').readFileSync(__dirname + '/picture.html'));
+  res.end(PAGE);
 }).listen(PORT, '0.0.0.0', () => console.log('Open http://localhost:' + PORT));
