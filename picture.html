@@ -46,6 +46,10 @@ async function draw(){
     g.strokeStyle='#000';g.lineWidth=4;g.strokeRect(x,y,w,h);
     g.font='bold '+Math.round(32*s)+'px Arial,sans-serif';g.lineWidth=5*s;g.strokeStyle='#e7e0d5';g.fillStyle='#1b00aa';
     g.strokeText(p.price,x+7*s,y+h-9*s,w-14*s);g.fillText(p.price,x+7*s,y+h-9*s,w-14*s)});
+  // Watermark: small, faint, repeated so it can't simply be cropped off.
+  g.save();g.font='bold 46px Arial,sans-serif';g.textAlign='center';g.textBaseline='middle';g.globalAlpha=.22;g.lineWidth=3;g.strokeStyle='#fff';g.fillStyle='#000';
+  for(let r=0;r<4;r++)for(let k=0;k<4;k++){g.save();g.translate(W*(k+.3+(r%2)*.4)/4,H*(r+.5)/4);g.rotate(-.35);g.strokeText('siopaoblox',0,0);g.fillText('siopaoblox',0,0);g.restore()}
+  g.restore();
 }
 // Eldorado Recommended order: lower rank comes first, pets not found stay at the end.
 const order=()=>pets.sort((a,b)=>(a.rank||1e9)-(b.rank||1e9));
