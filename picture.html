@@ -97,13 +97,23 @@ function applyPrices(){
 function refresh(){save();list();draw()}
 $('disc').oninput=$('rate').oninput=()=>{applyPrices();refresh()};
 const missing=()=>pets.filter(p=>!find(p));
-// Price each pet from its real offers: exact name match, sellers with at least "Min reviews", cheapest first.
+// Old method: Eldorado's product list gives only the lowest price of ANY offer (no review filter).
+async function legacyLoad(){
+  loaded=0;total=Infinity;const max=15;
+  while(loaded<total&&loaded<max&&missing().length){
+    const f=loaded+1,t=Math.min(f+11,max),r=await fetch('/api/items?from='+f+'&to='+t),j=await r.json();
+    if(!r.ok)throw new Error(j.error||'Request failed');
+    j.items.forEach(i=>{const k=norm(i.name);NM.set(k,i.name);if(!E.has(k))E.set(k,i.amt)});
+    loaded=j.to;total=j.totalPages;applyPrices();refresh();
+  }
+}
+// Price each pet from its real offers: exact name match, only sellers with at least "Min reviews" (never fewer than 1), cheapest first.
 // all=true re-prices every pet; otherwise only pets that have no Eldorado price yet.
 async function getEldorado(all){
   if(busy)return;busy=true;
   const mr=Math.max(parseInt($('minrev').value)||0,1);
-  if(all===true){E.clear();pets.forEach(p=>{if(p.usd>0){p.usd=0;p.price=''}})}
-  const queue=pets.filter(p=>norm(p.name)&&!find(p)),n=queue.length;let done=0,fail='';
+  if(all===true)E.clear();
+  const queue=pets.filter(p=>norm(p.name)&&!find(p)),n=queue.length;let done=0,bad=0,fail='';
   $('eld').disabled=true;$('er').textContent='Loading from Eldorado...';
   try{
     await Promise.all(Array.from({length:4},async()=>{
@@ -114,14 +124,18 @@ async function getEldorado(all){
           if(!r.ok)throw new Error(j.error||'Request failed');
           const ok=j.offers.filter(o=>norm(o.title)===k&&o.price>0&&o.ratings>=mr);
           if(ok.length)E.set(k,Math.min(...ok.map(o=>o.price)));
-        }catch(e){fail=e.message}
+          else if(p.usd>0){p.usd=0;p.price=''}  // looked up fine, but no seller has enough reviews
+        }catch(e){bad++;fail=e.message}
         done++;$('er').textContent='Checked '+done+' of '+n+' pets...';
         if(done%10===0){applyPrices();refresh()}
       }
     }));
+    let note='';
+    if(n&&bad===n){await legacyLoad();note=' WARNING: the review filter did not work (this server has no working /api/offers: '+fail+'), so these are the lowest prices of any seller.'}
+    else if(bad)note=' '+bad+' lookups failed: '+fail+'.';
     applyPrices();refresh();
     const miss=missing().map(p=>p.name);
-    $('er').textContent=(pets.length-miss.length)+' of '+pets.length+' pets priced from sellers with '+mr+'+ reviews.'+(miss.length?' No qualifying offer found for: '+miss.join(', ')+'.':'')+(fail?' Some lookups failed: '+fail+'.':'');
+    $('er').textContent=(pets.length-miss.length)+' of '+pets.length+' pets priced.'+(miss.length?' No qualifying offer found for: '+miss.join(', ')+'.':'')+note;
   }catch(e){$('er').textContent='Could not get prices: '+e.message+'. Open this page through npm start.'}
   $('eld').disabled=false;busy=false;
 }
