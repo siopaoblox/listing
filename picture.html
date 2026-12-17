@@ -80,7 +80,7 @@ $('use').onclick=()=>{
 try{$('mine').value=localStorage.getItem('mine')||''}catch(e){}
 $('mine').oninput=()=>{try{localStorage.setItem('mine',$('mine').value)}catch(e){}};
 const E=new Map(),NM=new Map();let loaded=0,total=Infinity,busy=false;
-const fmt=n=>n>=1000?(Math.round(n/100)/10).toString().replace(/\.0$/,'')+'k':n>=100?String(Math.round(n)):n>=10?String(Math.round(n*10)/10):n.toFixed(2);
+const fmt=n=>n.toFixed(2);
 const strip=k=>k.replace(/^pet/,'').replace(/pet$/,'');
 function find(p){
   const k=norm(p.name);if(!k)return 0;
