@@ -92,6 +92,23 @@ http.createServer(async (req, res) => {
     } catch (e) { res.statusCode = 502; res.end(JSON.stringify({ error: e.message })); }
     return;
   }
+  if (u.pathname === '/api/find') {
+    // Debug: scan every Eldorado page and show the raw products whose name contains ?q=
+    res.setHeader('content-type', 'application/json');
+    const q = (u.searchParams.get('q') || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+    try {
+      const out = []; let total = 1, page = 1;
+      for (; page <= total && page <= 80 && out.length < 8; page++) {
+        const p = new URLSearchParams({ gameId: '201', category: 'CustomItem', pageIndex: page, pageSize: 24, useOfferAttributeSearch: 'true', includeDeliveryMedians: 'true', useAutoDeliveryScores: 'true' });
+        const r = await fetch(PRODUCTS + '?' + p, { headers: HEADERS });
+        if (!r.ok) throw new Error('Eldorado answered HTTP ' + r.status + ' on page ' + page);
+        const j = await r.json(); total = j.totalPages || 1;
+        (j.results || []).forEach(x => { if (q && String(x.name || '').toLowerCase().replace(/[^a-z0-9]/g, '').includes(q)) out.push({ foundOnPage: page, name: x.name, fromPrice: x.fromPrice, rarity: x.rarity && x.rarity.name }); });
+      }
+      res.end(JSON.stringify({ search: q, pagesScanned: page - 1, totalPages: total, matches: out }, null, 1));
+    } catch (e) { res.statusCode = 502; res.end(JSON.stringify({ error: e.message })); }
+    return;
+  }
   res.setHeader('content-type', 'text/html; charset=utf-8');
   if (u.pathname === '/picture.html') return res.end(require('fs').readFileSync(__dirname + '/picture.html'));
   res.end(PAGE);
