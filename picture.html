@@ -11,7 +11,7 @@ canvas{display:block;width:100%;max-width:1100px;margin:8px auto;border-radius:8
 .c{background:#22223a;border-radius:12px;padding:8px;text-align:center}
 .c img{width:100%;height:90px;object-fit:contain;background:#e7e0d5;border-radius:8px}
 .c input[type=text]{width:100%;box-sizing:border-box;margin-top:4px;text-align:center}
-.c.off{opacity:.45}#m{color:#ffd23f}
+.c.off{opacity:.45}.c button{width:100%;margin-top:6px;background:#d9364f;border-color:#d9364f}#m{color:#ffd23f}
 </style></head><body>
 <div class="bar"><input id="q" type="search" placeholder="Find pet by name"><button id="all">Choose all</button><button id="none">Choose none</button>
 <label class="b">Add pet pictures<input id="add" type="file" multiple accept="image/*" hidden></label><button id="dl">Download picture</button><span id="m"></span></div>
@@ -30,7 +30,7 @@ let pets=BASE.filter(p=>!gone.includes(p.id)).map(p=>({...p}));
 const nid=()=>Math.max(BASE.length-1,...pets.map(p=>p.id))+1;
 try{const s=JSON.parse(localStorage.getItem('maker3'));if(s){s.forEach(o=>{const p=pets.find(q=>q.id===o.id);if(p)Object.assign(p,o);else if(!gone.includes(o.id))pets.push(o)})}}catch(e){}
 ['Ride Potion','Fly Potion'].forEach((n,i)=>{const p=pets.find(q=>q.id===i);if(p&&!p.own)p.name=n});
-function save(){try{localStorage.setItem('maker3',JSON.stringify(pets.map(({id,name,price,on,usd,img,own})=>id<BASE.length&&!own?{id,name,price,on,usd}:{id,name,price,on,usd,img,own})))}catch(e){$('m').textContent='Storage full: download your picture before closing.'}}
+function save(){try{localStorage.setItem('maker3',JSON.stringify(pets.map(({id,name,price,on,usd,img,own,rank})=>id<BASE.length&&!own?{id,name,price,on,usd,rank}:{id,name,price,on,usd,img,own,rank})))}catch(e){$('m').textContent='Storage full: download your picture before closing.'}}
 const imgs={};
 function load(p){return imgs[p.id]||(imgs[p.id]=new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=p.img}))}
 let turn=0;
@@ -47,7 +47,22 @@ async function draw(){
     g.font='bold '+Math.round(32*s)+'px Arial,sans-serif';g.lineWidth=5*s;g.strokeStyle='#e7e0d5';g.fillStyle='#1b00aa';
     g.strokeText(p.price,x+7*s,y+h-9*s,w-14*s);g.fillText(p.price,x+7*s,y+h-9*s,w-14*s)});
 }
+// Eldorado Recommended order: lower rank comes first, pets not found stay at the end.
+const order=()=>pets.sort((a,b)=>(a.rank||1e9)-(b.rank||1e9));
+async function rankPets(){
+  const R=new Map();let pos=0;
+  try{
+    for(let f=1;f<=36;f+=12){
+      const r=await fetch('/api/items?from='+f+'&to='+(f+11)),j=await r.json();
+      if(!r.ok)break;
+      j.items.forEach(i=>{const k=norm(i.name);pos++;if(!R.has(k))R.set(k,pos)});
+      pets.forEach(p=>{p.rank=find(p,R)||0});refresh();
+      if(j.to>=j.totalPages||pets.every(p=>p.rank))break;
+    }
+  }catch(e){}
+}
 function list(){
+  order();
   const q=$('q').value.trim().toLowerCase();
   $('list').replaceChildren(...pets.filter(p=>p.name.toLowerCase().includes(q)).map(p=>{
     const d=document.createElement('div');d.className='c'+(p.on?'':' off');
@@ -90,12 +105,12 @@ $('mine').oninput=()=>{try{localStorage.setItem('mine',$('mine').value)}catch(e)
 const E=new Map(),NM=new Map();let loaded=0,total=Infinity,busy=false;
 const fmt=n=>String(+n.toFixed(8));
 const strip=k=>k.replace(/^pet/,'').replace(/pet$/,'');
-function find(p){
+function find(p,M=E){
   const k=norm(p.name);if(!k)return 0;
-  if(E.has(k))return E.get(k);
-  const s=strip(k);if(s!==k&&E.has(s))return E.get(s);
-  for(const [e,a] of E)if(strip(e)===s)return a;
-  if(s.length>=6){const c=[...E].filter(([e])=>e.includes(s));if(c.length===1)return c[0][1]}
+  if(M.has(k))return M.get(k);
+  const s=strip(k);if(s!==k&&M.has(s))return M.get(s);
+  for(const [e,a] of M)if(strip(e)===s)return a;
+  if(s.length>=6){const c=[...M].filter(([e])=>e.includes(s));if(c.length===1)return c[0][1]}
   return 0;
 }
 function applyPrices(){
@@ -119,6 +134,7 @@ async function legacyLoad(){
 // all=true re-prices every pet; otherwise only pets that have no Eldorado price yet.
 async function getEldorado(all){
   if(busy)return;busy=true;
+  const ranking=rankPets();
   const mr=Math.max(parseInt($('minrev').value)||0,1);
   if(all===true)E.clear();
   const queue=pets.filter(p=>norm(p.name)&&!find(p)),n=queue.length;let done=0,bad=0,fail='';
@@ -141,7 +157,7 @@ async function getEldorado(all){
     let note='';
     if(n&&bad===n){await legacyLoad();note=' WARNING: the review filter did not work (this server has no working /api/offers: '+fail+'), so these are the lowest prices of any seller.'}
     else if(bad)note=' '+bad+' lookups failed: '+fail+'.';
-    applyPrices();refresh();
+    await ranking;applyPrices();refresh();
     const miss=missing().map(p=>p.name);
     $('er').textContent=(pets.length-miss.length)+' of '+pets.length+' pets priced.'+(miss.length?' No qualifying offer found for: '+miss.join(', ')+'.':'')+note;
   }catch(e){$('er').textContent='Could not get prices: '+e.message+'. Open this page through npm start.'}
