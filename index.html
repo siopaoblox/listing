@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pet Prices">
+<meta name="theme-color" content="#0a0a0f">
+<title>Adopt Me pet prices</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0f;--card:#14141f;--ink:#f2f2ff;--mute:#8d8db0;--line:#2a2a40;--acc:#b26bff;--ok:#3cf0c5;--chip:#22223a;--on-acc:#0a0a0f;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.4 Nunito,ui-rounded,system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:720px;margin:0 auto;padding:16px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 0 14px}
+h1{font-size:26px;font-weight:900;margin:0}
+.snowbtn{border:2px solid var(--line);background:var(--chip);color:var(--ink);border-radius:99px;padding:6px 12px;line-height:1}
+.snowbtn[aria-pressed=false]{opacity:.5}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+form{display:flex;gap:8px}
+input[type=search]{flex:1;min-width:0;font:inherit;padding:12px 14px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+button{font:inherit;font-weight:700;cursor:pointer}
+.go{padding:0 18px;border:0;border-radius:14px;background:var(--acc);color:var(--on-acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px}
+.chip{padding:7px 14px;border-radius:99px;border:2px solid var(--line);background:var(--chip);color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.opts{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--mute);font-size:14px;margin-bottom:14px}
+.opts label{display:flex;gap:6px;align-items:center}
+.hero{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:16px;margin-bottom:12px}
+.hero .low{font-size:46px;font-weight:900;line-height:1;color:var(--ok)}
+.hero .sub{color:var(--mute);margin-top:6px}
+.stats{display:flex;gap:18px;margin-top:12px;flex-wrap:wrap}
+.stats b{display:block;font-size:20px}
+.stats span{color:var(--mute);font-size:13px}
+.hist{margin-top:12px;color:var(--mute);font-size:13px;display:flex;align-items:center;gap:10px}
+.row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line)}
+.row .p{font-size:20px;font-weight:900;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;font-weight:900;padding:1px 7px;border-radius:6px;background:var(--chip);margin-right:4px}
+.meta{color:var(--mute);font-size:13px}
+.warn{display:inline-block;font-size:12px;font-weight:900;padding:1px 7px;border-radius:6px;background:var(--acc);color:var(--on-acc);margin-left:6px}
+.sw{position:relative;flex:1;min-width:0;display:flex}
+.sw input{flex:1}
+.sug{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:5;background:var(--card);border:2px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.sg{display:block;width:100%;text-align:left;padding:12px 14px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font-weight:500}
+.sg:last-child{border-bottom:0}
+.sg:hover,.sg:focus-visible{background:var(--chip)}
+.mic{width:48px;display:grid;place-items:center;padding:0;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}
+.mic.live{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
+.hey{font:inherit;font-weight:700;padding:7px 14px;margin-top:10px;border-radius:99px;border:2px solid var(--line);background:var(--chip);color:var(--ink)}
+.hey[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
+.php{color:var(--ok);font-size:14px;font-weight:700;text-align:right}.hero .php{font-size:26px;text-align:left;margin-top:4px}.num{width:72px;font:inherit;padding:4px 8px;border-radius:8px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.msg{padding:24px 8px;text-align:center;color:var(--mute)}
+.err{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style></head>
+<body><main>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="top"><h1>Adopt Me pet prices</h1><button type="button" class="snowbtn" id="snowbtn" aria-pressed="true" aria-label="Snow on or off">❄</button></div>
+<form id="f"><div class="sw"><input id="q" type="search" placeholder="Pet name, e.g. Dragon" autocomplete="off" enterkeyhint="search"><div class="sug" id="sug" hidden></div></div><button type="button" class="mic" id="mic" aria-label="Search by voice"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg></button><button class="go">Check</button></form>
+<button type="button" class="hey" id="hey" aria-pressed="false">Hey Eldo: off</button>
+<div class="chips" id="chips"></div>
+<div class="opts">
+  <label><input type="checkbox" id="more"> Include pets with extra traits</label>
+  <label><input type="checkbox" id="sim"> Include similar names</label>
+  <label>Discount % <input class="num" type="number" id="disc" value="20" min="0" max="100"></label>
+  <label>PHP rate <input class="num" type="number" id="rate" value="61" step="0.01"></label>
+  <label>Min reviews <input class="num" type="number" id="minrev" value="50" min="0"></label>
+</div>
+<div class="opts"><label>Pages <input class="num" type="number" id="pg" value="10" min="1" max="10"></label><button type="button" class="chip" id="loadlist">Load price list</button><button type="button" class="chip" id="copylist">Copy list</button></div>
+<div id="out"><div class="msg">Search a pet to see the cheapest listings on Eldorado.</div></div>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const TR = [['M','Mega'],['N','Neon'],['F','Fly'],['R','Ride'],['P','Plain']];
+const sel = new Set(); let data = [], name = '';
+const money = n => '$' + n.toFixed(2);
+const php = n => '₱' + Math.round(n * (1 - (parseFloat($('#disc').value) || 0) / 100) * (parseFloat($('#rate').value) || 0)).toLocaleString('en-PH');
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const rev = o => o.ratings == null ? 'reviews unknown' : o.ratings ? o.ratings.toLocaleString() + ' review' + (o.ratings === 1 ? '' : 's') : 'no reviews';
+const flag = o => o.ratings == null ? '' : o.ratings === 0 ? '<span class="warn">No reviews</span>' : o.ratings < 50 ? '<span class="warn">Few reviews</span>' : '';
+const dlv = d => !d ? '' : d === 'Automated' ? 'Auto' : d === 'Instant' ? 'Instant' :
+  d.replace(/^(Minute|Hour|Day)(\d+)$/, (m,u,n) => n + ({Minute:' min',Hour:' h',Day:' d'})[u]);
+
+$('#chips').innerHTML = TR.map(([k,l]) => `<button type="button" class="chip" data-k="${k}" aria-pressed="false">${l}</button>`).join('');
+const sync = () => document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', sel.has(c.dataset.k)));
+$('#chips').onclick = e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  const k = b.dataset.k, on = !sel.has(k);
+  if (k === 'P') sel.clear(); else sel.delete('P');
+  on ? sel.add(k) : sel.delete(k);
+  sync();
+  if (data.length) render();
+};
+let mode = 'search', listData = [];
+$('#more').onchange = $('#sim').onchange = $('#disc').oninput = $('#rate').oninput = $('#minrev').oninput = () => mode === 'list' ? renderList() : data.length && render();
+$('#f').onsubmit = async e => {
+  e.preventDefault(); mode = 'search'; sq++; $('#sug').hidden = true; name = $('#q').value.trim(); if (!name) return;
+  $('#out').innerHTML = '<div class="msg">Loading prices…</div>';
+  try {
+    const r = await fetch('/api/offers?q=' + encodeURIComponent(name));
+    const j = await r.json(); if (!r.ok) throw new Error(j.error || 'Request failed');
+    data = j.offers; render();
+  } catch (err) {
+    data = []; $('#out').innerHTML = `<div class="msg err">Couldn’t load prices: ${esc(err.message)}. Check that server.js is running, then try again.</div>`;
+  }
+};
+
+
+// Name suggestions while typing
+let sq = 0, st;
+const sug = $('#sug');
+$('#q').addEventListener('input', () => {
+  clearTimeout(st); const v = $('#q').value.trim();
+  if (v.length < 2) { sq++; sug.hidden = true; return; }
+  st = setTimeout(async () => {
+    const id = ++sq;
+    try {
+      const j = await (await fetch('/api/suggest?q=' + encodeURIComponent(v))).json();
+      if (id !== sq) return;
+      const a = j.names || [];
+      sug.innerHTML = a.map(n => `<button type="button" class="sg" data-n="${esc(n)}">${esc(n)}</button>`).join('');
+      sug.hidden = !a.length;
+    } catch (e) { sug.hidden = true; }
+  }, 300);
+});
+sug.onclick = e => {
+  const b = e.target.closest('.sg'); if (!b) return;
+  $('#q').value = b.dataset.n; sug.hidden = true;
+  $('#f').dispatchEvent(new Event('submit', {cancelable: true, bubbles: true}));
+};
+document.addEventListener('click', e => { if (!e.target.closest('.sw')) sug.hidden = true; });
+
+// Voice search: say a pet name plus traits, e.g. "dragon mega" or "frost dragon neon fly ride"
+const WORDS = {mega:'M', neon:'N', fly:'F', flyable:'F', ride:'R', rideable:'R', plain:'P', regular:'P'};
+function heard(text) {
+  const keys = new Set(), rest = [];
+  text.toLowerCase().replace(/[^a-z ]/g, ' ').split(/\s+/).filter(Boolean).forEach(w => WORDS[w] ? keys.add(WORDS[w]) : rest.push(w));
+  sel.clear(); keys.has('P') ? sel.add('P') : keys.forEach(k => sel.add(k)); sync();
+  $('#q').value = rest.join(' ');
+  if (rest.length) $('#f').dispatchEvent(new Event('submit', {cancelable: true, bubbles: true}));
+  else $('#out').innerHTML = '<div class="msg">I heard only traits. Say the pet name too, like “dragon mega”.</div>';
+}
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition, mic = $('#mic'), hey = $('#hey');
+if (!SR) { mic.hidden = true; hey.hidden = true; } else {
+  const rec = new SR();
+  rec.lang = 'en-US'; rec.interimResults = false;
+  const WAKE = /\b(?:hey|hay|hi|okay)\s*,?\s*(?:eldo|eldoh|el do|eldor|eldorado|el dorado|aldo|elder|elda)\b/;
+  let wakeOn = false, tapping = false, tapNext = false, running = false, until = 0;
+  const say = (m, err) => { $('#out').innerHTML = `<div class="msg${err ? ' err' : ''}">${m}</div>`; };
+  const secure = () => window.isSecureContext || (say('Voice needs a secure https link. It will work once the app is hosted online.', 1), false);
+  const paint = () => {
+    mic.classList.toggle('live', tapping && running);
+    hey.setAttribute('aria-pressed', wakeOn);
+    hey.textContent = !wakeOn ? 'Hey Eldo: off' : until > Date.now() ? 'Listening…' : 'Say “Hey Eldo”';
+  };
+  const start = () => { if (running) return; rec.continuous = !tapping; try { rec.start(); } catch (e) {} };
+  const handle = text => {
+    if (tapping) return heard(text);
+    if (until > Date.now()) { until = 0; paint(); return heard(text); }
+    const t = text.toLowerCase(), m = t.match(WAKE); if (!m) return;
+    const cmd = t.slice(m.index + m[0].length).trim();
+    if (cmd) heard(cmd); else { until = Date.now() + 8000; paint(); setTimeout(paint, 8100); }
+  };
+  rec.onstart = () => { running = true; paint(); };
+  rec.onresult = e => { for (let i = e.resultIndex; i < e.results.length; i++) if (e.results[i].isFinal) handle(e.results[i][0].transcript); };
+  rec.onend = () => {
+    running = false; tapping = false;
+    if (tapNext) { tapNext = false; tapping = true; setTimeout(start, 200); } else if (wakeOn) setTimeout(start, 300);
+    paint();
+  };
+  rec.onerror = e => {
+    if (e.error === 'no-speech' || e.error === 'aborted') return;
+    if (e.error === 'not-allowed' || e.error === 'service-not-allowed') { wakeOn = false; say('The microphone is blocked. Allow it for this site in your browser settings.', 1); }
+    else say('Voice failed (' + e.error + '). Try again or type the name.', 1);
+    paint();
+  };
+  mic.onclick = () => {
+    if (!secure()) return;
+    if (tapping) return rec.stop();
+    if (running) { tapNext = true; rec.stop(); } else { tapping = true; start(); }
+  };
+  hey.onclick = () => {
+    if (!wakeOn && !secure()) return;
+    wakeOn = !wakeOn; until = 0;
+    if (wakeOn) start(); else if (running && !tapping) rec.stop();
+    paint();
+  };
+  paint();
+}
+
+// Christmas snow (light on battery; pauses when the tab is hidden; off by default if reduced motion is set)
+(() => {
+  const cv = $('#snow'), ctx = cv.getContext('2d'), btn = $('#snowbtn');
+  let on = !matchMedia('(prefers-reduced-motion: reduce)').matches, flakes = [], W = 0, H = 0, raf = 0, last = 0;
+  try { const s = localStorage.getItem('snow'); if (s !== null) on = s === '1'; } catch (e) {}
+  const mk = init => ({x: Math.random() * W, y: init ? Math.random() * H : -10, r: 1 + Math.random() * 2.6, v: 20 + Math.random() * 40, s: Math.random() * 6.28, w: .5 + Math.random()});
+  const size = () => {
+    const d = Math.min(window.devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight;
+    cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+    const n = Math.round(Math.min(60, W / 14)); while (flakes.length < n) flakes.push(mk(true)); flakes.length = n;
+  };
+  const tick = t => {
+    const dt = Math.min((t - last) / 1000, .1); last = t;
+    ctx.clearRect(0, 0, W, H); ctx.fillStyle = '#ece1ff';
+    for (const f of flakes) {
+      f.y += f.v * dt * (f.r / 2.5 + .4); f.s += dt * f.w; f.x += Math.sin(f.s) * 18 * dt;
+      if (f.y > H + 10) Object.assign(f, mk(false));
+      ctx.globalAlpha = .35 + f.r / 5; ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.283); ctx.fill();
+    }
+    raf = requestAnimationFrame(tick);
+  };
+  const run = () => {
+    cancelAnimationFrame(raf); cv.hidden = !on; ctx.clearRect(0, 0, W, H);
+    if (on && !document.hidden) { last = performance.now(); raf = requestAnimationFrame(tick); }
+    btn.setAttribute('aria-pressed', on);
+  };
+  btn.onclick = () => { on = !on; try { localStorage.setItem('snow', on ? '1' : '0'); } catch (e) {} run(); };
+  document.addEventListener('visibilitychange', run); addEventListener('resize', size);
+  size(); run();
+})();
+
+
+$('#loadlist').onclick = async () => {
+  mode = 'list'; $('#out').innerHTML = '<div class="msg">Loading Eldorado list… this can take up to a minute.</div>';
+  try {
+    const r = await fetch('/api/list?pages=' + (parseInt($('#pg').value) || 10) + '&min=' + (parseInt($('#minrev').value) || 0));
+    const j = await r.json(); if (!r.ok) throw new Error(j.error || 'Request failed');
+    listData = j.items; renderList();
+  } catch (err) { listData = []; $('#out').innerHTML = `<div class="msg err">Couldn’t load the list: ${esc(err.message)}</div>`; }
+};
+function renderList() {
+  if (!listData.length) { $('#out').innerHTML = '<div class="msg">No items found. Try a lower Min reviews.</div>'; return; }
+  $('#out').innerHTML = listData.map((o, i) => `<div class="row"><div>
+    <div>${i + 1}. ${o.traits ? [...o.traits].map(c => `<span class="tag">${esc(c)}</span>`).join('') : ''}<b>${esc(o.title)}</b></div>
+    <div class="meta">${esc(o.seller)} · ${rev(o)} · ${o.offers} offer${o.offers === 1 ? '' : 's'}</div>
+    </div><div class="p">${money(o.price)}<div class="php">${php(o.price)}</div></div></div>`).join('');
+}
+$('#copylist').onclick = async () => {
+  const t = listData.map(o => `${o.title}${o.traits ? ' ' + o.traits : ''}, ${o.price.toFixed(2)}, ${php(o.price)}`).join('\n');
+  try { await navigator.clipboard.writeText(t); $('#copylist').textContent = 'Copied'; setTimeout(() => $('#copylist').textContent = 'Copy list', 1500); } catch (e) {}
+};
+
+function pick() {
+  const want = [...sel].filter(k => k !== 'P').sort().join('');
+  return data.filter(o => {
+    if (!$('#sim').checked && o.title.toLowerCase() !== name.toLowerCase()) return false;
+    const mr = parseInt($('#minrev').value) || 0;
+    if (mr > 0 && !(o.ratings >= mr)) return false;
+    if (!sel.size) return true;
+    if (sel.has('P')) return o.traits === '';
+    const t = [...o.traits];
+    return $('#more').checked ? [...want].every(c => t.includes(c)) : t.sort().join('') === want;
+  }).sort((a, b) => a.price - b.price);
+}
+function history(key, low, med) {
+  let h = []; try { h = JSON.parse(localStorage.getItem(key) || '[]'); } catch (e) {}
+  const last = h[h.length - 1];
+  if (!last || Date.now() - last.t > 1800000) { h.push({t: Date.now(), low, med}); h = h.slice(-14); try { localStorage.setItem(key, JSON.stringify(h)); } catch (e) {} }
+  if (h.length < 2) return 'Checks are saved on this device, so a price trend appears after a few visits.';
+  const lo = Math.min(...h.map(x => x.low)), hi = Math.max(...h.map(x => x.low)), span = hi - lo || 1;
+  const pts = h.map((x, i) => `${(i / (h.length - 1) * 100).toFixed(1)},${(22 - (x.low - lo) / span * 20).toFixed(1)}`).join(' ');
+  return `<svg width="100" height="24" viewBox="0 0 100 24" role="img" aria-label="Lowest price trend"><polyline points="${pts}" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    <span>Lowest over ${h.length} checks: ${money(lo)} to ${money(hi)}</span>`;
+}
+function render() {
+  const list = pick();
+  if (!list.length) { $('#out').innerHTML = '<div class="msg">No listings match. Try “Include similar names”, fewer traits, or a lower Min reviews.</div>'; return; }
+  const p = list.map(o => o.price), med = p.length % 2 ? p[p.length >> 1] : (p[p.length / 2 - 1] + p[p.length / 2]) / 2;
+  const key = 'h|' + name.toLowerCase() + '|' + [...sel].sort().join('') + ($('#more').checked ? '+' : '');
+  const stock = list.reduce((s, o) => s + o.qty, 0);
+  $('#out').innerHTML = `<section class="hero"><div class="meta">Cheapest ${esc(name)}</div>
+    <div class="low">${money(p[0])}</div><div class="php">${php(p[0])}</div>
+    <div class="sub">from ${esc(list[0].seller)} · ${rev(list[0])}${flag(list[0])}</div>
+    <div class="stats"><div><b>${money(med)}</b><span>median</span></div><div><b>${list.length}</b><span>listings</span></div><div><b>${new Set(list.map(o => o.seller)).size}</b><span>sellers</span></div><div><b>${stock > 9999 ? '9999+' : stock}</b><span>in stock</span></div></div>
+    <div class="hist">${history(key, p[0], med)}</div></section>` +
+    list.slice(0, 40).map(o => `<div class="row"><div>
+      <div>${o.traits ? [...o.traits].map(c => `<span class="tag">${esc(c)}</span>`).join('') : ''}<b>${esc(o.title)}</b>${flag(o)}</div>
+      <div class="meta">${esc(o.seller)}${o.verified ? ' ✓' : ''}${o.score ? ' · ' + o.score.toFixed(1) + '%' : ''} · ${rev(o)}${dlv(o.delivery) ? ' · ' + dlv(o.delivery) : ''} · ${o.qty > 999 ? '999+' : o.qty} left</div>
+    </div><div class="p">${money(o.price)}<div class="php">${php(o.price)}</div></div></div>`).join('');
+}
+</script></body></html>
