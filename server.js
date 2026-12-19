@@ -12,6 +12,62 @@ const GAMES = {
 };
 const gameOf = q => GAMES[q] || GAMES.adoptme;
 
+// ---- "Buying List" home-screen icon (PNG made in code, no packages) ----
+const zlib = require('zlib');
+const GLYPH = {
+  B: ['11110','10001','10001','11110','10001','10001','11110'],
+  U: ['10001','10001','10001','10001','10001','10001','01110'],
+  Y: ['10001','10001','01010','00100','00100','00100','00100'],
+  I: ['01110','00100','00100','00100','00100','00100','01110'],
+  N: ['10001','11001','10101','10011','10001','10001','10001'],
+  G: ['01110','10001','10000','10111','10001','10001','01111'],
+  L: ['10000','10000','10000','10000','10000','10000','11111'],
+  S: ['01111','10000','10000','01110','00001','00001','11110'],
+  T: ['11111','00100','00100','00100','00100','00100','00100']
+};
+function makeIcon() {
+  const S = 360, buf = Buffer.alloc(S * S * 4);
+  const put = (x, y, c) => { if (x < 0 || y < 0 || x >= S || y >= S) return; const i = (y * S + x) * 4; buf[i] = c[0]; buf[i + 1] = c[1]; buf[i + 2] = c[2]; buf[i + 3] = 255; };
+  const shape = (test, c) => { for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) if (test(x, y)) put(x, y, c); };
+  for (let y = 0; y < S; y++) { const t = y / S; for (let x = 0; x < S; x++) put(x, y, [127 + 89 * t, 212 + 43 * t, 255 - 47 * t]); }
+  const rr = (x0, y0, w, h, r) => (x, y) => { if (x < x0 || x >= x0 + w || y < y0 || y >= y0 + h) return false; const cx = Math.min(Math.max(x, x0 + r), x0 + w - r - 1), cy = Math.min(Math.max(y, y0 + r), y0 + h - r - 1); return (x - cx) ** 2 + (y - cy) ** 2 <= r * r; };
+  const DARK = [59, 58, 90], PINK = [255, 95, 168], WHITE = [255, 255, 255];
+  shape((x, y) => { const d = Math.hypot(x - 180, y - 80); return y < 84 && d >= 26 && d <= 44; }, DARK);   // handle
+  shape(rr(94, 74, 180, 104, 24), [255, 224, 240]);                                                         // bag shadow
+  shape(rr(90, 70, 180, 104, 24), DARK);                                                                    // bag outline
+  shape(rr(98, 78, 164, 88, 17), PINK);                                                                     // bag body
+  const seg = (ax, ay, bx, by, w) => (x, y) => { const vx = bx - ax, vy = by - ay, t = Math.max(0, Math.min(1, ((x - ax) * vx + (y - ay) * vy) / (vx * vx + vy * vy))); return Math.hypot(x - (ax + t * vx), y - (ay + t * vy)) <= w / 2; };
+  shape(seg(138, 124, 166, 150, 14), WHITE); shape(seg(166, 150, 224, 100, 14), WHITE);                     // check mark
+  const text = (str, y0) => {
+    const sc = 8, adv = 6 * sc, x0 = Math.round((S - (str.length * adv - sc)) / 2);
+    [[4, PINK], [0, DARK]].forEach(([off, col]) => {
+      [...str].forEach((ch, n) => GLYPH[ch].forEach((row, r) => [...row].forEach((bit, c) => {
+        if (bit === '1') for (let dy = 0; dy < sc; dy++) for (let dx = 0; dx < sc; dx++) put(x0 + n * adv + c * sc + dx + off, y0 + r * sc + dy + off, col);
+      })));
+    });
+  };
+  text('BUYING', 186); text('LIST', 256);
+  const raw = Buffer.alloc((S * 4 + 1) * S);
+  for (let y = 0; y < S; y++) { raw[y * (S * 4 + 1)] = 0; buf.copy(raw, y * (S * 4 + 1) + 1, y * S * 4, (y + 1) * S * 4); }
+  const T = []; for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; T[n] = c >>> 0; }
+  const crc = b => { let c = 0xffffffff; for (const v of b) c = T[(c ^ v) & 255] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
+  const chunk = (type, data) => { const len = Buffer.alloc(4); len.writeUInt32BE(data.length); const td = Buffer.concat([Buffer.from(type), data]); const cr = Buffer.alloc(4); cr.writeUInt32BE(crc(td)); return Buffer.concat([len, td, cr]); };
+  const ihdr = Buffer.alloc(13); ihdr.writeUInt32BE(S, 0); ihdr.writeUInt32BE(S, 4); ihdr[8] = 8; ihdr[9] = 6;
+  return Buffer.concat([Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]), chunk('IHDR', ihdr), chunk('IDAT', zlib.deflateSync(raw)), chunk('IEND', Buffer.alloc(0))]);
+}
+const ICON = makeIcon();
+
+// ---- Shared head tags (iOS "Add to Home Screen" icon + name) and nav buttons ----
+const HEAD = '<link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="icon" type="image/png" href="/apple-touch-icon.png">' +
+  '<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">' +
+  '<meta name="apple-mobile-web-app-title" content="Buying List"><meta name="theme-color" content="#7fd4ff">';
+const NAV_LINKS = [['/', 'Adopt Me', '&#128062;'], ['/mm2', 'Murder Mystery 2', '&#128298;'], ['/picture.html', 'Adopt Me Picture', '&#128247;'], ['/mm2-picture.html', 'MM2 Picture', '&#128247;']];
+const NAV = cur => '<style>.bl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 12px;font:700 14px Fredoka,"Trebuchet MS",system-ui,sans-serif}' +
+  '.bl a{display:inline-block;padding:9px 14px;border:3px solid #3b3a5a;border-radius:14px;background:#fff;color:#3b3a5a;text-decoration:none;box-shadow:0 4px 0 #3b3a5a;transition:transform .08s,box-shadow .08s}' +
+  '.bl a:active{transform:translateY(3px);box-shadow:0 1px 0 #3b3a5a}.bl a.on{background:#ff5fa8;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.25)}</style><nav class="bl">' +
+  NAV_LINKS.map(l => '<a href="' + l[0] + '"' + (l[0] === cur ? ' class="on"' : '') + '>' + l[2] + ' ' + l[1] + '</a>').join('') + '</nav>';
+const inject = (html, cur) => html.replace(/<head[^>]*>/i, m => m + HEAD).replace(/<body[^>]*>/i, m => m + NAV(cur));
+
 async function getPage(game, page) {
   const key = game.id + ':' + page;
   const hit = cache.get(key);
@@ -27,7 +83,7 @@ async function getPage(game, page) {
 
 const PAGE_TPL = `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>%%NAME%% price list</title>
+<title>%%NAME%% price list</title>%%HEAD%%
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
@@ -46,10 +102,9 @@ button{padding:12px 20px;border:3px solid #3b3a5a;border-radius:16px;color:#fff;
 #cp{background:#3fb6ff;box-shadow:0 5px 0 #1b78b8}
 button:active{transform:translateY(4px);box-shadow:0 1px 0 #3b3a5a}
 #s{color:#6b6a95;font-size:13px;margin-bottom:10px;padding:8px 12px;border-radius:12px;background:#fff6c9;border:2px dashed #ffd23f}
-</style></head><body><main>
+</style></head><body>%%NAV%%<main>
 <h1>%%ICON%% %%NAME%% Price List</h1>
 <p class="sub">Eldorado prices &middot; less discount &middot; in PHP</p>
-<p class="sub"><a href="/">Adopt Me</a> &middot; <a href="/mm2">Murder Mystery 2</a> &middot; <a href="%%PIC%%">Make a price picture</a></p>
 <div class="c">
 <label>From page<input id="pf" type="number" value="1" min="1"></label>
 <label>To page<input id="pt" type="number" value="10" min="1"></label>
@@ -80,7 +135,7 @@ $("go").onclick=function(){
 $("d").oninput=$("x").oninput=show;
 $("cp").onclick=function(){$("o").select();document.execCommand("copy");$("s").textContent="Copied."};
 </script></main></body></html>`;
-const pageFor = key => PAGE_TPL.replace(/%%NAME%%/g, GAMES[key].name).replace(/%%ICON%%/g, GAMES[key].icon).replace(/%%PIC%%/g, GAMES[key].pic).replace(/%%GAME%%/g, key);
+const pageFor = key => PAGE_TPL.replace(/%%HEAD%%/g, HEAD).replace(/%%NAV%%/g, NAV(key === 'mm2' ? '/mm2' : '/')).replace(/%%NAME%%/g, GAMES[key].name).replace(/%%ICON%%/g, GAMES[key].icon).replace(/%%GAME%%/g, key);
 
 http.createServer(async (req, res) => {
   const u = new URL(req.url, 'http://x');
@@ -119,9 +174,10 @@ http.createServer(async (req, res) => {
     } catch (e) { res.statusCode = 502; res.end(JSON.stringify({ error: e.message })); }
     return;
   }
+  if (u.pathname === '/apple-touch-icon.png' || u.pathname === '/apple-touch-icon-precomposed.png' || u.pathname === '/favicon.ico') { res.setHeader('content-type', 'image/png'); res.setHeader('cache-control', 'public, max-age=86400'); return res.end(ICON); }
   res.setHeader('content-type', 'text/html; charset=utf-8');
-  if (u.pathname === '/picture.html') return res.end(require('fs').readFileSync(__dirname + '/picture.html'));
-  if (u.pathname === '/mm2-picture.html') return res.end(require('fs').readFileSync(__dirname + '/mm2-picture.html'));
+  if (u.pathname === '/picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/picture.html', 'utf8'), '/picture.html'));
+  if (u.pathname === '/mm2-picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/mm2-picture.html', 'utf8'), '/mm2-picture.html'));
   if (u.pathname === '/mm2') return res.end(pageFor('mm2'));
   res.end(pageFor('adoptme'));
 }).listen(PORT, '0.0.0.0', () => console.log('Open http://localhost:' + PORT));
