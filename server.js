@@ -75,10 +75,50 @@ async function getPage(game, page) {
   const p = new URLSearchParams({ gameId: game.id, category: 'CustomItem', pageIndex: page, pageSize: 24, useOfferAttributeSearch: 'true', includeDeliveryMedians: 'true', useAutoDeliveryScores: 'true' });
   const r = await fetch(PRODUCTS + '?' + p, { headers: HEADERS });
   if (!r.ok) throw new Error('Eldorado answered HTTP ' + r.status);
-  const j = await r.json();
-  const v = { totalPages: j.totalPages || 1, items: (j.results || []).map(x => ({ name: x.name, amt: x.fromPrice && x.fromPrice.amount, cur: (x.fromPrice && x.fromPrice.currency) || 'USD', rarity: x.rarity && x.rarity.name })) };
+  const j = JSON.parse((await r.text()).replace(/([:\[,]\s*)(\d{15,})(?=\s*[,}\]])/g, '$1"$2"'));
+  const v = { totalPages: j.totalPages || 1, raw: j.results || [], items: (j.results || []).map(x => ({ slug: slugOf(x), name: x.name, amt: x.fromPrice && x.fromPrice.amount, cur: (x.fromPrice && x.fromPrice.currency) || 'USD', rarity: x.rarity && x.rarity.name })) };
   cache.set(key, { t: Date.now(), v });
   return v;
+}
+
+// ---- Exact price: the cheapest offer on each item's own Eldorado page ----
+const nm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+// The item page address ends in "<name>-<long number>"; look for it in the list data.
+function slugOf(x) {
+  let slug = '', id = '';
+  (function walk(o, k) {
+    if (o && typeof o === 'object') return Object.entries(o).forEach(e => walk(e[1], e[0]));
+    const v = String(o);
+    if (/^[a-z0-9-]+-\d{15,}$/.test(v)) slug = slug || v;
+    else if (/^\d{15,}$/.test(v) && /id|key|alias|slug/i.test(k)) id = id || v;
+  })(x, '');
+  return slug || (id && String(x.name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '-' + id) || '';
+}
+async function offersFor(item) {
+  if (!item.slug) throw new Error('no item page address in the list data');
+  const key = 'o:' + item.slug, hit = cache.get(key);
+  if (hit && Date.now() - hit.t < 300000) return hit.v;
+  const q = new URLSearchParams({ pageIndex: 1, pageSize: 10, offerSortingCriterion: 'Price', isAscending: true, useAutoDeliveryScores: true });
+  const r = await fetch('https://www.eldorado.gg/api/v1/item-management/products/' + item.slug + '?' + q, { headers: HEADERS });
+  if (!r.ok) throw new Error('Eldorado answered HTTP ' + r.status);
+  const v = ((await r.json()).results || []).map(o => {
+    const f = o.offer || {}, n = (f.tradeEnvironmentValues || []).find(t => t.name === 'Item name');
+    return { title: (n && n.value) || f.offerTitle, price: f.pricePerUnitInUSD && f.pricePerUnitInUSD.amount, ratings: (o.userOrderInfo && o.userOrderInfo.ratingCount) || 0 };
+  }).filter(o => o.price > 0 && nm(o.title) === nm(item.name));
+  cache.set(key, { t: Date.now(), v });
+  return v;
+}
+async function exactPrices(items) {
+  const out = items.map(x => Object.assign({}, x, { exact: false }));
+  let next = 0, why = '';
+  await Promise.all(Array.from({ length: 5 }, async () => {
+    while (next < out.length) {
+      const it = out[next++];
+      try { const o = await offersFor(it); if (o.length) { it.amt = Math.min(...o.map(a => a.price)); it.cur = 'USD'; it.exact = true; } }
+      catch (e) { why = e.message; }
+    }
+  }));
+  return { items: out, why };
 }
 
 const PAGE_TPL = `<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -111,6 +151,7 @@ button:active{transform:translateY(4px);box-shadow:0 1px 0 #3b3a5a}
 <label>Discount %<input id="d" type="number" value="20"></label>
 <label>PHP rate<input id="x" type="number" value="61" step="0.01"></label>
 </div>
+<label>Fix wrong prices (one per line: name then USD price)<textarea id="fx" style="height:90px;margin-bottom:12px" placeholder="Fairy Bat Dragon 8.34"></textarea></label>
 <button id="go">Make list</button><button id="cp">Copy</button>
 <div id="s"></div>
 <textarea id="o" readonly placeholder="Name Price"></textarea>
@@ -119,20 +160,24 @@ var $=function(i){return document.getElementById(i)},items=[];
 function fmt(n){return String(+n.toFixed(8))}
 function show(){
   var d=parseFloat($("d").value)||0,x=parseFloat($("x").value)||0;
+  var own={},nm=function(s){return s.toLowerCase().replace(/[^a-z0-9]/g,"")};
+  $("fx").value.split("\\n").forEach(function(l){var m=l.trim().match(/^(.+?)[\\s:=]+\\$?(\\d+(?:\\.\\d+)?)\\$?$/);if(m)own[nm(m[1])]=parseFloat(m[2])});
   $("o").value=items.map(function(p){
-    var usd=p.amt;
+    var usd=own[nm(p.name)]||p.amt;
     return p.name+" "+fmt(usd*(1-d/100)*x)
   }).join("\\n");
 }
 $("go").onclick=function(){
   $("s").textContent="Loading from Eldorado...";$("o").value="";
   var f=parseInt($("pf").value)||1,t=parseInt($("pt").value)||f;
-  fetch("/api/items?game=%%GAME%%&from="+f+"&to="+t)
+  fetch("/api/items?exact=1&game=%%GAME%%&from="+f+"&to="+t)
    .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||"Failed");return j})})
-   .then(function(j){items=j.items;$("s").textContent=items.length+" items, pages "+j.from+" to "+j.to+" of "+j.totalPages+", in Eldorado's Recommended order. Price = Eldorado USD price minus discount, times PHP rate."+(items.some(function(p){return p.cur!=="USD"})?" WARNING: Eldorado sent "+items[0].cur+" not USD. Deploy this service in a US region.":"");show()})
+   .then(function(j){items=j.items;$("s").textContent=items.length+" items, pages "+j.from+" to "+j.to+" of "+j.totalPages+", in Eldorado's Recommended order. "+items.filter(function(p){return p.exact}).length+" priced from the cheapest offer"+(items.some(function(p){return !p.exact})?"; the rest use the old list price"+(j.why?" ("+j.why+")":""):"")+"."+(items.some(function(p){return p.cur!=="USD"})?" WARNING: Eldorado sent "+items[0].cur+" not USD. Deploy this service in a US region.":"");show()})
    .catch(function(e){$("s").textContent="Error: "+e.message});
 };
+try{$("fx").value=localStorage.getItem("fx")||""}catch(e){}
 $("d").oninput=$("x").oninput=show;
+$("fx").oninput=function(){try{localStorage.setItem("fx",$("fx").value)}catch(e){}show()};
 $("cp").onclick=function(){$("o").select();document.execCommand("copy");$("s").textContent="Copied."};
 </script></main></body></html>`;
 const pageFor = key => PAGE_TPL.replace(/%%HEAD%%/g, HEAD).replace(/%%NAV%%/g, NAV(key === 'mm2' ? '/mm2' : '/')).replace(/%%NAME%%/g, GAMES[key].name).replace(/%%ICON%%/g, GAMES[key].icon).replace(/%%GAME%%/g, key);
@@ -152,7 +197,24 @@ http.createServer(async (req, res) => {
         items = items.concat(v.items.filter(x => x.name && x.amt > 0));
         if (page >= total) break;
       }
-      res.end(JSON.stringify({ from, to: Math.min(to, total), totalPages: total, items }));
+      let why = '';
+      if (u.searchParams.get('exact')) ({ items, why } = await exactPrices(items));
+      res.end(JSON.stringify({ from, to: Math.min(to, total), totalPages: total, why, items }));
+    } catch (e) { res.statusCode = 502; res.end(JSON.stringify({ error: e.message })); }
+    return;
+  }
+  if (u.pathname === '/api/offers' || u.pathname === '/api/raw') {
+    res.setHeader('content-type', 'application/json');
+    const game = gameOf(u.searchParams.get('game')), q = nm(u.searchParams.get('q'));
+    try {
+      let found, total = 1;
+      for (let page = 1; !found && page <= total && page <= 40; page++) {
+        const v = await getPage(game, page); total = v.totalPages;
+        const i = v.items.findIndex(x => nm(x.name) === q);
+        if (i >= 0) found = { item: v.items[i], raw: v.raw[i] };
+      }
+      if (u.pathname === '/api/raw') return res.end(JSON.stringify(found || {}, null, 1));
+      res.end(JSON.stringify({ offers: found ? await offersFor(found.item) : [] }));
     } catch (e) { res.statusCode = 502; res.end(JSON.stringify({ error: e.message })); }
     return;
   }
