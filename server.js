@@ -1,4 +1,4 @@
-// Adopt Me + Murder Mystery 2 price lists from Eldorado.gg Items page (Recommended order): "name price".
+// Adopt Me + Murder Mystery 2 + Steal a Brainrot price lists from Eldorado.gg Items page (Recommended order): "name price".
 // One file, Node 18+, no packages.
 const http = require('http');
 const PORT = process.env.PORT || 3000;
@@ -8,7 +8,8 @@ const cache = new Map();
 // Games on Eldorado. Add another game here (and a route at the bottom) to get another list.
 const GAMES = {
   adoptme: { id: '201', name: 'Adopt Me', icon: '&#128062;', pic: '/picture.html' },
-  mm2: { id: '204', name: 'Murder Mystery 2', icon: '&#128298;', pic: '/mm2-picture.html' }
+  mm2: { id: '204', name: 'Murder Mystery 2', icon: '&#128298;', pic: '/mm2-picture.html' },
+  sab: { id: '259', name: 'Steal a Brainrot', icon: '&#129504;', pic: '/sab-picture.html' }
 };
 const gameOf = q => GAMES[q] || GAMES.adoptme;
 
@@ -61,7 +62,7 @@ const ICON = makeIcon();
 const HEAD = '<link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="icon" type="image/png" href="/apple-touch-icon.png">' +
   '<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">' +
   '<meta name="apple-mobile-web-app-title" content="Buying List"><meta name="theme-color" content="#7fd4ff">';
-const NAV_LINKS = [['/', 'Adopt Me', '&#128062;'], ['/mm2', 'Murder Mystery 2', '&#128298;'], ['/picture.html', 'Adopt Me Picture', '&#128247;'], ['/mm2-picture.html', 'MM2 Picture', '&#128247;']];
+const NAV_LINKS = [['/', 'Adopt Me', '&#128062;'], ['/mm2', 'Murder Mystery 2', '&#128298;'], ['/sab', 'Steal a Brainrot', '&#129504;'], ['/picture.html', 'Adopt Me Picture', '&#128247;'], ['/mm2-picture.html', 'MM2 Picture', '&#128247;'], ['/sab-picture.html', 'Brainrot Picture', '&#128247;']];
 const NAV = cur => '<style>.bl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 12px;font:700 14px Fredoka,"Trebuchet MS",system-ui,sans-serif}' +
   '.bl a{display:inline-block;padding:9px 14px;border:3px solid #3b3a5a;border-radius:14px;background:#fff;color:#3b3a5a;text-decoration:none;box-shadow:0 4px 0 #3b3a5a;transition:transform .08s,box-shadow .08s}' +
   '.bl a:active{transform:translateY(3px);box-shadow:0 1px 0 #3b3a5a}.bl a.on{background:#ff5fa8;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.25)}</style><nav class="bl">' +
@@ -102,22 +103,34 @@ async function offersFor(item) {
   const r = await fetch('https://www.eldorado.gg/api/v1/item-management/products/' + item.slug + '?' + q, { headers: HEADERS });
   if (!r.ok) throw new Error('Eldorado answered HTTP ' + r.status);
   const v = ((await r.json()).results || []).map(o => {
-    const f = o.offer || {}, n = (f.tradeEnvironmentValues || []).find(t => t.name === 'Item name');
+    const f = o.offer || {}, n = (f.tradeEnvironmentValues || []).find(t => t.name === 'Item name' || t.name === 'Brainrot');
     return { title: (n && n.value) || f.offerTitle, price: f.pricePerUnitInUSD && f.pricePerUnitInUSD.amount, ratings: (o.userOrderInfo && o.userOrderInfo.ratingCount) || 0 };
   }).filter(o => o.price > 0 && nm(o.title) === nm(item.name));
   cache.set(key, { t: Date.now(), v });
   return v;
 }
+const fx = {};   // last known local-currency-per-USD rate, by currency
 async function exactPrices(items) {
   const out = items.map(x => Object.assign({}, x, { exact: false }));
-  let next = 0, why = '';
+  let next = 0, why = '', limited = false;
+  const ratios = {};
   await Promise.all(Array.from({ length: 5 }, async () => {
     while (next < out.length) {
-      const it = out[next++];
-      try { const o = await offersFor(it); if (o.length) { it.amt = Math.min(...o.map(a => a.price)); it.cur = 'USD'; it.exact = true; } }
-      catch (e) { why = e.message; }
+      const it = out[next++], hit = cache.get('o:' + it.slug);
+      if (limited && !(hit && Date.now() - hit.t < 300000)) continue;   // Eldorado said "too many requests": stop asking, use only saved answers
+      try {
+        const o = await offersFor(it);
+        if (o.length) {
+          const usd = Math.min(...o.map(a => a.price));
+          if (it.cur !== 'USD') (ratios[it.cur] = ratios[it.cur] || []).push(it.amt / usd);
+          it.amt = usd; it.cur = 'USD'; it.exact = true;
+        }
+      } catch (e) { why = e.message; if (/429/.test(why)) limited = true; }
     }
   }));
+  // List prices can come in the server's local currency (PHP). Turn them into USD with the rate Eldorado used on the items priced above.
+  for (const c in ratios) fx[c] = ratios[c].sort((a, b) => a - b)[ratios[c].length >> 1];
+  out.forEach(it => { if (it.cur !== 'USD' && fx[it.cur]) { it.amt = Math.max(Math.round(it.amt / fx[it.cur] * 100) / 100, 0.01); it.cur = 'USD'; } });
   return { items: out, why };
 }
 
@@ -172,7 +185,7 @@ $("go").onclick=function(){
   var f=parseInt($("pf").value)||1,t=parseInt($("pt").value)||f;
   fetch("/api/items?exact=1&game=%%GAME%%&from="+f+"&to="+t)
    .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||"Failed");return j})})
-   .then(function(j){items=j.items;$("s").textContent=items.length+" items, pages "+j.from+" to "+j.to+" of "+j.totalPages+", in Eldorado's Recommended order. "+items.filter(function(p){return p.exact}).length+" priced from the cheapest offer"+(items.some(function(p){return !p.exact})?"; the rest use the old list price"+(j.why?" ("+j.why+")":""):"")+"."+(items.some(function(p){return p.cur!=="USD"})?" WARNING: Eldorado sent "+items[0].cur+" not USD. Deploy this service in a US region.":"");show()})
+   .then(function(j){items=j.items;$("s").textContent=items.length+" items, pages "+j.from+" to "+j.to+" of "+j.totalPages+", in Eldorado's Recommended order. "+items.filter(function(p){return p.exact}).length+" priced from the cheapest offer"+(items.some(function(p){return !p.exact})?"; the rest use the old list price"+(j.why?" ("+j.why+")":""):"")+"."+(items.some(function(p){return p.cur!=="USD"})?" WARNING: Eldorado sent "+items.filter(function(p){return p.cur!=="USD"})[0].cur+" not USD. Deploy this service in a US region.":"");show()})
    .catch(function(e){$("s").textContent="Error: "+e.message});
 };
 try{$("fx").value=localStorage.getItem("fx")||""}catch(e){}
@@ -180,7 +193,7 @@ $("d").oninput=$("x").oninput=show;
 $("fx").oninput=function(){try{localStorage.setItem("fx",$("fx").value)}catch(e){}show()};
 $("cp").onclick=function(){$("o").select();document.execCommand("copy");$("s").textContent="Copied."};
 </script></main></body></html>`;
-const pageFor = key => PAGE_TPL.replace(/%%HEAD%%/g, HEAD).replace(/%%NAV%%/g, NAV(key === 'mm2' ? '/mm2' : '/')).replace(/%%NAME%%/g, GAMES[key].name).replace(/%%ICON%%/g, GAMES[key].icon).replace(/%%GAME%%/g, key);
+const pageFor = key => PAGE_TPL.replace(/%%HEAD%%/g, HEAD).replace(/%%NAV%%/g, NAV(key === 'adoptme' ? '/' : '/' + key)).replace(/%%NAME%%/g, GAMES[key].name).replace(/%%ICON%%/g, GAMES[key].icon).replace(/%%GAME%%/g, key);
 
 http.createServer(async (req, res) => {
   const u = new URL(req.url, 'http://x');
@@ -240,6 +253,8 @@ http.createServer(async (req, res) => {
   res.setHeader('content-type', 'text/html; charset=utf-8');
   if (u.pathname === '/picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/picture.html', 'utf8'), '/picture.html'));
   if (u.pathname === '/mm2-picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/mm2-picture.html', 'utf8'), '/mm2-picture.html'));
+  if (u.pathname === '/sab-picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/sab-picture.html', 'utf8'), '/sab-picture.html'));
   if (u.pathname === '/mm2') return res.end(pageFor('mm2'));
+  if (u.pathname === '/sab') return res.end(pageFor('sab'));
   res.end(pageFor('adoptme'));
 }).listen(PORT, '0.0.0.0', () => console.log('Open http://localhost:' + PORT));

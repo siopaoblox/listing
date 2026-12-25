@@ -29,6 +29,8 @@ let gone=[];try{gone=JSON.parse(localStorage.getItem('mm2del'))||[]}catch(e){}
 let pets=BASE.filter(p=>!gone.includes(p.id)).map(p=>({...p}));
 const nid=()=>Math.max(BASE.length-1,...pets.map(p=>p.id))+1;
 try{const s=JSON.parse(localStorage.getItem('mm2maker'));if(s){s.forEach(o=>{const p=pets.find(q=>q.id===o.id);if(p)Object.assign(p,o);else if(!gone.includes(o.id))pets.push(o)})}}catch(e){}
+// One time: forget Eldorado prices saved by the old version, which could be PHP counted as USD. Hand-typed prices are kept.
+try{if(!localStorage.getItem('mm2usdfix')){pets.forEach(p=>{if(p.usd>0){p.usd=0;p.price=''}});localStorage.setItem('mm2usdfix','1')}}catch(e){}
 function save(){try{localStorage.setItem('mm2maker',JSON.stringify(pets.map(({id,name,price,on,usd,img,own,rank})=>id<BASE.length&&!own?{id,name,price,on,usd,rank}:{id,name,price,on,usd,img,own,rank})))}catch(e){$('m').textContent='Storage full: download your picture before closing.'}}
 const imgs={};
 function load(p){return imgs[p.id]||(imgs[p.id]=new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=p.img}))}
@@ -110,17 +112,30 @@ function applyPrices(){
 function refresh(){save();list();draw()}
 $('disc').oninput=$('rate').oninput=()=>{applyPrices();refresh()};
 const missing=()=>pets.filter(p=>!find(p));
-// Reads Eldorado's Murder Mystery 2 Items list (Recommended order). Gives each item its lowest price and its place in that order.
-// Stops as soon as every item is found, otherwise reads up to 60 pages.
+// 1) Reads Eldorado's Murder Mystery 2 list (Recommended order) until every item's name is found, to get its place in that order.
+// 2) Prices each item from its own cheapest offer. Offers are always in USD; the list price can be in the server's local currency.
 async function loadEldorado(){
   const R=new Map();let pos=0,from=1,total=Infinity;const max=60;
-  while(from<=total&&from<=max&&missing().length){
+  while(from<=total&&from<=max&&(from===1||pets.some(p=>!find(p,NM)))){
     const r=await fetch('/api/items?game=mm2&from='+from+'&to='+(from+11)),j=await r.json();
     if(!r.ok)throw new Error(j.error||'Request failed');
-    j.items.forEach(i=>{const k=norm(i.name);pos++;NM.set(k,i.name);if(!E.has(k))E.set(k,i.amt);if(!R.has(k))R.set(k,pos)});
+    j.items.forEach(i=>{const k=norm(i.name);pos++;NM.set(k,i.name);if(!R.has(k))R.set(k,pos)});
     pets.forEach(p=>{const a=find(p,R);if(a)p.rank=a});
-    from=j.to+1;total=j.totalPages;applyPrices();refresh();
+    from=j.to+1;total=j.totalPages;refresh();
   }
+  const queue=[...new Set(missing().map(p=>find(p,NM)).filter(Boolean))],n=queue.length;let done=0,fail='';
+  await Promise.all(Array.from({length:4},async()=>{
+    while(queue.length){
+      const name=queue.shift();
+      try{
+        const r=await fetch('/api/offers?game=mm2&q='+encodeURIComponent(name)),j=await r.json();
+        if(!r.ok)throw new Error(j.error||'Request failed');
+        if(j.offers.length)E.set(norm(name),Math.min(...j.offers.map(o=>o.price)));
+      }catch(e){fail=e.message}
+      $('er').textContent='Checked '+(++done)+' of '+n+' items...';
+    }
+  }));
+  if(fail)$('m').textContent='Some prices failed to load: '+fail+'. Press Refresh Eldorado prices.';else $('m').textContent='';
 }
 // all=true re-prices every item; otherwise only items that have no Eldorado price yet.
 async function getEldorado(all){
