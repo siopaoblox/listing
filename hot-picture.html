@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pet Wear + Toys picture maker</title>
+<style>
+body{margin:0;padding:16px;background:#14141f;color:#f2f2ff;font:600 15px system-ui,sans-serif}
+.bar{position:sticky;top:0;background:#14141f;padding:8px 0;display:flex;flex-wrap:wrap;gap:8px;z-index:2}
+input,button,label.b{font:inherit;padding:8px 10px;border-radius:10px;border:2px solid #444466;background:#22223a;color:#fff}
+button,label.b{cursor:pointer}#dl{background:#b26bff;color:#000;border-color:#b26bff}
+canvas{display:block;width:100%;max-width:1100px;margin:8px auto;border-radius:8px}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.c{background:#22223a;border-radius:12px;padding:8px;text-align:center}
+.c img{width:100%;height:90px;object-fit:contain;background:#e7e0d5;border-radius:8px}
+.c input[type=text]{width:100%;box-sizing:border-box;margin-top:4px;text-align:center}
+.c.off{opacity:.45}.c button{width:100%;margin-top:6px;background:#d9364f;border-color:#d9364f}#m{color:#ffd23f}
+</style></head><body>
+<div class="bar"><input id="q" type="search" placeholder="Find item by name"><button id="all">Choose all</button><button id="none">Choose none</button>
+<label class="b">Add item pictures<input id="add" type="file" multiple accept="image/*" hidden></label><button id="dl">Download picture</button><span id="m"></span></div>
+<canvas id="cv"></canvas>
+<p><b>My items and prices</b>: one per line, like <i>Unicorn Horn 250</i>. Only these items will be in the picture. Leave the price off to get it from Eldorado.</p>
+<textarea id="mine" rows="6" style="width:100%;box-sizing:border-box;font:inherit;border-radius:10px;padding:8px" placeholder="Unicorn Horn 250&#10;Spring Bunny Hood 50&#10;Glider"></textarea>
+<p><button id="use">Use my list</button> <span id="res" role="status"></span></p>
+<p>How many items <input id="n" type="number" value="30" min="1" max="150" style="width:80px"> Hide below PHP <input id="min" type="number" value="10" min="0" style="width:80px"> <button id="hot">Show hot items</button></p>
+<p>Discount % <input id="disc" type="number" value="20" style="width:80px"> PHP rate <input id="rate" type="number" value="61" step="0.01" style="width:90px"> <button id="eld">Refresh Eldorado prices</button> <span id="er" role="status"></span></p>
+<p><b>Show hot items</b> puts the most sold Pet Wear and Toys on StarPets in the picture, with their photos. Prices come from Eldorado automatically (lowest price in USD, less discount, times PHP rate). Untick an item to take it out. A price you type yourself stays until you refresh or open the page again.</p>
+<div id="list"></div>
+<script>
+const BASE=[];
+const $=i=>document.getElementById(i);
+let gone=[];try{gone=JSON.parse(localStorage.getItem('hotdel'))||[]}catch(e){}
+let pets=BASE.filter(p=>!gone.includes(p.id)).map(p=>({...p}));
+const nid=()=>Math.max(BASE.length-1,...pets.map(p=>p.id))+1;
+try{const s=JSON.parse(localStorage.getItem('hotmaker'));if(s){s.forEach(o=>{const p=pets.find(q=>q.id===o.id);if(p)Object.assign(p,o);else if(!gone.includes(o.id))pets.push(o)})}}catch(e){}
+function save(){try{localStorage.setItem('hotmaker',JSON.stringify(pets.map(({id,name,price,on,usd,img,own,rank})=>id<BASE.length&&!own?{id,name,price,on,usd,rank}:{id,name,price,on,usd,img,own,rank})))}catch(e){$('m').textContent='Storage full: download your picture before closing.'}}
+const imgs={};
+function load(p){return imgs[p.id]||(imgs[p.id]=new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=p.img}))}
+let turn=0;
+async function draw(){
+  const t=++turn,on=pets.filter(p=>p.on),got=await Promise.all(on.map(load));if(t!==turn)return;
+  const cv=$('cv'),g=cv.getContext('2d'),W=1920,H=1080;cv.width=W;cv.height=H;g.fillStyle='#e7e0d5';g.fillRect(0,0,W,H);
+  if(!on.length)return;
+  let cols=1,s=0;for(let c=1;c<=on.length;c++){const k=Math.min((W-24)/c/155,(H-24)/Math.ceil(on.length/c)/128);if(k>s){s=k;cols=c}}
+  const rows=Math.ceil(on.length/cols),w=(W-24)/cols,h=(H-24)/rows,x0=12,y0=12;s=Math.min(w/155,h/128);
+  on.forEach((p,i)=>{const x=x0+(i%cols)*w,y=y0+Math.floor(i/cols)*h,im=got[i];
+    if(im){const k=Math.min(w/im.width,h/im.height);g.drawImage(im,x+(w-im.width*k)/2,y+(h-im.height*k)/2,im.width*k,im.height*k)}
+    else{g.fillStyle='#333';g.textAlign='center';g.font='bold '+Math.round(16*s)+'px Arial,sans-serif';g.fillText(p.name,x+w/2,y+h/2,w-8*s);g.textAlign='left'}
+    g.strokeStyle='#000';g.lineWidth=4;g.strokeRect(x,y,w,h);
+    g.font='bold '+Math.round(32*s)+'px Arial,sans-serif';g.lineWidth=5*s;g.strokeStyle='#e7e0d5';g.fillStyle='#1b00aa';
+    g.strokeText(p.price,x+7*s,y+h-9*s,w-14*s);g.fillText(p.price,x+7*s,y+h-9*s,w-14*s)});
+  // Watermark: small, faint, repeated so it can't simply be cropped off.
+  g.save();g.font='bold 46px Arial,sans-serif';g.textAlign='center';g.textBaseline='middle';g.globalAlpha=.22;g.lineWidth=3;g.strokeStyle='#fff';g.fillStyle='#000';
+  for(let r=0;r<4;r++)for(let k=0;k<4;k++){g.save();g.translate(W*(k+.3+(r%2)*.4)/4,H*(r+.5)/4);g.rotate(-.35);g.strokeText('siopaoblox',0,0);g.fillText('siopaoblox',0,0);g.restore()}
+  g.restore();
+}
+const order=()=>pets.sort((a,b)=>(a.rank||1e9)-(b.rank||1e9));
+function list(){
+  order();
+  const q=$('q').value.trim().toLowerCase();
+  $('list').replaceChildren(...pets.filter(p=>p.name.toLowerCase().includes(q)).map(p=>{
+    const d=document.createElement('div');d.className='c'+(p.on?'':' off');
+    d.innerHTML='<img alt=""><input type="text" aria-label="Item name"><input type="text" placeholder="Price" aria-label="Price"><label><input type="checkbox"> I like this</label><button type="button">Delete picture</button>';
+    d.querySelector('button').onclick=()=>remove(p);
+    const im=d.querySelector('img');if(p.img)im.src=p.img;else im.style.visibility='hidden';const [n,pr,c]=d.querySelectorAll('input');n.value=p.name;pr.value=p.price;c.checked=p.on;
+    let nt;n.oninput=()=>{p.name=n.value;p.hand=false;save();clearTimeout(nt);nt=setTimeout(()=>{p.usd=0;applyPrices();refresh();if(!find(p))getEldorado()},700)};pr.oninput=()=>{p.price=pr.value;p.usd=0;p.hand=true;save();draw()};
+    c.onchange=()=>{p.on=c.checked;d.className='c'+(p.on?'':' off');save();draw()};return d}));
+}
+function remove(p){
+  if(!confirm('Delete '+(p.name||'this item')+'?'))return;
+  pets=pets.filter(q=>q!==p);delete imgs[p.id];
+  if(p.id<BASE.length){gone.push(p.id);try{localStorage.setItem('hotdel',JSON.stringify(gone))}catch(e){}}
+  refresh();
+}
+const setAll=v=>{pets.forEach(p=>p.on=v);save();list();draw()};
+$('all').onclick=()=>setAll(true);$('none').onclick=()=>setAll(false);$('q').oninput=list;
+$('add').onchange=async()=>{
+  for(const f of $('add').files){
+    const i=new Image();i.src=URL.createObjectURL(f);
+    try{await i.decode()}catch(e){$('m').textContent='Could not open '+f.name;continue}
+    const c=document.createElement('canvas'),k=Math.min(1,200/Math.max(i.width,i.height));c.width=i.width*k;c.height=i.height*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height);
+    const name=f.name.replace(/\.[^.]+$/,'').replace(/[_-]+/g,' ').trim(),img=c.toDataURL('image/webp',.85);
+    const old=pets.find(p=>p.name.toLowerCase()===name.toLowerCase());
+    if(old){Object.assign(old,{img,own:true,on:true});delete imgs[old.id]}else pets.push({id:nid(),name,price:'',on:true,img,own:true});
+  }
+  $('add').value='';$('q').value='';applyPrices();save();list();draw();getEldorado()};
+const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
+$('use').onclick=()=>{
+  const found=new Map(),miss=[];
+  $('mine').value.split('\n').map(l=>l.trim()).filter(Boolean).forEach(l=>{
+    const m=l.match(/^(.*?)(?:[\s,:=]+(\d[\d.,]*k?))?$/i),old=pets.find(p=>norm(p.name)===norm(m[1])),p=old||{id:nid(),name:m[1],price:'',on:true,img:''};
+    if(!old){pets.push(p);miss.push(m[1])}
+    found.set(p,m[2])});
+  if(found.size){pets.forEach(p=>{p.on=found.has(p);if(found.get(p)){p.price=found.get(p);p.usd=0;p.hand=true}else if(found.has(p))p.hand=false});applyPrices();save();$('q').value='';list();draw()}
+  if(miss.length)getEldorado();$('res').textContent=found.size+' items added.'+(miss.length?' New: '+miss.join(', ')+'.':'');
+};
+try{$('mine').value=localStorage.getItem('hotmine')||''}catch(e){}
+$('mine').oninput=()=>{try{localStorage.setItem('hotmine',$('mine').value)}catch(e){}};
+const E=new Map(),NM=new Map();let busy=false;
+const fmt=n=>String(Math.floor(n+1e-9));   // whole pesos, same as the Pet Wear + Toys list
+const strip=k=>k.replace(/^pet/,'').replace(/pet$/,'');
+function find(p,M=E){
+  const k=norm(p.name);if(!k)return 0;
+  if(M.has(k))return M.get(k);
+  const s=strip(k);if(s!==k&&M.has(s))return M.get(s);
+  for(const [e,a] of M)if(strip(e)===s)return a;
+  if(s.length>=6){const c=[...M].filter(([e])=>e.includes(s));if(c.length===1)return c[0][1]}
+  return 0;
+}
+function applyPrices(){
+  const d=parseFloat($('disc').value)||0,x=parseFloat($('rate').value)||0;
+  pets.forEach(p=>{if(p.hand)return;const a=find(p);if(a)p.usd=a;if(p.usd>0)p.price=fmt(p.usd*(1-d/100)*x)});
+}
+function refresh(){save();list();draw()}
+$('disc').oninput=$('rate').oninput=()=>{applyPrices();refresh()};
+// The hot list from this server: StarPets weekly sales order, StarPets photos, Eldorado's lowest price in USD.
+let HOT=[];
+async function loadHot(){
+  const r=await fetch('/api/kind?kind=hot'),j=await r.json();
+  if(!r.ok)throw new Error(j.error||'Request failed');
+  HOT=j.items;E.clear();NM.clear();
+  HOT.forEach((x,i)=>{const k=norm(x.name);x.rank=i+1;NM.set(k,x);E.set(k,x.eldo||0)});
+  pets.forEach(p=>{p.hand=false});   // a refresh goes back to Eldorado prices
+}
+const pic=x=>'/api/pic?f='+encodeURIComponent(x.img);
+// Give every item its place in the hot list, and the StarPets photo unless you added your own.
+function dress(){pets.forEach(p=>{const x=find(p,NM);if(!x)return;p.rank=x.rank;if(!p.own&&x.img&&p.img!==pic(x)){p.img=pic(x);delete imgs[p.id]}})}
+// Tick the top items and untick the rest.
+function showHot(){
+  const n=Math.max(parseInt($('n').value)||30,1),lo=parseFloat($('min').value)||0,d=parseFloat($('disc').value)||0,x=parseFloat($('rate').value)||0;
+  const top=new Set(HOT.filter(i=>i.eldo>0&&Math.floor(i.eldo*(1-d/100)*x+1e-9)>=Math.max(lo,1)).slice(0,n).map(i=>norm(i.name)));
+  pets.forEach(p=>{p.on=top.delete(norm(p.name))});
+  top.forEach(k=>pets.push({id:nid(),name:NM.get(k).name,price:'',on:true,img:''}));
+  dress();applyPrices();$('q').value='';refresh();
+}
+async function getEldorado(all,hot){
+  if(busy)return;busy=true;
+  $('eld').disabled=$('hot').disabled=true;$('er').textContent='Loading from StarPets and Eldorado... about 30 seconds.';
+  try{
+    if(all===true||!HOT.length)await loadHot();
+    if(hot)showHot();else{dress();applyPrices();refresh()}
+    const on=pets.filter(p=>p.on),miss=on.filter(p=>!find(p)).map(p=>p.name);
+    $('er').textContent=on.length+' items in the picture.'+(miss.length?' No Eldorado price for: '+miss.join(', ')+'.':'');
+  }catch(e){$('er').textContent='Could not get prices: '+e.message+'. Open this page through npm start.'}
+  $('eld').disabled=$('hot').disabled=false;busy=false;
+}
+$('hot').onclick=()=>getEldorado(false,true);
+$('eld').onclick=()=>getEldorado(true);
+$('dl').onclick=()=>$('cv').toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='my-petwear-toys.png';a.click()});
+list();draw();getEldorado(true,!pets.length);
+</script></body></html>

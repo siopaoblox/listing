@@ -90,7 +90,7 @@ const ICON = makeIcon();
 const HEAD = '<link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="icon" type="image/png" href="/apple-touch-icon.png">' +
   '<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">' +
   '<meta name="apple-mobile-web-app-title" content="Buying List"><meta name="theme-color" content="#7fd4ff">';
-const NAV_LINKS = [['/', 'Adopt Me', '&#128062;'], ['/hot', 'Pet Wear + Toys', '&#128293;'], ['/petwear', 'Pet Wear', '&#127913;'], ['/toys', 'Toys', '&#129528;'], ['/mm2', 'Murder Mystery 2', '&#128298;'], ['/sab', 'Steal a Brainrot', '&#129504;'], ['/picture.html', 'Adopt Me Picture', '&#128247;'], ['/mm2-picture.html', 'MM2 Picture', '&#128247;'], ['/sab-picture.html', 'Brainrot Picture', '&#128247;']];
+const NAV_LINKS = [['/', 'Adopt Me', '&#128062;'], ['/petwear', 'Pet Wear', '&#127913;'], ['/toys', 'Toys', '&#129528;'], ['/mm2', 'Murder Mystery 2', '&#128298;'], ['/sab', 'Steal a Brainrot', '&#129504;'], ['/picture.html', 'Adopt Me Picture', '&#128247;'], ['/hot-picture.html', 'Pet Wear + Toys Picture', '&#128247;'], ['/mm2-picture.html', 'MM2 Picture', '&#128247;'], ['/sab-picture.html', 'Brainrot Picture', '&#128247;']];
 const NAV = cur => '<style>.bl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 12px;font:700 14px Fredoka,"Trebuchet MS",system-ui,sans-serif}' +
   '.bl a{display:inline-block;padding:9px 14px;border:3px solid #3b3a5a;border-radius:14px;background:#fff;color:#3b3a5a;text-decoration:none;box-shadow:0 4px 0 #3b3a5a;transition:transform .08s,box-shadow .08s}' +
   '.bl a:active{transform:translateY(3px);box-shadow:0 1px 0 #3b3a5a}.bl a.on{background:#ff5fa8;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.25)}</style><nav class="bl">' +
@@ -159,7 +159,7 @@ async function exactPrices(items) {
 const KINDS = {
   petwear: { name: 'Pet Wear', icon: '&#127913;', sp: 'petwear', el: 'Pet Wear' },
   toys: { name: 'Toys', icon: '&#129528;', sp: 'toy', el: 'Toys' },
-  hot: { name: 'Pet Wear + Toys', icon: '&#128293;', both: ['petwear', 'toys'] }   // the two lists in one
+  hot: { both: ['petwear', 'toys'] }   // the two lists in one, used by the picture page
 };
 const HALF_HOUR = 1800000;
 const words = s => String(s || '').toLowerCase().replace(/&/g, ' and ').replace(/['\u2019`]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -176,7 +176,7 @@ async function starpets(type) {
     });
     if (!r.ok) throw new Error('StarPets answered HTTP ' + r.status);
     const d = (await r.json()).data; pages = d.pages || 1;
-    d.items.forEach(x => out.push({ name: x.display_name, sold: x.week_sales || 0, star: x.has_offers ? parseFloat(x.min_price) || 0 : 0 }));
+    d.items.forEach(x => out.push({ name: x.display_name, sold: x.week_sales || 0, star: x.has_offers ? parseFloat(x.min_price) || 0 : 0, img: String(x.image_url || '').split('/').pop() }));
     await sleep(200);
   }
   return out;
@@ -201,7 +201,7 @@ const kindList = key => KINDS[key].both ? Promise.all(KINDS[key].both.map(kindLi
     if (!hit || t.replace(hit[0], ' ').split(' ').some(w => w && !EXTRA.has(w))) return;
     const x = hit[1]; x.eldo = Math.min(x.eldo || Infinity, o.usd); (x.who = x.who || new Set()).add(o.seller);
   });
-  return items.sort((a, b) => b.sold - a.sold).map(x => ({ name: x.name, sold: x.sold, star: x.star, eldo: x.eldo || 0, sellers: x.who ? x.who.size : 0 }));
+  return items.sort((a, b) => b.sold - a.sold).map(x => ({ name: x.name, sold: x.sold, star: x.star, eldo: x.eldo || 0, img: x.img, sellers: x.who ? x.who.size : 0 }));
 }, HALF_HOUR);
 
 const PAGE_TPL = `<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -327,6 +327,22 @@ http.createServer(async (req, res) => {
     } catch (e) { res.statusCode = 502; res.end(JSON.stringify({ error: e.message })); }
     return;
   }
+  if (u.pathname === '/api/pic') {
+    // StarPets item photo, passed through this site so the picture page is allowed to save it.
+    const f = u.searchParams.get('f') || '';
+    if (!/^\w(?:[\w.-]|%20)*\.(?:webp|png)$/.test(f)) { res.statusCode = 400; return res.end('bad name'); }
+    try {
+      const b = await cached('pic:' + f, async () => {
+        for (const size of ['350x350', '110x110']) {
+          const r = await fetch('https://cdn.starpets.gg/AM/' + size + '/' + f, { headers: { 'user-agent': HEADERS['user-agent'] } });
+          if (r.ok && /^image\//.test(r.headers.get('content-type') || '')) return { type: r.headers.get('content-type'), data: Buffer.from(await r.arrayBuffer()) };
+        }
+        throw new Error('no photo');
+      }, 86400000);
+      res.setHeader('content-type', b.type); res.setHeader('cache-control', 'public, max-age=86400'); res.end(b.data);
+    } catch (e) { res.statusCode = 502; res.end('no photo'); }
+    return;
+  }
   if (u.pathname === '/api/kind') {
     res.setHeader('content-type', 'application/json');
     const kind = u.searchParams.get('kind'), key = Object.keys(KINDS).includes(kind) ? kind : 'petwear';
@@ -370,9 +386,9 @@ http.createServer(async (req, res) => {
   if (u.pathname === '/apple-touch-icon.png' || u.pathname === '/apple-touch-icon-precomposed.png' || u.pathname === '/favicon.ico') { res.setHeader('content-type', 'image/png'); res.setHeader('cache-control', 'public, max-age=86400'); return res.end(ICON); }
   res.setHeader('content-type', 'text/html; charset=utf-8');
   if (u.pathname === '/picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/picture.html', 'utf8'), '/picture.html'));
+  if (u.pathname === '/hot-picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/hot-picture.html', 'utf8'), '/hot-picture.html'));
   if (u.pathname === '/mm2-picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/mm2-picture.html', 'utf8'), '/mm2-picture.html'));
   if (u.pathname === '/sab-picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/sab-picture.html', 'utf8'), '/sab-picture.html'));
-  if (u.pathname === '/hot') return res.end(kindPage('hot'));
   if (u.pathname === '/petwear') return res.end(kindPage('petwear'));
   if (u.pathname === '/toys') return res.end(kindPage('toys'));
   if (u.pathname === '/mm2') return res.end(pageFor('mm2'));
