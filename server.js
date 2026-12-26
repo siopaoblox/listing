@@ -5,6 +5,34 @@ const PORT = process.env.PORT || 3000;
 const PRODUCTS = 'https://www.eldorado.gg/api/v2/item-management/products';
 const HEADERS = { accept: 'application/json', 'user-agent': 'Mozilla/5.0 adoptme-price-list' };
 const cache = new Map();
+
+// ---- One paced line for every Eldorado request, so it does not answer "429 too many requests" ----
+const GAP = 400;      // ms between requests. Raise it if 429 errors come back.
+const TRIES = 5;      // how many times to ask again after a 429
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+let nextAt = 0;       // earliest time the next request may start
+async function eldo(url) {
+  for (let n = 1; ; n++) {
+    for (;;) {
+      const now = Date.now();
+      if (now >= nextAt) { nextAt = now + GAP; break; }
+      await sleep(nextAt - now);
+    }
+    const r = await fetch(url, { headers: HEADERS });
+    if (r.status !== 429 || n >= TRIES) return r;
+    // Too many requests: everyone waits, for as long as Eldorado says or 3, 6, 12, 24 seconds.
+    const wait = Math.min((parseInt(r.headers.get('retry-after')) || 1.5 * 2 ** n) * 1000, 60000);
+    nextAt = Math.max(nextAt, Date.now() + wait);
+  }
+}
+// Saved answer for 5 minutes. If the same thing is already being fetched, wait for that instead of asking twice.
+const pending = new Map();
+function cached(key, load) {
+  const hit = cache.get(key);
+  if (hit && Date.now() - hit.t < 300000) return Promise.resolve(hit.v);
+  if (!pending.has(key)) pending.set(key, load().then(v => { cache.set(key, { t: Date.now(), v }); return v; }).finally(() => pending.delete(key)));
+  return pending.get(key);
+}
 // Games on Eldorado. Add another game here (and a route at the bottom) to get another list.
 const GAMES = {
   adoptme: { id: '201', name: 'Adopt Me', icon: '&#128062;', pic: '/picture.html' },
@@ -69,18 +97,13 @@ const NAV = cur => '<style>.bl{display:flex;flex-wrap:wrap;gap:8px;justify-conte
   NAV_LINKS.map(l => '<a href="' + l[0] + '"' + (l[0] === cur ? ' class="on"' : '') + '>' + l[2] + ' ' + l[1] + '</a>').join('') + '</nav>';
 const inject = (html, cur) => html.replace(/<head[^>]*>/i, m => m + HEAD).replace(/<body[^>]*>/i, m => m + NAV(cur));
 
-async function getPage(game, page) {
-  const key = game.id + ':' + page;
-  const hit = cache.get(key);
-  if (hit && Date.now() - hit.t < 300000) return hit.v;
+const getPage = (game, page) => cached(game.id + ':' + page, async () => {
   const p = new URLSearchParams({ gameId: game.id, category: 'CustomItem', pageIndex: page, pageSize: 24, useOfferAttributeSearch: 'true', includeDeliveryMedians: 'true', useAutoDeliveryScores: 'true' });
-  const r = await fetch(PRODUCTS + '?' + p, { headers: HEADERS });
+  const r = await eldo(PRODUCTS + '?' + p);
   if (!r.ok) throw new Error('Eldorado answered HTTP ' + r.status);
   const j = JSON.parse((await r.text()).replace(/([:\[,]\s*)(\d{15,})(?=\s*[,}\]])/g, '$1"$2"'));
-  const v = { totalPages: j.totalPages || 1, raw: j.results || [], items: (j.results || []).map(x => ({ slug: slugOf(x), name: x.name, amt: x.fromPrice && x.fromPrice.amount, cur: (x.fromPrice && x.fromPrice.currency) || 'USD', rarity: x.rarity && x.rarity.name })) };
-  cache.set(key, { t: Date.now(), v });
-  return v;
-}
+  return { totalPages: j.totalPages || 1, raw: j.results || [], items: (j.results || []).map(x => ({ slug: slugOf(x), name: x.name, amt: x.fromPrice && x.fromPrice.amount, cur: (x.fromPrice && x.fromPrice.currency) || 'USD', rarity: x.rarity && x.rarity.name })) };
+});
 
 // ---- Exact price: the cheapest offer on each item's own Eldorado page ----
 const nm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -97,17 +120,15 @@ function slugOf(x) {
 }
 async function offersFor(item) {
   if (!item.slug) throw new Error('no item page address in the list data');
-  const key = 'o:' + item.slug, hit = cache.get(key);
-  if (hit && Date.now() - hit.t < 300000) return hit.v;
+  return cached('o:' + item.slug, async () => {
   const q = new URLSearchParams({ pageIndex: 1, pageSize: 10, offerSortingCriterion: 'Price', isAscending: true, useAutoDeliveryScores: true });
-  const r = await fetch('https://www.eldorado.gg/api/v1/item-management/products/' + item.slug + '?' + q, { headers: HEADERS });
+  const r = await eldo('https://www.eldorado.gg/api/v1/item-management/products/' + item.slug + '?' + q);
   if (!r.ok) throw new Error('Eldorado answered HTTP ' + r.status);
-  const v = ((await r.json()).results || []).map(o => {
+  return ((await r.json()).results || []).map(o => {
     const f = o.offer || {}, n = (f.tradeEnvironmentValues || []).find(t => t.name === 'Item name' || t.name === 'Brainrot');
     return { title: (n && n.value) || f.offerTitle, price: f.pricePerUnitInUSD && f.pricePerUnitInUSD.amount, ratings: (o.userOrderInfo && o.userOrderInfo.ratingCount) || 0 };
   }).filter(o => o.price > 0 && nm(o.title) === nm(item.name));
-  cache.set(key, { t: Date.now(), v });
-  return v;
+  });
 }
 const fx = {};   // last known local-currency-per-USD rate, by currency
 async function exactPrices(items) {
@@ -240,7 +261,7 @@ http.createServer(async (req, res) => {
       const out = []; let total = 1, page = 1;
       for (; page <= total && page <= 80 && out.length < 8; page++) {
         const p = new URLSearchParams({ gameId: game.id, category: 'CustomItem', pageIndex: page, pageSize: 24, useOfferAttributeSearch: 'true', includeDeliveryMedians: 'true', useAutoDeliveryScores: 'true' });
-        const r = await fetch(PRODUCTS + '?' + p, { headers: HEADERS });
+        const r = await eldo(PRODUCTS + '?' + p);
         if (!r.ok) throw new Error('Eldorado answered HTTP ' + r.status + ' on page ' + page);
         const j = await r.json(); total = j.totalPages || 1;
         (j.results || []).forEach(x => { if (q && String(x.name || '').toLowerCase().replace(/[^a-z0-9]/g, '').includes(q)) out.push({ foundOnPage: page, name: x.name, fromPrice: x.fromPrice, rarity: x.rarity && x.rarity.name }); });
