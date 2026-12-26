@@ -155,7 +155,7 @@ async function exactPrices(items) {
   return { items: out, why };
 }
 
-// ---- Pet Wear + Toys: order = how many StarPets sold this week, price = StarPets and Eldorado compared ----
+// ---- Pet Wear + Toys: order = how many StarPets sold this week, price = Eldorado (the page can also use StarPets or the lower of the two) ----
 const KINDS = {
   petwear: { name: 'Pet Wear', icon: '&#127913;', sp: 'petwear', el: 'Pet Wear' },
   toys: { name: 'Toys', icon: '&#129528;', sp: 'toy', el: 'Toys' }
@@ -264,7 +264,7 @@ $("cp").onclick=function(){$("o").select();document.execCommand("copy");$("s").t
 </script></main></body></html>`;
 const pageFor = key => PAGE_TPL.replace(/%%HEAD%%/g, HEAD).replace(/%%NAV%%/g, NAV(key === 'adoptme' ? '/' : '/' + key)).replace(/%%NAME%%/g, GAMES[key].name).replace(/%%ICON%%/g, GAMES[key].icon).replace(/%%GAME%%/g, key);
 
-const KIND_TPL = PAGE_TPL.split('<p class="sub">')[0] + `<p class="sub">Most sold on StarPets first &middot; price from StarPets and Eldorado &middot; in PHP</p>
+const KIND_TPL = PAGE_TPL.split('<p class="sub">')[0] + `<p class="sub">Hot sale on StarPets &middot; price from Eldorado &middot; in PHP</p>
 <style>select{width:100%;margin-top:3px;padding:10px;border-radius:14px;border:3px solid #b9e6ff;background:#f4fbff;color:#3b3a5a;font:inherit;font-weight:600}
 .tw{overflow-x:auto;margin-top:14px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:7px 6px;border-bottom:2px solid #eef;text-align:right}th:nth-child(2),td:nth-child(2){text-align:left}td:last-child{font-weight:700;color:#17863a}</style>
 <div class="c">
@@ -272,7 +272,7 @@ const KIND_TPL = PAGE_TPL.split('<p class="sub">')[0] + `<p class="sub">Most sol
 <label>Min sold per week<input id="w" type="number" value="20" min="0"></label>
 <label>Discount %<input id="d" type="number" value="20"></label>
 <label>PHP rate<input id="x" type="number" value="61" step="0.01"></label>
-<label>Price from<select id="b"><option value="low">Lower of the two</option><option value="eldo">Eldorado</option><option value="star">StarPets</option></select></label>
+<label>Price from<select id="b"><option value="eldo">Eldorado</option><option value="low">Lower of the two</option><option value="star">StarPets</option></select></label>
 <label>Hide below PHP<input id="m" type="number" value="10" min="0"></label>
 </div>
 <button id="go">Make list</button><button id="cp">Copy</button>
@@ -283,7 +283,7 @@ const KIND_TPL = PAGE_TPL.split('<p class="sub">')[0] + `<p class="sub">Most sol
 var $=function(i){return document.getElementById(i)},items=[];
 function val(i){return parseFloat($(i).value)||0}
 function show(){
-  var from=$("b").value,both=items.filter(function(p){return p.star>0&&p.eldo>0}),hot=both.filter(function(p){return p.sold>=val("w")});
+  var from=$("b").value,both=items.filter(function(p){return p.eldo>0&&(from==="eldo"||p.star>0)}),hot=both.filter(function(p){return p.sold>=val("w")});
   var rows=hot.map(function(p){
     var usd=from==="eldo"?p.eldo:from==="star"?p.star:Math.min(p.eldo,p.star);
     return {p:p,php:Math.floor(usd*(1-val("d")/100)*val("x")+1e-9)};
@@ -294,7 +294,7 @@ function show(){
     var tr=document.createElement("tr");
     [i+1,r.p.name,r.p.sold,"$"+r.p.star.toFixed(2),"$"+r.p.eldo.toFixed(2),r.php].forEach(function(v){var td=document.createElement("td");td.textContent=v;tr.appendChild(td)});
     return tr}));
-  $("s").textContent="Showing "+rows.length+" of "+all+" items. Hidden: "+(items.length-both.length)+" not on both sites, "+(both.length-hot.length)+" that sell slowly, "+(hot.length-all)+" too cheap.";
+  $("s").textContent="Showing "+rows.length+" of "+all+" items. Hidden: "+(items.length-both.length)+(from==="eldo"?" not on Eldorado, ":" not on both sites, ")+(both.length-hot.length)+" that sell slowly, "+(hot.length-all)+" too cheap.";
 }
 $("go").onclick=function(){
   $("go").disabled=true;$("s").textContent="Loading from StarPets and Eldorado... about 20 seconds.";$("o").value="";$("t").replaceChildren();
