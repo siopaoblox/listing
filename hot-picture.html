@@ -19,9 +19,9 @@ canvas{display:block;width:100%;max-width:1100px;margin:8px auto;border-radius:8
 <p><b>My items and prices</b>: one per line, like <i>Unicorn Horn 250</i>. Only these items will be in the picture. Leave the price off to get it from Eldorado.</p>
 <textarea id="mine" rows="6" style="width:100%;box-sizing:border-box;font:inherit;border-radius:10px;padding:8px" placeholder="Unicorn Horn 250&#10;Spring Bunny Hood 50&#10;Glider"></textarea>
 <p><button id="use">Use my list</button> <span id="res" role="status"></span></p>
-<p>How many items <input id="n" type="number" value="30" min="1" max="150" style="width:80px"> Hide below PHP <input id="min" type="number" value="10" min="0" style="width:80px"> <button id="hot">Show hot items</button></p>
+<p><button id="hot">Show my top 50</button></p>
 <p>Discount % <input id="disc" type="number" value="20" style="width:80px"> PHP rate <input id="rate" type="number" value="61" step="0.01" style="width:90px"> <button id="eld">Refresh Eldorado prices</button> <span id="er" role="status"></span></p>
-<p><b>Show hot items</b> puts the most sold Pet Wear and Toys on StarPets in the picture, with their photos. Prices come from Eldorado automatically (lowest price in USD, less discount, times PHP rate). Untick an item to take it out. A price you type yourself stays until you refresh or open the page again.</p>
+<p><b>Show my top 50</b> puts the 50 hot Pet Wear items in the picture, in order, with their StarPets photos. Prices come from Eldorado automatically (lowest price in USD, less discount, times PHP rate). Untick an item to take it out. A price you type yourself stays until you refresh or open the page again.</p>
 <div id="list"></div>
 <script>
 const BASE=[];
@@ -112,37 +112,95 @@ function refresh(){save();list();draw()}
 $('disc').oninput=$('rate').oninput=()=>{applyPrices();refresh()};
 // The hot list from this server: StarPets weekly sales order, StarPets photos, Eldorado's lowest price in USD.
 let HOT=[];
+// My top 50, in this order. The number is only used until Eldorado's price is loaded. To change the list, edit these lines.
+const TOP=`Whipped Cream Hat 22
+Spring Bunny Hood 109
+Cotton Candy Hat 48
+Unicorn Horn 518
+Bready Necklace 38
+Chef Hat 24
+Butter Knife 31
+Tiny Wings 356
+Cherry Blossom Glasses 61
+Eaten Donut 14
+Pancake Stack 96
+Strawberry Shortcake Bow 13
+Tutu 53
+Love Letter 13
+Ice Cream Cone Hat 134
+Spring Bunny Feet 47
+Chocolate Chip Bat Dragon Backpack 45
+Pink Cat Ear Headphones 61
+Thinking Hat 58
+Gold Circle Glasses 19
+Purple Heart Glasses 14
+Pink Sneakers 30
+Clout Goggles 13
+Rain Cloud Hat 412
+Spring Bunny Nose 83
+Rainbow Maker 1283
+Gold Tiara 20
+Spike Collar 72
+Elf Hat 46
+Rain Hat 23
+Reindeer Hood 12
+Crayon Mohawk 23
+Festive Striped Scarf 12
+Santa Hat 109
+Gummy Goggles 12
+Blue Cat Ear Headphones 13
+Strawberry Clip 94
+Pink Hightops 19
+Chick Backpack 12
+Banana Hat 46
+Heart Bow 43
+Flower Aura 24
+Skull Bow 24
+Yarn Beanie 19
+Jiggly Shoes 12
+Pink Heart Glasses 43
+Egg Barrette 12
+2022 Birthday Cake 412
+Toaster Hat 218
+Pearl Necklace 12`.split('\n').map(l=>l.match(/^(.*) (\d+)$/).slice(1));
+const place=new Map(TOP.map(([n],i)=>[norm(n),i+1]));
 async function loadHot(){
   const r=await fetch('/api/kind?kind=hot'),j=await r.json();
   if(!r.ok)throw new Error(j.error||'Request failed');
   HOT=j.items;E.clear();NM.clear();
-  HOT.forEach((x,i)=>{const k=norm(x.name);x.rank=i+1;NM.set(k,x);E.set(k,x.eldo||0)});
+  HOT.forEach((x,i)=>{const k=norm(x.name);x.rank=place.get(k)||1000+i;NM.set(k,x);E.set(k,x.eldo||0)});
   pets.forEach(p=>{p.hand=false});   // a refresh goes back to Eldorado prices
 }
 const pic=x=>'/api/pic?f='+encodeURIComponent(x.img);
 // Give every item its place in the hot list, and the StarPets photo unless you added your own.
 function dress(){pets.forEach(p=>{const x=find(p,NM);if(!x)return;p.rank=x.rank;if(!p.own&&x.img&&p.img!==pic(x)){p.img=pic(x);delete imgs[p.id]}})}
-// Tick the top items and untick the rest.
-function showHot(){
-  const n=Math.max(parseInt($('n').value)||30,1),lo=parseFloat($('min').value)||0,d=parseFloat($('disc').value)||0,x=parseFloat($('rate').value)||0;
-  const top=new Set(HOT.filter(i=>i.eldo>0&&Math.floor(i.eldo*(1-d/100)*x+1e-9)>=Math.max(lo,1)).slice(0,n).map(i=>norm(i.name)));
-  pets.forEach(p=>{p.on=top.delete(norm(p.name))});
-  top.forEach(k=>pets.push({id:nid(),name:NM.get(k).name,price:'',on:true,img:''}));
+// Tick my top 50 and untick the rest.
+function showTop(){
+  pets.forEach(p=>{p.on=false});
+  TOP.forEach(([name,price],i)=>{
+    let p=pets.find(q=>norm(q.name)===norm(name));
+    if(!p){p={id:nid(),name,price,on:true,img:''};pets.push(p)}
+    p.on=true;p.rank=i+1;
+  });
   dress();applyPrices();$('q').value='';refresh();
+  try{localStorage.setItem('top50','1')}catch(e){}
 }
-async function getEldorado(all,hot){
+async function getEldorado(all){
   if(busy)return;busy=true;
   $('eld').disabled=$('hot').disabled=true;$('er').textContent='Loading from StarPets and Eldorado... about 30 seconds.';
   try{
     if(all===true||!HOT.length)await loadHot();
-    if(hot)showHot();else{dress();applyPrices();refresh()}
+    dress();applyPrices();refresh();
     const on=pets.filter(p=>p.on),miss=on.filter(p=>!find(p)).map(p=>p.name);
     $('er').textContent=on.length+' items in the picture.'+(miss.length?' No Eldorado price for: '+miss.join(', ')+'.':'');
-  }catch(e){$('er').textContent='Could not get prices: '+e.message+'. Open this page through npm start.'}
+  }catch(e){$('er').textContent='Could not get photos and prices: '+e.message+'. Try Refresh Eldorado prices later.'}
   $('eld').disabled=$('hot').disabled=false;busy=false;
 }
-$('hot').onclick=()=>getEldorado(false,true);
+$('hot').onclick=()=>{showTop();if(!HOT.length)getEldorado()};
 $('eld').onclick=()=>getEldorado(true);
 $('dl').onclick=()=>$('cv').toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='my-petwear-toys.png';a.click()});
-list();draw();getEldorado(true,!pets.length);
+// First visit since the top 50 was added, or nothing saved: show the top 50. After that your own picks are kept.
+let seen='';try{seen=localStorage.getItem('top50')}catch(e){}
+if(!seen||!pets.length)showTop();else{list();draw()}
+getEldorado(true);
 </script></body></html>

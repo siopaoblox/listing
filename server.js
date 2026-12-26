@@ -188,8 +188,14 @@ async function eldoradoOffers(type) {
     if (!r.ok) throw new Error('Eldorado answered HTTP ' + r.status);
     return r.json();
   };
-  const first = await get(1), out = [first]; let next = 2;
-  await Promise.all(Array.from({ length: 4 }, async () => { while (next <= first.totalPages && next <= 80) out.push(await get(next++)); }));
+  let out;
+  for (let tries = 1; ; tries++) {
+    const first = await get(1); let next = 2;
+    out = [first];
+    await Promise.all(Array.from({ length: 4 }, async () => { while (next <= first.totalPages && next <= 80) out.push(await get(next++)); }));
+    // When a big seller goes on or off while we read, the pages move and offers get skipped. Then read it all again.
+    if (tries >= 3 || out.every(j => Math.abs(j.recordCount - first.recordCount) <= 10)) break;
+  }
   return out.flatMap(j => j.results || []).map(o => ({ title: o.offer.offerTitle, usd: (o.offer.pricePerUnitInUSD || {}).amount, seller: (o.user || {}).username })).filter(o => o.usd > 0);
 }
 const kindList = key => KINDS[key].both ? Promise.all(KINDS[key].both.map(kindList)).then(l => l.flat().sort((a, b) => b.sold - a.sold)) : cached('kind:' + key, async () => {
