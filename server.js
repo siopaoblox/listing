@@ -90,7 +90,7 @@ const ICON = makeIcon();
 const HEAD = '<link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="icon" type="image/png" href="/apple-touch-icon.png">' +
   '<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">' +
   '<meta name="apple-mobile-web-app-title" content="Buying List"><meta name="theme-color" content="#7fd4ff">';
-const NAV_LINKS = [['/', 'Adopt Me', '&#128062;'], ['/petwear', 'Pet Wear', '&#127913;'], ['/toys', 'Toys', '&#129528;'], ['/mm2', 'Murder Mystery 2', '&#128298;'], ['/sab', 'Steal a Brainrot', '&#129504;'], ['/picture.html', 'Adopt Me Picture', '&#128247;'], ['/mm2-picture.html', 'MM2 Picture', '&#128247;'], ['/sab-picture.html', 'Brainrot Picture', '&#128247;']];
+const NAV_LINKS = [['/', 'Adopt Me', '&#128062;'], ['/hot', 'Pet Wear + Toys', '&#128293;'], ['/petwear', 'Pet Wear', '&#127913;'], ['/toys', 'Toys', '&#129528;'], ['/mm2', 'Murder Mystery 2', '&#128298;'], ['/sab', 'Steal a Brainrot', '&#129504;'], ['/picture.html', 'Adopt Me Picture', '&#128247;'], ['/mm2-picture.html', 'MM2 Picture', '&#128247;'], ['/sab-picture.html', 'Brainrot Picture', '&#128247;']];
 const NAV = cur => '<style>.bl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 12px;font:700 14px Fredoka,"Trebuchet MS",system-ui,sans-serif}' +
   '.bl a{display:inline-block;padding:9px 14px;border:3px solid #3b3a5a;border-radius:14px;background:#fff;color:#3b3a5a;text-decoration:none;box-shadow:0 4px 0 #3b3a5a;transition:transform .08s,box-shadow .08s}' +
   '.bl a:active{transform:translateY(3px);box-shadow:0 1px 0 #3b3a5a}.bl a.on{background:#ff5fa8;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.25)}</style><nav class="bl">' +
@@ -155,10 +155,11 @@ async function exactPrices(items) {
   return { items: out, why };
 }
 
-// ---- Pet Wear + Toys: order = how many StarPets sold this week, price = Eldorado (the page can also use StarPets or the lower of the two) ----
+// ---- Pet Wear + Toys: order = how many StarPets sold this week, price = Eldorado ----
 const KINDS = {
   petwear: { name: 'Pet Wear', icon: '&#127913;', sp: 'petwear', el: 'Pet Wear' },
-  toys: { name: 'Toys', icon: '&#129528;', sp: 'toy', el: 'Toys' }
+  toys: { name: 'Toys', icon: '&#129528;', sp: 'toy', el: 'Toys' },
+  hot: { name: 'Pet Wear + Toys', icon: '&#128293;', both: ['petwear', 'toys'] }   // the two lists in one
 };
 const HALF_HOUR = 1800000;
 const words = s => String(s || '').toLowerCase().replace(/&/g, ' and ').replace(/['\u2019`]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -191,7 +192,7 @@ async function eldoradoOffers(type) {
   await Promise.all(Array.from({ length: 4 }, async () => { while (next <= first.totalPages && next <= 80) out.push(await get(next++)); }));
   return out.flatMap(j => j.results || []).map(o => ({ title: o.offer.offerTitle, usd: (o.offer.pricePerUnitInUSD || {}).amount, seller: (o.user || {}).username })).filter(o => o.usd > 0);
 }
-const kindList = key => cached('kind:' + key, async () => {
+const kindList = key => KINDS[key].both ? Promise.all(KINDS[key].both.map(kindList)).then(l => l.flat().sort((a, b) => b.sold - a.sold)) : cached('kind:' + key, async () => {
   const k = KINDS[key], [items, offers] = await Promise.all([starpets(k.sp), eldoradoOffers(k.el)]);
   // Longest name first, so "Birthday Party Hat" is never counted as "Hat".
   const names = items.map(x => [' ' + words(x.name) + ' ', x]).sort((a, b) => b[0].length - a[0].length);
@@ -265,14 +266,11 @@ $("cp").onclick=function(){$("o").select();document.execCommand("copy");$("s").t
 const pageFor = key => PAGE_TPL.replace(/%%HEAD%%/g, HEAD).replace(/%%NAV%%/g, NAV(key === 'adoptme' ? '/' : '/' + key)).replace(/%%NAME%%/g, GAMES[key].name).replace(/%%ICON%%/g, GAMES[key].icon).replace(/%%GAME%%/g, key);
 
 const KIND_TPL = PAGE_TPL.split('<p class="sub">')[0] + `<p class="sub">Hot sale on StarPets &middot; price from Eldorado &middot; in PHP</p>
-<style>select{width:100%;margin-top:3px;padding:10px;border-radius:14px;border:3px solid #b9e6ff;background:#f4fbff;color:#3b3a5a;font:inherit;font-weight:600}
-.tw{overflow-x:auto;margin-top:14px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:7px 6px;border-bottom:2px solid #eef;text-align:right}th:nth-child(2),td:nth-child(2){text-align:left}td:last-child{font-weight:700;color:#17863a}</style>
+<style>.tw{overflow-x:auto;margin-top:14px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:7px 6px;border-bottom:2px solid #eef;text-align:right}th:nth-child(2),td:nth-child(2){text-align:left}td:last-child{font-weight:700;color:#17863a}</style>
 <div class="c">
 <label>How many items<input id="n" type="number" value="100" min="1"></label>
-<label>Min sold per week<input id="w" type="number" value="20" min="0"></label>
 <label>Discount %<input id="d" type="number" value="20"></label>
 <label>PHP rate<input id="x" type="number" value="61" step="0.01"></label>
-<label>Price from<select id="b"><option value="eldo">Eldorado</option><option value="low">Lower of the two</option><option value="star">StarPets</option></select></label>
 <label>Hide below PHP<input id="m" type="number" value="10" min="0"></label>
 </div>
 <button id="go">Make list</button><button id="cp">Copy</button>
@@ -283,10 +281,9 @@ const KIND_TPL = PAGE_TPL.split('<p class="sub">')[0] + `<p class="sub">Hot sale
 var $=function(i){return document.getElementById(i)},items=[];
 function val(i){return parseFloat($(i).value)||0}
 function show(){
-  var from=$("b").value,both=items.filter(function(p){return p.eldo>0&&(from==="eldo"||p.star>0)}),hot=both.filter(function(p){return p.sold>=val("w")});
-  var rows=hot.map(function(p){
-    var usd=from==="eldo"?p.eldo:from==="star"?p.star:Math.min(p.eldo,p.star);
-    return {p:p,php:Math.floor(usd*(1-val("d")/100)*val("x")+1e-9)};
+  var both=items.filter(function(p){return p.eldo>0});
+  var rows=both.map(function(p){
+    return {p:p,php:Math.floor(p.eldo*(1-val("d")/100)*val("x")+1e-9)};
   }).filter(function(r){return r.php>=Math.max(val("m"),1)});
   var all=rows.length;rows=rows.slice(0,val("n"));
   $("o").value=rows.map(function(r){return r.p.name+" "+r.php}).join("\\n");
@@ -294,17 +291,17 @@ function show(){
     var tr=document.createElement("tr");
     [i+1,r.p.name,r.p.sold,"$"+r.p.star.toFixed(2),"$"+r.p.eldo.toFixed(2),r.php].forEach(function(v){var td=document.createElement("td");td.textContent=v;tr.appendChild(td)});
     return tr}));
-  $("s").textContent="Showing "+rows.length+" of "+all+" items. Hidden: "+(items.length-both.length)+(from==="eldo"?" not on Eldorado, ":" not on both sites, ")+(both.length-hot.length)+" that sell slowly, "+(hot.length-all)+" too cheap.";
+  $("s").textContent="Showing "+rows.length+" of "+all+" items. Hidden: "+(items.length-both.length)+" not on Eldorado, "+(both.length-all)+" too cheap.";
 }
 $("go").onclick=function(){
-  $("go").disabled=true;$("s").textContent="Loading from StarPets and Eldorado... about 20 seconds.";$("o").value="";$("t").replaceChildren();
+  $("go").disabled=true;$("s").textContent="Loading from StarPets and Eldorado... about 30 seconds.";$("o").value="";$("t").replaceChildren();
   fetch("/api/kind?kind=%%GAME%%")
    .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||"Failed");return j})})
    .then(function(j){items=j.items;show()})
    .catch(function(e){items=[];$("s").textContent="Error: "+e.message})
    .then(function(){$("go").disabled=false});
 };
-["n","w","d","x","b","m"].forEach(function(i){$(i).oninput=function(){if(items.length)show()}});
+["n","d","x","m"].forEach(function(i){$(i).oninput=function(){if(items.length)show()}});
 $("cp").onclick=function(){$("o").select();document.execCommand("copy");$("s").textContent="Copied."};
 </script></main></body></html>`;
 const kindPage = key => KIND_TPL.replace(/%%HEAD%%/g, HEAD).replace(/%%NAV%%/g, NAV('/' + key)).replace(/%%NAME%%/g, KINDS[key].name).replace(/%%ICON%%/g, KINDS[key].icon).replace(/%%GAME%%/g, key);
@@ -332,7 +329,7 @@ http.createServer(async (req, res) => {
   }
   if (u.pathname === '/api/kind') {
     res.setHeader('content-type', 'application/json');
-    const key = u.searchParams.get('kind') === 'toys' ? 'toys' : 'petwear';
+    const kind = u.searchParams.get('kind'), key = Object.keys(KINDS).includes(kind) ? kind : 'petwear';
     try { res.end(JSON.stringify({ items: await kindList(key) })); }
     catch (e) { res.statusCode = 502; res.end(JSON.stringify({ error: e.message })); }
     return;
@@ -375,6 +372,7 @@ http.createServer(async (req, res) => {
   if (u.pathname === '/picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/picture.html', 'utf8'), '/picture.html'));
   if (u.pathname === '/mm2-picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/mm2-picture.html', 'utf8'), '/mm2-picture.html'));
   if (u.pathname === '/sab-picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/sab-picture.html', 'utf8'), '/sab-picture.html'));
+  if (u.pathname === '/hot') return res.end(kindPage('hot'));
   if (u.pathname === '/petwear') return res.end(kindPage('petwear'));
   if (u.pathname === '/toys') return res.end(kindPage('toys'));
   if (u.pathname === '/mm2') return res.end(pageFor('mm2'));
