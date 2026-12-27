@@ -1,6 +1,6 @@
 {
- "rev": 92,
- "saved": "2026-12-27T07:32:51.524Z",
+ "rev": 93,
+ "saved": "2026-12-27T07:32:54.319Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -787,7 +787,7 @@
   },
   {
    "name": "Strawberry Penguin",
-   "price": "10",
+   "price": "100",
    "on": true,
    "usd": 0,
    "rank": 199,
@@ -796,9 +796,9 @@
   },
   {
    "name": "Lavender Dragon",
-   "price": "31.72",
+   "price": "20",
    "on": true,
-   "usd": 0.65,
+   "usd": 0,
    "rank": 201,
    "own": false,
    "img": "/api/saved/pic?h=5c2caceac4289d2e54228f813e4fbd711613c4108ff5cda4c92bef8e8b05fc0b"
