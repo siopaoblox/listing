@@ -1,6 +1,6 @@
 {
- "rev": 85,
- "saved": "2026-12-27T07:32:21.939Z",
+ "rev": 86,
+ "saved": "2026-12-27T07:32:24.624Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -724,18 +724,18 @@
   },
   {
    "name": "Dancing Dragon",
-   "price": "94.672",
+   "price": "40",
    "on": true,
-   "usd": 1.94,
+   "usd": 0,
    "rank": 174,
    "own": false,
    "img": "/api/saved/pic?h=ca9273bdca9d2d336fea43bf52ef5f78dff73afc20897c52d743c643964bdf1f"
   },
   {
    "name": "Shrew",
-   "price": "94.672",
+   "price": "40",
    "on": true,
-   "usd": 1.94,
+   "usd": 0,
    "rank": 177,
    "own": false,
    "img": "/api/saved/pic?h=ee493bb91ca899125b243328fdb8f0ee88a4c1adc6c9f7595c1340031121d98b"
