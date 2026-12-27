@@ -1,6 +1,6 @@
 {
- "rev": 22,
- "saved": "2026-12-27T07:27:51.553Z",
+ "rev": 23,
+ "saved": "2026-12-27T07:27:55.112Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -157,18 +157,18 @@
   },
   {
    "name": "Fairy Bat Dragon",
-   "price": "438.224",
+   "price": "300",
    "on": true,
-   "usd": 8.98,
+   "usd": 0,
    "rank": 35,
    "own": false,
    "img": "/api/saved/pic?h=363a27d9aa8ef7c25665beed782f36ac4bc51157677de6bb2c25559ff602cdae"
   },
   {
    "name": "Jester Dragon",
-   "price": "112.24",
+   "price": "80",
    "on": true,
-   "usd": 2.3,
+   "usd": 0,
    "rank": 36,
    "own": false,
    "img": "/api/saved/pic?h=dd087c13f567776da7e50c0c7ed428554daca8aa5d68e0fd66e21098e86e81a7"
