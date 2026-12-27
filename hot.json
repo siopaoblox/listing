@@ -1,6 +1,6 @@
 {
- "rev": 22,
- "saved": "2026-12-27T07:55:27.362Z",
+ "rev": 23,
+ "saved": "2026-12-27T07:55:30.421Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -301,7 +301,7 @@
   },
   {
    "name": "Santa Hat",
-   "price": "20",
+   "price": "50",
    "on": true,
    "usd": 0,
    "rank": 34,
@@ -311,7 +311,7 @@
   {
    "name": "Gummy Goggles",
    "price": "12",
-   "on": true,
+   "on": false,
    "usd": 0.25,
    "rank": 35,
    "own": true,
@@ -320,7 +320,7 @@
   {
    "name": "Blue Cat Ear Headphones",
    "price": "13",
-   "on": true,
+   "on": false,
    "usd": 0.28,
    "rank": 36,
    "own": false,
