@@ -1,6 +1,6 @@
 {
- "rev": 68,
- "saved": "2026-12-27T07:31:17.638Z",
+ "rev": 69,
+ "saved": "2026-12-27T07:31:20.266Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -553,7 +553,7 @@
   },
   {
    "name": "Midnight Dragon",
-   "price": "10",
+   "price": "100",
    "on": true,
    "usd": 0,
    "rank": 125,
