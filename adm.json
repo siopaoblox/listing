@@ -1,6 +1,6 @@
 {
- "rev": 107,
- "saved": "2026-12-27T07:37:19.173Z",
+ "rev": 108,
+ "saved": "2026-12-27T07:37:24.735Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -724,90 +724,90 @@
   },
   {
    "name": "Dancing Dragon",
-   "price": "40",
+   "price": "94.672",
    "on": true,
-   "usd": 0,
+   "usd": 1.94,
    "rank": 174,
    "own": false,
    "img": ""
   },
   {
    "name": "Shrew",
-   "price": "40",
+   "price": "94.672",
    "on": true,
-   "usd": 0,
+   "usd": 1.94,
    "rank": 177,
    "own": false,
    "img": ""
   },
   {
    "name": "Candyfloss Chick",
-   "price": "400",
+   "price": "575.352",
    "on": true,
-   "usd": 0,
+   "usd": 11.79,
    "rank": 179,
    "own": false,
    "img": "/api/saved/pic?h=0ec3c55e25bae5b5b50d6491c57b2f3c949042d837470ca9d51bd0c50ed49256"
   },
   {
    "name": "Giant Panda",
-   "price": "2000",
+   "price": "3145.16",
    "on": true,
-   "usd": 0,
+   "usd": 64.45,
    "rank": 180,
    "own": false,
    "img": ""
   },
   {
    "name": "Giraffe",
-   "price": "5000",
+   "price": "6588",
    "on": true,
-   "usd": 0,
+   "usd": 135,
    "rank": 181,
    "own": false,
    "img": ""
   },
   {
    "name": "Frost Unicorn",
-   "price": "250",
+   "price": "358.192",
    "on": true,
-   "usd": 0,
+   "usd": 7.34,
    "rank": 190,
    "own": false,
    "img": ""
   },
   {
    "name": "Lion Cub",
-   "price": "100",
+   "price": "156.16",
    "on": true,
-   "usd": 0,
+   "usd": 3.2,
    "rank": 191,
    "own": false,
    "img": ""
   },
   {
    "name": "Strawberry Penguin",
-   "price": "100",
+   "price": "209.84",
    "on": true,
-   "usd": 0,
+   "usd": 4.3,
    "rank": 199,
    "own": false,
    "img": ""
   },
   {
    "name": "Lavender Dragon",
-   "price": "20",
+   "price": "31.232",
    "on": true,
-   "usd": 0,
+   "usd": 0.64,
    "rank": 201,
    "own": false,
    "img": ""
   },
   {
    "name": "Zombie Buffalo",
-   "price": "60",
+   "price": "106.384",
    "on": true,
-   "usd": 0,
+   "usd": 2.18,
    "rank": 202,
    "own": false,
    "img": ""
