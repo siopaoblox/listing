@@ -1,6 +1,6 @@
 {
- "rev": 104,
- "saved": "2026-12-27T07:37:08.724Z",
+ "rev": 105,
+ "saved": "2026-12-27T07:37:11.374Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -454,81 +454,81 @@
   },
   {
    "name": "Owl",
-   "price": "3000",
+   "price": "3642.92",
    "on": true,
-   "usd": 0,
+   "usd": 74.65,
    "rank": 103,
    "own": false,
    "img": ""
   },
   {
    "name": "Shark Puppy",
-   "price": "180",
+   "price": "252.784",
    "on": true,
-   "usd": 0,
+   "usd": 5.18,
    "rank": 107,
    "own": false,
    "img": ""
   },
   {
    "name": "Brown Bear",
-   "price": "40",
+   "price": "90.28",
    "on": true,
-   "usd": 0,
+   "usd": 1.85,
    "rank": 112,
    "own": false,
    "img": ""
   },
   {
    "name": "Christmas Pudding Pup",
-   "price": "40",
+   "price": "94.672",
    "on": true,
-   "usd": 0,
+   "usd": 1.94,
    "rank": 116,
    "own": false,
    "img": ""
   },
   {
    "name": "Crow",
-   "price": "2100",
+   "price": "2906.528",
    "on": true,
-   "usd": 0,
+   "usd": 59.56,
    "rank": 117,
    "own": false,
    "img": ""
   },
   {
    "name": "Mini Pig",
-   "price": "800",
+   "price": "934.52",
    "on": true,
-   "usd": 0,
+   "usd": 19.15,
    "rank": 118,
    "own": false,
    "img": ""
   },
   {
    "name": "Grim Dragon",
-   "price": "250",
+   "price": "380.152",
    "on": true,
-   "usd": 0,
+   "usd": 7.79,
    "rank": 119,
    "own": false,
    "img": ""
   },
   {
    "name": "Lion",
-   "price": "200",
+   "price": "308.416",
    "on": true,
-   "usd": 0,
+   "usd": 6.32,
    "rank": 120,
    "own": false,
    "img": ""
   },
   {
    "name": "S'mores Raccoon",
-   "price": "20",
+   "price": "67.832",
    "on": true,
-   "usd": 0,
+   "usd": 1.39,
    "rank": 121,
    "own": false,
    "img": ""
@@ -562,9 +562,9 @@
   },
   {
    "name": "Cupid Dragon",
-   "price": "150",
+   "price": "244",
    "on": true,
-   "usd": 0,
+   "usd": 5,
    "rank": 127,
    "own": false,
    "img": ""
