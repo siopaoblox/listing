@@ -1,4 +1,4 @@
-// Design buttons for every picture page: background, watermark, prices and lines, see-through photos, StarPets photos.
+// Design buttons for every picture page: background, watermark, prices and lines, see-through photos.
 // Loaded after sync.js. Uses the page's pets, imgs, load, list, draw, save, norm. The design is the same on all pages and devices.
 {
   const PAGE = document.querySelector('script[data-page]').dataset.page, KEY = 'studio';
@@ -19,7 +19,7 @@
 .st-panel input[type=range]{padding:0;width:140px;accent-color:#b26bff}
 .st-see{background:repeating-conic-gradient(#bbb 0 25%,#fff 0 50%) 0/18px 18px!important}
 </style>
-<div class="st-row"><button type="button" data-p="bg" aria-expanded="false">Background</button><button type="button" data-p="wm" aria-expanded="false">Watermark</button><button type="button" data-p="more" aria-expanded="false">Prices and lines</button><button type="button" id="st-star" hidden></button><span id="st-say" role="status"></span></div>
+<div class="st-row"><button type="button" data-p="bg" aria-expanded="false">Background</button><button type="button" data-p="wm" aria-expanded="false">Watermark</button><button type="button" data-p="more" aria-expanded="false">Prices and lines</button><span id="st-say" role="status"></span></div>
 <div class="st-panel" data-panel="bg" hidden>
  <div class="st-row" id="st-sws"></div>
  <div class="st-row"><label>Any color <input type="color" data-k="bg"></label>
@@ -70,15 +70,21 @@
     g.drawImage(im, 0, 0); const D = g.getImageData(0, 0, W, H), d = D.data, N = W * H;
     const edge = []; for (let x = 0; x < W; x++) edge.push(x, N - W + x); for (let y = 0; y < H; y++) edge.push(y * W, y * W + W - 1);
     const mid = o => { const v = edge.map(i => d[i * 4 + o]).sort((a, b) => a - b); return v[v.length >> 1]; }, R = mid(0), G = mid(1), B = mid(2);
-    const far = i => Math.max(Math.abs(d[i * 4] - R), Math.abs(d[i * 4 + 1] - G), Math.abs(d[i * 4 + 2] - B));
+    let far = i => Math.max(Math.abs(d[i * 4] - R), Math.abs(d[i * 4 + 1] - G), Math.abs(d[i * 4 + 2] - B));
     // Already see-through, or not a plain background (a real scene): leave it alone.
     if (edge.some(i => d[i * 4 + 3] < 200) || edge.filter(i => far(i) < 22).length < edge.length * .75) { cuts.set(im, im); return im; }
+    // The old background gets slowly darker from side to side. Follow that, so white and cream pets are not taken for background.
+    const back = edge.filter(i => far(i) < 22), mean = f => back.reduce((s, i) => s + f(i), 0) / back.length;
+    const mx = mean(i => i % W), my = mean(i => i / W | 0), xx = mean(i => (i % W - mx) ** 2) || 1, yy = mean(i => ((i / W | 0) - my) ** 2) || 1;
+    const slope = [0, 1, 2].map(o => { const m = mean(i => d[i * 4 + o]); return [m, mean(i => (i % W - mx) * (d[i * 4 + o] - m)) / xx, mean(i => ((i / W | 0) - my) * (d[i * 4 + o] - m)) / yy]; });
+    const dist = new Float32Array(N); for (let i = 0; i < N; i++) { const x = i % W - mx, y = (i / W | 0) - my; for (let o = 0; o < 3; o++) dist[i] = Math.max(dist[i], Math.abs(d[i * 4 + o] - slope[o][0] - slope[o][1] * x - slope[o][2] * y)); }
+    far = i => dist[i];
     const gone = new Uint8Array(N), fill = (from, limit) => {
       const s = [], got = []; from.forEach(i => { if (!gone[i] && far(i) < limit) { gone[i] = 1; s.push(i); } });
       while (s.length) { const i = s.pop(), x = i % W; got.push(i); for (const n of [x ? i - 1 : -1, x < W - 1 ? i + 1 : -1, i - W, i + W]) if (n >= 0 && n < N && !gone[n] && far(n) < limit) { gone[n] = 1; s.push(n); } }
       return got;
     };
-    fill(edge, 20);
+    fill(edge, 6);
     // Holes inside the item (a handle, a bow): only when they are exactly the background color.
     for (let i = 0; i < N; i++) if (!gone[i] && far(i) < 7) { const h = fill([i], 7); if (h.length < N / 700) h.forEach(n => { gone[n] = 2; }); }
     for (let i = 0; i < N; i++) {
@@ -97,7 +103,6 @@
   // Paint at once with the photos that are here already, then again when the rest have arrived.
   const here = new WeakMap(); let last = Promise.resolve();
   draw = () => last = (async () => {
-    fillStar();
     const t = ++turn, on = pets.filter(p => p.on), all = [bgImage(), ...on.map(load)];
     all.forEach(q => { if (q && !here.has(q)) q.then(i => here.set(q, i)); });
     if (all.some(q => q && !here.has(q))) { const [b, ...g] = all.map(q => q && here.get(q)); render(on, b, g, true); }
@@ -114,11 +119,12 @@
     let cols = 1, s = 0; for (let c = 1; c <= on.length; c++) { const k = Math.min((W - 24) / c / 155, (H - 24) / Math.ceil(on.length / c) / 128); if (k > s) { s = k; cols = c; } }
     const rows = Math.ceil(on.length / cols), same = PAGE === 'adm', w = same ? 155 * s : (W - 24) / cols, h = same ? 128 * s : (H - 24) / rows, x0 = (W - cols * w) / 2, y0 = (H - rows * h) / 2;
     s = Math.min(w / 155, h / 128);
-    const halo = st.bg === PLAIN.bg && !st.pic && !st.clear && !light(st.price) ? PLAIN.bg : light(st.price) ? '#000000' : '#ffffff';
+    const plain = st.bg === PLAIN.bg && !st.pic && !st.clear;   // the original background: photos stay exactly as they are
+    const halo = plain && !light(st.price) ? PLAIN.bg : light(st.price) ? '#000000' : '#ffffff';
     const words = (text, x, y, size, room) => { g.font = 'bold ' + Math.round(size) + 'px Arial,sans-serif'; g.lineJoin = 'round'; g.lineWidth = size * .16; g.strokeStyle = halo; g.fillStyle = st.price; g.strokeText(text, x, y, room); g.fillText(text, x, y, room); };
     on.forEach((p, i) => {
       const x = x0 + (i % cols) * w, y = y0 + Math.floor(i / cols) * h, raw = got[i], ps = 32 * s * st.priceSize / 100;
-      if (raw) { const im = st.cut ? cutOut(raw) : raw, k = Math.min(w * .96 / im.width, h * .96 / im.height); g.drawImage(im, x + (w - im.width * k) / 2, y + (h - im.height * k) / 2, im.width * k, im.height * k); }
+      if (raw) { const im = st.cut && !plain ? cutOut(raw) : raw, k = Math.min(w * .96 / im.width, h * .96 / im.height); g.drawImage(im, x + (w - im.width * k) / 2, y + (h - im.height * k) / 2, im.width * k, im.height * k); }
       if ((!raw && !early) || st.names) { g.textAlign = 'center'; words(p.name, x + w / 2, raw ? y + 17 * s : y + h / 2, (raw ? 13 : 16) * s, w - 8 * s); g.textAlign = 'left'; }
       if (st.lines) { g.strokeStyle = st.lineColor; g.lineWidth = 4; g.strokeRect(x, y, w, h); }
       words(p.price, x + 7 * s, y + h - 9 * s, ps, w - 14 * s);
@@ -132,40 +138,20 @@
     }
   }
 
-  // ---------- StarPets photos on the Adopt Me page (Pet Wear and Toys already have them; StarPets has no MM2 or Brainrot) ----------
-  const SP = new Map(), OLD = 'myphotos-' + PAGE, fromStar = p => String(p.img || '').startsWith('/api/pic?'), builtIn = p => p.id < BASE.length && !p.own;
-  function fillStar() {
-    if (!SP.size) return;
-    pets.forEach(p => {
-      const f = SP.get(norm(p.name)), u = f ? '/api/pic?f=' + encodeURIComponent(f) : '';
-      if (u ? (!p.img || fromStar(p) || builtIn(p)) && p.img !== u : fromStar(p)) { p.img = u; delete imgs[p.id]; }
-    });
-  }
-  const backup = () => { try { return JSON.parse(localStorage.getItem(OLD)); } catch (e) { return null; } };
-  const starName = () => { $('st-star').textContent = backup() ? 'Back to my own photos' : 'Use StarPets photos'; };
+  // ---------- Adopt Me used StarPets photos for a short time: put your own photos back where one is still in use ----------
   if (PAGE === 'adm') {
-    const list0 = list; list = function () { fillStar(); list0(); };
-    fetch('/api/photos').then(r => r.json()).then(j => {
-      if (!j.items) throw new Error(j.error);
-      j.items.forEach(x => SP.set(norm(x.name), x.img)); starName(); $('st-star').hidden = false; list(); draw();
-    }).catch(() => say('StarPets photos are not available right now.'));
-    $('st-star').onclick = () => {
-      const old = backup(); let n = 0;
-      if (old) {
-        pets.forEach(p => { const o = old[norm(p.name)]; if (o && (!p.img || fromStar(p))) { p.img = o.img; p.own = o.own; delete imgs[p.id]; n++; } });
-        localStorage.removeItem(OLD); say('Your own photos are back: ' + n + '.');
-      } else {
-        const mine = {}, swap = pets.filter(p => SP.has(norm(p.name)) && p.img && !fromStar(p) && !builtIn(p));
-        swap.forEach(p => { mine[norm(p.name)] = { img: p.img, own: !!p.own }; });
-        try { localStorage.setItem(OLD, JSON.stringify(mine)); } catch (e) { return say('Type your save code first, so your own photos are kept on the web.'); }
-        swap.forEach(p => { p.img = ''; p.own = false; delete imgs[p.id]; });
-        const none = pets.filter(p => !SP.has(norm(p.name))).map(p => p.name);
-        say(swap.length + ' photos changed to StarPets.' + (none.length ? ' Not on StarPets: ' + none.join(', ') + '.' : ''));
-      }
-      starName(); fillStar(); save(); list(); draw();
+    const OLD = 'myphotos-adm', tidy = () => {
+      let old = {}, n = 0; try { old = JSON.parse(localStorage.getItem(OLD)) || {}; } catch (e) {}
+      pets.forEach(p => {
+        const star = String(p.img || '').startsWith('/api/pic?'), o = old[norm(p.name)], b = !p.own && BASE.find(q => q.id === p.id);
+        if (p.img && !star || !star && !o) return;
+        p.img = b ? b.img : o ? o.img : ''; if (o) p.own = o.own; delete imgs[p.id]; n++;
+      });
+      try { localStorage.removeItem(OLD); } catch (e) {}
+      if (n) { save(); list(); draw(); }
     };
+    if (localStorage.getItem('websave-code')) document.addEventListener('websaved', tidy, { once: true }); else tidy();
   }
-
   // ---------- the same design on every device ----------
   let timer, busySync = false;
   const later = () => { if (connected) { clearTimeout(timer); timer = setTimeout(share, 1500); } };

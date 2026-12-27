@@ -167,12 +167,12 @@ const words = s => String(s || '').toLowerCase().replace(/&/g, ' and ').replace(
 const EXTRA = new Set(('adopt me roblox pet pets wear wears petwear toy toys item items hats accessory accessories exclusive clothing fast fastest delivery deliver express instant quick ' +
   'safe cheap cheapest affordable best price trusted seller rare ultra uncommon common legendary legend normal online on market 24 7 in stock and reliable the a new sale hot cute very service ' +
   'trade trading only limited from for of x1 1x 1 off gg eldorado game buy now today all secure clean max').split(' '));
-async function starpets(type, more = []) {
+async function starpets(type) {
   const out = [];
   for (let page = 1, pages = 1; page <= pages && page <= 30; page++) {
     const r = await fetch('https://market.apineural.com/api/v4/goods', {
       method: 'POST', headers: Object.assign({ 'content-type': 'application/json' }, HEADERS),
-      body: JSON.stringify({ game: 0, features: [{ key: 'type', values: [type] }, ...more], price: { currency: 'usd' }, sorting: { field: 'popularity', direction: 'desc' }, limit: 72, page })
+      body: JSON.stringify({ game: 0, features: [{ key: 'type', values: [type] }], price: { currency: 'usd' }, sorting: { field: 'popularity', direction: 'desc' }, limit: 72, page })
     });
     if (!r.ok) throw new Error('StarPets answered HTTP ' + r.status);
     const d = (await r.json()).data; pages = d.pages || 1;
@@ -181,14 +181,6 @@ async function starpets(type, more = []) {
   }
   return out;
 }
-// Photo of every Adopt Me pet, egg and potion: plain newborn pets only, so each pet comes once.
-// These StarPets files are only a "NO IMAGE" sign. A real photo gets a new file name, so it is used as soon as StarPets has one.
-const NO_PHOTO = new Set(['pet_14_115090763347582272233928910986222797754.webp', 'pet_8_10865906037739549393072551521363796502.webp', 'golub1_83438082933477899598485540337059904927.webp', 'pet_2_211828576284145485300980832666741278343.webp', 'urban_2023_black_kite_34323993747218469657598928462222528402.webp', 'pet_10_7351443361547369874764700537053852789.webp', 'pet_9_28598713986469280904852388476977957198.webp', 'pet_6_46022925273192369174990887839150097803.webp', 'pet_15_151958768091788397660627450683207901152.webp', 'pet_1_320498324968469273809823374711685307202.webp', 'golub2_234232860011216224446761685699971039122.webp', 'pet_5_211214655916203315750486025817665186397.webp']);
-const petPhotos = () => cached('photos', async () => {
-  const plain = [['pumping', 'default'], ['flyable', 'false'], ['rideable', 'false'], ['age', 'newborn']].map(([key, v]) => ({ key, values: [v] }));
-  const all = [...await starpets('pet', plain), ...await starpets('egg'), ...await starpets('potion')], seen = new Set();
-  return all.filter(x => x.img && !NO_PHOTO.has(x.img) && !seen.has(nm(x.name)) && seen.add(nm(x.name))).map(x => ({ name: x.name, img: x.img }));
-}, 6 * 3600000);
 async function eldoradoOffers(type) {
   const get = async page => {
     const q = new URLSearchParams({ gameId: '201', category: 'CustomItem', tradeEnvironmentValue0: type, pageIndex: page, pageSize: 50, offerSortingCriterion: 'Price', isAscending: 'true' });
@@ -460,12 +452,6 @@ http.createServer(async (req, res) => {
       }, 86400000);
       res.setHeader('content-type', b.type); res.setHeader('x-content-type-options', 'nosniff'); res.setHeader('cache-control', 'public, max-age=31536000, immutable'); res.end(b.data);
     } catch (e) { res.statusCode = 502; res.end('no photo'); }
-    return;
-  }
-  if (u.pathname === '/api/photos') {
-    res.setHeader('content-type', 'application/json');
-    try { res.end(JSON.stringify({ items: await petPhotos() })); }
-    catch (e) { res.statusCode = 502; res.end(JSON.stringify({ error: e.message })); }
     return;
   }
   if (u.pathname === '/studio.js') { res.setHeader('content-type', 'text/javascript; charset=utf-8'); res.setHeader('cache-control', 'no-cache'); return res.end(fs.readFileSync(__dirname + '/studio.js', 'utf8')); }
