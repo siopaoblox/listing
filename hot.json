@@ -1,6 +1,6 @@
 {
- "rev": 20,
- "saved": "2026-12-27T07:55:18.292Z",
+ "rev": 21,
+ "saved": "2026-12-27T07:55:21.908Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -265,9 +265,9 @@
   },
   {
    "name": "Rain Hat",
-   "price": "23",
+   "price": "10",
    "on": true,
-   "usd": 0.49,
+   "usd": 0,
    "rank": 30,
    "own": false,
    "img": ""
