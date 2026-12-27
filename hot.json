@@ -1,6 +1,6 @@
 {
- "rev": 8,
- "saved": "2026-12-27T07:54:22.761Z",
+ "rev": 9,
+ "saved": "2026-12-27T07:54:27.103Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -436,9 +436,9 @@
   },
   {
    "name": "Toaster Hat",
-   "price": "218",
+   "price": "1",
    "on": true,
-   "usd": 4.48,
+   "usd": 0,
    "rank": 49,
    "own": false,
    "img": ""
