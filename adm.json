@@ -1,6 +1,6 @@
 {
- "rev": 56,
- "saved": "2026-12-27T07:30:23.774Z",
+ "rev": 57,
+ "saved": "2026-12-27T07:30:26.471Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -436,18 +436,18 @@
   },
   {
    "name": "Arctic Dusk Dragon",
-   "price": "100.04",
+   "price": "60",
    "on": true,
-   "usd": 2.05,
+   "usd": 0,
    "rank": 94,
    "own": false,
    "img": "/api/saved/pic?h=e09d8afb9dfca3969c53dc0625506793f0f6f6ffe625a9a4b7c74c8c9050b742"
   },
   {
    "name": "Pink Cat ",
-   "price": "170.312",
+   "price": "100",
    "on": true,
-   "usd": 3.49,
+   "usd": 0,
    "rank": 97,
    "own": false,
    "img": "/api/saved/pic?h=50cf225e7ba0437ccaa53f43a5a79dd114dd379c11b49349d176cadf661fada0"
