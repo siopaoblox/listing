@@ -1,6 +1,6 @@
 {
- "rev": 32,
- "saved": "2026-12-27T08:35:34.169Z",
+ "rev": 33,
+ "saved": "2026-12-27T08:35:47.197Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -474,12 +474,12 @@
   },
   {
    "name": "2022 Birthday Cake",
-   "price": "400",
+   "price": "250",
    "on": true,
    "usd": 0,
    "rank": 48,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": ""
   },
   {
