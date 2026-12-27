@@ -1,6 +1,6 @@
 {
- "rev": 64,
- "saved": "2026-12-27T07:30:54.372Z",
+ "rev": 65,
+ "saved": "2026-12-27T07:30:57.033Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -517,9 +517,9 @@
   },
   {
    "name": "Lion",
-   "price": "308.416",
+   "price": "200",
    "on": true,
-   "usd": 6.32,
+   "usd": 0,
    "rank": 120,
    "own": false,
    "img": "/api/saved/pic?h=d1e23c504939604cd475411cc40fc8d5289cb7f501911be3de292b63e847ee06"
