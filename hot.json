@@ -1,6 +1,6 @@
 {
- "rev": 27,
- "saved": "2026-12-27T07:55:57.347Z",
+ "rev": 28,
+ "saved": "2026-12-27T07:56:04.868Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -59,7 +59,7 @@
   {
    "name": "Butter Knife",
    "price": "10",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 7,
    "own": false,
