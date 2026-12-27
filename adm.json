@@ -1,30 +1,30 @@
 {
- "rev": 1,
- "saved": "2026-12-27T06:52:28.756Z",
+ "rev": 2,
+ "saved": "2026-12-27T07:25:47.318Z",
  "items": [
   {
    "name": "Ride Potion",
-   "price": "18.056",
+   "price": "10",
    "on": true,
-   "usd": 0.37,
+   "usd": 0,
    "rank": 2,
    "own": false,
    "img": ""
   },
   {
    "name": "Fly Potion",
-   "price": "38.552",
+   "price": "20",
    "on": true,
-   "usd": 0.79,
+   "usd": 0,
    "rank": 4,
    "own": false,
    "img": ""
   },
   {
    "name": "Strawberry Hatchlings",
-   "price": "195.2",
+   "price": "194.712",
    "on": true,
-   "usd": 4,
+   "usd": 3.99,
    "rank": 5,
    "own": false,
    "img": "/api/saved/pic?h=ad5e8416d4b1624787803283ebb5020930627a5b92edde1ef7bb641bbeac90e0"
@@ -67,18 +67,18 @@
   },
   {
    "name": "Turtle",
-   "price": "501.664",
+   "price": "492.88",
    "on": true,
-   "usd": 10.28,
+   "usd": 10.1,
    "rank": 16,
    "own": false,
    "img": "/api/saved/pic?h=b7e5b143d7826871676b6197fdf5880ccd94cafadd5ff73e488a530234429d5d"
   },
   {
    "name": "Kangaroo",
-   "price": "418.704",
+   "price": "414.8",
    "on": true,
-   "usd": 8.58,
+   "usd": 8.5,
    "rank": 18,
    "own": false,
    "img": "/api/saved/pic?h=34e9e5b776b36d6f21ab3075cf76750440f1c0c850ac96634ae849d08e4e4877"
@@ -103,9 +103,9 @@
   },
   {
    "name": "Candicorn",
-   "price": "380.64",
+   "price": "385.52",
    "on": true,
-   "usd": 7.8,
+   "usd": 7.9,
    "rank": 25,
    "own": false,
    "img": "/api/saved/pic?h=5713016680e18e73b95c5e49ef5195d05ae8dad210f8aef8e3b339e1dc0abc40"
@@ -139,9 +139,9 @@
   },
   {
    "name": "Chocolate Chip Bat Dragon",
-   "price": "837.408",
+   "price": "679.784",
    "on": true,
-   "usd": 17.16,
+   "usd": 13.93,
    "rank": 31,
    "own": false,
    "img": "/api/saved/pic?h=a847f3337cfd73d80ee7b5e6d539fe085d7c9c00b73ce986a5344bac2ab712f6"
@@ -166,27 +166,27 @@
   },
   {
    "name": "Jester Dragon",
-   "price": "115.656",
+   "price": "112.24",
    "on": true,
-   "usd": 2.37,
+   "usd": 2.3,
    "rank": 36,
    "own": false,
    "img": "/api/saved/pic?h=dd087c13f567776da7e50c0c7ed428554daca8aa5d68e0fd66e21098e86e81a7"
   },
   {
    "name": "Arctic Reindeer",
-   "price": "973.56",
+   "price": "990.64",
    "on": true,
-   "usd": 19.95,
+   "usd": 20.3,
    "rank": 37,
    "own": false,
    "img": "/api/saved/pic?h=d122eab36c48feeb51cc9371d81aef4c7c57895a372d50d3888b8adb4554064e"
   },
   {
    "name": "Cerberus",
-   "price": "56.12",
+   "price": "55.632",
    "on": true,
-   "usd": 1.15,
+   "usd": 1.14,
    "rank": 39,
    "own": false,
    "img": "/api/saved/pic?h=46b81f818b05b1abb3b34d78f39cc7ea93b28ebb128589e8f9e27dba9a4fe011"
@@ -211,9 +211,9 @@
   },
   {
    "name": "Siamese Cat",
-   "price": "622.2",
+   "price": "610",
    "on": true,
-   "usd": 12.75,
+   "usd": 12.5,
    "rank": 46,
    "own": false,
    "img": "/api/saved/pic?h=a47285f1c46642a3840191f0fb90b13720d5753ab83f95e67d0ad37ac4f3d678"
@@ -229,9 +229,9 @@
   },
   {
    "name": "Bunny Swirl",
-   "price": "51.24",
+   "price": "53.68",
    "on": true,
-   "usd": 1.05,
+   "usd": 1.1,
    "rank": 49,
    "own": false,
    "img": "/api/saved/pic?h=6e3b8fcc39e8d8fdb233cf7c5f31a5c4efd8fe6518361db72f500bfb2829534d"
@@ -247,9 +247,9 @@
   },
   {
    "name": "Polar Bear",
-   "price": "65.392",
+   "price": "64.416",
    "on": true,
-   "usd": 1.34,
+   "usd": 1.32,
    "rank": 51,
    "own": false,
    "img": "/api/saved/pic?h=9775175eb0b8691f4f9eefcdeadc94bb97982cc9104da294080d82571e28b439"
@@ -265,9 +265,9 @@
   },
   {
    "name": "Reindeer",
-   "price": "28.792",
+   "price": "28.304",
    "on": true,
-   "usd": 0.59,
+   "usd": 0.58,
    "rank": 56,
    "own": false,
    "img": "/api/saved/pic?h=563850b96c76dd456efb4e492387f14e0c2b08033cd444e1707947694fa81e4c"
@@ -277,15 +277,15 @@
    "price": "61",
    "on": true,
    "usd": 1.25,
-   "rank": 60,
+   "rank": 61,
    "own": false,
    "img": "/api/saved/pic?h=790828077255d4b9de71d4ae603a7c5b8f005ae69bbc0dcc06ad3645e0652c99"
   },
   {
    "name": "goose",
-   "price": "922.32",
+   "price": "926.712",
    "on": true,
-   "usd": 18.9,
+   "usd": 18.99,
    "rank": 63,
    "own": false,
    "img": "/api/saved/pic?h=47d9447603d1a68bf8a9f14540d48b4b7bb454167137fca8a121e50a15f4cde6"
@@ -318,55 +318,55 @@
    "img": "/api/saved/pic?h=fac116494c46e18a59e331a92f8af160564e5d553bc54ff573ae27b829cd7e5d"
   },
   {
-   "name": "Crocodile",
-   "price": "306.952",
-   "on": true,
-   "usd": 6.29,
-   "rank": 72,
-   "own": false,
-   "img": "/api/saved/pic?h=197a076c2e4cdb73d4c9922935af1b625b3b4cd2db043d717d69b327c9716e57"
-  },
-  {
    "name": "Panda",
    "price": "26.352",
    "on": true,
    "usd": 0.54,
-   "rank": 73,
+   "rank": 71,
    "own": false,
    "img": "/api/saved/pic?h=1589242e8d2f669acd87e232681f589e62a6e7f622df22c4ffb66e337cd67ebb"
   },
   {
-   "name": "Albino Monkey",
-   "price": "379.176",
+   "name": "Crocodile",
+   "price": "306.952",
    "on": true,
-   "usd": 7.77,
-   "rank": 75,
+   "usd": 6.29,
+   "rank": 73,
    "own": false,
-   "img": "/api/saved/pic?h=19397562b533d126b60d96968c6d61e0207351b3a3613bddc81463eeccf1dd98"
+   "img": "/api/saved/pic?h=197a076c2e4cdb73d4c9922935af1b625b3b4cd2db043d717d69b327c9716e57"
   },
   {
    "name": "Peppermint Penguin",
    "price": "609.512",
    "on": true,
    "usd": 12.49,
-   "rank": 76,
+   "rank": 75,
    "own": false,
    "img": "/api/saved/pic?h=d8b9c05aee3d9571c05a3babba85ed5addd98e640ff7b05fe4775585c9232ad1"
   },
   {
-   "name": "Cryptid",
-   "price": "1951.024",
+   "name": "Albino Monkey",
+   "price": "379.176",
    "on": true,
-   "usd": 39.98,
+   "usd": 7.77,
+   "rank": 76,
+   "own": false,
+   "img": "/api/saved/pic?h=19397562b533d126b60d96968c6d61e0207351b3a3613bddc81463eeccf1dd98"
+  },
+  {
+   "name": "Cryptid",
+   "price": "1948.584",
+   "on": true,
+   "usd": 39.93,
    "rank": 77,
    "own": false,
    "img": "/api/saved/pic?h=37c50386e357c81fae919f82be1e5e055944275cfc5f2d6005493b0cc5e708c2"
   },
   {
    "name": "Evil Unicorn",
-   "price": "1986.16",
+   "price": "1989.576",
    "on": true,
-   "usd": 40.7,
+   "usd": 40.77,
    "rank": 79,
    "own": false,
    "img": "/api/saved/pic?h=a32e08ff92216b1251932609d22a5ac2967536a873949ef6eab93e52d102c5f6"
@@ -381,22 +381,22 @@
    "img": "/api/saved/pic?h=3893bc243f38a911b49aa9fdd1ab52349736968442f3afbebab5934bf676150c"
   },
   {
+   "name": "Parrot",
+   "price": "3123.2",
+   "on": true,
+   "usd": 64,
+   "rank": 83,
+   "own": false,
+   "img": "/api/saved/pic?h=2da0f490688369bfb71eb7c5656b912746a554ba753ce9e12f6dc2591690a3dc"
+  },
+  {
    "name": "Alley Cat",
    "price": "82.472",
    "on": true,
    "usd": 1.69,
-   "rank": 84,
+   "rank": 86,
    "own": false,
    "img": "/api/saved/pic?h=e5ccf9a32152c3a3e6dabb2ee8c2d6e50324e0c69a688a5da000f96227971902"
-  },
-  {
-   "name": "Parrot",
-   "price": "3117.832",
-   "on": true,
-   "usd": 63.89,
-   "rank": 85,
-   "own": false,
-   "img": "/api/saved/pic?h=2da0f490688369bfb71eb7c5656b912746a554ba753ce9e12f6dc2591690a3dc"
   },
   {
    "name": "Balloon Unicorn",
@@ -409,9 +409,9 @@
   },
   {
    "name": "Chicken",
-   "price": "67.832",
+   "price": "67.344",
    "on": true,
-   "usd": 1.39,
+   "usd": 1.38,
    "rank": 90,
    "own": false,
    "img": "/api/saved/pic?h=8852940e05ee2f4a0c18b803b7b5f115aff27ac466b345c26b92358c0821d517"
@@ -466,7 +466,7 @@
    "price": "252.784",
    "on": true,
    "usd": 5.18,
-   "rank": 108,
+   "rank": 109,
    "own": false,
    "img": "/api/saved/pic?h=ec648587e7ffce9346a690c426a77a12125483e6ccce89c3662f70d1e32a7bab"
   },
@@ -526,9 +526,9 @@
   },
   {
    "name": "S'mores Raccoon",
-   "price": "48.312",
+   "price": "67.832",
    "on": true,
-   "usd": 0.99,
+   "usd": 1.39,
    "rank": 121,
    "own": false,
    "img": "/api/saved/pic?h=e8325540ebdac88bc5cdc8ead60c6ca7b369e66b0d53f6160def01caabd8b8c5"
@@ -562,19 +562,19 @@
   },
   {
    "name": "Cupid Dragon",
-   "price": "192.76",
+   "price": "244",
    "on": true,
-   "usd": 3.95,
-   "rank": 126,
+   "usd": 5,
+   "rank": 127,
    "own": false,
    "img": "/api/saved/pic?h=29b439a76e385e4e52386794c473e8c8180874627ab2296a8c12802c0d3e5785"
   },
   {
    "name": "Border Collie",
-   "price": "305.976",
+   "price": "310.856",
    "on": true,
-   "usd": 6.27,
-   "rank": 139,
+   "usd": 6.37,
+   "rank": 140,
    "own": false,
    "img": "/api/saved/pic?h=65c13071619f80b9847b51800c69b7de8b78fc542045d42cea8fb13075874790"
   },
@@ -607,9 +607,9 @@
   },
   {
    "name": "Hedgehog",
-   "price": "1410.32",
+   "price": "1412.76",
    "on": true,
-   "usd": 28.9,
+   "usd": 28.95,
    "rank": 151,
    "own": false,
    "img": "/api/saved/pic?h=c64d64da7d9d06d64a71554fbe2b14c8bd7a4807549fab5726291f7408c82690"
@@ -634,9 +634,9 @@
   },
   {
    "name": "Flamingo",
-   "price": "458.72",
+   "price": "463.112",
    "on": true,
-   "usd": 9.4,
+   "usd": 9.49,
    "rank": 155,
    "own": false,
    "img": "/api/saved/pic?h=7f571442b334347abd1f12496b9a4771031b1d05c8014979c204a85f0a2728f7"
@@ -661,10 +661,10 @@
   },
   {
    "name": "Super Age Up Potion",
-   "price": "292.8",
+   "price": "378.688",
    "on": true,
-   "usd": 6,
-   "rank": 159,
+   "usd": 7.76,
+   "rank": 160,
    "own": false,
    "img": "/api/saved/pic?h=507dc7ae821cdf6f7d58c39ecc048ab2a7863f1bc1f41f11f10f25171d6935ce"
   },
@@ -673,7 +673,7 @@
    "price": "100.04",
    "on": true,
    "usd": 2.05,
-   "rank": 160,
+   "rank": 161,
    "own": false,
    "img": "/api/saved/pic?h=7c8ad4d7dc2c506436358cef1ce855f7eaac988d0826518a4fc7ab1303648057"
   },
@@ -682,7 +682,7 @@
    "price": "287.432",
    "on": true,
    "usd": 5.89,
-   "rank": 161,
+   "rank": 162,
    "own": false,
    "img": "/api/saved/pic?h=ba1fb03420ac1a3e4a74c3c0c94e6baee95c5c933f736a68f6997ed8836851f5"
   },
@@ -697,9 +697,9 @@
   },
   {
    "name": "Shadow Dragon",
-   "price": "9610.672",
+   "price": "9610.184",
    "on": true,
-   "usd": 196.94,
+   "usd": 196.93,
    "rank": 168,
    "own": false,
    "img": "/api/saved/pic?h=91d19be9dc9219fea59210a42a0351de5f9c1001288ad65a9cce2150df79e273"
@@ -751,18 +751,18 @@
   },
   {
    "name": "Giant Panda",
-   "price": "3137.84",
+   "price": "3145.16",
    "on": true,
-   "usd": 64.3,
+   "usd": 64.45,
    "rank": 180,
    "own": false,
    "img": "/api/saved/pic?h=e5b12e8c37662373dfa29990b6d6c187c981a4f8127360480d9750f8df85109f"
   },
   {
    "name": "Giraffe",
-   "price": "6636.8",
+   "price": "6588",
    "on": true,
-   "usd": 136,
+   "usd": 135,
    "rank": 181,
    "own": false,
    "img": "/api/saved/pic?h=a445dcf1197fde86b559b70ec623f1c77ce339e591527eb594e1bee0c0782ea5"
@@ -772,7 +772,7 @@
    "price": "358.192",
    "on": true,
    "usd": 7.34,
-   "rank": 189,
+   "rank": 190,
    "own": false,
    "img": "/api/saved/pic?h=978f9fe729a5592096e3a09aba3c6d30943be7cd503747f7a778ca54573c1f45"
   },
@@ -817,7 +817,7 @@
    "price": "666.12",
    "on": true,
    "usd": 13.65,
-   "rank": 207,
+   "rank": 208,
    "own": false,
    "img": "/api/saved/pic?h=c8348cd2f595fe62fc5f1bb16db7f3be39e9720244fead06b2f6670262337aff"
   },
@@ -853,7 +853,7 @@
    "price": "92.232",
    "on": true,
    "usd": 1.89,
-   "rank": 266,
+   "rank": 256,
    "own": false,
    "img": "/api/saved/pic?h=2d6418d378c7405e1d296d1c7fcf341bce0891d4822fb53cf867d4fbbc9f858a"
   },
