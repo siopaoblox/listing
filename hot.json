@@ -1,6 +1,6 @@
 {
- "rev": 14,
- "saved": "2026-12-27T07:54:46.349Z",
+ "rev": 15,
+ "saved": "2026-12-27T07:54:50.537Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -94,9 +94,9 @@
   },
   {
    "name": "Pancake Stack",
-   "price": "97",
+   "price": "50",
    "on": true,
-   "usd": 1.99,
+   "usd": 0,
    "rank": 11,
    "own": false,
    "img": ""
