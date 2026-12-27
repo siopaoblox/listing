@@ -1,6 +1,6 @@
 {
- "rev": 87,
- "saved": "2026-12-27T07:32:35.239Z",
+ "rev": 88,
+ "saved": "2026-12-27T07:32:38.091Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -742,9 +742,9 @@
   },
   {
    "name": "Candyfloss Chick",
-   "price": "575.352",
+   "price": "400",
    "on": true,
-   "usd": 11.79,
+   "usd": 0,
    "rank": 179,
    "own": false,
    "img": "/api/saved/pic?h=0ec3c55e25bae5b5b50d6491c57b2f3c949042d837470ca9d51bd0c50ed49256"
