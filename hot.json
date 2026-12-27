@@ -1,6 +1,6 @@
 {
- "rev": 33,
- "saved": "2026-12-27T08:35:47.197Z",
+ "rev": 34,
+ "saved": "2026-12-27T08:36:41.141Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -325,7 +325,7 @@
   {
    "name": "Festive Striped Scarf",
    "price": "12",
-   "on": true,
+   "on": false,
    "usd": 0.25,
    "rank": 33,
    "own": false,
