@@ -1,39 +1,39 @@
 {
- "rev": 1,
- "saved": "2026-12-27T06:53:18.596Z",
+ "rev": 2,
+ "saved": "2026-12-27T07:53:57.625Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
-   "price": "22",
+   "price": "10",
    "on": true,
-   "usd": 0.46,
+   "usd": 0,
    "rank": 1,
    "own": false,
    "img": ""
   },
   {
    "name": "Spring Bunny Hood",
-   "price": "104",
+   "price": "60",
    "on": true,
-   "usd": 2.14,
+   "usd": 0,
    "rank": 2,
    "own": false,
    "img": ""
   },
   {
    "name": "Cotton Candy Hat",
-   "price": "48",
+   "price": "53",
    "on": true,
-   "usd": 1,
+   "usd": 1.1,
    "rank": 3,
    "own": false,
    "img": ""
   },
   {
    "name": "Unicorn Horn",
-   "price": "518",
+   "price": "700",
    "on": true,
-   "usd": 10.63,
+   "usd": 14.36,
    "rank": 4,
    "own": false,
    "img": ""
@@ -112,9 +112,9 @@
   },
   {
    "name": "Tutu",
-   "price": "53",
+   "price": "58",
    "on": true,
-   "usd": 1.09,
+   "usd": 1.19,
    "rank": 13,
    "own": false,
    "img": ""
@@ -130,18 +130,18 @@
   },
   {
    "name": "Ice Cream Cone Hat",
-   "price": "134",
+   "price": "129",
    "on": true,
-   "usd": 2.75,
+   "usd": 2.65,
    "rank": 15,
    "own": false,
    "img": ""
   },
   {
    "name": "Spring Bunny Feet",
-   "price": "45",
+   "price": "46",
    "on": true,
-   "usd": 0.94,
+   "usd": 0.96,
    "rank": 16,
    "own": false,
    "img": ""
@@ -166,9 +166,9 @@
   },
   {
    "name": "Thinking Hat",
-   "price": "58",
+   "price": "68",
    "on": true,
-   "usd": 1.2,
+   "usd": 1.4,
    "rank": 19,
    "own": false,
    "img": ""
@@ -321,7 +321,7 @@
    "name": "Blue Cat Ear Headphones",
    "price": "13",
    "on": true,
-   "usd": 0.27,
+   "usd": 0.28,
    "rank": 36,
    "own": false,
    "img": ""
@@ -355,18 +355,18 @@
   },
   {
    "name": "Banana Hat",
-   "price": "46",
+   "price": "48",
    "on": true,
-   "usd": 0.95,
+   "usd": 1,
    "rank": 40,
    "own": false,
    "img": ""
   },
   {
    "name": "Heart Bow",
-   "price": "43",
+   "price": "48",
    "on": true,
-   "usd": 0.9,
+   "usd": 1,
    "rank": 41,
    "own": false,
    "img": ""
@@ -427,9 +427,9 @@
   },
   {
    "name": "2022 Birthday Cake",
-   "price": "412",
+   "price": "778",
    "on": true,
-   "usd": 8.45,
+   "usd": 15.95,
    "rank": 48,
    "own": false,
    "img": ""
@@ -463,9 +463,9 @@
   },
   {
    "name": "Magic House Door",
-   "price": "23",
+   "price": "22",
    "on": false,
-   "usd": 0.48,
+   "usd": 0.47,
    "rank": 1007,
    "own": false,
    "img": ""
@@ -481,28 +481,28 @@
   },
   {
    "name": "Sour Glider",
-   "price": "17",
+   "price": "16",
    "on": false,
-   "usd": 0.35,
+   "usd": 0.33,
    "rank": 1037,
    "own": false,
    "img": ""
   },
   {
    "name": "Hotdog Stand",
-   "price": "8",
+   "price": "7",
    "on": false,
-   "usd": 0.18,
-   "rank": 1039,
+   "usd": 0.16,
+   "rank": 1041,
    "own": false,
    "img": ""
   },
   {
    "name": "Propeller Hat",
-   "price": "82",
+   "price": "95",
    "on": true,
-   "usd": 1.7,
-   "rank": 1062,
+   "usd": 1.95,
+   "rank": 1061,
    "own": false,
    "img": ""
   },
@@ -511,7 +511,7 @@
    "price": "73",
    "on": true,
    "usd": 1.5,
-   "rank": 1064,
+   "rank": 1066,
    "own": false,
    "img": ""
   },
@@ -520,7 +520,7 @@
    "price": "12",
    "on": false,
    "usd": 0.25,
-   "rank": 1075,
+   "rank": 1076,
    "own": false,
    "img": ""
   },
@@ -529,7 +529,7 @@
    "price": "12",
    "on": true,
    "usd": 0.25,
-   "rank": 1080,
+   "rank": 1079,
    "own": false,
    "img": ""
   },
@@ -538,7 +538,7 @@
    "price": "10",
    "on": false,
    "usd": 0.22,
-   "rank": 1087,
+   "rank": 1088,
    "own": false,
    "img": ""
   },
