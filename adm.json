@@ -1,6 +1,6 @@
 {
- "rev": 28,
- "saved": "2026-12-27T07:28:27.953Z",
+ "rev": 29,
+ "saved": "2026-12-27T07:28:30.576Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -202,16 +202,16 @@
   },
   {
    "name": "Cabbit",
-   "price": "878.4",
+   "price": "700",
    "on": true,
-   "usd": 18,
+   "usd": 0,
    "rank": 42,
    "own": false,
    "img": "/api/saved/pic?h=0b21105a48e255da2d13515ec756ed1515a4985ffb6284a0920265e9eb718401"
   },
   {
    "name": "Siamese Cat",
-   "price": "500",
+   "price": "450",
    "on": true,
    "usd": 0,
    "rank": 46,
