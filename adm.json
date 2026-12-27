@@ -1,6 +1,6 @@
 {
- "rev": 86,
- "saved": "2026-12-27T07:32:24.624Z",
+ "rev": 87,
+ "saved": "2026-12-27T07:32:35.239Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -751,9 +751,9 @@
   },
   {
    "name": "Giant Panda",
-   "price": "3145.16",
+   "price": "2000",
    "on": true,
-   "usd": 64.45,
+   "usd": 0,
    "rank": 180,
    "own": false,
    "img": "/api/saved/pic?h=e5b12e8c37662373dfa29990b6d6c187c981a4f8127360480d9750f8df85109f"
