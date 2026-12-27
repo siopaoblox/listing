@@ -1,6 +1,6 @@
 {
- "rev": 98,
- "saved": "2026-12-27T07:33:17.258Z",
+ "rev": 99,
+ "saved": "2026-12-27T07:33:19.990Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -859,9 +859,9 @@
   },
   {
    "name": "Frost Phoenix",
-   "price": "43.432",
+   "price": "20",
    "on": true,
-   "usd": 0.89,
+   "usd": 0,
    "rank": 283,
    "own": false,
    "img": "/api/saved/pic?h=1c52c953290379a0a871712cbe8209dcbd99347693e3ce9cd2ab4d866257693d"
