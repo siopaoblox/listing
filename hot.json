@@ -1,6 +1,6 @@
 {
- "rev": 4,
- "saved": "2026-12-27T07:54:02.788Z",
+ "rev": 5,
+ "saved": "2026-12-27T07:54:10.179Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -40,36 +40,36 @@
   },
   {
    "name": "Bready Necklace",
-   "price": "36",
+   "price": "15",
    "on": true,
-   "usd": 0.74,
+   "usd": 0,
    "rank": 5,
    "own": false,
    "img": ""
   },
   {
    "name": "Chef Hat",
-   "price": "21",
+   "price": "10",
    "on": true,
-   "usd": 0.45,
+   "usd": 0,
    "rank": 6,
    "own": false,
    "img": ""
   },
   {
    "name": "Butter Knife",
-   "price": "30",
+   "price": "10",
    "on": true,
-   "usd": 0.62,
+   "usd": 0,
    "rank": 7,
    "own": false,
    "img": ""
   },
   {
    "name": "Tiny Wings",
-   "price": "350",
+   "price": "2",
    "on": true,
-   "usd": 7.19,
+   "usd": 0,
    "rank": 8,
    "own": false,
    "img": ""
