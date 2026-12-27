@@ -317,7 +317,7 @@ const kindPage = key => KIND_TPL.replace(/%%HEAD%%/g, HEAD).replace(/%%NAV%%/g, 
 // Needs two Environment values on Render: GITHUB_TOKEN and SAVE_CODE. On your PC, without them, the folder "saved" is used.
 const crypto = require('crypto'), fs = require('fs');
 const TOKEN = process.env.GITHUB_TOKEN, REPO = process.env.GITHUB_REPO || process.env.RENDER_GIT_REPO_SLUG, CODE = process.env.SAVE_CODE || '';
-const GITHUB = process.env.GITHUB_API || 'https://api.github.com', BRANCH = 'saved-pictures', SAVE_PAGES = ['adm', 'mm2'];
+const GITHUB = process.env.GITHUB_API || 'https://api.github.com', BRANCH = 'saved-pictures', SAVE_PAGES = ['adm', 'mm2', 'sab', 'hot', 'toy'];
 const online = !!(process.env.RENDER || TOKEN);
 const setupError = !online ? '' : !TOKEN ? 'GITHUB_TOKEN is missing on Render' : !REPO ? 'GITHUB_REPO is missing on Render' : CODE.length < 8 ? 'SAVE_CODE is missing on Render, or shorter than 8 characters' : '';
 async function gh(path, body, method) {

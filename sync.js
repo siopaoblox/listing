@@ -1,5 +1,5 @@
 // Keeps the items and photos of a picture page saved on the web, so every device shows the same ones.
-// Loaded at the end of picture.html and mm2-picture.html. Uses their pets, imgs, save, list, draw, getEldorado.
+// Loaded at the end of every picture page. Uses their pets, imgs, save, list, draw, getEldorado.
 {
   const PAGE = document.currentScript.dataset.page, BASEKEY = 'websave-' + PAGE, CODEKEY = 'websave-code';
   const get = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } };
@@ -19,7 +19,10 @@
   // An item is recognised by its name; a second one with the same name gets #2.
   const keyed = items => { const m = new Map(); items.forEach(p => { const n = norm(p.name) || '-'; let k = n; for (let i = 2; m.has(k); i++) k = n + '#' + i; m.set(k, p); }); return m; };
   const builtIn = p => p.id !== undefined && p.id < BASE.length && !p.own;
-  const imgOf = p => builtIn(p) ? '' : p.img || '';
+  // StarPets photos (/api/pic) are not saved: every device loads those by itself.
+  const imgOf = p => builtIn(p) || String(p.img).startsWith('/api/pic?') ? '' : p.img || '';
+  // Pet Wear and Toys put their own top 50 on a new device; those are not items you added.
+  const fromTop = (p, k) => typeof place !== 'undefined' && place.has(k) && !p.own;
   // Eldorado prices change all the time on their own, so only a typed price counts as a change.
   const sig = p => JSON.stringify([p.name, !!p.on, imgOf(p), p.usd > 0 ? '' : String(p.price || '')]);
   const mine = $('mine');
@@ -64,7 +67,7 @@
     });
     here.forEach((p, k) => {
       if (there.has(k)) return;
-      if (last ? sig(p) !== last.sigs[k] : !builtIn(p) || !web.rev) out.push(p);   // new here; otherwise it was deleted on another device
+      if (last ? sig(p) !== last.sigs[k] : !web.rev || !builtIn(p) && !fromTop(p, k)) out.push(p);   // new here; otherwise it was deleted on another device
     });
     pets = out;
     if (last ? mine.value === last.mine : web.mine) mine.value = web.mine;
@@ -76,7 +79,7 @@
     saveHere(); list(); draw(); priceNew();
   }
   // Items that just arrived need an Eldorado price; wait for the running price check first.
-  function priceNew() { const t = setInterval(() => { if (busy) return; clearInterval(t); if (missing().length) getEldorado(); }, 1000); }
+  function priceNew() { const t = setInterval(() => { if (busy) return; clearInterval(t); if (typeof missing === 'undefined' || missing().length) getEldorado(); }, 1000); }
 
   async function push() {
     const sent = keyed(pets), text = mine.value, gone1 = [...del];
