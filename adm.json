@@ -1,6 +1,6 @@
 {
- "rev": 105,
- "saved": "2026-12-27T07:37:11.374Z",
+ "rev": 106,
+ "saved": "2026-12-27T07:37:16.623Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -535,27 +535,27 @@
   },
   {
    "name": "Sugar Glider",
-   "price": "500",
+   "price": "764.208",
    "on": true,
-   "usd": 0,
+   "usd": 15.66,
    "rank": 122,
    "own": false,
    "img": ""
   },
   {
    "name": "Lava Dragon",
-   "price": "60",
+   "price": "86.864",
    "on": true,
-   "usd": 0,
+   "usd": 1.78,
    "rank": 124,
    "own": false,
    "img": ""
   },
   {
    "name": "Midnight Dragon",
-   "price": "100",
+   "price": "161.04",
    "on": true,
-   "usd": 0,
+   "usd": 3.3,
    "rank": 125,
    "own": false,
    "img": ""
@@ -571,54 +571,54 @@
   },
   {
    "name": "Border Collie",
-   "price": "200",
+   "price": "310.856",
    "on": true,
-   "usd": 0,
+   "usd": 6.37,
    "rank": 140,
    "own": false,
    "img": ""
   },
   {
    "name": "Latte Kitsune",
-   "price": "20",
+   "price": "60.512",
    "on": true,
-   "usd": 0,
+   "usd": 1.24,
    "rank": 142,
    "own": false,
    "img": ""
   },
   {
    "name": "Golden Penguin",
-   "price": "10",
+   "price": "34.16",
    "on": true,
-   "usd": 0,
+   "usd": 0.7,
    "rank": 143,
    "own": false,
    "img": ""
   },
   {
    "name": "Alpaca",
-   "price": "600",
+   "price": "853.512",
    "on": true,
-   "usd": 0,
+   "usd": 17.49,
    "rank": 147,
    "own": false,
    "img": ""
   },
   {
    "name": "Hedgehog",
-   "price": "1000",
+   "price": "1412.76",
    "on": true,
-   "usd": 0,
+   "usd": 28.95,
    "rank": 151,
    "own": false,
    "img": ""
   },
   {
    "name": "Sakura Spirit",
-   "price": "100",
+   "price": "195.2",
    "on": true,
-   "usd": 0,
+   "usd": 4,
    "rank": 152,
    "own": false,
    "img": ""
@@ -643,9 +643,9 @@
   },
   {
    "name": "Werewolf",
-   "price": "150",
+   "price": "231.8",
    "on": true,
-   "usd": 0,
+   "usd": 4.75,
    "rank": 157,
    "own": false,
    "img": ""
