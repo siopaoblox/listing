@@ -1,6 +1,6 @@
 {
- "rev": 34,
- "saved": "2026-12-27T08:36:41.141Z",
+ "rev": 35,
+ "saved": "2026-12-27T08:38:17.982Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -254,12 +254,12 @@
   },
   {
    "name": "Rainbow Maker",
-   "price": "900",
+   "price": "700",
    "on": true,
    "usd": 0,
    "rank": 26,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": ""
   },
   {
