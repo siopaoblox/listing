@@ -1,6 +1,6 @@
 {
- "rev": 95,
- "saved": "2026-12-27T07:33:08.483Z",
+ "rev": 96,
+ "saved": "2026-12-27T07:33:11.533Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -823,7 +823,7 @@
   },
   {
    "name": "Tilcayo",
-   "price": "10",
+   "price": "100",
    "on": true,
    "usd": 0,
    "rank": 229,
@@ -832,9 +832,9 @@
   },
   {
    "name": "Hyena",
-   "price": "104.432",
+   "price": "50",
    "on": true,
-   "usd": 2.14,
+   "usd": 0,
    "rank": 234,
    "own": false,
    "img": "/api/saved/pic?h=af84d951eaaa258efffd8f51bc81a9b56db8ccc6df84ddfb71bb9c7259ea018f"
