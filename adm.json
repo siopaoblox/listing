@@ -1,6 +1,6 @@
 {
- "rev": 55,
- "saved": "2026-12-27T07:30:21.055Z",
+ "rev": 56,
+ "saved": "2026-12-27T07:30:23.774Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -427,7 +427,7 @@
   },
   {
    "name": "Matcha Cat",
-   "price": "80",
+   "price": "90",
    "on": true,
    "usd": 0,
    "rank": 93,
