@@ -1,6 +1,6 @@
 {
- "rev": 94,
- "saved": "2026-12-27T07:32:57.161Z",
+ "rev": 95,
+ "saved": "2026-12-27T07:33:08.483Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -814,18 +814,18 @@
   },
   {
    "name": "Mermicorn",
-   "price": "666.12",
+   "price": "450",
    "on": true,
-   "usd": 13.65,
+   "usd": 0,
    "rank": 208,
    "own": false,
    "img": "/api/saved/pic?h=c8348cd2f595fe62fc5f1bb16db7f3be39e9720244fead06b2f6670262337aff"
   },
   {
    "name": "Tilcayo",
-   "price": "258.152",
+   "price": "10",
    "on": true,
-   "usd": 5.29,
+   "usd": 0,
    "rank": 229,
    "own": false,
    "img": "/api/saved/pic?h=ed9b03097ee8d33266654c658990cdc0d257d899f2822c27dc5358ebb4adfd61"
