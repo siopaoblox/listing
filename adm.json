@@ -1,6 +1,6 @@
 {
- "rev": 103,
- "saved": "2026-12-27T07:37:03.376Z",
+ "rev": 104,
+ "saved": "2026-12-27T07:37:08.724Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -364,90 +364,90 @@
   },
   {
    "name": "Evil Unicorn",
-   "price": "1500",
+   "price": "1989.576",
    "on": true,
-   "usd": 0,
+   "usd": 40.77,
    "rank": 78,
    "own": false,
    "img": ""
   },
   {
    "name": "Vampire Dragon",
-   "price": "120",
+   "price": "214.232",
    "on": true,
-   "usd": 0,
+   "usd": 4.39,
    "rank": 81,
    "own": false,
    "img": ""
   },
   {
    "name": "Parrot",
-   "price": "2500",
+   "price": "3123.2",
    "on": true,
-   "usd": 0,
+   "usd": 64,
    "rank": 83,
    "own": false,
    "img": ""
   },
   {
    "name": "Alley Cat",
-   "price": "40",
+   "price": "82.472",
    "on": true,
-   "usd": 0,
+   "usd": 1.69,
    "rank": 86,
    "own": false,
    "img": ""
   },
   {
    "name": "Balloon Unicorn",
-   "price": "2500",
+   "price": "2912.872",
    "on": true,
-   "usd": 0,
+   "usd": 59.69,
    "rank": 87,
    "own": false,
    "img": ""
   },
   {
    "name": "Chicken",
-   "price": "30",
+   "price": "66.368",
    "on": true,
-   "usd": 0,
+   "usd": 1.36,
    "rank": 90,
    "own": false,
    "img": ""
   },
   {
    "name": "Harp Seal",
-   "price": "20",
+   "price": "48.312",
    "on": true,
-   "usd": 0,
+   "usd": 0.99,
    "rank": 91,
    "own": false,
    "img": ""
   },
   {
    "name": "Arctic Dusk Dragon",
-   "price": "60",
+   "price": "100.04",
    "on": true,
-   "usd": 0,
+   "usd": 2.05,
    "rank": 93,
    "own": false,
    "img": ""
   },
   {
    "name": "Matcha Cat",
-   "price": "90",
+   "price": "130.784",
    "on": true,
-   "usd": 0,
+   "usd": 2.68,
    "rank": 94,
    "own": false,
    "img": ""
   },
   {
    "name": "Pink Cat ",
-   "price": "100",
+   "price": "170.312",
    "on": true,
-   "usd": 0,
+   "usd": 3.49,
    "rank": 97,
    "own": false,
    "img": ""
