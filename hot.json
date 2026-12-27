@@ -1,6 +1,6 @@
 {
- "rev": 24,
- "saved": "2026-12-27T07:55:33.916Z",
+ "rev": 25,
+ "saved": "2026-12-27T07:55:37.181Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -355,18 +355,18 @@
   },
   {
    "name": "Banana Hat",
-   "price": "48",
+   "price": "20",
    "on": true,
-   "usd": 1,
+   "usd": 0,
    "rank": 40,
    "own": false,
    "img": ""
   },
   {
    "name": "Heart Bow",
-   "price": "48",
+   "price": "20",
    "on": true,
-   "usd": 1,
+   "usd": 0,
    "rank": 41,
    "own": false,
    "img": ""
