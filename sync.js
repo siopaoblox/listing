@@ -24,7 +24,7 @@
   // Pet Wear and Toys put their own top 50 on a new device; those are not items you added.
   const fromTop = (p, k) => typeof place !== 'undefined' && place.has(k) && !p.own;
   // Eldorado prices change all the time on their own, so only a typed price counts as a change.
-  const sig = p => JSON.stringify([p.name, !!p.on, imgOf(p), p.usd > 0 ? '' : String(p.price || '')]);
+  const sig = p => JSON.stringify([p.name, !!p.on, imgOf(p), p.usd > 0 ? '' : String(p.price || ''), ...(p.hand ? [1] : [])]);
   const mine = $('mine');
   const changed = () => !last || del.size > 0 || mine.value !== last.mine || [...keyed(pets)].some(([k, p]) => sig(p) !== last.sigs[k]);
   const setLast = (rev, sigs, text) => { last = { rev, sigs, mine: text }; put(BASEKEY, last); };
@@ -63,7 +63,7 @@
       const img = orig ? orig.img : w.img || (!last || String(p.img).startsWith('/api/pic?') ? p.img : '');
       if (img !== p.img) delete imgs[p.id];
       const fresh = p.usd > 0 && w.usd > 0 ? {} : { price: w.price, usd: w.usd };
-      out.push(Object.assign(p, { name: w.name, on: w.on, own: w.own || !last && p.own, img }, fresh));
+      out.push(Object.assign(p, { name: w.name, on: w.on, own: w.own || !last && p.own, hand: !!w.hand, img }, fresh));
     });
     here.forEach((p, k) => {
       if (there.has(k)) return;
@@ -83,7 +83,7 @@
 
   async function push() {
     const sent = keyed(pets), text = mine.value, gone1 = [...del];
-    const items = [...sent.values()].map(p => ({ name: p.name, price: p.price, on: !!p.on, usd: p.usd || 0, rank: p.rank || 0, own: !!p.own, img: imgOf(p) }));
+    const items = [...sent.values()].map(p => ({ name: p.name, price: p.price, on: !!p.on, usd: p.usd || 0, rank: p.rank || 0, own: !!p.own, hand: !!p.hand, img: imgOf(p) }));
     const j = await call({ rev: last.rev, items, mine: text }), sigs = {};
     let i = 0;
     sent.forEach((p, k) => {
@@ -94,6 +94,15 @@
     gone1.forEach(k => del.delete(k)); put(BASEKEY + '-del', [...del]);
     saveHere(); setLast(j.rev, sigs, text);
   }
+
+  // While you type in the item list it is not rebuilt, so nothing moves or closes under your cursor. It is brought up to date when you leave it.
+  const typing = () => { const a = document.activeElement; return !!a && a.type === 'text' && $('list').contains(a); };
+  const rebuild = list; let waiting = false, pressed = false;
+  list = function () { if (typing() || pressed) waiting = true; else { waiting = false; rebuild(); } };
+  const catchUp = () => setTimeout(() => { if (waiting && !pressed && !typing()) list(); }, 80);
+  document.addEventListener('pointerdown', e => { pressed = true; if (typing() && e.target.type !== 'text') document.activeElement.blur(); }, true);
+  ['pointerup', 'pointercancel'].forEach(n => document.addEventListener(n, () => { pressed = false; catchUp(); }, true));
+  $('list').addEventListener('focusout', catchUp);
 
   let running = false, again = false;
   async function sync() {

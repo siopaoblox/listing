@@ -21,7 +21,7 @@ canvas{display:block;width:100%;max-width:1100px;margin:8px auto;border-radius:8
 <p><button id="use">Use my list</button> <span id="res" role="status"></span></p>
 <p><button id="hot">Show my top 50</button></p>
 <p>Discount % <input id="disc" type="number" value="20" style="width:80px"> PHP rate <input id="rate" type="number" value="61" step="0.01" style="width:90px"> <button id="eld">Refresh Eldorado prices</button> <span id="er" role="status"></span></p>
-<p><b>Show my top 50</b> puts the 50 hot Pet Wear items in the picture, in order, with their StarPets photos. Prices come from Eldorado automatically (lowest price in USD, less discount, times PHP rate). Untick an item to take it out. A price you type yourself stays until you refresh or open the page again.</p>
+<p><b>Show my top 50</b> puts the 50 hot Pet Wear items in the picture, in order, with their StarPets photos. Prices come from Eldorado automatically (lowest price in USD, less discount, times PHP rate). Untick an item to take it out. A price you type yourself stays. Empty its price box to use the Eldorado price again.</p>
 <div id="list"></div>
 <script>
 const BASE=[];
@@ -30,7 +30,7 @@ let gone=[];try{gone=JSON.parse(localStorage.getItem('hotdel'))||[]}catch(e){}
 let pets=BASE.filter(p=>!gone.includes(p.id)).map(p=>({...p}));
 const nid=()=>Math.max(BASE.length-1,...pets.map(p=>p.id))+1;
 try{const s=JSON.parse(localStorage.getItem('hotmaker'));if(s){s.forEach(o=>{const p=pets.find(q=>q.id===o.id);if(p)Object.assign(p,o);else if(!gone.includes(o.id))pets.push(o)})}}catch(e){}
-function save(){try{localStorage.setItem('hotmaker',JSON.stringify(pets.map(({id,name,price,on,usd,img,own,rank})=>id<BASE.length&&!own?{id,name,price,on,usd,rank}:{id,name,price,on,usd,img,own,rank})))}catch(e){$('m').textContent='Storage full: download your picture before closing.'}}
+function save(){try{localStorage.setItem('hotmaker',JSON.stringify(pets.map(({id,name,price,on,usd,img,own,rank,hand})=>id<BASE.length&&!own?{id,name,price,on,usd,rank,hand}:{id,name,price,on,usd,img,own,rank,hand})))}catch(e){$('m').textContent='Storage full: download your picture before closing.'}}
 const imgs={};
 function load(p){return imgs[p.id]||(imgs[p.id]=new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=p.img}))}
 let turn=0;
@@ -60,7 +60,7 @@ function list(){
     d.innerHTML='<img alt=""><input type="text" aria-label="Item name"><input type="text" placeholder="Price" aria-label="Price"><label><input type="checkbox"> I like this</label><button type="button">Delete picture</button>';
     d.querySelector('button').onclick=()=>remove(p);
     const im=d.querySelector('img');if(p.img)im.src=p.img;else im.style.visibility='hidden';const [n,pr,c]=d.querySelectorAll('input');n.value=p.name;pr.value=p.price;c.checked=p.on;
-    let nt;n.oninput=()=>{p.name=n.value;p.hand=false;save();clearTimeout(nt);nt=setTimeout(()=>{p.usd=0;applyPrices();refresh();if(!find(p))getEldorado()},700)};pr.oninput=()=>{p.price=pr.value;p.usd=0;p.hand=true;save();draw()};
+    let nt;n.oninput=()=>{p.name=n.value;save();clearTimeout(nt);nt=setTimeout(()=>{p.usd=0;applyPrices();refresh();if(!find(p))getEldorado()},700)};pr.oninput=()=>{p.price=pr.value;p.usd=0;p.hand=!!pr.value.trim();save();draw()};pr.onchange=()=>{if(p.hand)return;applyPrices();refresh();if(!find(p))getEldorado()};
     c.onchange=()=>{p.on=c.checked;d.className='c'+(p.on?'':' off');save();draw()};return d}));
 }
 function remove(p){
@@ -88,7 +88,7 @@ $('use').onclick=()=>{
     const m=l.match(/^(.*?)(?:[\s,:=]+(\d[\d.,]*k?))?$/i),old=pets.find(p=>norm(p.name)===norm(m[1])),p=old||{id:nid(),name:m[1],price:'',on:true,img:''};
     if(!old){pets.push(p);miss.push(m[1])}
     found.set(p,m[2])});
-  if(found.size){pets.forEach(p=>{p.on=found.has(p);if(found.get(p)){p.price=found.get(p);p.usd=0;p.hand=true}else if(found.has(p))p.hand=false});applyPrices();save();$('q').value='';list();draw()}
+  if(found.size){pets.forEach(p=>{p.on=found.has(p);if(found.get(p)){p.price=found.get(p);p.usd=0;p.hand=true}});applyPrices();save();$('q').value='';list();draw()}
   if(miss.length)getEldorado();$('res').textContent=found.size+' items added.'+(miss.length?' New: '+miss.join(', ')+'.':'');
 };
 try{$('mine').value=localStorage.getItem('hotmine')||''}catch(e){}
@@ -169,7 +169,7 @@ async function loadHot(){
   if(!r.ok)throw new Error(j.error||'Request failed');
   HOT=j.items;E.clear();NM.clear();
   HOT.forEach((x,i)=>{const k=norm(x.name);x.rank=place.get(k)||1000+i;NM.set(k,x);E.set(k,x.eldo||0)});
-  pets.forEach(p=>{p.hand=false});   // a refresh goes back to Eldorado prices
+  // prices typed by hand (p.hand) are never replaced
 }
 const pic=x=>'/api/pic?f='+encodeURIComponent(x.img);
 // Give every item its place in the hot list, and the StarPets photo unless you added your own.

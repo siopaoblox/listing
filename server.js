@@ -385,7 +385,7 @@ async function savedApi(req, page) {
       const h = crypto.createHash('sha256').update(img).digest('hex'); photos.set(h, img); img = '/api/saved/pic?h=' + h;
     } else if (!/^\/api\/saved\/pic\?h=[0-9a-f]{64}$/.test(img)) img = '';
     urls.push(img);
-    return { name: String(p.name || '').slice(0, 200), price: String(p.price || '').slice(0, 40), on: !!p.on, usd: +p.usd || 0, rank: +p.rank || 0, own: !!p.own, img };
+    return { name: String(p.name || '').slice(0, 200), price: String(p.price || '').slice(0, 40), on: !!p.on, usd: +p.usd || 0, rank: +p.rank || 0, own: !!p.own, hand: !!p.hand, img };
   });
   const job = saving.then(async () => {
     const head = online && await headCommit(), now = await load(head);

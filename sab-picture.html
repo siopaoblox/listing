@@ -20,7 +20,7 @@ canvas{display:block;width:100%;max-width:1100px;margin:8px auto;border-radius:8
 <textarea id="mine" rows="6" style="width:100%;box-sizing:border-box;font:inherit;border-radius:10px;padding:8px" placeholder="Dragon Cannelloni 500&#10;Garama and Madundung 50&#10;Hydra Serpent 1.2k"></textarea>
 <p><button id="use">Use my list</button> <span id="res" role="status"></span></p>
 <p>Discount % <input id="disc" type="number" value="20" style="width:80px"> PHP rate <input id="rate" type="number" value="61" step="0.01" style="width:90px"> <button id="eld">Refresh Eldorado prices</button> <span id="er" role="status"></span></p>
-<p>Every Steal a Brainrot price comes from Eldorado automatically: the lowest listing price (USD, less discount, times PHP rate). Tick the items you want in the picture. Typing a price by hand overrides it until the next refresh. Item names must match Eldorado names. Add pictures by uploading files named like the item (for example <i>Dragon Cannelloni.png</i>).</p>
+<p>Every Steal a Brainrot price comes from Eldorado automatically: the lowest listing price (USD, less discount, times PHP rate). Tick the items you want in the picture. A price you type yourself stays. Empty its price box to use the Eldorado price again. Item names must match Eldorado names. Add pictures by uploading files named like the item (for example <i>Dragon Cannelloni.png</i>).</p>
 <div id="list"></div>
 <script>
 const BASE=[];
@@ -29,7 +29,7 @@ let gone=[];try{gone=JSON.parse(localStorage.getItem('sabdel'))||[]}catch(e){}
 let pets=BASE.filter(p=>!gone.includes(p.id)).map(p=>({...p}));
 const nid=()=>Math.max(BASE.length-1,...pets.map(p=>p.id))+1;
 try{const s=JSON.parse(localStorage.getItem('sabmaker'));if(s){s.forEach(o=>{const p=pets.find(q=>q.id===o.id);if(p)Object.assign(p,o);else if(!gone.includes(o.id))pets.push(o)})}}catch(e){}
-function save(){try{localStorage.setItem('sabmaker',JSON.stringify(pets.map(({id,name,price,on,usd,img,own,rank})=>id<BASE.length&&!own?{id,name,price,on,usd,rank}:{id,name,price,on,usd,img,own,rank})))}catch(e){$('m').textContent='Storage full: download your picture before closing.'}}
+function save(){try{localStorage.setItem('sabmaker',JSON.stringify(pets.map(({id,name,price,on,usd,img,own,rank,hand})=>id<BASE.length&&!own?{id,name,price,on,usd,rank,hand}:{id,name,price,on,usd,img,own,rank,hand})))}catch(e){$('m').textContent='Storage full: download your picture before closing.'}}
 const imgs={};
 function load(p){return imgs[p.id]||(imgs[p.id]=new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=p.img}))}
 let turn=0;
@@ -59,7 +59,7 @@ function list(){
     d.innerHTML='<img alt=""><input type="text" aria-label="Item name"><input type="text" placeholder="Price" aria-label="Price"><label><input type="checkbox"> I like this</label><button type="button">Delete picture</button>';
     d.querySelector('button').onclick=()=>remove(p);
     const im=d.querySelector('img');if(p.img)im.src=p.img;else im.style.visibility='hidden';const [n,pr,c]=d.querySelectorAll('input');n.value=p.name;pr.value=p.price;c.checked=p.on;
-    let nt;n.oninput=()=>{p.name=n.value;save();clearTimeout(nt);nt=setTimeout(()=>{p.usd=0;applyPrices();refresh();if(!find(p))getEldorado()},700)};pr.oninput=()=>{p.price=pr.value;p.usd=0;E.delete(norm(p.name));save();draw()};
+    let nt;n.oninput=()=>{p.name=n.value;save();clearTimeout(nt);nt=setTimeout(()=>{p.usd=0;applyPrices();refresh();if(!find(p))getEldorado()},700)};pr.oninput=()=>{p.price=pr.value;p.usd=0;p.hand=!!pr.value.trim();save();draw()};pr.onchange=()=>{if(p.hand)return;applyPrices();refresh();if(!find(p))getEldorado()};
     c.onchange=()=>{p.on=c.checked;d.className='c'+(p.on?'':' off');save();draw()};return d}));
 }
 function remove(p){
@@ -87,7 +87,7 @@ $('use').onclick=()=>{
     const m=l.match(/^(.*?)(?:[\s,:=]+(\d[\d.,]*k?))?$/i),old=pets.find(p=>norm(p.name)===norm(m[1])),p=old||{id:nid(),name:m[1],price:'',on:true,img:''};
     if(!old){pets.push(p);miss.push(m[1])}
     found.set(p,m[2])});
-  if(found.size){pets.forEach(p=>{p.on=found.has(p);if(found.get(p)&&!p.usd)p.price=found.get(p)});applyPrices();save();$('q').value='';list();draw()}
+  if(found.size){pets.forEach(p=>{p.on=found.has(p);if(found.get(p)){p.price=found.get(p);p.usd=0;p.hand=true}});applyPrices();save();$('q').value='';list();draw()}
   if(miss.length)getEldorado();$('res').textContent=found.size+' items added.'+(miss.length?' New: '+miss.join(', ')+'. Add their pictures with the same names.':'');
 };
 try{$('mine').value=localStorage.getItem('sabmine')||''}catch(e){}
@@ -105,7 +105,7 @@ function find(p,M=E){
 }
 function applyPrices(){
   const d=parseFloat($('disc').value)||0,x=parseFloat($('rate').value)||0;
-  pets.forEach(p=>{const a=find(p);if(a)p.usd=a;if(p.usd>0)p.price=fmt(p.usd*(1-d/100)*x)});
+  pets.forEach(p=>{if(p.hand)return;const a=find(p);if(a)p.usd=a;if(p.usd>0)p.price=fmt(p.usd*(1-d/100)*x)});
 }
 function refresh(){save();list();draw()}
 $('disc').oninput=$('rate').oninput=()=>{applyPrices();refresh()};
