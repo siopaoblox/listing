@@ -1,6 +1,6 @@
 {
- "rev": 2,
- "saved": "2026-12-27T07:21:04.811Z",
+ "rev": 3,
+ "saved": "2026-12-27T07:21:27.382Z",
  "items": [
   {
    "name": "Icewing (2018)",
@@ -10,15 +10,6 @@
    "rank": 2,
    "own": false,
    "img": "/api/saved/pic?h=4e90fcf94f4230d6e0c9d683cc74d50c8c20be6ddfc0def269b12b3f60ab8540"
-  },
-  {
-   "name": "Harvester",
-   "price": "350.872",
-   "on": true,
-   "usd": 7.19,
-   "rank": 3,
-   "own": false,
-   "img": ""
   },
   {
    "name": "Harvester (2021)",
