@@ -312,6 +312,92 @@ $("cp").onclick=function(){$("o").select();document.execCommand("copy");$("s").t
 </script></main></body></html>`;
 const kindPage = key => KIND_TPL.replace(/%%HEAD%%/g, HEAD).replace(/%%NAV%%/g, NAV('/' + key)).replace(/%%NAME%%/g, KINDS[key].name).replace(/%%ICON%%/g, KINDS[key].icon).replace(/%%GAME%%/g, key);
 
+// ---- Saved on the web: the picture pages keep their items and photos here, so every device shows the same ones ----
+// On Render the disk is wiped at every restart, so they are kept in your own GitHub repository, on the separate branch "saved-pictures".
+// Needs two Environment values on Render: GITHUB_TOKEN and SAVE_CODE. On your PC, without them, the folder "saved" is used.
+const crypto = require('crypto'), fs = require('fs');
+const TOKEN = process.env.GITHUB_TOKEN, REPO = process.env.GITHUB_REPO || process.env.RENDER_GIT_REPO_SLUG, CODE = process.env.SAVE_CODE || '';
+const GITHUB = process.env.GITHUB_API || 'https://api.github.com', BRANCH = 'saved-pictures', SAVE_PAGES = ['adm', 'mm2'];
+const online = !!(process.env.RENDER || TOKEN);
+const setupError = !online ? '' : !TOKEN ? 'GITHUB_TOKEN is missing on Render' : !REPO ? 'GITHUB_REPO is missing on Render' : CODE.length < 8 ? 'SAVE_CODE is missing on Render, or shorter than 8 characters' : '';
+async function gh(path, body, method) {
+  const r = await fetch(GITHUB + '/repos/' + REPO + path, {
+    method: method || (body ? 'POST' : 'GET'), body: body && JSON.stringify(body),
+    headers: { authorization: 'Bearer ' + TOKEN, accept: path.startsWith('/contents/') ? 'application/vnd.github.raw+json' : 'application/vnd.github+json', 'user-agent': 'price-list-site', 'x-github-api-version': '2022-11-28' }
+  });
+  if (r.status === 404 && !body) return null;
+  if (!r.ok) throw new Error('GitHub answered HTTP ' + r.status + (r.status === 401 || r.status === 403 || r.status === 404 ? ' (check GITHUB_TOKEN: it needs Contents read and write on this repository)' : ''));
+  return path.startsWith('/contents/') ? r.text() : r.json();
+}
+// Right after a save GitHub can still answer with the older version, so our own last save counts for one minute.
+let newest = { sha: "", t: 0 };
+const headCommit = async () => { if (Date.now() - newest.t < 60000) return newest.sha; const j = await gh('/git/ref/heads/' + BRANCH); return j && j.object.sha; };
+const DISK = __dirname + '/saved/';
+const readSaved = async (file, head) => {
+  if (!online) { try { return fs.readFileSync(DISK + file, 'utf8'); } catch (e) { if (e.code === 'ENOENT') return null; throw e; } }
+  return head ? gh('/contents/' + file + '?ref=' + head) : null;
+};
+// files: [[name, text]]. On GitHub it is one commit for everything.
+async function writeSaved(files, head, message) {
+  if (!online) {
+    fs.mkdirSync(DISK + 'img', { recursive: true });
+    for (const [name, text] of files) { fs.writeFileSync(DISK + name + '.tmp', text); fs.renameSync(DISK + name + '.tmp', DISK + name); }
+    return;
+  }
+  let tree = head && (await gh('/git/commits/' + head)).tree.sha;
+  while (files.length) {   // about 4 MB at a time
+    const part = []; let size = 0;
+    while (files.length && (!part.length || size + files[0][1].length < 4e6)) { const [path, content] = files.shift(); size += content.length; part.push({ path, mode: '100644', type: 'blob', content }); }
+    tree = (await gh('/git/trees', Object.assign({ tree: part }, tree ? { base_tree: tree } : {}))).sha;
+  }
+  const c = await gh('/git/commits', { message, tree, parents: head ? [head] : [] });
+  if (head) await gh('/git/refs/heads/' + BRANCH, { sha: c.sha }, 'PATCH');
+  else await gh('/git/refs', { ref: 'refs/heads/' + BRANCH, sha: c.sha });
+  newest = { sha: c.sha, t: Date.now() };
+}
+const fail = (status, message) => Object.assign(new Error(message), { status });
+const sameCode = s => { const h = x => crypto.createHash('sha256').update(String(x)).digest(); return crypto.timingSafeEqual(h(s), h(CODE)); };
+function readBody(req, max) {
+  return new Promise((ok, no) => {
+    const parts = []; let size = 0;
+    req.on('data', d => { size += d.length; if (size > max) { no(fail(413, 'Too many pictures at once')); req.destroy(); } else parts.push(d); });
+    req.on('end', () => ok(Buffer.concat(parts).toString('utf8'))); req.on('error', no);
+  });
+}
+let saving = Promise.resolve();   // one save at a time
+async function savedApi(req, page) {
+  if (setupError) throw fail(503, setupError);
+  if (!SAVE_PAGES.includes(page)) throw fail(400, 'Unknown page');
+  if (req.headers['x-code'] === undefined) throw fail(401, 'Save code needed');
+  let given = ''; try { given = decodeURIComponent(req.headers['x-code']); } catch (e) {}
+  if (CODE && !sameCode(given)) { await sleep(1000); throw fail(401, 'Wrong save code'); }
+  const load = async head => JSON.parse(await readSaved(page + '.json', head) || '{"rev":0,"items":[],"mine":""}');
+  if (req.method === 'GET') return load(online && await headCommit());
+  if (req.method !== 'POST') throw fail(405, 'Not allowed');
+  let b; const text = await readBody(req, 40e6);
+  try { b = JSON.parse(text); } catch (e) { throw fail(400, 'Bad data'); }
+  if (!b || !Array.isArray(b.items) || b.items.length > 2000) throw fail(400, 'Bad data');
+  const photos = new Map(), urls = [];
+  const items = b.items.map(p => {
+    let img = String(p.img || '');
+    if (img.startsWith('data:')) {
+      if (!/^data:image\/(?:webp|png|jpeg|gif);base64,[A-Za-z0-9+/]+=*$/.test(img) || img.length > 1e6) throw fail(400, 'This picture cannot be saved: ' + String(p.name).slice(0, 60));
+      const h = crypto.createHash('sha256').update(img).digest('hex'); photos.set(h, img); img = '/api/saved/pic?h=' + h;
+    } else if (!/^\/api\/saved\/pic\?h=[0-9a-f]{64}$/.test(img)) img = '';
+    urls.push(img);
+    return { name: String(p.name || '').slice(0, 200), price: String(p.price || '').slice(0, 40), on: !!p.on, usd: +p.usd || 0, rank: +p.rank || 0, own: !!p.own, img };
+  });
+  const job = saving.then(async () => {
+    const head = online && await headCommit(), now = await load(head);
+    if (now.rev !== b.rev) throw fail(409, 'Changed on another device');
+    const rev = now.rev + 1;
+    await writeSaved([...[...photos].map(([h, img]) => ['img/' + h + '.txt', img]), [page + '.json', JSON.stringify({ rev, saved: new Date().toISOString(), items, mine: String(b.mine || '').slice(0, 50000) }, null, 1)]], head, 'Save ' + page + ' pictures');
+    return { rev, urls };
+  });
+  saving = job.catch(() => {});
+  return job;
+}
+
 http.createServer(async (req, res) => {
   const u = new URL(req.url, 'http://x');
   if (u.pathname === '/api/items') {
@@ -349,6 +435,26 @@ http.createServer(async (req, res) => {
     } catch (e) { res.statusCode = 502; res.end('no photo'); }
     return;
   }
+  if (u.pathname === '/api/saved') {
+    res.setHeader('content-type', 'application/json'); res.setHeader('cache-control', 'no-store');
+    try { res.end(JSON.stringify(await savedApi(req, u.searchParams.get('page')))); }
+    catch (e) { res.statusCode = e.status || 502; res.end(JSON.stringify({ error: e.message })); }
+    return;
+  }
+  if (u.pathname === '/api/saved/pic') {
+    const h = u.searchParams.get('h') || '';
+    if (setupError || !/^[0-9a-f]{64}$/.test(h)) { res.statusCode = 400; return res.end('bad name'); }
+    try {
+      const b = await cached('saved:' + h, async () => {
+        const m = /^data:(image\/(?:webp|png|jpeg|gif));base64,(.+)$/.exec(await readSaved('img/' + h + '.txt', BRANCH) || '');
+        if (!m) throw new Error('no photo');
+        return { type: m[1], data: Buffer.from(m[2], 'base64') };
+      }, 86400000);
+      res.setHeader('content-type', b.type); res.setHeader('x-content-type-options', 'nosniff'); res.setHeader('cache-control', 'public, max-age=31536000, immutable'); res.end(b.data);
+    } catch (e) { res.statusCode = 502; res.end('no photo'); }
+    return;
+  }
+  if (u.pathname === '/sync.js') { res.setHeader('content-type', 'text/javascript; charset=utf-8'); res.setHeader('cache-control', 'no-cache'); return res.end(fs.readFileSync(__dirname + '/sync.js', 'utf8')); }
   if (u.pathname === '/api/kind') {
     res.setHeader('content-type', 'application/json');
     const kind = u.searchParams.get('kind'), key = Object.keys(KINDS).includes(kind) ? kind : 'petwear';
