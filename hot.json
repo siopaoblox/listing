@@ -1,6 +1,6 @@
 {
- "rev": 19,
- "saved": "2026-12-27T07:55:15.363Z",
+ "rev": 20,
+ "saved": "2026-12-27T07:55:18.292Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -247,9 +247,9 @@
   },
   {
    "name": "Spike Collar",
-   "price": "69",
+   "price": "20",
    "on": true,
-   "usd": 1.42,
+   "usd": 0,
    "rank": 28,
    "own": false,
    "img": ""
