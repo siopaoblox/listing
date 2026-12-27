@@ -1,6 +1,6 @@
 {
- "rev": 25,
- "saved": "2026-12-27T07:55:37.181Z",
+ "rev": 26,
+ "saved": "2026-12-27T07:55:46.034Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -499,18 +499,18 @@
   },
   {
    "name": "Propeller Hat",
-   "price": "95",
+   "price": "30",
    "on": true,
-   "usd": 1.95,
+   "usd": 0,
    "rank": 1061,
    "own": false,
    "img": ""
   },
   {
    "name": "Ice Cream Heels",
-   "price": "73",
+   "price": "30",
    "on": true,
-   "usd": 1.5,
+   "usd": 0,
    "rank": 1066,
    "own": false,
    "img": ""
@@ -527,7 +527,7 @@
   {
    "name": "Purple & Green Beads",
    "price": "12",
-   "on": true,
+   "on": false,
    "usd": 0.25,
    "rank": 1079,
    "own": false,
