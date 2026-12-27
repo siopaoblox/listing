@@ -23,14 +23,17 @@
   const imgOf = p => builtIn(p) || String(p.img).startsWith('/api/pic?') ? '' : p.img || '';
   // Pet Wear and Toys put their own top 50 on a new device; those are not items you added.
   const fromTop = (p, k) => typeof place !== 'undefined' && place.has(k) && !p.own;
-  // Eldorado prices change all the time on their own, so only a typed price counts as a change.
-  const sig = p => JSON.stringify([p.name, !!p.on, imgOf(p), p.usd > 0 ? '' : String(p.price || ''), ...(p.hand ? [1] : [])]);
+  // Prices only change when you type one or click the button, so every price change is shared.
+  const sig = p => JSON.stringify([p.name, !!p.on, imgOf(p), String(p.price || ''), p.hand ? 1 : 0]);
+  // Devices that last synced before that (no v:2) are compared the old way once: then Eldorado prices did not count.
+  const sigOld = p => JSON.stringify([p.name, !!p.on, imgOf(p), p.usd > 0 ? '' : String(p.price || ''), ...(p.hand ? [1] : [])]);
+  const same = (p, k) => (last.v === 2 ? sig : sigOld)(p) === last.sigs[k];
   const mine = $('mine');
-  const changed = () => !last || del.size > 0 || mine.value !== last.mine || [...keyed(pets)].some(([k, p]) => sig(p) !== last.sigs[k]);
-  const setLast = (rev, sigs, text) => { last = { rev, sigs, mine: text }; put(BASEKEY, last); };
+  const changed = () => !last || del.size > 0 || mine.value !== last.mine || [...keyed(pets)].some(([k, p]) => !same(p, k));
+  const setLast = (rev, sigs, text) => { last = { v: 2, rev, sigs, mine: text }; put(BASEKEY, last); };
 
   let known = new Set(keyed(pets).keys()), timer;
-  const later = () => { clearTimeout(timer); timer = setTimeout(sync, 1500); };
+  const later = () => { clearTimeout(timer); timer = setTimeout(() => busy ? later() : sync(), 1500); };   // wait for a running price update, then save once
   const saveHere = save;
   save = function () {
     saveHere();
@@ -58,16 +61,15 @@
       sigs[k] = sig(w);
       if (del.has(k)) return;
       const p = here.get(k);
-      if (p && last && sig(p) !== last.sigs[k]) return out.push(p);          // changed here: keep mine
+      if (p && last && !same(p, k)) return out.push(p);          // changed here: keep mine
       if (!p) return out.push(orig ? { ...orig, ...w, id: orig.id, img: orig.img } : { ...w, id: next++ });
       const img = orig ? orig.img : w.img || (!last || String(p.img).startsWith('/api/pic?') ? p.img : '');
       if (img !== p.img) delete imgs[p.id];
-      const fresh = p.usd > 0 && w.usd > 0 ? {} : { price: w.price, usd: w.usd };
-      out.push(Object.assign(p, { name: w.name, on: w.on, own: w.own || !last && p.own, hand: !!w.hand, img }, fresh));
+      out.push(Object.assign(p, { name: w.name, on: w.on, own: w.own || !last && p.own, hand: !!w.hand, img, price: w.price, usd: w.usd }));
     });
     here.forEach((p, k) => {
       if (there.has(k)) return;
-      if (last ? sig(p) !== last.sigs[k] : !web.rev || !builtIn(p) && !fromTop(p, k)) out.push(p);   // new here; otherwise it was deleted on another device
+      if (last ? !same(p, k) : !web.rev || !builtIn(p) && !fromTop(p, k)) out.push(p);   // new here; otherwise it was deleted on another device
     });
     pets = out;
     if (last ? mine.value === last.mine : web.mine) mine.value = web.mine;
@@ -79,7 +81,7 @@
     saveHere(); list(); draw(); priceNew();
   }
   // Items that just arrived need an Eldorado price; wait for the running price check first.
-  function priceNew() { const t = setInterval(() => { if (busy) return; clearInterval(t); if (typeof missing === 'undefined' || missing().length) getEldorado(); }, 1000); }
+  function priceNew() { const t = setInterval(() => { if (busy) return; clearInterval(t); if (typeof missing === 'undefined' || pets.some(needs)) getEldorado(); }, 1000); }
 
   async function push() {
     const sent = keyed(pets), text = mine.value, gone1 = [...del];
@@ -113,7 +115,7 @@
       for (let n = 0; ; n++) {
         const web = await call();
         if (last && web.rev < last.rev) last = null;   // the web copy was reset: join both instead of deleting here
-        if (!last || web.rev !== last.rev) merge(web);
+        if (!last || web.rev !== last.rev || last.v !== 2) merge(web);
         if (!changed()) break;
         try { await push(); } catch (e) { if (e.status === 409 && n < 4) continue; throw e; }
         if (!changed() || n >= 4) break;

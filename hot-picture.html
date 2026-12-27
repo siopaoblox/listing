@@ -20,8 +20,8 @@ canvas{display:block;width:100%;max-width:1100px;margin:8px auto;border-radius:8
 <textarea id="mine" rows="6" style="width:100%;box-sizing:border-box;font:inherit;border-radius:10px;padding:8px" placeholder="Unicorn Horn 250&#10;Spring Bunny Hood 50&#10;Glider"></textarea>
 <p><button id="use">Use my list</button> <span id="res" role="status"></span></p>
 <p><button id="hot">Show my top 50</button></p>
-<p>Discount % <input id="disc" type="number" value="20" style="width:80px"> PHP rate <input id="rate" type="number" value="61" step="0.01" style="width:90px"> <button id="eld">Refresh Eldorado prices</button> <span id="er" role="status"></span></p>
-<p><b>Show my top 50</b> puts the 50 hot Pet Wear items in the picture, in order, with their StarPets photos. Prices come from Eldorado automatically (lowest price in USD, less discount, times PHP rate). Untick an item to take it out. A price you type yourself stays. Empty its price box to use the Eldorado price again.</p>
+<p>Discount % <input id="disc" type="number" value="20" style="width:80px"> PHP rate <input id="rate" type="number" value="61" step="0.01" style="width:90px"> <button id="eld">Update prices from Eldorado</button> <span id="er" role="status"></span></p>
+<p><b>Show my top 50</b> puts the 50 hot Pet Wear items in the picture, in order, with their StarPets photos. Prices come from Eldorado (lowest price in USD, less discount, times PHP rate). Untick an item to take it out. Prices stay the same until you click <b>Update prices from Eldorado</b>. Empty a price box to get the Eldorado price for that one item.</p>
 <div id="list"></div>
 <script>
 const BASE=[];
@@ -60,7 +60,7 @@ function list(){
     d.innerHTML='<img alt=""><input type="text" aria-label="Item name"><input type="text" placeholder="Price" aria-label="Price"><label><input type="checkbox"> I like this</label><button type="button">Delete picture</button>';
     d.querySelector('button').onclick=()=>remove(p);
     const im=d.querySelector('img');if(p.img)im.src=p.img;else im.style.visibility='hidden';const [n,pr,c]=d.querySelectorAll('input');n.value=p.name;pr.value=p.price;c.checked=p.on;
-    let nt;n.oninput=()=>{p.name=n.value;save();clearTimeout(nt);nt=setTimeout(()=>{p.usd=0;applyPrices();refresh();if(!find(p))getEldorado()},700)};pr.oninput=()=>{p.price=pr.value;p.usd=0;p.hand=!!pr.value.trim();save();draw()};pr.onchange=()=>{if(p.hand)return;applyPrices();refresh();if(!find(p))getEldorado()};
+    let nt;n.oninput=()=>{p.name=n.value;save();clearTimeout(nt);nt=setTimeout(()=>{applyPrices();refresh();if(needs(p))getEldorado()},700)};pr.oninput=()=>{p.price=pr.value;p.usd=0;p.hand=!!pr.value.trim();swap.delete(p);save();draw()};pr.onchange=()=>{if(p.hand)return;applyPrices();refresh();if(needs(p))getEldorado()};
     c.onchange=()=>{p.on=c.checked;d.className='c'+(p.on?'':' off');save();draw()};return d}));
 }
 function remove(p){
@@ -104,15 +104,19 @@ function find(p,M=E){
   if(s.length>=6){const c=[...M].filter(([e])=>e.includes(s));if(c.length===1)return c[0][1]}
   return 0;
 }
-function applyPrices(){
+// Prices only change when the Update button is clicked (pull). Otherwise only an item without any price gets its first one.
+// swap = prices typed by hand that may be replaced, because you said OK after clicking the button.
+let pull=false,swap=new Set();
+const needs=p=>!p.hand&&!(p.usd>0)&&!String(p.price||'').trim();
+function applyPrices(calc){
   const d=parseFloat($('disc').value)||0,x=parseFloat($('rate').value)||0;
-  pets.forEach(p=>{if(p.hand)return;const a=find(p);if(a)p.usd=a;if(p.usd>0)p.price=fmt(p.usd*(1-d/100)*x)});
+  pets.forEach(p=>{if(p.hand&&!swap.has(p))return;const a=pull||needs(p)?find(p):0;if(a){p.usd=a;p.hand=false}if((a||calc===true)&&p.usd>0)p.price=fmt(p.usd*(1-d/100)*x)});
 }
 function refresh(){save();list();draw()}
-$('disc').oninput=$('rate').oninput=()=>{applyPrices();refresh()};
+$('disc').oninput=$('rate').oninput=()=>{applyPrices(true);refresh()};
 // The hot list from this server: StarPets weekly sales order, StarPets photos, Eldorado's lowest price in USD.
 let HOT=[];
-// My top 50, in this order. The number is only used until Eldorado's price is loaded. To change the list, edit these lines.
+// My top 50, in this order. The number is not used any more. To change the list, edit these lines.
 const TOP=`Whipped Cream Hat 22
 Spring Bunny Hood 109
 Cotton Candy Hat 48
@@ -173,34 +177,39 @@ async function loadHot(){
 }
 const pic=x=>'/api/pic?f='+encodeURIComponent(x.img);
 // Give every item its place in the hot list, and the StarPets photo unless you added your own.
-function dress(){pets.forEach(p=>{const x=find(p,NM);if(!x)return;p.rank=x.rank;if(!p.own&&x.img&&p.img!==pic(x)){p.img=pic(x);delete imgs[p.id]}})}
+function dress(){pets.forEach(p=>{const x=find(p,NM);if(!x)return;if(pull||!p.rank)p.rank=x.rank;if(!p.own&&x.img&&p.img!==pic(x)){p.img=pic(x);delete imgs[p.id]}})}
 // Tick my top 50 and untick the rest.
 function showTop(){
   pets.forEach(p=>{p.on=false});
-  TOP.forEach(([name,price],i)=>{
+  TOP.forEach(([name],i)=>{
     let p=pets.find(q=>norm(q.name)===norm(name));
-    if(!p){p={id:nid(),name,price,on:true,img:''};pets.push(p)}
+    if(!p){p={id:nid(),name,price:'',on:true,img:''};pets.push(p)}
     p.on=true;p.rank=i+1;
   });
   dress();applyPrices();$('q').value='';refresh();
   try{localStorage.setItem('top50','1')}catch(e){}
 }
 async function getEldorado(all){
-  if(busy)return;busy=true;
+  if(busy)return;busy=true;pull=all===true;
   $('eld').disabled=$('hot').disabled=true;$('er').textContent='Loading from StarPets and Eldorado... about 30 seconds.';
   try{
     if(all===true||!HOT.length)await loadHot();
     dress();applyPrices();refresh();
-    const on=pets.filter(p=>p.on),miss=on.filter(p=>!find(p)).map(p=>p.name);
-    $('er').textContent=on.length+' items in the picture.'+(miss.length?' No Eldorado price for: '+miss.join(', ')+'.':'');
-  }catch(e){$('er').textContent='Could not get photos and prices: '+e.message+'. Try Refresh Eldorado prices later.'}
-  $('eld').disabled=$('hot').disabled=false;busy=false;
+    const on=pets.filter(p=>p.on),miss=on.filter(p=>pull?!find(p):needs(p)).map(p=>p.name);
+    $('er').textContent=on.length+' items in the picture.'+(pull?' Prices updated from Eldorado.':'')+(miss.length?' No Eldorado price for: '+miss.join(', ')+'.':'');
+  }catch(e){$('er').textContent='Could not get photos and prices: '+e.message+'. Try Update prices from Eldorado later.'}
+  $('eld').disabled=$('hot').disabled=false;busy=pull=false;swap.clear();
 }
 $('hot').onclick=()=>{showTop();if(!HOT.length)getEldorado()};
-$('eld').onclick=()=>getEldorado(true);
+$('eld').onclick=()=>{
+  if(busy)return;
+  const typed=pets.filter(p=>p.hand);
+  swap=new Set(typed.length&&confirm('You typed '+typed.length+' prices yourself.\n\nOK = change them to Eldorado prices too.\nCancel = keep yours, and update only the others.')?typed:[]);
+  getEldorado(true);
+};
 $('dl').onclick=()=>$('cv').toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='my-petwear-toys.png';a.click()});
 // First visit since the top 50 was added, or nothing saved: show the top 50. After that your own picks are kept.
 let seen='';try{seen=localStorage.getItem('top50')}catch(e){}
 if(!seen||!pets.length)showTop();else{list();draw()}
-getEldorado(true);
+getEldorado();
 </script><script src="/sync.js" data-page="hot"></script><script src="/studio.js"></script></body></html>

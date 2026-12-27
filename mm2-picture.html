@@ -19,8 +19,8 @@ canvas{display:block;width:100%;max-width:1100px;margin:8px auto;border-radius:8
 <p><b>My items and prices</b>: one per line, like <i>Chroma Luger 500</i>. Only these items will be in the picture. Leave the price off to get it from Eldorado.</p>
 <textarea id="mine" rows="6" style="width:100%;box-sizing:border-box;font:inherit;border-radius:10px;padding:8px" placeholder="Chroma Luger 500&#10;Harvester 1.2k&#10;Nik&#39;s Scythe 300"></textarea>
 <p><button id="use">Use my list</button> <span id="res" role="status"></span></p>
-<p>Discount % <input id="disc" type="number" value="20" style="width:80px"> PHP rate <input id="rate" type="number" value="61" step="0.01" style="width:90px"> <button id="eld">Refresh Eldorado prices</button> <span id="er" role="status"></span></p>
-<p>Every Murder Mystery 2 price comes from Eldorado automatically: the lowest listing price (USD, less discount, times PHP rate). Tick the items you want in the picture. A price you type yourself stays. Empty its price box to use the Eldorado price again. Item names must match Eldorado names. Add pictures by uploading files named like the item (for example <i>Chroma Luger.png</i>).</p>
+<p>Discount % <input id="disc" type="number" value="20" style="width:80px"> PHP rate <input id="rate" type="number" value="61" step="0.01" style="width:90px"> <button id="eld">Update prices from Eldorado</button> <span id="er" role="status"></span></p>
+<p>Every Murder Mystery 2 price comes from Eldorado: the lowest listing price (USD, less discount, times PHP rate). Tick the items you want in the picture. Prices stay the same until you click <b>Update prices from Eldorado</b>. Empty a price box to get the Eldorado price for that one item. Item names must match Eldorado names. Add pictures by uploading files named like the item (for example <i>Chroma Luger.png</i>).</p>
 <div id="list"></div>
 <script>
 const BASE=[];
@@ -61,7 +61,7 @@ function list(){
     d.innerHTML='<img alt=""><input type="text" aria-label="Item name"><input type="text" placeholder="Price" aria-label="Price"><label><input type="checkbox"> I like this</label><button type="button">Delete picture</button>';
     d.querySelector('button').onclick=()=>remove(p);
     const im=d.querySelector('img');if(p.img)im.src=p.img;else im.style.visibility='hidden';const [n,pr,c]=d.querySelectorAll('input');n.value=p.name;pr.value=p.price;c.checked=p.on;
-    let nt;n.oninput=()=>{p.name=n.value;save();clearTimeout(nt);nt=setTimeout(()=>{p.usd=0;applyPrices();refresh();if(!find(p))getEldorado()},700)};pr.oninput=()=>{p.price=pr.value;p.usd=0;p.hand=!!pr.value.trim();save();draw()};pr.onchange=()=>{if(p.hand)return;applyPrices();refresh();if(!find(p))getEldorado()};
+    let nt;n.oninput=()=>{p.name=n.value;save();clearTimeout(nt);nt=setTimeout(()=>{applyPrices();refresh();if(needs(p))getEldorado()},700)};pr.oninput=()=>{p.price=pr.value;p.usd=0;p.hand=!!pr.value.trim();swap.delete(p);save();draw()};pr.onchange=()=>{if(p.hand)return;applyPrices();refresh();if(needs(p))getEldorado()};
     c.onchange=()=>{p.on=c.checked;d.className='c'+(p.on?'':' off');save();draw()};return d}));
 }
 function remove(p){
@@ -99,18 +99,23 @@ const fmt=n=>String(+n.toFixed(8));
 const strip=k=>k.replace(/^pet/,'').replace(/pet$/,'');
 function find(p,M=E){
   const k=norm(p.name);if(!k)return 0;
+  if(M===E&&NM.size){const n=find(p,NM);return n?E.get(norm(n))||0:0}   // the price of its own Eldorado item, never of a similar name
   if(M.has(k))return M.get(k);
   const s=strip(k);if(s!==k&&M.has(s))return M.get(s);
   for(const [e,a] of M)if(strip(e)===s)return a;
   if(s.length>=6){const c=[...M].filter(([e])=>e.includes(s));if(c.length===1)return c[0][1]}
   return 0;
 }
-function applyPrices(){
+// Prices only change when the Update button is clicked (pull). Otherwise only an item without any price gets its first one.
+// swap = prices typed by hand that may be replaced, because you said OK after clicking the button.
+let pull=false,swap=new Set();
+const needs=p=>!p.hand&&!(p.usd>0)&&!String(p.price||'').trim();
+function applyPrices(calc){
   const d=parseFloat($('disc').value)||0,x=parseFloat($('rate').value)||0;
-  pets.forEach(p=>{if(p.hand)return;const a=find(p);if(a)p.usd=a;if(p.usd>0)p.price=fmt(p.usd*(1-d/100)*x)});
+  pets.forEach(p=>{if(p.hand&&!swap.has(p))return;const a=pull||needs(p)?find(p):0;if(a){p.usd=a;p.hand=false}if((a||calc===true)&&p.usd>0)p.price=fmt(p.usd*(1-d/100)*x)});
 }
 function refresh(){save();list();draw()}
-$('disc').oninput=$('rate').oninput=()=>{applyPrices();refresh()};
+$('disc').oninput=$('rate').oninput=()=>{applyPrices(true);refresh()};
 const missing=()=>pets.filter(p=>!find(p));
 // 1) Reads Eldorado's Murder Mystery 2 list (Recommended order) until every item's name is found, to get its place in that order.
 // 2) Prices each item from its own cheapest offer. Offers are always in USD; the list price can be in the server's local currency.
@@ -123,7 +128,7 @@ async function loadEldorado(){
     pets.forEach(p=>{const a=find(p,R);if(a)p.rank=a});
     from=j.to+1;total=j.totalPages;refresh();
   }
-  const queue=[...new Set(missing().map(p=>find(p,NM)).filter(Boolean))],n=queue.length;let done=0,fail='';
+  const queue=[...new Set(missing().filter(p=>pull||needs(p)).map(p=>find(p,NM)).filter(Boolean))],n=queue.length;let done=0,fail='';
   await Promise.all(Array.from({length:4},async()=>{
     while(queue.length){
       const name=queue.shift();
@@ -135,21 +140,28 @@ async function loadEldorado(){
       $('er').textContent='Checked '+(++done)+' of '+n+' items...';
     }
   }));
-  if(fail)$('m').textContent='Some prices failed to load: '+fail+'. Press Refresh Eldorado prices.';else $('m').textContent='';
+  if(fail)$('m').textContent='Some prices failed to load: '+fail+'. Click Update prices from Eldorado.';else $('m').textContent='';
 }
 // all=true re-prices every item; otherwise only items that have no Eldorado price yet.
 async function getEldorado(all){
-  if(busy)return;busy=true;
+  if(busy)return;
+  if(all!==true&&!pets.some(needs)){$('er').textContent='Your saved prices. They change only when you click the button.';return}
+  busy=true;pull=all===true;
   if(all===true)E.clear();
   $('eld').disabled=true;$('er').textContent='Loading from Eldorado...';
   try{
     await loadEldorado();applyPrices();refresh();
-    const miss=missing().map(p=>p.name);
+    const miss=(pull?missing():pets.filter(needs)).map(p=>p.name);
     $('er').textContent=(pets.length-miss.length)+' of '+pets.length+' items priced.'+(miss.length?' Not found on Eldorado: '+miss.join(', ')+'.':'');
   }catch(e){$('er').textContent='Could not get prices: '+e.message+'. Open this page through npm start.'}
-  $('eld').disabled=false;busy=false;
+  $('eld').disabled=false;busy=pull=false;swap.clear();
 }
-$('eld').onclick=()=>getEldorado(true);
+$('eld').onclick=()=>{
+  if(busy)return;
+  const typed=pets.filter(p=>p.hand);
+  swap=new Set(typed.length&&confirm('You typed '+typed.length+' prices yourself.\n\nOK = change them to Eldorado prices too.\nCancel = keep yours, and update only the others.')?typed:[]);
+  getEldorado(true);
+};
 $('dl').onclick=()=>$('cv').toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='my-mm2-items.png';a.click()});
-list();draw();getEldorado(true);
+list();draw();getEldorado();
 </script><script src="/sync.js" data-page="mm2"></script><script src="/studio.js"></script></body></html>
