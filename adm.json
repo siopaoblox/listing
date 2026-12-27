@@ -1,6 +1,6 @@
 {
- "rev": 75,
- "saved": "2026-12-27T07:31:49.450Z",
+ "rev": 76,
+ "saved": "2026-12-27T07:31:52.122Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -625,18 +625,18 @@
   },
   {
    "name": "Corn Doggo",
-   "price": "67.832",
+   "price": "30",
    "on": true,
-   "usd": 1.39,
+   "usd": 0,
    "rank": 154,
    "own": false,
    "img": "/api/saved/pic?h=7713fdf695ec6a5e39a49d74826ae9f1f049aa4a0cc98ab41ccaddf11b57cae0"
   },
   {
    "name": "Flamingo",
-   "price": "463.112",
+   "price": "3",
    "on": true,
-   "usd": 9.49,
+   "usd": 0,
    "rank": 155,
    "own": false,
    "img": "/api/saved/pic?h=7f571442b334347abd1f12496b9a4771031b1d05c8014979c204a85f0a2728f7"
