@@ -1,6 +1,6 @@
 {
- "rev": 101,
- "saved": "2026-12-27T07:36:55.828Z",
+ "rev": 102,
+ "saved": "2026-12-27T07:37:00.655Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -184,72 +184,72 @@
   },
   {
    "name": "Cerberus",
-   "price": "25",
+   "price": "55.632",
    "on": true,
-   "usd": 0,
+   "usd": 1.14,
    "rank": 39,
    "own": false,
    "img": ""
   },
   {
    "name": "Arctic Fox",
-   "price": "100",
+   "price": "167.872",
    "on": true,
-   "usd": 0,
+   "usd": 3.44,
    "rank": 40,
    "own": false,
    "img": ""
   },
   {
    "name": "Cabbit",
-   "price": "700",
+   "price": "878.4",
    "on": true,
-   "usd": 0,
+   "usd": 18,
    "rank": 42,
    "own": false,
    "img": ""
   },
   {
    "name": "Siamese Cat",
-   "price": "400",
+   "price": "627.08",
    "on": true,
-   "usd": 0,
+   "usd": 12.85,
    "rank": 46,
    "own": false,
    "img": ""
   },
   {
    "name": "Pupcake",
-   "price": "20",
+   "price": "40.992",
    "on": true,
-   "usd": 0,
+   "usd": 0.84,
    "rank": 48,
    "own": false,
    "img": ""
   },
   {
    "name": "Bunny Swirl",
-   "price": "20",
+   "price": "53.68",
    "on": true,
-   "usd": 0,
+   "usd": 1.1,
    "rank": 49,
    "own": false,
    "img": ""
   },
   {
    "name": "Munchkin Cat",
-   "price": "180",
+   "price": "263.52",
    "on": true,
-   "usd": 0,
+   "usd": 5.4,
    "rank": 50,
    "own": false,
    "img": ""
   },
   {
    "name": "Polar Bear",
-   "price": "30",
+   "price": "63.928",
    "on": true,
-   "usd": 0,
+   "usd": 1.31,
    "rank": 52,
    "own": false,
    "img": ""
@@ -265,9 +265,9 @@
   },
   {
    "name": "Reindeer",
-   "price": "990.64",
+   "price": "27.816",
    "on": true,
-   "usd": 20.3,
+   "usd": 0.57,
    "rank": 56,
    "own": false,
    "img": ""
@@ -292,9 +292,9 @@
   },
   {
    "name": "Elephant",
-   "price": "250",
+   "price": "360.632",
    "on": true,
-   "usd": 0,
+   "usd": 7.39,
    "rank": 66,
    "own": false,
    "img": ""
