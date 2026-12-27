@@ -1,6 +1,6 @@
 {
- "rev": 7,
- "saved": "2026-12-27T07:54:19.908Z",
+ "rev": 8,
+ "saved": "2026-12-27T07:54:22.761Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -166,9 +166,9 @@
   },
   {
    "name": "Thinking Hat",
-   "price": "68",
+   "price": "30",
    "on": true,
-   "usd": 1.4,
+   "usd": 0,
    "rank": 19,
    "own": false,
    "img": ""
