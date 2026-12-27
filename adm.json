@@ -1,6 +1,6 @@
 {
- "rev": 53,
- "saved": "2026-12-27T07:30:11.016Z",
+ "rev": 54,
+ "saved": "2026-12-27T07:30:13.787Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -418,9 +418,9 @@
   },
   {
    "name": "Harp Seal",
-   "price": "48.312",
+   "price": "20",
    "on": true,
-   "usd": 0.99,
+   "usd": 0,
    "rank": 91,
    "own": false,
    "img": "/api/saved/pic?h=5250a124aec81d698ab86258b5359c5eb11ae2ef9980a376dfb10e63e4ac626e"
