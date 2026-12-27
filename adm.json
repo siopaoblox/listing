@@ -1,6 +1,6 @@
 {
- "rev": 69,
- "saved": "2026-12-27T07:31:20.266Z",
+ "rev": 70,
+ "saved": "2026-12-27T07:31:22.787Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -562,18 +562,18 @@
   },
   {
    "name": "Cupid Dragon",
-   "price": "244",
+   "price": "150",
    "on": true,
-   "usd": 5,
+   "usd": 0,
    "rank": 127,
    "own": false,
    "img": "/api/saved/pic?h=29b439a76e385e4e52386794c473e8c8180874627ab2296a8c12802c0d3e5785"
   },
   {
    "name": "Border Collie",
-   "price": "310.856",
+   "price": "20",
    "on": true,
-   "usd": 6.37,
+   "usd": 0,
    "rank": 140,
    "own": false,
    "img": "/api/saved/pic?h=65c13071619f80b9847b51800c69b7de8b78fc542045d42cea8fb13075874790"
