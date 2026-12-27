@@ -1,6 +1,6 @@
 {
- "rev": 26,
- "saved": "2026-12-27T07:55:46.034Z",
+ "rev": 27,
+ "saved": "2026-12-27T07:55:57.347Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -23,7 +23,7 @@
   {
    "name": "Cotton Candy Hat",
    "price": "20",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 3,
    "own": false,
