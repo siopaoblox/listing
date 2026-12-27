@@ -1,6 +1,6 @@
 {
- "rev": 90,
- "saved": "2026-12-27T07:32:44.208Z",
+ "rev": 91,
+ "saved": "2026-12-27T07:32:47.119Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -778,9 +778,9 @@
   },
   {
    "name": "Lion Cub",
-   "price": "156.16",
+   "price": "100",
    "on": true,
-   "usd": 3.2,
+   "usd": 0,
    "rank": 191,
    "own": false,
    "img": "/api/saved/pic?h=3a19480b1ea517c57680e3f3a288ed019c57bc61cffc1c85779572293a24ecdb"
