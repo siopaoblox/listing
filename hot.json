@@ -1,6 +1,6 @@
 {
- "rev": 16,
- "saved": "2026-12-27T07:54:56.634Z",
+ "rev": 17,
+ "saved": "2026-12-27T07:55:07.718Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -130,9 +130,9 @@
   },
   {
    "name": "Ice Cream Cone Hat",
-   "price": "129",
+   "price": "50",
    "on": true,
-   "usd": 2.65,
+   "usd": 0,
    "rank": 15,
    "own": false,
    "img": ""
@@ -148,18 +148,18 @@
   },
   {
    "name": "Chocolate Chip Bat Dragon Backpack",
-   "price": "43",
+   "price": "20",
    "on": true,
-   "usd": 0.9,
+   "usd": 0,
    "rank": 17,
    "own": false,
    "img": ""
   },
   {
    "name": "Pink Cat Ear Headphones",
-   "price": "17",
+   "price": "10",
    "on": true,
-   "usd": 0.35,
+   "usd": 0,
    "rank": 18,
    "own": false,
    "img": ""
