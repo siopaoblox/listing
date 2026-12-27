@@ -1,6 +1,6 @@
 {
- "rev": 3,
- "saved": "2026-12-27T07:54:00.101Z",
+ "rev": 4,
+ "saved": "2026-12-27T07:54:02.788Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -31,9 +31,9 @@
   },
   {
    "name": "Unicorn Horn",
-   "price": "700",
+   "price": "400",
    "on": true,
-   "usd": 14.36,
+   "usd": 0,
    "rank": 4,
    "own": false,
    "img": ""
