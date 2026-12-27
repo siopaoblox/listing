@@ -1,6 +1,6 @@
 {
- "rev": 17,
- "saved": "2026-12-27T07:55:07.718Z",
+ "rev": 18,
+ "saved": "2026-12-27T07:55:10.861Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -139,9 +139,9 @@
   },
   {
    "name": "Spring Bunny Feet",
-   "price": "46",
+   "price": "20",
    "on": true,
-   "usd": 0.96,
+   "usd": 0,
    "rank": 16,
    "own": false,
    "img": ""
