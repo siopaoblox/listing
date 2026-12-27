@@ -1,6 +1,6 @@
 {
- "rev": 2,
- "saved": "2026-12-27T07:25:47.318Z",
+ "rev": 3,
+ "saved": "2026-12-27T07:25:49.845Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -22,9 +22,9 @@
   },
   {
    "name": "Strawberry Hatchlings",
-   "price": "194.712",
+   "price": "100",
    "on": true,
-   "usd": 3.99,
+   "usd": 0,
    "rank": 5,
    "own": false,
    "img": "/api/saved/pic?h=ad5e8416d4b1624787803283ebb5020930627a5b92edde1ef7bb641bbeac90e0"
