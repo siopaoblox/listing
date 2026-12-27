@@ -1,6 +1,6 @@
 {
- "rev": 21,
- "saved": "2026-12-27T07:27:44.377Z",
+ "rev": 22,
+ "saved": "2026-12-27T07:27:51.553Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -148,9 +148,9 @@
   },
   {
    "name": "Strawberry Tortle",
-   "price": "274.744",
+   "price": "150",
    "on": true,
-   "usd": 5.63,
+   "usd": 0,
    "rank": 32,
    "own": false,
    "img": "/api/saved/pic?h=1f4a102b2a0b84f1cbd0cd9b4d1fdafff26141285e6eed67e7d54079f9430965"
