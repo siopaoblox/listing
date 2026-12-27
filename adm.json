@@ -1,6 +1,6 @@
 {
- "rev": 3,
- "saved": "2026-12-27T07:25:49.845Z",
+ "rev": 4,
+ "saved": "2026-12-27T07:25:52.414Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -31,9 +31,9 @@
   },
   {
    "name": "Unicorn",
-   "price": "21.472",
+   "price": "20",
    "on": true,
-   "usd": 0.44,
+   "usd": 0,
    "rank": 7,
    "own": false,
    "img": "/api/saved/pic?h=6e0368ca28091d15aedb049f91cff052909a294924bf8051ef737d1d13ee10c0"
