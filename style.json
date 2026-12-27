@@ -1,6 +1,6 @@
 {
- "rev": 3,
- "saved": "2026-12-27T07:37:29.316Z",
+ "rev": 4,
+ "saved": "2026-12-27T07:37:33.805Z",
  "items": [],
- "mine": "{\"bg\":\"#e7e0d5\",\"clear\":false,\"cut\":true,\"wm\":true,\"wmText\":\"siopaoblox\",\"wmSize\":46,\"wmStrong\":22,\"wmColor\":\"#000000\",\"price\":\"#1b00aa\",\"priceSize\":100,\"lines\":true,\"lineColor\":\"#000000\",\"names\":true}"
+ "mine": "{\"bg\":\"#e7e0d5\",\"clear\":false,\"cut\":true,\"wm\":true,\"wmText\":\"siopaoblox\",\"wmSize\":46,\"wmStrong\":22,\"wmColor\":\"#000000\",\"price\":\"#1b00aa\",\"priceSize\":100,\"lines\":true,\"lineColor\":\"#000000\",\"names\":false}"
 }
