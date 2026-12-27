@@ -1,6 +1,6 @@
 {
- "rev": 23,
- "saved": "2026-12-27T07:27:55.112Z",
+ "rev": 24,
+ "saved": "2026-12-27T07:27:58.612Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -166,7 +166,7 @@
   },
   {
    "name": "Jester Dragon",
-   "price": "80",
+   "price": "70",
    "on": true,
    "usd": 0,
    "rank": 36,
@@ -175,9 +175,9 @@
   },
   {
    "name": "Arctic Reindeer",
-   "price": "990.64",
+   "price": "85",
    "on": true,
-   "usd": 20.3,
+   "usd": 0,
    "rank": 37,
    "own": false,
    "img": "/api/saved/pic?h=d122eab36c48feeb51cc9371d81aef4c7c57895a372d50d3888b8adb4554064e"
