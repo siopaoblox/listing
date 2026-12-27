@@ -1,6 +1,6 @@
 {
- "rev": 93,
- "saved": "2026-12-27T07:32:54.319Z",
+ "rev": 94,
+ "saved": "2026-12-27T07:32:57.161Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -805,9 +805,9 @@
   },
   {
    "name": "Zombie Buffalo",
-   "price": "106.384",
+   "price": "60",
    "on": true,
-   "usd": 2.18,
+   "usd": 0,
    "rank": 202,
    "own": false,
    "img": "/api/saved/pic?h=d262ea867ccb88f6667164b7896e9856d87bf73bd9716fc16a0e99a00db70d4a"
