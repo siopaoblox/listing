@@ -1,6 +1,6 @@
 {
- "rev": 48,
- "saved": "2026-12-27T07:29:40.666Z",
+ "rev": 49,
+ "saved": "2026-12-27T07:29:43.052Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -373,9 +373,9 @@
   },
   {
    "name": "Vampire Dragon",
-   "price": "214.232",
+   "price": "120",
    "on": true,
-   "usd": 4.39,
+   "usd": 0,
    "rank": 81,
    "own": false,
    "img": "/api/saved/pic?h=3893bc243f38a911b49aa9fdd1ab52349736968442f3afbebab5934bf676150c"
