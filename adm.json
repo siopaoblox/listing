@@ -1,6 +1,6 @@
 {
- "rev": 70,
- "saved": "2026-12-27T07:31:22.787Z",
+ "rev": 71,
+ "saved": "2026-12-27T07:31:25.253Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -571,7 +571,7 @@
   },
   {
    "name": "Border Collie",
-   "price": "20",
+   "price": "200",
    "on": true,
    "usd": 0,
    "rank": 140,
@@ -580,9 +580,9 @@
   },
   {
    "name": "Latte Kitsune",
-   "price": "60.512",
+   "price": "30",
    "on": true,
-   "usd": 1.24,
+   "usd": 0,
    "rank": 142,
    "own": false,
    "img": "/api/saved/pic?h=62749b5abbf2b11b035d0cd38bd3a299e45c961121ce7f556f3d86504521aba1"
