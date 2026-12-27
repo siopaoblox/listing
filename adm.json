@@ -1,6 +1,6 @@
 {
- "rev": 96,
- "saved": "2026-12-27T07:33:11.533Z",
+ "rev": 97,
+ "saved": "2026-12-27T07:33:14.543Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -841,9 +841,9 @@
   },
   {
    "name": "Llama",
-   "price": "73.2",
+   "price": "30",
    "on": true,
-   "usd": 1.5,
+   "usd": 0,
    "rank": 235,
    "own": false,
    "img": "/api/saved/pic?h=4615c7b41a55176ca93074d15e273797eeda2d0bcbc033bf855acbfc7312a30d"
