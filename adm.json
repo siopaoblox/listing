@@ -1,6 +1,6 @@
 {
- "rev": 61,
- "saved": "2026-12-27T07:30:41.236Z",
+ "rev": 62,
+ "saved": "2026-12-27T07:30:46.208Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -490,9 +490,9 @@
   },
   {
    "name": "Crow",
-   "price": "2903.112",
+   "price": "2100",
    "on": true,
-   "usd": 59.49,
+   "usd": 0,
    "rank": 117,
    "own": false,
    "img": "/api/saved/pic?h=3c19ebabc3effae63c04f9c003d9ab4357e16fbce9c5d529ccb84eca097200a7"
