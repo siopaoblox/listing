@@ -60,10 +60,10 @@
       const p = here.get(k);
       if (p && last && sig(p) !== last.sigs[k]) return out.push(p);          // changed here: keep mine
       if (!p) return out.push(orig ? { ...orig, ...w, id: orig.id, img: orig.img } : { ...w, id: next++ });
-      const img = orig ? orig.img : w.img || p.img;
+      const img = orig ? orig.img : w.img || (!last || String(p.img).startsWith('/api/pic?') ? p.img : '');
       if (img !== p.img) delete imgs[p.id];
       const fresh = p.usd > 0 && w.usd > 0 ? {} : { price: w.price, usd: w.usd };
-      out.push(Object.assign(p, { name: w.name, on: w.on, own: w.own || p.own, img }, fresh));
+      out.push(Object.assign(p, { name: w.name, on: w.on, own: w.own || !last && p.own, img }, fresh));
     });
     here.forEach((p, k) => {
       if (there.has(k)) return;
@@ -111,6 +111,7 @@
       }
       const pics = pets.filter(p => p.img).length;
       say('Saved on web: ' + pets.length + ' items, ' + pics + ' pictures.');
+      document.dispatchEvent(new Event('websaved'));   // studio.js shares the design after this
     } catch (e) {
       if (e.status === 401) { code = null; try { localStorage.removeItem(CODEKEY); } catch (x) {} paint(); say(field.dataset.tried ? 'Wrong save code. Try again.' : 'Type your save code to see your saved pictures here.', true); }
       else say('Not saved on web: ' + e.message + '. Your items are still saved in this browser.', true);
