@@ -1,6 +1,6 @@
 {
- "rev": 15,
- "saved": "2026-12-27T07:26:56.027Z",
+ "rev": 16,
+ "saved": "2026-12-27T07:26:58.410Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -103,7 +103,7 @@
   },
   {
    "name": "Candicorn",
-   "price": "290",
+   "price": "300",
    "on": true,
    "usd": 0,
    "rank": 25,
