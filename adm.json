@@ -1,6 +1,6 @@
 {
- "rev": 106,
- "saved": "2026-12-27T07:37:16.623Z",
+ "rev": 107,
+ "saved": "2026-12-27T07:37:19.173Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -625,18 +625,18 @@
   },
   {
    "name": "Corn Doggo",
-   "price": "30",
+   "price": "67.832",
    "on": true,
-   "usd": 0,
+   "usd": 1.39,
    "rank": 154,
    "own": false,
    "img": ""
   },
   {
    "name": "Flamingo",
-   "price": "300",
+   "price": "463.112",
    "on": true,
-   "usd": 0,
+   "usd": 9.49,
    "rank": 155,
    "own": false,
    "img": ""
@@ -652,72 +652,72 @@
   },
   {
    "name": "Meerkat",
-   "price": "70",
+   "price": "162.016",
    "on": true,
-   "usd": 0,
+   "usd": 3.32,
    "rank": 158,
    "own": false,
    "img": ""
   },
   {
    "name": "Super Age Up Potion",
-   "price": "40",
+   "price": "378.688",
    "on": true,
-   "usd": 0,
+   "usd": 7.76,
    "rank": 160,
    "own": false,
    "img": "/api/saved/pic?h=507dc7ae821cdf6f7d58c39ecc048ab2a7863f1bc1f41f11f10f25171d6935ce"
   },
   {
    "name": "Ballet Swan",
-   "price": "70",
+   "price": "100.04",
    "on": true,
-   "usd": 0,
+   "usd": 2.05,
    "rank": 161,
    "own": false,
    "img": ""
   },
   {
    "name": "Blue Dog",
-   "price": "200",
+   "price": "287.432",
    "on": true,
-   "usd": 0,
+   "usd": 5.89,
    "rank": 162,
    "own": false,
    "img": ""
   },
   {
    "name": "German Shepherd",
-   "price": "20",
+   "price": "73.2",
    "on": true,
-   "usd": 0,
+   "usd": 1.5,
    "rank": 166,
    "own": false,
    "img": ""
   },
   {
    "name": "Shadow Dragon",
-   "price": "8500",
+   "price": "9610.184",
    "on": true,
-   "usd": 0,
+   "usd": 196.93,
    "rank": 168,
    "own": false,
    "img": ""
   },
   {
    "name": "Bat Dragon",
-   "price": "799.832",
+   "price": "12834.4",
    "on": true,
-   "usd": 16.39,
+   "usd": 263,
    "rank": 170,
    "own": false,
    "img": ""
   },
   {
    "name": "Rose Dragon",
-   "price": "70",
+   "price": "107.36",
    "on": true,
-   "usd": 0,
+   "usd": 2.2,
    "rank": 173,
    "own": false,
    "img": ""
