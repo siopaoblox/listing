@@ -1,6 +1,6 @@
 {
- "rev": 26,
- "saved": "2026-12-27T07:28:11.567Z",
+ "rev": 27,
+ "saved": "2026-12-27T07:28:14.407Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -193,9 +193,9 @@
   },
   {
    "name": "Arctic Fox",
-   "price": "167.872",
+   "price": "100",
    "on": true,
-   "usd": 3.44,
+   "usd": 0,
    "rank": 40,
    "own": false,
    "img": "/api/saved/pic?h=8ba8e69bc3d89ca04d7ee914286ed57b013ab2ba436514a54842d6bf44da3e7b"
