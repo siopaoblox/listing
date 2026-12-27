@@ -1,6 +1,6 @@
 {
- "rev": 42,
- "saved": "2026-12-27T07:29:18.013Z",
+ "rev": 43,
+ "saved": "2026-12-27T07:29:20.607Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -319,7 +319,7 @@
   },
   {
    "name": "Panda",
-   "price": "20",
+   "price": "10",
    "on": true,
    "usd": 0,
    "rank": 71,
