@@ -1,6 +1,6 @@
 {
- "rev": 11,
- "saved": "2026-12-27T07:54:36.492Z",
+ "rev": 12,
+ "saved": "2026-12-27T07:54:40.975Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -220,9 +220,9 @@
   },
   {
    "name": "Spring Bunny Nose",
-   "price": "80",
+   "price": "40",
    "on": true,
-   "usd": 1.64,
+   "usd": 0,
    "rank": 25,
    "own": false,
    "img": ""
