@@ -1,6 +1,6 @@
 {
- "rev": 71,
- "saved": "2026-12-27T07:31:25.253Z",
+ "rev": 72,
+ "saved": "2026-12-27T07:31:30.128Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -580,7 +580,7 @@
   },
   {
    "name": "Latte Kitsune",
-   "price": "30",
+   "price": "20",
    "on": true,
    "usd": 0,
    "rank": 142,
@@ -589,9 +589,9 @@
   },
   {
    "name": "Golden Penguin",
-   "price": "34.648",
+   "price": "10",
    "on": true,
-   "usd": 0.71,
+   "usd": 0,
    "rank": 143,
    "own": false,
    "img": "/api/saved/pic?h=e4ff13b91a9b7d1fa58c1a14710582d46ad81e48b3bc9b5b839d88253ac86d7b"
