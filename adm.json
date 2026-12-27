@@ -1,6 +1,6 @@
 {
- "rev": 108,
- "saved": "2026-12-27T07:37:24.735Z",
+ "rev": 109,
+ "saved": "2026-12-27T07:37:27.358Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -814,54 +814,54 @@
   },
   {
    "name": "Mermicorn",
-   "price": "450",
+   "price": "666.12",
    "on": true,
-   "usd": 0,
+   "usd": 13.65,
    "rank": 208,
    "own": false,
    "img": ""
   },
   {
    "name": "Llama",
-   "price": "30",
+   "price": "73.2",
    "on": true,
-   "usd": 0,
+   "usd": 1.5,
    "rank": 229,
    "own": false,
    "img": ""
   },
   {
    "name": "Tilcayo",
-   "price": "100",
+   "price": "258.152",
    "on": true,
-   "usd": 0,
+   "usd": 5.29,
    "rank": 230,
    "own": false,
    "img": ""
   },
   {
    "name": "Hyena",
-   "price": "50",
+   "price": "101.992",
    "on": true,
-   "usd": 0,
+   "usd": 2.09,
    "rank": 235,
    "own": false,
    "img": ""
   },
   {
    "name": "Owlbear",
-   "price": "40",
+   "price": "92.232",
    "on": true,
-   "usd": 0,
+   "usd": 1.89,
    "rank": 257,
    "own": false,
    "img": ""
   },
   {
    "name": "Frost Phoenix",
-   "price": "20",
+   "price": "43.432",
    "on": true,
-   "usd": 0,
+   "usd": 0.89,
    "rank": 283,
    "own": false,
    "img": ""
