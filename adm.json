@@ -1,6 +1,6 @@
 {
- "rev": 27,
- "saved": "2026-12-27T07:28:14.407Z",
+ "rev": 28,
+ "saved": "2026-12-27T07:28:27.953Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -211,9 +211,9 @@
   },
   {
    "name": "Siamese Cat",
-   "price": "610",
+   "price": "500",
    "on": true,
-   "usd": 12.5,
+   "usd": 0,
    "rank": 46,
    "own": false,
    "img": "/api/saved/pic?h=a47285f1c46642a3840191f0fb90b13720d5753ab83f95e67d0ad37ac4f3d678"
