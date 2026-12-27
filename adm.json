@@ -1,6 +1,6 @@
 {
- "rev": 82,
- "saved": "2026-12-27T07:32:11.823Z",
+ "rev": 83,
+ "saved": "2026-12-27T07:32:16.208Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -697,18 +697,18 @@
   },
   {
    "name": "Shadow Dragon",
-   "price": "9610.184",
+   "price": "8500",
    "on": true,
-   "usd": 196.93,
+   "usd": 0,
    "rank": 168,
    "own": false,
    "img": "/api/saved/pic?h=91d19be9dc9219fea59210a42a0351de5f9c1001288ad65a9cce2150df79e273"
   },
   {
    "name": "Bat Dragon",
-   "price": "12834.4",
+   "price": "1",
    "on": true,
-   "usd": 263,
+   "usd": 0,
    "rank": 170,
    "own": false,
    "img": "/api/saved/pic?h=8b2071f55520c69ed28d6660f6921b991076ad3b2745cc0020a5aedfa93d3848"
