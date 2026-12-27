@@ -1,6 +1,6 @@
 {
- "rev": 23,
- "saved": "2026-12-27T07:55:30.421Z",
+ "rev": 24,
+ "saved": "2026-12-27T07:55:33.916Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -328,9 +328,9 @@
   },
   {
    "name": "Strawberry Clip",
-   "price": "90",
+   "price": "40",
    "on": true,
-   "usd": 1.85,
+   "usd": 0,
    "rank": 37,
    "own": false,
    "img": ""
