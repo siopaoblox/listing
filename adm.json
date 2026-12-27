@@ -1,6 +1,6 @@
 {
- "rev": 102,
- "saved": "2026-12-27T07:37:00.655Z",
+ "rev": 103,
+ "saved": "2026-12-27T07:37:03.376Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -256,9 +256,9 @@
   },
   {
    "name": "Frost Dragon",
-   "price": "4000",
+   "price": "4823.88",
    "on": true,
-   "usd": 0,
+   "usd": 98.85,
    "rank": 53,
    "own": false,
    "img": ""
@@ -274,18 +274,18 @@
   },
   {
    "name": "Flash Weasel",
-   "price": "30",
+   "price": "60.024",
    "on": true,
-   "usd": 0,
+   "usd": 1.23,
    "rank": 61,
    "own": false,
    "img": ""
   },
   {
    "name": "goose",
-   "price": "750",
+   "price": "926.712",
    "on": true,
-   "usd": 0,
+   "usd": 18.99,
    "rank": 63,
    "own": false,
    "img": ""
@@ -301,63 +301,63 @@
   },
   {
    "name": "Dalmatian",
-   "price": "900",
+   "price": "1210.24",
    "on": true,
-   "usd": 0,
+   "usd": 24.8,
    "rank": 69,
    "own": false,
    "img": ""
   },
   {
    "name": "Copycat",
-   "price": "80",
+   "price": "141.032",
    "on": true,
-   "usd": 0,
+   "usd": 2.89,
    "rank": 70,
    "own": false,
    "img": ""
   },
   {
    "name": "Panda",
-   "price": "10",
+   "price": "26.352",
    "on": true,
-   "usd": 0,
+   "usd": 0.54,
    "rank": 71,
    "own": false,
    "img": ""
   },
   {
    "name": "Crocodile",
-   "price": "200",
+   "price": "306.952",
    "on": true,
-   "usd": 0,
+   "usd": 6.29,
    "rank": 73,
    "own": false,
    "img": ""
   },
   {
    "name": "Peppermint Penguin",
-   "price": "450",
+   "price": "609.024",
    "on": true,
-   "usd": 0,
+   "usd": 12.48,
    "rank": 75,
    "own": false,
    "img": ""
   },
   {
    "name": "Albino Monkey",
-   "price": "250",
+   "price": "379.176",
    "on": true,
-   "usd": 0,
+   "usd": 7.77,
    "rank": 76,
    "own": false,
    "img": ""
   },
   {
    "name": "Cryptid",
-   "price": "1500",
+   "price": "1947.12",
    "on": true,
-   "usd": 0,
+   "usd": 39.9,
    "rank": 77,
    "own": false,
    "img": ""
