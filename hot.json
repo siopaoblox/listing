@@ -1,6 +1,6 @@
 {
- "rev": 13,
- "saved": "2026-12-27T07:54:43.622Z",
+ "rev": 14,
+ "saved": "2026-12-27T07:54:46.349Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -203,7 +203,7 @@
   {
    "name": "Clout Goggles",
    "price": "16",
-   "on": true,
+   "on": false,
    "usd": 0.34,
    "rank": 23,
    "own": false,
