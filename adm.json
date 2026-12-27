@@ -1,6 +1,6 @@
 {
- "rev": 76,
- "saved": "2026-12-27T07:31:52.122Z",
+ "rev": 77,
+ "saved": "2026-12-27T07:31:55.026Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -634,7 +634,7 @@
   },
   {
    "name": "Flamingo",
-   "price": "3",
+   "price": "300",
    "on": true,
    "usd": 0,
    "rank": 155,
@@ -643,9 +643,9 @@
   },
   {
    "name": "Werewolf",
-   "price": "231.8",
+   "price": "150",
    "on": true,
-   "usd": 4.75,
+   "usd": 0,
    "rank": 157,
    "own": false,
    "img": "/api/saved/pic?h=5448352b77427a23c58b71f95adab0293e54d216e6222ceadf558f9ca25e171d"
