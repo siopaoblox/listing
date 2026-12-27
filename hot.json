@@ -1,6 +1,6 @@
 {
- "rev": 21,
- "saved": "2026-12-27T07:55:21.908Z",
+ "rev": 22,
+ "saved": "2026-12-27T07:55:27.362Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -301,9 +301,9 @@
   },
   {
    "name": "Santa Hat",
-   "price": "112",
+   "price": "20",
    "on": true,
-   "usd": 2.3,
+   "usd": 0,
    "rank": 34,
    "own": false,
    "img": ""
