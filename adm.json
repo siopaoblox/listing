@@ -1,6 +1,6 @@
 {
- "rev": 9,
- "saved": "2026-12-27T07:26:39.629Z",
+ "rev": 10,
+ "saved": "2026-12-27T07:26:42.158Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -76,7 +76,7 @@
   },
   {
    "name": "Kangaroo",
-   "price": "3",
+   "price": "320",
    "on": true,
    "usd": 0,
    "rank": 18,
