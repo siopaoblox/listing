@@ -1,6 +1,6 @@
 {
- "rev": 40,
- "saved": "2026-12-27T07:29:12.709Z",
+ "rev": 41,
+ "saved": "2026-12-27T07:29:15.250Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -301,7 +301,7 @@
   },
   {
    "name": "Dalmatian",
-   "price": "9",
+   "price": "900",
    "on": true,
    "usd": 0,
    "rank": 69,
@@ -310,9 +310,9 @@
   },
   {
    "name": "Copycat",
-   "price": "141.52",
+   "price": "80",
    "on": true,
-   "usd": 2.9,
+   "usd": 0,
    "rank": 70,
    "own": false,
    "img": "/api/saved/pic?h=fac116494c46e18a59e331a92f8af160564e5d553bc54ff573ae27b829cd7e5d"
