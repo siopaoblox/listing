@@ -1,6 +1,6 @@
 {
- "rev": 24,
- "saved": "2026-12-27T07:27:58.612Z",
+ "rev": 25,
+ "saved": "2026-12-27T07:28:01.891Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -175,7 +175,7 @@
   },
   {
    "name": "Arctic Reindeer",
-   "price": "85",
+   "price": "850",
    "on": true,
    "usd": 0,
    "rank": 37,
