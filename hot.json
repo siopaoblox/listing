@@ -1,6 +1,6 @@
 {
- "rev": 15,
- "saved": "2026-12-27T07:54:50.537Z",
+ "rev": 16,
+ "saved": "2026-12-27T07:54:56.634Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -85,9 +85,9 @@
   },
   {
    "name": "Eaten Donut",
-   "price": "43",
-   "on": false,
-   "usd": 0.89,
+   "price": "20",
+   "on": true,
+   "usd": 0,
    "rank": 10,
    "own": false,
    "img": ""
