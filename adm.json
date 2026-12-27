@@ -1,6 +1,6 @@
 {
- "rev": 6,
- "saved": "2026-12-27T07:25:59.919Z",
+ "rev": 7,
+ "saved": "2026-12-27T07:26:32.226Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -58,9 +58,9 @@
   },
   {
    "name": "Strawberry Shortcake Bat Dragon",
-   "price": "799.832",
+   "price": "650",
    "on": true,
-   "usd": 16.39,
+   "usd": 0,
    "rank": 14,
    "own": false,
    "img": "/api/saved/pic?h=f1ae5d8d173b13c75dba49eb6d537a2a2e82aeaf333baa04d9add0c2c4c30a84"
