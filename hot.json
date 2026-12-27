@@ -1,6 +1,6 @@
 {
- "rev": 6,
- "saved": "2026-12-27T07:54:12.731Z",
+ "rev": 7,
+ "saved": "2026-12-27T07:54:19.908Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -112,9 +112,9 @@
   },
   {
    "name": "Tutu",
-   "price": "58",
+   "price": "25",
    "on": true,
-   "usd": 1.19,
+   "usd": 0,
    "rank": 13,
    "own": false,
    "img": ""
