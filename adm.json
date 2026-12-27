@@ -1,6 +1,6 @@
 {
- "rev": 80,
- "saved": "2026-12-27T07:32:06.329Z",
+ "rev": 81,
+ "saved": "2026-12-27T07:32:09.090Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -679,9 +679,9 @@
   },
   {
    "name": "Blue Dog",
-   "price": "287.432",
+   "price": "200",
    "on": true,
-   "usd": 5.89,
+   "usd": 0,
    "rank": 162,
    "own": false,
    "img": "/api/saved/pic?h=ba1fb03420ac1a3e4a74c3c0c94e6baee95c5c933f736a68f6997ed8836851f5"
