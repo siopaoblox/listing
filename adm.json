@@ -1,6 +1,6 @@
 {
- "rev": 78,
- "saved": "2026-12-27T07:32:00.698Z",
+ "rev": 79,
+ "saved": "2026-12-27T07:32:03.530Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -661,9 +661,9 @@
   },
   {
    "name": "Super Age Up Potion",
-   "price": "378.688",
+   "price": "40",
    "on": true,
-   "usd": 7.76,
+   "usd": 0,
    "rank": 160,
    "own": false,
    "img": "/api/saved/pic?h=507dc7ae821cdf6f7d58c39ecc048ab2a7863f1bc1f41f11f10f25171d6935ce"
