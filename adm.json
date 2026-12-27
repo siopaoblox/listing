@@ -1,6 +1,6 @@
 {
- "rev": 34,
- "saved": "2026-12-27T07:28:44.619Z",
+ "rev": 35,
+ "saved": "2026-12-27T07:28:47.058Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -256,7 +256,7 @@
   },
   {
    "name": "Frost Dragon",
-   "price": "400",
+   "price": "4000",
    "on": true,
    "usd": 0,
    "rank": 53,
@@ -265,9 +265,9 @@
   },
   {
    "name": "Reindeer",
-   "price": "28.304",
+   "price": "20",
    "on": true,
-   "usd": 0.58,
+   "usd": 0,
    "rank": 56,
    "own": false,
    "img": "/api/saved/pic?h=563850b96c76dd456efb4e492387f14e0c2b08033cd444e1707947694fa81e4c"
