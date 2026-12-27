@@ -1,6 +1,6 @@
 {
- "rev": 81,
- "saved": "2026-12-27T07:32:09.090Z",
+ "rev": 82,
+ "saved": "2026-12-27T07:32:11.823Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -688,9 +688,9 @@
   },
   {
    "name": "German Shepherd",
-   "price": "73.2",
+   "price": "20",
    "on": true,
-   "usd": 1.5,
+   "usd": 0,
    "rank": 166,
    "own": false,
    "img": "/api/saved/pic?h=10245d737eee6fa6d1d3a264b27620cc5682c7be402a8eb162300ef78a255922"
