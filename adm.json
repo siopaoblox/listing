@@ -1,6 +1,6 @@
 {
- "rev": 77,
- "saved": "2026-12-27T07:31:55.026Z",
+ "rev": 78,
+ "saved": "2026-12-27T07:32:00.698Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -652,9 +652,9 @@
   },
   {
    "name": "Meerkat",
-   "price": "162.016",
+   "price": "70",
    "on": true,
-   "usd": 3.32,
+   "usd": 0,
    "rank": 158,
    "own": false,
    "img": "/api/saved/pic?h=a3dd8cc38204c936b4c3fba050b335dccf3f53baeb51a8e061a20c6e1ad55618"
