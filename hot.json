@@ -1,6 +1,6 @@
 {
- "rev": 5,
- "saved": "2026-12-27T07:54:10.179Z",
+ "rev": 6,
+ "saved": "2026-12-27T07:54:12.731Z",
  "items": [
   {
    "name": "Whipped Cream Hat",
@@ -67,7 +67,7 @@
   },
   {
    "name": "Tiny Wings",
-   "price": "2",
+   "price": "200",
    "on": true,
    "usd": 0,
    "rank": 8,
