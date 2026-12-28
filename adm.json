@@ -1,6 +1,6 @@
 {
- "rev": 189,
- "saved": "2026-12-28T12:20:16.251Z",
+ "rev": 190,
+ "saved": "2026-12-28T12:20:21.159Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -594,7 +594,7 @@
   },
   {
    "name": "Midnight Dragon",
-   "price": "1",
+   "price": "100",
    "on": true,
    "usd": 0,
    "rank": 130,
@@ -604,22 +604,22 @@
   },
   {
    "name": "Christmas Pudding Pup",
-   "price": "94.184",
+   "price": "50",
    "on": true,
-   "usd": 1.93,
+   "usd": 0,
    "rank": 133,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2455716dd3f37028dfbb416ff722ed88f9e9e9eb656baa04f93f683d98950323"
   },
   {
    "name": "Cupid Dragon",
-   "price": "237.656",
+   "price": "200",
    "on": true,
-   "usd": 4.87,
+   "usd": 0,
    "rank": 134,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=29b439a76e385e4e52386794c473e8c8180874627ab2296a8c12802c0d3e5785"
   },
   {
