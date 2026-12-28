@@ -1,6 +1,6 @@
 {
- "rev": 195,
- "saved": "2026-12-28T12:20:39.791Z",
+ "rev": 196,
+ "saved": "2026-12-28T12:20:57.889Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -694,42 +694,42 @@
   },
   {
    "name": "Alpaca",
-   "price": "780.8",
+   "price": "750",
    "on": true,
-   "usd": 16,
+   "usd": 0,
    "rank": 151,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e323b0e555bf7c16d0ec4934b90ea590bbc891991c1fc1c4972a877355f64675"
   },
   {
    "name": "Ballet Swan",
-   "price": "107.848",
+   "price": "70",
    "on": true,
-   "usd": 2.21,
+   "usd": 0,
    "rank": 155,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7c8ad4d7dc2c506436358cef1ce855f7eaac988d0826518a4fc7ab1303648057"
   },
   {
    "name": "Bat Dragon",
-   "price": "12931.512",
+   "price": "11000",
    "on": true,
-   "usd": 264.99,
+   "usd": 0,
    "rank": 156,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8b2071f55520c69ed28d6660f6921b991076ad3b2745cc0020a5aedfa93d3848"
   },
   {
    "name": "Flamingo",
-   "price": "461.16",
+   "price": "300",
    "on": true,
-   "usd": 9.45,
+   "usd": 0,
    "rank": 157,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7f571442b334347abd1f12496b9a4771031b1d05c8014979c204a85f0a2728f7"
   },
   {
