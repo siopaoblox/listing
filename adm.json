@@ -1,6 +1,6 @@
 {
- "rev": 289,
- "saved": "2026-12-28T23:10:11.355Z",
+ "rev": 290,
+ "saved": "2026-12-28T23:10:20.462Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -71,16 +71,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=227bfad1dba3bd37ad3699f7afe09950362c9ec989f721e47b3266c36e3d6a08"
-  },
-  {
-   "name": "Strawberry Shortcake Bat Dragon",
-   "price": "700",
-   "on": true,
-   "usd": 0,
-   "rank": 16,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=f1ae5d8d173b13c75dba49eb6d537a2a2e82aeaf333baa04d9add0c2c4c30a84"
   },
   {
    "name": "Kangaroo",
