@@ -263,6 +263,41 @@
     const now = same(); if (now) say(done + (needs(now) ? ' Eldorado has no price for it: type one in its price box.' : ' Price: ' + now.price + '.'));
   }
 
+  // ----- Steal a Brainrot: the first 60 brainrots of Eldorado's Recommended list, in that order -----
+  if (PAGE === 'sab') {
+    const TOP = 60, top = document.createElement('button'); top.type = 'button'; top.id = 'ap-top'; top.textContent = 'Show top ' + TOP; open.after(top);
+    const tell = t => { $('m').textContent = t; };
+    const showTop = async () => {
+      top.disabled = true; tell('Loading the top ' + TOP + ' from Eldorado...');
+      try {
+        const want = [];
+        for (let from = 1, total = 1, pos = 0; want.length < TOP && from <= total; from += 3) {
+          const r = await fetch('/api/items?game=sab&from=' + from + '&to=' + (from + 2)), j = await r.json();
+          if (!r.ok) throw new Error(j.error || 'Request failed');
+          total = j.totalPages;
+          j.items.forEach(i => { pos++; if (want.length < TOP && !/lucky block/i.test(i.name) && !want.some(w => norm(w.name) === norm(i.name))) want.push({ name: i.name, rank: pos, file: i.img }); });   // a lucky block is not a brainrot
+        }
+        const mine = w => pets.find(p => norm(p.name) === norm(w.name)), todo = want.filter(w => w.file && !(mine(w) || {}).img), n = todo.length; let done = 0, bad = 0;
+        await Promise.all(Array.from({ length: 6 }, async () => {
+          for (let w; (w = todo.shift());) { try { w.img = await photo('/api/itempic?game=sab&f=' + encodeURIComponent(w.file)); } catch (e) { bad++; } tell('Loading photos... ' + (++done) + ' of ' + n); }
+        }));
+        await idle();
+        // All at once: tick these, untick the rest. Your own photos and prices stay.
+        pets.forEach(p => { p.on = false; });
+        want.forEach(w => {
+          let p = mine(w); if (!p) { p = { id: nid(), name: w.name, price: '', on: true, img: '' }; pets.push(p); }
+          p.on = true; p.rank = w.rank; if (w.img && !p.img) { p.img = w.img; p.own = true; delete imgs[p.id]; }
+        });
+        try { localStorage.setItem('sabtop', '1'); } catch (e) {}
+        $('q').value = ''; applyPrices(); refresh(); tell(bad ? bad + ' photos did not load. Click Show top ' + TOP + ' again.' : '');
+        await getEldorado();
+      } catch (e) { tell('Could not load the top ' + TOP + ': ' + e.message + '. Try again in a minute.'); }
+      top.disabled = false;
+    };
+    top.onclick = showTop;
+    // Nothing saved yet, here or on the web: start with the top 60.
+    document.addEventListener('websaved', () => { let seen = ''; try { seen = localStorage.getItem('sabtop'); } catch (e) {} if (!pets.length && !seen && !top.disabled) showTop(); }, { once: true });
+  }
   open.onclick = () => { box.hidden = !box.hidden; open.setAttribute('aria-expanded', !box.hidden); if (!box.hidden) { field.focus(); ready(); } };
   const ready = async () => { try { if (!complete) { say('Loading names from Eldorado...'); await names(); if ($('ap-say').textContent.startsWith('Loading names')) say('Type a name, then tap the photo to add it.'); hits(); } return true; } catch (e) { say('Could not load the names: ' + e.message + '. Try again in a minute.'); return false; } };
   let wait; field.oninput = () => { clearTimeout(wait); wait = setTimeout(hits, 200); };
