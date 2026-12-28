@@ -1,6 +1,6 @@
 {
- "rev": 312,
- "saved": "2026-12-28T23:15:57.718Z",
+ "rev": 313,
+ "saved": "2026-12-28T23:16:03.466Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -951,7 +951,17 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=1c52c953290379a0a871712cbe8209dcbd99347693e3ce9cd2ab4d866257693d"
+  },
+  {
+   "name": "Tilcayo",
+   "price": "250.344",
+   "on": true,
+   "usd": 5.13,
+   "rank": 247,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=9297bc91935a7c5f1c6002171420a044e83d27365047af8497ef406f3256c117"
   }
  ],
- "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg\nPig\nFallow Deer"
+ "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg\nPig\nFallow Deer\nTilcayo"
 }
