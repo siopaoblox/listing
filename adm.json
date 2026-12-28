@@ -1,6 +1,6 @@
 {
- "rev": 376,
- "saved": "2026-12-28T23:24:03.741Z",
+ "rev": 377,
+ "saved": "2026-12-28T23:24:07.047Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -441,26 +441,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=2da0f490688369bfb71eb7c5656b912746a554ba753ce9e12f6dc2591690a3dc"
-  },
-  {
-   "name": "Matcha Cat",
-   "price": "70",
-   "on": true,
-   "usd": 0,
-   "rank": 85,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=c5b3a79c825ee48ced8c151d5b0d93901c75c5acee98e9f8ca47891c66a043fe"
-  },
-  {
-   "name": "Pink Cat ",
-   "price": "100",
-   "on": true,
-   "usd": 0,
-   "rank": 89,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=50cf225e7ba0437ccaa53f43a5a79dd114dd379c11b49349d176cadf661fada0"
   },
   {
    "name": "Vampire Dragon",
