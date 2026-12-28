@@ -1,6 +1,6 @@
 {
- "rev": 412,
- "saved": "2026-12-28T23:27:34.517Z",
+ "rev": 413,
+ "saved": "2026-12-28T23:27:37.356Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -151,16 +151,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=2600d1996543d2403c73127f3881031bfe11edfd65e63f5de85f73f6144fc933"
-  },
-  {
-   "name": "Cerberus",
-   "price": "25",
-   "on": true,
-   "usd": 0,
-   "rank": 39,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=46b81f818b05b1abb3b34d78f39cc7ea93b28ebb128589e8f9e27dba9a4fe011"
   },
   {
    "name": "Siamese Cat",
