@@ -1,6 +1,6 @@
 {
- "rev": 301,
- "saved": "2026-12-28T23:11:07.057Z",
+ "rev": 302,
+ "saved": "2026-12-28T23:14:30.680Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -111,16 +111,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=d907fb78ecc5395d483da25088f275cc5b492680be671d37b754e821ca5774bd"
-  },
-  {
-   "name": "Candicorn",
-   "price": "300",
-   "on": true,
-   "usd": 0,
-   "rank": 25,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=5713016680e18e73b95c5e49ef5195d05ae8dad210f8aef8e3b339e1dc0abc40"
   },
   {
    "name": "Aussie Egg",
