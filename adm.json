@@ -1,6 +1,6 @@
 {
- "rev": 314,
- "saved": "2026-12-28T23:16:16.786Z",
+ "rev": 315,
+ "saved": "2026-12-28T23:16:28.544Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -921,36 +921,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=2d6418d378c7405e1d296d1c7fcf341bce0891d4822fb53cf867d4fbbc9f858a"
-  },
-  {
-   "name": "Strawberry Penguin",
-   "price": "100",
-   "on": true,
-   "usd": 0,
-   "rank": 219,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=e25f27b8bec76c13492a77c93ffdcd95eac894f459869ee0d68112a10ccd2ed8"
-  },
-  {
-   "name": "Rose Dragon",
-   "price": "70",
-   "on": true,
-   "usd": 0,
-   "rank": 227,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=63e8fc747407bd9a2ec2ffb33e742bb6ee9dbbf59ed74772cebe2b1669179817"
-  },
-  {
-   "name": "Frost Phoenix",
-   "price": "20",
-   "on": true,
-   "usd": 0,
-   "rank": 238,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=1c52c953290379a0a871712cbe8209dcbd99347693e3ce9cd2ab4d866257693d"
   },
   {
    "name": "Tilcayo",
