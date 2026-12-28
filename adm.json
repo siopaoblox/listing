@@ -1,6 +1,6 @@
 {
- "rev": 290,
- "saved": "2026-12-28T23:10:20.462Z",
+ "rev": 291,
+ "saved": "2026-12-28T23:10:23.051Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -71,6 +71,16 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=227bfad1dba3bd37ad3699f7afe09950362c9ec989f721e47b3266c36e3d6a08"
+  },
+  {
+   "name": "Strawberry Shortcake Bat Dragon",
+   "price": "833.992",
+   "on": true,
+   "usd": 17.09,
+   "rank": 16,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=9a5dec424508fb281e1c618bcdcea86994742609875893d3ded8f69bbedaa780"
   },
   {
    "name": "Kangaroo",
@@ -963,5 +973,5 @@
    "img": "/api/saved/pic?h=4615c7b41a55176ca93074d15e273797eeda2d0bcbc033bf855acbfc7312a30d"
   }
  ],
- "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle"
+ "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon"
 }
