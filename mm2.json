@@ -1,6 +1,6 @@
 {
- "rev": 128,
- "saved": "2026-12-28T23:08:05.880Z",
+ "rev": 129,
+ "saved": "2026-12-28T23:08:08.825Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -101,6 +101,16 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=13ced4f1ad2d3c4768165d99fa34cd5a14828a08bf9413df293e0cd3e8c8d633"
+  },
+  {
+   "name": "Snowcannon (2025)",
+   "price": "892.064",
+   "on": true,
+   "usd": 18.28,
+   "rank": 12,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=8e163906ebab65fb568654a101eba5105c66ce547035af22c39dab2ee75cad84"
   },
   {
    "name": "Beachy (2026)",
