@@ -1,6 +1,6 @@
 {
- "rev": 239,
- "saved": "2026-12-28T22:01:30.768Z",
+ "rev": 240,
+ "saved": "2026-12-28T22:01:35.372Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -404,22 +404,22 @@
   },
   {
    "name": "Chicken",
-   "price": "53.68",
+   "price": "30",
    "on": true,
-   "usd": 1.1,
+   "usd": 0,
    "rank": 75,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8852940e05ee2f4a0c18b803b7b5f115aff27ac466b345c26b92358c0821d517"
   },
   {
    "name": "Dalmatian",
-   "price": "1195.6",
+   "price": "900",
    "on": true,
-   "usd": 24.5,
+   "usd": 0,
    "rank": 79,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9b3577f939bc323acd4dc113c1aa280a73ecd914cd4da464068f26eb681859d2"
   },
   {
