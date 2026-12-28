@@ -1,6 +1,6 @@
 {
- "rev": 409,
- "saved": "2026-12-28T23:27:12.787Z",
+ "rev": 410,
+ "saved": "2026-12-28T23:27:28.215Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -153,16 +153,6 @@
    "img": "/api/saved/pic?h=2600d1996543d2403c73127f3881031bfe11edfd65e63f5de85f73f6144fc933"
   },
   {
-   "name": "Strawberry Tortle",
-   "price": "150",
-   "on": true,
-   "usd": 0,
-   "rank": 32,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=1f4a102b2a0b84f1cbd0cd9b4d1fdafff26141285e6eed67e7d54079f9430965"
-  },
-  {
    "name": "Chocolate Chip Bat Dragon",
    "price": "650",
    "on": true,
@@ -211,16 +201,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=46b81f818b05b1abb3b34d78f39cc7ea93b28ebb128589e8f9e27dba9a4fe011"
-  },
-  {
-   "name": "Arctic Fox",
-   "price": "120",
-   "on": true,
-   "usd": 0,
-   "rank": 42,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=8ba8e69bc3d89ca04d7ee914286ed57b013ab2ba436514a54842d6bf44da3e7b"
   },
   {
    "name": "Siamese Cat",
