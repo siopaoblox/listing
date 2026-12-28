@@ -1,6 +1,6 @@
 {
- "rev": 250,
- "saved": "2026-12-28T22:02:43.515Z",
+ "rev": 251,
+ "saved": "2026-12-28T22:02:46.793Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -614,7 +614,7 @@
   },
   {
    "name": "Midnight Dragon",
-   "price": "10",
+   "price": "100",
    "on": true,
    "usd": 0,
    "rank": 133,
@@ -624,22 +624,22 @@
   },
   {
    "name": "Border Collie",
-   "price": "363.072",
+   "price": "200",
    "on": true,
-   "usd": 7.44,
+   "usd": 0,
    "rank": 136,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=65c13071619f80b9847b51800c69b7de8b78fc542045d42cea8fb13075874790"
   },
   {
    "name": "Latte Kitsune",
-   "price": "60.512",
+   "price": "30",
    "on": true,
-   "usd": 1.24,
+   "usd": 0,
    "rank": 138,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=62749b5abbf2b11b035d0cd38bd3a299e45c961121ce7f556f3d86504521aba1"
   },
   {
