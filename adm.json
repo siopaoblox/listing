@@ -1,6 +1,6 @@
 {
- "rev": 144,
- "saved": "2026-12-28T12:16:26.190Z",
+ "rev": 145,
+ "saved": "2026-12-28T12:16:37.317Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -134,22 +134,22 @@
   },
   {
    "name": "Pig",
-   "price": "213.256",
+   "price": "150",
    "on": true,
-   "usd": 4.37,
+   "usd": 0,
    "rank": 27,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f9c528ae5372bc02b348f0cc4195d719cd227d2b58832756f3d2356842d0b4b4"
   },
   {
    "name": "Fallow Deer",
-   "price": "185.44",
+   "price": "130",
    "on": true,
-   "usd": 3.8,
+   "usd": 0,
    "rank": 31,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dd1f0dc2c7ed8da4f4a4ec523e34ab1debdd9f9da10456d9ac11bead74f24ecb"
   },
   {
