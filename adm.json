@@ -1,6 +1,6 @@
 {
- "rev": 181,
- "saved": "2026-12-28T12:19:37.316Z",
+ "rev": 182,
+ "saved": "2026-12-28T12:19:50.128Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -514,12 +514,12 @@
   },
   {
    "name": "Mini Pig",
-   "price": "926.712",
+   "price": "820",
    "on": true,
-   "usd": 18.99,
+   "usd": 0,
    "rank": 105,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a2af70fec9f6163e30254b8aeb0679d3b1eda0efe162c685900614130ddf324f"
   },
   {
