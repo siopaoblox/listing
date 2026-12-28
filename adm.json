@@ -1,6 +1,6 @@
 {
- "rev": 130,
- "saved": "2026-12-28T12:14:16.783Z",
+ "rev": 131,
+ "saved": "2026-12-28T12:14:19.912Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -445,7 +445,7 @@
   {
    "name": "Matcha Cat",
    "price": "130.784",
-   "on": false,
+   "on": true,
    "usd": 2.68,
    "rank": 87,
    "own": false,
@@ -455,7 +455,7 @@
   {
    "name": "Vampire Dragon",
    "price": "214.232",
-   "on": false,
+   "on": true,
    "usd": 4.39,
    "rank": 93,
    "own": false,
@@ -465,7 +465,7 @@
   {
    "name": "Alley Cat",
    "price": "82.472",
-   "on": false,
+   "on": true,
    "usd": 1.69,
    "rank": 95,
    "own": false,
@@ -475,7 +475,7 @@
   {
    "name": "Arctic Dusk Dragon",
    "price": "102.48",
-   "on": false,
+   "on": true,
    "usd": 2.1,
    "rank": 96,
    "own": false,
@@ -485,7 +485,7 @@
   {
    "name": "Pink Cat ",
    "price": "170.312",
-   "on": false,
+   "on": true,
    "usd": 3.49,
    "rank": 98,
    "own": false,
