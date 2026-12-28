@@ -1,6 +1,6 @@
 {
- "rev": 345,
- "saved": "2026-12-28T23:20:45.080Z",
+ "rev": 346,
+ "saved": "2026-12-28T23:20:47.577Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -681,16 +681,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=62749b5abbf2b11b035d0cd38bd3a299e45c961121ce7f556f3d86504521aba1"
-  },
-  {
-   "name": "Hedgehog",
-   "price": "1200",
-   "on": true,
-   "usd": 0,
-   "rank": 152,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=c64d64da7d9d06d64a71554fbe2b14c8bd7a4807549fab5726291f7408c82690"
   },
   {
    "name": "Alpaca",
