@@ -1,6 +1,6 @@
 {
- "rev": 53,
- "saved": "2026-12-28T22:42:59.032Z",
+ "rev": 54,
+ "saved": "2026-12-28T22:43:05.388Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -284,22 +284,22 @@
   },
   {
    "name": "Iceblaster (2020)",
-   "price": "47.824",
+   "price": "30",
    "on": true,
-   "usd": 0.98,
+   "usd": 0,
    "rank": 32,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9a290d699506bbf2949ad2cd46930b335c064ccd4bf31b77f97a0862be639909"
   },
   {
    "name": "Candleflame (2021)",
-   "price": "40.504",
+   "price": "20",
    "on": true,
-   "usd": 0.83,
+   "usd": 0,
    "rank": 33,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e7699609ae96e5c0b974d3015bc778aaee7a6a53a66ff8c0c6d8ac003f3c014e"
   },
   {
