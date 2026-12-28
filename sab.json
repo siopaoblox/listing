@@ -1,6 +1,6 @@
 {
- "rev": 4,
- "saved": "2026-12-28T20:50:01.534Z",
+ "rev": 5,
+ "saved": "2026-12-28T20:50:05.168Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -205,7 +205,7 @@
   {
    "name": "Ventoliero Pavonero",
    "price": "21.96 ",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 21,
    "own": true,
@@ -245,7 +245,7 @@
   {
    "name": "Tang Tang Krampulang",
    "price": "14.64",
-   "on": true,
+   "on": false,
    "usd": 0.3,
    "rank": 26,
    "own": true,
