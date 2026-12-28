@@ -1,6 +1,6 @@
 {
- "rev": 334,
- "saved": "2026-12-28T23:19:19.855Z",
+ "rev": 335,
+ "saved": "2026-12-28T23:19:22.989Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -784,13 +784,23 @@
   },
   {
    "name": "Giraffe",
-   "price": "",
+   "price": "6878.36",
    "on": true,
-   "usd": 0,
+   "usd": 140.95,
    "rank": 168,
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=5a592ded824f885750c7f71b6c6b71d31321b4a4448becd6b4fa9c7d69a4201e"
+  },
+  {
+   "name": "Meerkat",
+   "price": "150.304",
+   "on": true,
+   "usd": 3.08,
+   "rank": 170,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=553e32455cfeb3443ae9add692faad1af59a1743247204b4d36d5bb65ec58fc8"
   },
   {
    "name": "Shrew",
@@ -963,5 +973,5 @@
    "img": "/api/saved/pic?h=ccdec75edd2361a7500371572ff4c917f21cffc7200a03d489c10a4ba4e64237"
   }
  ],
- "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg\nPig\nFallow Deer\nTilcayo\nLlama\nFrost Phoenix\nRose Dragon\nStrawberry Penguin\nFrost Unicorn\nHyena\nOwlbear\nGiant Panda\nDancing Dragon\nLavender Dragon\nSuper Age-Up Potion\nCandyfloss Chick\nMermicorn\nShrew\nSakura Spirit\nLion Cub\nZombie Buffalo\nGiraffe"
+ "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg\nPig\nFallow Deer\nTilcayo\nLlama\nFrost Phoenix\nRose Dragon\nStrawberry Penguin\nFrost Unicorn\nHyena\nOwlbear\nGiant Panda\nDancing Dragon\nLavender Dragon\nSuper Age-Up Potion\nCandyfloss Chick\nMermicorn\nShrew\nSakura Spirit\nLion Cub\nZombie Buffalo\nGiraffe\nMeerkat"
 }
