@@ -1,6 +1,6 @@
 {
- "rev": 126,
- "saved": "2026-12-28T12:13:37.928Z",
+ "rev": 127,
+ "saved": "2026-12-28T12:14:07.407Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -555,7 +555,7 @@
   {
    "name": "Shark Puppy",
    "price": "267.424",
-   "on": false,
+   "on": true,
    "usd": 5.48,
    "rank": 118,
    "own": false,
@@ -665,7 +665,7 @@
   {
    "name": "Golden Penguin",
    "price": "33.672",
-   "on": false,
+   "on": true,
    "usd": 0.69,
    "rank": 146,
    "own": false,
@@ -675,7 +675,7 @@
   {
    "name": "S'mores Raccoon",
    "price": "62.952",
-   "on": false,
+   "on": true,
    "usd": 1.29,
    "rank": 148,
    "own": false,
@@ -685,7 +685,7 @@
   {
    "name": "Hedgehog",
    "price": "1461.56",
-   "on": false,
+   "on": true,
    "usd": 29.95,
    "rank": 150,
    "own": false,
@@ -695,7 +695,7 @@
   {
    "name": "Alpaca",
    "price": "893.04",
-   "on": false,
+   "on": true,
    "usd": 18.3,
    "rank": 151,
    "own": false,
@@ -705,7 +705,7 @@
   {
    "name": "Ballet Swan",
    "price": "100.04",
-   "on": false,
+   "on": true,
    "usd": 2.05,
    "rank": 155,
    "own": false,
@@ -715,7 +715,7 @@
   {
    "name": "Bat Dragon",
    "price": "12834.4",
-   "on": false,
+   "on": true,
    "usd": 263,
    "rank": 156,
    "own": false,
@@ -725,7 +725,7 @@
   {
    "name": "Flamingo",
    "price": "463.112",
-   "on": false,
+   "on": true,
    "usd": 9.49,
    "rank": 157,
    "own": false,
@@ -735,7 +735,7 @@
   {
    "name": "Meerkat",
    "price": "162.016",
-   "on": false,
+   "on": true,
    "usd": 3.32,
    "rank": 159,
    "own": false,
@@ -745,7 +745,7 @@
   {
    "name": "Blue Dog",
    "price": "287.432",
-   "on": false,
+   "on": true,
    "usd": 5.89,
    "rank": 161,
    "own": false,
@@ -755,7 +755,7 @@
   {
    "name": "Shadow Dragon",
    "price": "9515.512",
-   "on": false,
+   "on": true,
    "usd": 194.99,
    "rank": 163,
    "own": false,
@@ -765,7 +765,7 @@
   {
    "name": "German Shepherd",
    "price": "72.712",
-   "on": false,
+   "on": true,
    "usd": 1.49,
    "rank": 165,
    "own": false,
@@ -775,7 +775,7 @@
   {
    "name": "Sakura Spirit",
    "price": "195.2",
-   "on": false,
+   "on": true,
    "usd": 4,
    "rank": 167,
    "own": false,
@@ -785,7 +785,7 @@
   {
    "name": "Shrew",
    "price": "92.232",
-   "on": false,
+   "on": true,
    "usd": 1.89,
    "rank": 170,
    "own": false,
@@ -795,7 +795,7 @@
   {
    "name": "Zombie Buffalo",
    "price": "105.408",
-   "on": false,
+   "on": true,
    "usd": 2.16,
    "rank": 171,
    "own": false,
@@ -805,7 +805,7 @@
   {
    "name": "Giraffe",
    "price": "6588",
-   "on": false,
+   "on": true,
    "usd": 135,
    "rank": 173,
    "own": false,
@@ -815,7 +815,7 @@
   {
    "name": "Super Age Up Potion",
    "price": "586.088",
-   "on": false,
+   "on": true,
    "usd": 12.01,
    "rank": 174,
    "own": false,
@@ -825,7 +825,7 @@
   {
    "name": "Candyfloss Chick",
    "price": "575.352",
-   "on": false,
+   "on": true,
    "usd": 11.79,
    "rank": 185,
    "own": false,
@@ -835,7 +835,7 @@
   {
    "name": "Dancing Dragon",
    "price": "94.672",
-   "on": false,
+   "on": true,
    "usd": 1.94,
    "rank": 186,
    "own": false,
@@ -845,7 +845,7 @@
   {
    "name": "Giant Panda",
    "price": "3145.16",
-   "on": false,
+   "on": true,
    "usd": 64.45,
    "rank": 188,
    "own": false,
@@ -855,7 +855,7 @@
   {
    "name": "Lion Cub",
    "price": "155.184",
-   "on": false,
+   "on": true,
    "usd": 3.18,
    "rank": 193,
    "own": false,
@@ -865,7 +865,7 @@
   {
    "name": "Mermicorn",
    "price": "666.12",
-   "on": false,
+   "on": true,
    "usd": 13.65,
    "rank": 194,
    "own": false,
@@ -875,7 +875,7 @@
   {
    "name": "Lavender Dragon",
    "price": "30.256",
-   "on": false,
+   "on": true,
    "usd": 0.62,
    "rank": 199,
    "own": false,
@@ -885,7 +885,7 @@
   {
    "name": "Frost Unicorn",
    "price": "357.704",
-   "on": false,
+   "on": true,
    "usd": 7.33,
    "rank": 200,
    "own": false,
@@ -895,7 +895,7 @@
   {
    "name": "Hyena",
    "price": "100.04",
-   "on": false,
+   "on": true,
    "usd": 2.05,
    "rank": 210,
    "own": false,
@@ -905,7 +905,7 @@
   {
    "name": "Strawberry Penguin",
    "price": "209.352",
-   "on": false,
+   "on": true,
    "usd": 4.29,
    "rank": 217,
    "own": false,
@@ -915,7 +915,7 @@
   {
    "name": "Rose Dragon",
    "price": "107.36",
-   "on": false,
+   "on": true,
    "usd": 2.2,
    "rank": 221,
    "own": false,
@@ -925,7 +925,7 @@
   {
    "name": "Owlbear",
    "price": "92.232",
-   "on": false,
+   "on": true,
    "usd": 1.89,
    "rank": 226,
    "own": false,
@@ -935,7 +935,7 @@
   {
    "name": "Llama",
    "price": "73.2",
-   "on": false,
+   "on": true,
    "usd": 1.5,
    "rank": 233,
    "own": false,
@@ -945,7 +945,7 @@
   {
    "name": "Tilcayo",
    "price": "257.664",
-   "on": false,
+   "on": true,
    "usd": 5.28,
    "rank": 234,
    "own": false,
@@ -955,7 +955,7 @@
   {
    "name": "Frost Phoenix",
    "price": "43.432",
-   "on": false,
+   "on": true,
    "usd": 0.89,
    "rank": 248,
    "own": false,
