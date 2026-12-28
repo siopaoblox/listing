@@ -1,6 +1,6 @@
 {
- "rev": 80,
- "saved": "2026-12-28T22:44:56.259Z",
+ "rev": 81,
+ "saved": "2026-12-28T22:44:59.055Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -574,17 +574,17 @@
   },
   {
    "name": "Flowerwood",
-   "price": "223.992",
+   "price": "150",
    "on": true,
-   "usd": 4.59,
+   "usd": 0,
    "rank": 71,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c0f4574f649ea24d297dd045453e1658d87a74624e6a243a446e4d532f582e74"
   },
   {
    "name": "Ornament (2025)",
-   "price": "4",
+   "price": "40",
    "on": true,
    "usd": 0,
    "rank": 72,
