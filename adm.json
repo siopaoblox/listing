@@ -1,6 +1,6 @@
 {
- "rev": 159,
- "saved": "2026-12-28T12:17:36.439Z",
+ "rev": 160,
+ "saved": "2026-12-28T12:17:39.404Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -264,7 +264,7 @@
   },
   {
    "name": "Munchkin Cat",
-   "price": "20",
+   "price": "200",
    "on": true,
    "usd": 0,
    "rank": 50,
@@ -274,12 +274,12 @@
   },
   {
    "name": "Bunny Swirl",
-   "price": "56.12",
+   "price": "20",
    "on": true,
-   "usd": 1.15,
+   "usd": 0,
    "rank": 51,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=6e3b8fcc39e8d8fdb233cf7c5f31a5c4efd8fe6518361db72f500bfb2829534d"
   },
   {
