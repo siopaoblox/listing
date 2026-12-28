@@ -1,6 +1,6 @@
 {
- "rev": 81,
- "saved": "2026-12-28T22:44:59.055Z",
+ "rev": 82,
+ "saved": "2026-12-28T22:45:01.985Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -564,12 +564,12 @@
   },
   {
    "name": "Vampire's Axe (2024)",
-   "price": "1138.016",
+   "price": "1000",
    "on": true,
-   "usd": 23.32,
+   "usd": 0,
    "rank": 68,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=01dd707b78361a1183831ec924d1855524287972560bee7b2fd9324e3bff5626"
   },
   {
