@@ -1,6 +1,6 @@
 {
- "rev": 89,
- "saved": "2026-12-28T22:45:32.968Z",
+ "rev": 90,
+ "saved": "2026-12-28T22:45:35.588Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -734,12 +734,12 @@
   },
   {
    "name": "Pearl",
-   "price": "73.2",
+   "price": "40",
    "on": true,
-   "usd": 1.5,
+   "usd": 0,
    "rank": 103,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5974ea6f82d753777770d1693884085ba12c42d33e79065316cd4fc523f15500"
   },
   {
