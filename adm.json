@@ -1,6 +1,6 @@
 {
- "rev": 381,
- "saved": "2026-12-28T23:24:23.721Z",
+ "rev": 382,
+ "saved": "2026-12-28T23:24:37.069Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -481,26 +481,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=da0afca9d945ae6a34694d34aa90ae6b5fe31c25af197edc9725a194a3a9b2bf"
-  },
-  {
-   "name": "Alley Cat",
-   "price": "40",
-   "on": true,
-   "usd": 0,
-   "rank": 94,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=e5ccf9a32152c3a3e6dabb2ee8c2d6e50324e0c69a688a5da000f96227971902"
-  },
-  {
-   "name": "Owl",
-   "price": "3200",
-   "on": true,
-   "usd": 0,
-   "rank": 96,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=97a65dfda92579a2a16255d3babe09688584e251bb28b0a084ac250a54e11909"
   },
   {
    "name": "Balloon Unicorn",
