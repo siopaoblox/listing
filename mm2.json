@@ -1,6 +1,6 @@
 {
- "rev": 14,
- "saved": "2026-12-28T21:54:52.160Z",
+ "rev": 15,
+ "saved": "2026-12-28T21:54:55.286Z",
  "items": [
   {
    "name": "Icewing (2018)",
@@ -94,22 +94,22 @@
   },
   {
    "name": "Snowcannon (2025)",
-   "price": "893.04",
+   "price": "800",
    "on": true,
-   "usd": 18.3,
+   "usd": 0,
    "rank": 13,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=de99e941cf7da6d49b39dcea45fe909faafb1b7488e5232dc0e0c642e53e3966"
   },
   {
    "name": "Sugar (2015)",
-   "price": "49.288",
+   "price": "25",
    "on": true,
-   "usd": 1.01,
+   "usd": 0,
    "rank": 14,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=17d32e24549f447f7f2e73b2db024c771cb3dc58577f8ed6a52a4caf98383940"
   },
   {
