@@ -1,6 +1,6 @@
 {
- "rev": 286,
- "saved": "2026-12-28T23:09:57.303Z",
+ "rev": 287,
+ "saved": "2026-12-28T23:09:59.731Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -51,6 +51,16 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=3ab1237e54b488c7c177a7d106be41dae5f4e64133b3b5887ac4e77cbe02ac8c"
+  },
+  {
+   "name": "Dragonfruit Fox",
+   "price": "30.256",
+   "on": true,
+   "usd": 0.62,
+   "rank": 14,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=9393bcf15742f5227f5e311494d00127fc43129dab07a1d596d7f0ff2b7d9b8a"
   },
   {
    "name": "Turtle",
