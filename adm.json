@@ -1,6 +1,6 @@
 {
- "rev": 123,
- "saved": "2026-12-28T11:52:45.835Z",
+ "rev": 124,
+ "saved": "2026-12-28T12:09:46.430Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -295,7 +295,7 @@
   {
    "name": "Reindeer",
    "price": "27.816",
-   "on": false,
+   "on": true,
    "usd": 0.57,
    "rank": 53,
    "own": false,
@@ -305,7 +305,7 @@
   {
    "name": "Flash Weasel",
    "price": "60.024",
-   "on": false,
+   "on": true,
    "usd": 1.23,
    "rank": 63,
    "own": false,
@@ -315,7 +315,7 @@
   {
    "name": "Elephant",
    "price": "360.632",
-   "on": false,
+   "on": true,
    "usd": 7.39,
    "rank": 64,
    "own": false,
@@ -325,7 +325,7 @@
   {
    "name": "goose",
    "price": "926.712",
-   "on": false,
+   "on": true,
    "usd": 18.99,
    "rank": 65,
    "own": false,
@@ -375,7 +375,7 @@
   {
    "name": "Crocodile",
    "price": "306.464",
-   "on": false,
+   "on": true,
    "usd": 6.28,
    "rank": 71,
    "own": false,
@@ -385,7 +385,7 @@
   {
    "name": "Peppermint Penguin",
    "price": "607.072",
-   "on": false,
+   "on": true,
    "usd": 12.44,
    "rank": 73,
    "own": false,
@@ -405,7 +405,7 @@
   {
    "name": "Chicken",
    "price": "63.928",
-   "on": false,
+   "on": true,
    "usd": 1.31,
    "rank": 76,
    "own": false,
@@ -415,7 +415,7 @@
   {
    "name": "Dalmatian",
    "price": "1220",
-   "on": false,
+   "on": true,
    "usd": 25,
    "rank": 79,
    "own": false,
@@ -425,7 +425,7 @@
   {
    "name": "Parrot",
    "price": "3123.2",
-   "on": false,
+   "on": true,
    "usd": 64,
    "rank": 83,
    "own": false,
@@ -435,7 +435,7 @@
   {
    "name": "Harp Seal",
    "price": "48.312",
-   "on": false,
+   "on": true,
    "usd": 0.99,
    "rank": 86,
    "own": false,
