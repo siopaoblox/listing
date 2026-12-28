@@ -102,7 +102,7 @@ const getPage = (game, page) => cached(game.id + ':' + page, async () => {
   const r = await eldo(PRODUCTS + '?' + p);
   if (!r.ok) throw new Error('Eldorado answered HTTP ' + r.status);
   const j = JSON.parse((await r.text()).replace(/([:\[,]\s*)(\d{15,})(?=\s*[,}\]])/g, '$1"$2"'));
-  return { totalPages: j.totalPages || 1, raw: j.results || [], items: (j.results || []).map(x => ({ slug: slugOf(x), name: x.name, amt: x.fromPrice && x.fromPrice.amount, cur: (x.fromPrice && x.fromPrice.currency) || 'USD', rarity: x.rarity && x.rarity.name })) };
+  return { totalPages: j.totalPages || 1, raw: j.results || [], items: (j.results || []).map(x => ({ slug: slugOf(x), name: x.name, img: (x.image && x.image.name) || '', amt: x.fromPrice && x.fromPrice.amount, cur: (x.fromPrice && x.fromPrice.currency) || 'USD', rarity: x.rarity && x.rarity.name })) };
 });
 
 // ---- Exact price: the cheapest offer on each item's own Eldorado page ----
@@ -432,6 +432,22 @@ http.createServer(async (req, res) => {
         throw new Error('no photo');
       }, 86400000);
       res.setHeader('content-type', b.type); res.setHeader('cache-control', 'public, max-age=86400'); res.end(b.data);
+    } catch (e) { res.statusCode = 502; res.end('no photo'); }
+    return;
+  }
+  if (u.pathname === '/api/itempic') {
+    // Eldorado item photo for the "Add pet" button, passed through this site so the picture page is allowed to save it.
+    const f = u.searchParams.get('f') || '', game = gameOf(u.searchParams.get('game'));
+    if (!/^[^\/\\]{1,150}\.(?:png|webp|jpe?g)$/i.test(f)) { res.statusCode = 400; return res.end('bad name'); }
+    try {
+      const b = await cached('item:' + game.id + ':' + f, async () => {
+        for (const v of ['v10', 'v11', 'v12', 'v9']) {   // Eldorado's photo folder; the number goes up now and then
+          const r = await fetch('https://assetsdelivery.eldorado.gg/v7/_assets_/items/' + v + '/' + game.id + '/products/' + encodeURIComponent(f) + '?w=300', { headers: { 'user-agent': HEADERS['user-agent'] } });
+          if (r.ok && /^image\//.test(r.headers.get('content-type') || '')) return { type: r.headers.get('content-type'), data: Buffer.from(await r.arrayBuffer()) };
+        }
+        throw new Error('no photo');
+      }, 86400000);
+      res.setHeader('content-type', b.type); res.setHeader('x-content-type-options', 'nosniff'); res.setHeader('cache-control', 'public, max-age=86400'); res.end(b.data);
     } catch (e) { res.statusCode = 502; res.end('no photo'); }
     return;
   }

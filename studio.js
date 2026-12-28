@@ -1,4 +1,5 @@
 // Design buttons for every picture page: background, watermark, prices and lines, see-through photos.
+// At the end of this file: the Add pet button.
 // Loaded after sync.js. Uses the page's pets, imgs, load, list, draw, save, norm. The design is the same on all pages and devices.
 {
   const PAGE = document.querySelector('script[data-page]').dataset.page, KEY = 'studio';
@@ -179,4 +180,99 @@
   document.addEventListener('websaved', () => { if (!connected || sync.dirty) { connected = true; share(); } });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) later(); });
   paint(); draw();
+}
+
+// ---------- Add pet button: type a name, tap it, and the photo and price go into the picture by themselves ----------
+{
+  const PAGE = document.querySelector('script[data-page]').dataset.page, GAME = { adm: 'adoptme', mm2: 'mm2', sab: 'sab' }[PAGE];   // Pet Wear and Toys use their own hot list
+  const WHAT = PAGE === 'adm' ? 'pet' : 'item';
+  const open = document.createElement('button'); open.type = 'button'; open.id = 'ap-open'; open.textContent = '+ Add ' + WHAT; open.setAttribute('aria-expanded', 'false');
+  $('all').before(open);
+  const box = document.createElement('form'); box.id = 'ap'; box.hidden = true; box.autocomplete = 'off';
+  box.innerHTML = `<style>
+#ap-open,#ap-go{background:#3cf0c5;color:#000;border-color:#3cf0c5}
+#ap{border:2px solid #3cf0c5;border-radius:12px;padding:10px 12px;margin:8px 0;background:#1b1b2b}
+#ap[hidden]{display:none}
+.ap-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#ap-name{flex:1 1 200px;min-width:0}#ap-price{width:150px}
+#ap-hits{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin-top:8px}
+#ap-hits button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;font-size:13px}
+#ap-hits img{width:100%;height:70px;object-fit:contain;background:#e7e0d5;border-radius:8px}
+#ap-say{display:block;margin-top:8px;color:#3cf0c5}
+</style><div class="ap-row"><input type="text" id="ap-name" placeholder="${WHAT === 'pet' ? 'Pet' : 'Item'} name" aria-label="${WHAT === 'pet' ? 'Pet' : 'Item'} name"><input type="text" id="ap-price" inputmode="decimal" placeholder="Price (optional)" aria-label="Price, optional"><button id="ap-go">Add</button></div><div id="ap-hits"></div><span id="ap-say" role="status"></span>`;
+  document.querySelector('.bar').after(box);
+  const field = $('ap-name'), price = $('ap-price'), say = t => { $('ap-say').textContent = t; };
+
+  // ----- every name and photo there is -----
+  let all = [], loading = null, complete = false;
+  function names() {
+    if (complete) return Promise.resolve();
+    return loading = loading || (async () => {
+      if (!GAME) { if (!HOT.length) await loadHot(); all = HOT.map(x => ({ name: x.name, rank: x.rank, src: x.img ? pic(x) : '' })); }
+      else for (let from = 1, total = 1, got = []; from <= total;) {
+        const r = await fetch('/api/items?game=' + GAME + '&from=' + from + '&to=' + (from + 2)), j = await r.json();
+        if (!r.ok) throw new Error(j.error || 'Request failed');
+        j.items.forEach(i => got.push({ name: i.name, rank: got.length + 1, src: i.img ? '/api/itempic?game=' + GAME + '&f=' + encodeURIComponent(i.img) : '' }));
+        all = got; from = j.to + 1; total = j.totalPages; hits();
+      }
+      complete = true;
+    })().finally(() => { loading = null; });
+  }
+  const exact = q => all.find(x => norm(x.name) === norm(q));
+  // Names that start with what you typed first, then names that have it anywhere; for a typing mistake, names with one of the words.
+  function search(q) {
+    const k = norm(q); if (!k) return [];
+    const found = all.filter(x => norm(x.name).includes(k)).sort((a, b) => (norm(b.name) === k) - (norm(a.name) === k) || norm(b.name).startsWith(k) - norm(a.name).startsWith(k));
+    if (found.length || !complete) return found.slice(0, 8);
+    const w = q.toLowerCase().split(/[^a-z0-9]+/).filter(s => s.length > 2), score = x => w.filter(s => norm(x.name).includes(s)).length;
+    return all.filter(score).sort((a, b) => score(b) - score(a)).slice(0, 8);
+  }
+  function hits() {
+    $('ap-hits').replaceChildren(...search(field.value).map(x => {
+      const b = document.createElement('button'), im = document.createElement('img'), t = document.createElement('span');
+      b.type = 'button'; im.alt = ''; im.loading = 'lazy'; if (x.src) im.src = x.src; t.textContent = x.name; b.append(im, t); b.onclick = () => add(x); return b;
+    }));
+  }
+
+  // ----- put it in the picture -----
+  // Eldorado photo, made small and kept with your items like an uploaded one, so every device gets it.
+  async function photo(src) {
+    const i = new Image(); i.src = src; await i.decode();
+    const k = Math.min(1, 200 / Math.max(i.width, i.height)), c = document.createElement('canvas'); c.width = i.width * k; c.height = i.height * k;
+    c.getContext('2d').drawImage(i, 0, 0, c.width, c.height); return c.toDataURL('image/webp', .85);
+  }
+  const idle = async () => { while (busy) await new Promise(r => setTimeout(r, 300)); };   // a price check may be running already
+  async function add(x) {
+    const typed = price.value.trim(), same = () => pets.find(p => norm(p.name) === norm(x.name));
+    field.value = price.value = ''; hits(); field.focus(); say('Adding ' + x.name + '...');
+    let img = '', noPhoto = false; const had = same();
+    if (!(had && had.img) && x.src) try { img = GAME ? await photo(x.src) : x.src; } catch (e) { noPhoto = true; }
+    let p = same(); const old = !!p;
+    if (!p) { p = { id: nid(), name: x.name, price: '', on: true, img: '' }; pets.push(p); }
+    p.on = true; if (!p.rank && x.rank) p.rank = x.rank;
+    if (img && !p.img) { p.img = img; if (GAME) p.own = true; delete imgs[p.id]; }
+    if (typed) { p.price = typed; p.usd = 0; p.hand = true; }
+    // Keep "My items and prices" the same as the picture, when you use that list.
+    const mine = $('mine'), lines = mine.value.split('\n').map(l => norm(l.replace(/[\s,:=]+\d[\d.,]*k?\s*$/i, '')));
+    if (mine.value.trim() && !lines.includes(norm(x.name))) { mine.value = mine.value.trimEnd() + '\n' + x.name + (typed ? ' ' + typed : ''); mine.dispatchEvent(new Event('input')); }
+    $('q').value = ''; applyPrices(); refresh();
+    const done = x.name + (old ? ' was already in your list. It is in the picture now.' : ' is in the picture now.') + (noPhoto ? ' Its photo did not load: add one with the "Add ' + WHAT + ' pictures" button.' : '');
+    if (!needs(p)) return say(done);
+    say(done + ' Getting its price from Eldorado...');
+    await idle(); if (needs(p)) await getEldorado();
+    const now = same(); if (now) say(done + (needs(now) ? ' Eldorado has no price for it: type one in its price box.' : ' Price: ' + now.price + '.'));
+  }
+
+  open.onclick = () => { box.hidden = !box.hidden; open.setAttribute('aria-expanded', !box.hidden); if (!box.hidden) { field.focus(); ready(); } };
+  const ready = async () => { try { if (!complete) { say('Loading names from Eldorado...'); await names(); if ($('ap-say').textContent.startsWith('Loading names')) say('Type a name, then tap the photo to add it.'); hits(); } return true; } catch (e) { say('Could not load the names: ' + e.message + '. Try again in a minute.'); return false; } };
+  let wait; field.oninput = () => { clearTimeout(wait); wait = setTimeout(hits, 200); };
+  box.onsubmit = async e => {
+    e.preventDefault(); const q = field.value.trim(); if (!q) return say('Type a name first.');
+    let x = exact(q), ok; if (!x) { const all = ready().then(v => { ok = v; }); while (!x && ok === undefined) { await Promise.race([all, new Promise(r => setTimeout(r, 200))]); x = exact(q); } if (!x && !ok) return; }   // go on as soon as this name is there
+    if (field.value.trim() !== q) return;   // you typed something else, or tapped a photo, while the names were loading
+    if (x) return add(x);
+    const f = search(q); hits();
+    if (f.length === 1) return add(f[0]);
+    say(f.length ? 'Which one? Tap its photo.' : 'Nothing on Eldorado is called "' + q + '". Check the spelling.');
+  };
 }
