@@ -1,7 +1,17 @@
 {
- "rev": 18,
- "saved": "2026-12-28T22:20:07.847Z",
+ "rev": 19,
+ "saved": "2026-12-28T22:22:29.899Z",
  "items": [
+  {
+   "name": "Lollipop (2026)",
+   "price": "189.344",
+   "on": true,
+   "usd": 3.88,
+   "rank": 1,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=7794305ca6c9deb20fb004c14306c9440ae0eaadde2f77ae1b2da21c27cf4141"
+  },
   {
    "name": "Icewing (2018)",
    "price": "23.912",
@@ -803,5 +813,5 @@
    "img": "/api/saved/pic?h=0d32ddd3684dd8bb86865f3baa493385b572ef806442912cdb561818b3101997"
   }
  ],
- "mine": "Harvester"
+ "mine": "Harvester\nLollipop (2026)"
 }
