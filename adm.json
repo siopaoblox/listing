@@ -1,11 +1,11 @@
 {
- "rev": 119,
- "saved": "2026-12-28T11:52:23.386Z",
+ "rev": 120,
+ "saved": "2026-12-28T11:52:37.951Z",
  "items": [
   {
    "name": "Ride Potion",
    "price": "18.056",
-   "on": false,
+   "on": true,
    "usd": 0.37,
    "rank": 2,
    "own": false,
@@ -15,7 +15,7 @@
   {
    "name": "Fly Potion",
    "price": "38.552",
-   "on": false,
+   "on": true,
    "usd": 0.79,
    "rank": 4,
    "own": false,
@@ -25,7 +25,7 @@
   {
    "name": "Strawberry Hatchlings",
    "price": "190.32",
-   "on": false,
+   "on": true,
    "usd": 3.9,
    "rank": 5,
    "own": false,
@@ -35,7 +35,7 @@
   {
    "name": "Unicorn",
    "price": "21.472",
-   "on": false,
+   "on": true,
    "usd": 0.44,
    "rank": 7,
    "own": false,
@@ -45,7 +45,7 @@
   {
    "name": "Dango Penguins",
    "price": "26.352",
-   "on": false,
+   "on": true,
    "usd": 0.54,
    "rank": 11,
    "own": false,
@@ -55,7 +55,7 @@
   {
    "name": "Dragonfruit Fox",
    "price": "32.208",
-   "on": false,
+   "on": true,
    "usd": 0.66,
    "rank": 14,
    "own": false,
@@ -65,7 +65,7 @@
   {
    "name": "Strawberry Shortcake Bat Dragon",
    "price": "882.792",
-   "on": false,
+   "on": true,
    "usd": 18.09,
    "rank": 15,
    "own": false,
@@ -75,7 +75,7 @@
   {
    "name": "Turtle",
    "price": "507.52",
-   "on": false,
+   "on": true,
    "usd": 10.4,
    "rank": 16,
    "own": false,
@@ -85,7 +85,7 @@
   {
    "name": "Kangaroo",
    "price": "413.824",
-   "on": false,
+   "on": true,
    "usd": 8.48,
    "rank": 17,
    "own": false,
@@ -95,7 +95,7 @@
   {
    "name": "Frost Fury",
    "price": "165.432",
-   "on": false,
+   "on": true,
    "usd": 3.39,
    "rank": 18,
    "own": false,
@@ -105,7 +105,7 @@
   {
    "name": "Cow",
    "price": "680.76",
-   "on": false,
+   "on": true,
    "usd": 13.95,
    "rank": 19,
    "own": false,
@@ -115,7 +115,7 @@
   {
    "name": "Candicorn",
    "price": "389.912",
-   "on": false,
+   "on": true,
    "usd": 7.99,
    "rank": 25,
    "own": false,
@@ -125,7 +125,7 @@
   {
    "name": "Aussie Egg",
    "price": "108.336",
-   "on": false,
+   "on": true,
    "usd": 2.22,
    "rank": 26,
    "own": false,
@@ -964,10 +964,10 @@
   },
   {
    "name": "Aurelicorn",
-   "price": "",
+   "price": "191.784",
    "on": true,
-   "usd": 0,
-   "rank": 0,
+   "usd": 3.93,
+   "rank": 303,
    "own": false,
    "hand": false,
    "img": ""
