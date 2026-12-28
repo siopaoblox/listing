@@ -1,6 +1,6 @@
 {
- "rev": 27,
- "saved": "2026-12-28T22:38:34.986Z",
+ "rev": 28,
+ "saved": "2026-12-28T22:38:50.974Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -201,6 +201,16 @@
    "own": false,
    "hand": false,
    "img": "/api/saved/pic?h=f4e7f9b8e0a42e468c91e8cb0c5edd98877528e38ad1046fb8649dbe3f4835f0"
+  },
+  {
+   "name": "Frosting (2026)",
+   "price": "190.808",
+   "on": true,
+   "usd": 3.91,
+   "rank": 23,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=2b7ab2a85a58f6a4869c6b78210135b792006b34263fbdb79fe575e39392623b"
   },
   {
    "name": "Red Luger (2015)",
@@ -833,5 +843,5 @@
    "img": "/api/saved/pic?h=0d32ddd3684dd8bb86865f3baa493385b572ef806442912cdb561818b3101997"
   }
  ],
- "mine": "Harvester\nLollipop (2026)\nGingerspray (2026)\nIcing (2026)"
+ "mine": "Harvester\nLollipop (2026)\nGingerspray (2026)\nIcing (2026)\nFrosting (2026)"
 }
