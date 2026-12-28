@@ -1,6 +1,6 @@
 {
- "rev": 299,
- "saved": "2026-12-28T23:10:59.443Z",
+ "rev": 300,
+ "saved": "2026-12-28T23:11:02.408Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -101,16 +101,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=12e0b083b73c01c2d9f3651423a497a3a5a8eaabbaff8d637ee23a2ddda2d179"
-  },
-  {
-   "name": "Cow",
-   "price": "600",
-   "on": true,
-   "usd": 0,
-   "rank": 20,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=ad00aad3725a1694d0dcb5c40697a657b1cc7aac2d124d2b1910713e9d3b8203"
   },
   {
    "name": "Candicorn",
