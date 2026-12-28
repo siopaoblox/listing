@@ -1,6 +1,6 @@
 {
- "rev": 213,
- "saved": "2026-12-28T12:32:44.112Z",
+ "rev": 214,
+ "saved": "2026-12-28T12:56:08.537Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -154,7 +154,7 @@
   },
   {
    "name": "Chocolate Chip Bat Dragon",
-   "price": "765",
+   "price": "700",
    "on": true,
    "usd": 0,
    "rank": 32,
