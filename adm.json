@@ -1,6 +1,6 @@
 {
- "rev": 256,
- "saved": "2026-12-28T22:03:03.264Z",
+ "rev": 257,
+ "saved": "2026-12-28T22:03:19.760Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -704,22 +704,22 @@
   },
   {
    "name": "Alpaca",
-   "price": "771.04",
+   "price": "650",
    "on": true,
-   "usd": 15.8,
+   "usd": 0,
    "rank": 152,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e323b0e555bf7c16d0ec4934b90ea590bbc891991c1fc1c4972a877355f64675"
   },
   {
    "name": "Bat Dragon",
-   "price": "12931.512",
+   "price": "11000",
    "on": true,
-   "usd": 264.99,
+   "usd": 0,
    "rank": 156,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8b2071f55520c69ed28d6660f6921b991076ad3b2745cc0020a5aedfa93d3848"
   },
   {
