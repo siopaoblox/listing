@@ -1,6 +1,6 @@
 {
- "rev": 107,
- "saved": "2026-12-28T22:50:57.243Z",
+ "rev": 108,
+ "saved": "2026-12-28T23:00:50.984Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -193,11 +193,21 @@
    "img": "/api/saved/pic?h=70ffbe6ad371a7c8fb8a053646d8a20a7f1741e8e539cc09683f639f6ff62f62"
   },
   {
+   "name": "Emberbow (2026)",
+   "price": "513.376",
+   "on": true,
+   "usd": 10.52,
+   "rank": 21,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=0773caaf45fa67fe7e47721539c362c5ab8893f6c3659d88b15fd09647be7366"
+  },
+  {
    "name": "Lightbringer",
    "price": "25",
    "on": true,
    "usd": 0,
-   "rank": 21,
+   "rank": 22,
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=f4e7f9b8e0a42e468c91e8cb0c5edd98877528e38ad1046fb8649dbe3f4835f0"
@@ -353,24 +363,24 @@
    "img": "/api/saved/pic?h=9b2c9ff726f299b3f29e173e60ff1c24ac15ed9b48555449b3b2ec545ba24557"
   },
   {
-   "name": "Watergun",
-   "price": "90",
+   "name": "Snow Dagger (2025)",
+   "price": "200",
    "on": true,
    "usd": 0,
    "rank": 39,
    "own": false,
    "hand": true,
-   "img": "/api/saved/pic?h=5a81390ddbcc12cb95c1c7514cebcf350bbbaa6dfff64a36cd9a16d78cf3785b"
+   "img": "/api/saved/pic?h=9c6073593444a01f44e25537ef37a9bac3e88a6f8dc4ba8af70253653ae22c51"
   },
   {
-   "name": "Snow Dagger (2025)",
-   "price": "200",
+   "name": "Watergun",
+   "price": "90",
    "on": true,
    "usd": 0,
    "rank": 40,
    "own": false,
    "hand": true,
-   "img": "/api/saved/pic?h=9c6073593444a01f44e25537ef37a9bac3e88a6f8dc4ba8af70253653ae22c51"
+   "img": "/api/saved/pic?h=5a81390ddbcc12cb95c1c7514cebcf350bbbaa6dfff64a36cd9a16d78cf3785b"
   },
   {
    "name": "Deathshard",
@@ -417,7 +427,7 @@
    "price": "25",
    "on": true,
    "usd": 0,
-   "rank": 46,
+   "rank": 47,
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=c6fb05ace6a168b0fc1ce25a0641b9cfba8c115eca51ac0e47d492af152a5025"
@@ -427,7 +437,7 @@
    "price": "9.76",
    "on": false,
    "usd": 0.2,
-   "rank": 47,
+   "rank": 48,
    "own": false,
    "hand": false,
    "img": "/api/saved/pic?h=e8e2698bb786f4ac7e2850a316a9fbfa8609c4d34b7aa456885635abf9492964"
@@ -583,24 +593,24 @@
    "img": "/api/saved/pic?h=2baa75fdffd2c9711eed0acfa0abd2abe8852fabd2b8fe64890bef86344de620"
   },
   {
-   "name": "Flowerwood",
-   "price": "150",
+   "name": "Ornament (2025)",
+   "price": "40",
    "on": true,
    "usd": 0,
    "rank": 71,
    "own": false,
    "hand": true,
-   "img": "/api/saved/pic?h=c0f4574f649ea24d297dd045453e1658d87a74624e6a243a446e4d532f582e74"
+   "img": "/api/saved/pic?h=edc024bc3d11d1ff1f67afc87bb3ffa8ea484654637880e7a8d68c44b5f44ab1"
   },
   {
-   "name": "Ornament (2025)",
-   "price": "40",
+   "name": "Flowerwood",
+   "price": "150",
    "on": true,
    "usd": 0,
    "rank": 72,
    "own": false,
    "hand": true,
-   "img": "/api/saved/pic?h=edc024bc3d11d1ff1f67afc87bb3ffa8ea484654637880e7a8d68c44b5f44ab1"
+   "img": "/api/saved/pic?h=c0f4574f649ea24d297dd045453e1658d87a74624e6a243a446e4d532f582e74"
   },
   {
    "name": "Elderwood Blade (2022)",
@@ -637,7 +647,7 @@
    "price": "300",
    "on": true,
    "usd": 0,
-   "rank": 79,
+   "rank": 81,
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=35a3d9f8f6ef707c332bd8501916ba32cd81254ed0464e8270ae337d9c204d53"
@@ -663,24 +673,24 @@
    "img": "/api/saved/pic?h=60096f2c65b56fa59f613d721b8f10baa0f11bd75d3caa63e1f3f1580816ab29"
   },
   {
-   "name": "Ocean",
-   "price": "150",
+   "name": "Rainbow Gun",
+   "price": "300",
    "on": true,
    "usd": 0,
    "rank": 86,
    "own": false,
    "hand": true,
-   "img": "/api/saved/pic?h=24b727be2e88c4d0cbf60c0eba8fd4261bd7e90498474f41263d52323ba53f01"
+   "img": "/api/saved/pic?h=32bafff347157463ad907468411ff133afe99ebb92c1aeeed8631f3dbccf2f27"
   },
   {
-   "name": "Rainbow Gun",
-   "price": "300",
+   "name": "Ocean",
+   "price": "150",
    "on": true,
    "usd": 0,
    "rank": 87,
    "own": false,
    "hand": true,
-   "img": "/api/saved/pic?h=32bafff347157463ad907468411ff133afe99ebb92c1aeeed8631f3dbccf2f27"
+   "img": "/api/saved/pic?h=24b727be2e88c4d0cbf60c0eba8fd4261bd7e90498474f41263d52323ba53f01"
   },
   {
    "name": "Darksword (2023)",
@@ -717,7 +727,7 @@
    "price": "50",
    "on": true,
    "usd": 0,
-   "rank": 96,
+   "rank": 97,
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=e885d8311af16095a8499b2dbd305448bf10ac9dff724888eddf161066b0c27e"
@@ -727,7 +737,7 @@
    "price": "300",
    "on": true,
    "usd": 0,
-   "rank": 97,
+   "rank": 98,
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=8e4185a64915d83425e284de0180ab7f0930e1e0a45a6a4c37491d84bf8b25ca"
@@ -747,17 +757,27 @@
    "price": "40",
    "on": true,
    "usd": 0,
-   "rank": 103,
+   "rank": 102,
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=5974ea6f82d753777770d1693884085ba12c42d33e79065316cd4fc523f15500"
+  },
+  {
+   "name": "Alienbeam (2025)",
+   "price": "1700",
+   "on": true,
+   "usd": 0,
+   "rank": 104,
+   "own": false,
+   "hand": true,
+   "img": "/api/saved/pic?h=8878b682a5e97367272526b59b3d529b3391c0b6039506e9635a9df2015c3e05"
   },
   {
    "name": "Australis (2024)",
    "price": "70",
    "on": true,
    "usd": 0,
-   "rank": 104,
+   "rank": 105,
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=cd8ccb075bfbc8d2d945bdc168966260c805853d7cc2f4edf067b917757c22f8"
@@ -767,20 +787,10 @@
    "price": "1200",
    "on": true,
    "usd": 0,
-   "rank": 105,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=d80654c5f3516e39465daf760f00f178e489ff3352169f925f6aaa9df98a130d"
-  },
-  {
-   "name": "Alienbeam (2025)",
-   "price": "1700",
-   "on": true,
-   "usd": 0,
    "rank": 106,
    "own": false,
    "hand": true,
-   "img": "/api/saved/pic?h=8878b682a5e97367272526b59b3d529b3391c0b6039506e9635a9df2015c3e05"
+   "img": "/api/saved/pic?h=d80654c5f3516e39465daf760f00f178e489ff3352169f925f6aaa9df98a130d"
   },
   {
    "name": "Bauble (2024)",
@@ -807,7 +817,7 @@
    "price": "1700",
    "on": true,
    "usd": 0,
-   "rank": 121,
+   "rank": 120,
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=f64b1cedd71f1023906eb606b915c0b6034433eea5de04e51f75bde6ec73430e"
@@ -847,7 +857,7 @@
    "price": "2700",
    "on": true,
    "usd": 0,
-   "rank": 146,
+   "rank": 147,
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=f5393016abe2ee9880db9cfae30bba187a656b4305623137e39e44ac1b5bab05"
@@ -867,11 +877,11 @@
    "price": "500",
    "on": true,
    "usd": 0,
-   "rank": 172,
+   "rank": 170,
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=7768b81ddfb55ad129f49997d029b26bce6c69ae191aece9c904fa9b19aac0b1"
   }
  ],
- "mine": "Harvester\nLollipop (2026)\nGingerspray (2026)\nIcing (2026)\nFrosting (2026)\nCookiegun (2026)\nPeppermint Hammer (2026)\nPixel"
+ "mine": "Harvester\nLollipop (2026)\nGingerspray (2026)\nIcing (2026)\nFrosting (2026)\nCookiegun (2026)\nPeppermint Hammer (2026)\nPixel\nEmberbow (2026)"
 }
