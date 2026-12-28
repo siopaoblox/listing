@@ -1,6 +1,6 @@
 {
- "rev": 125,
- "saved": "2026-12-28T23:07:48.708Z",
+ "rev": 126,
+ "saved": "2026-12-28T23:07:54.675Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -71,6 +71,16 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=283b7ef66cabcb678cdcc352ca20fc508041b979900f23c4b74b8ba1b6cacc94"
+  },
+  {
+   "name": "Bat (2022)",
+   "price": "168.36",
+   "on": true,
+   "usd": 3.45,
+   "rank": 9,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=eda8530f90139e3fa7ea023a3e6074b60f18dbdbb8f9c18a5d61ad8be2e39654"
   },
   {
    "name": "Sands (2026)",
