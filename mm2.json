@@ -1,6 +1,6 @@
 {
- "rev": 52,
- "saved": "2026-12-28T22:42:56.594Z",
+ "rev": 53,
+ "saved": "2026-12-28T22:42:59.032Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -274,12 +274,12 @@
   },
   {
    "name": "Nightblade",
-   "price": "39.528",
+   "price": "25",
    "on": true,
-   "usd": 0.81,
+   "usd": 0,
    "rank": 31,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=da6f6b3d0acc6bf343edafa0cc21b73903bb2e4b7a764d91b09620ac35fb2ab1"
   },
   {
