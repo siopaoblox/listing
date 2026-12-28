@@ -1,6 +1,6 @@
 {
- "rev": 110,
- "saved": "2026-12-28T23:01:07.099Z",
+ "rev": 111,
+ "saved": "2026-12-28T23:01:16.925Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -224,12 +224,12 @@
   },
   {
    "name": "Embersickle (2026)",
-   "price": "113.216",
+   "price": "60",
    "on": true,
-   "usd": 2.32,
+   "usd": 0,
    "rank": 24,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=61df26e82b9b7ddd3e8eceb2a7cf160e953db1635cf3d2f4b23a5fcf420aef9b"
   },
   {
