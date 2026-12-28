@@ -19,8 +19,8 @@ canvas{display:block;width:100%;max-width:1100px;margin:8px auto;border-radius:8
 <p><b>My items and prices</b>: one per line, like <i>Dragon Cannelloni 500</i>. Only these items will be in the picture. Leave the price off to get it from Eldorado.</p>
 <textarea id="mine" rows="6" style="width:100%;box-sizing:border-box;font:inherit;border-radius:10px;padding:8px" placeholder="Dragon Cannelloni 500&#10;Garama and Madundung 50&#10;Hydra Serpent 1.2k"></textarea>
 <p><button id="use">Use my list</button> <span id="res" role="status"></span></p>
-<p>Discount % <input id="disc" type="number" value="20" style="width:80px"> PHP rate <input id="rate" type="number" value="61" step="0.01" style="width:90px"> <button id="eld">Update prices from Eldorado</button> <span id="er" role="status"></span></p>
-<p>Every Steal a Brainrot price comes from Eldorado: the lowest listing price (USD, less discount, times PHP rate). Tick the items you want in the picture. Prices stay the same until you click <b>Update prices from Eldorado</b>. Empty a price box to get the Eldorado price for that one item. Item names must match Eldorado names. Add pictures by uploading files named like the item (for example <i>Dragon Cannelloni.png</i>).</p>
+<p>Discount % <input id="disc" type="number" value="20" style="width:80px"> PHP rate <input id="rate" type="number" value="61" step="0.01" style="width:90px"> Min reviews <input id="minrev" type="number" value="50" min="1" style="width:80px"> <button id="eld">Update prices from Eldorado</button> <span id="er" role="status"></span></p>
+<p>Every Steal a Brainrot price comes from Eldorado: the cheapest offer from a seller with enough reviews (USD, less discount, times PHP rate). Tick the items you want in the picture. Prices stay the same until you click <b>Update prices from Eldorado</b>. Empty a price box to get the Eldorado price for that one item. Item names must match Eldorado names. Add pictures by uploading files named like the item (for example <i>Dragon Cannelloni.png</i>).</p>
 <div id="list"></div>
 <script>
 const BASE=[];
@@ -116,7 +116,7 @@ function refresh(){save();list();draw()}
 $('disc').oninput=$('rate').oninput=()=>{applyPrices(true);refresh()};
 const missing=()=>pets.filter(p=>!find(p));
 // 1) Reads Eldorado's Steal a Brainrot list (Recommended order) until every item's name is found, to get its place in that order.
-// 2) Prices each item from its own cheapest offer. Offers are always in USD; the list price can be in the server's local currency.
+// 2) Prices each item from its own cheapest offer, only from sellers with at least "Min reviews" (never fewer than 1). Offers are always in USD; the list price can be in the server's local currency.
 async function loadEldorado(){
   const R=new Map();let pos=0,from=1,total=Infinity;const max=60;
   while(from<=total&&from<=max&&(from===1||pets.some(p=>!find(p,NM)))){
@@ -126,19 +126,31 @@ async function loadEldorado(){
     pets.forEach(p=>{const a=find(p,R);if(a)p.rank=a});
     from=j.to+1;total=j.totalPages;refresh();
   }
-  const queue=[...new Set(missing().filter(p=>pull||needs(p)).map(p=>find(p,NM)).filter(Boolean))],n=queue.length;let done=0,fail='';
-  await Promise.all(Array.from({length:4},async()=>{
+  const mr=Math.max(parseInt($('minrev').value)||0,1);
+  const queue=[...new Set(missing().filter(p=>pull||needs(p)).map(p=>find(p,NM)).filter(Boolean))],n=queue.length;let done=0,fail='',failed=[];const few=[];
+  const check=()=>Promise.all(Array.from({length:4},async()=>{
     while(queue.length){
       const name=queue.shift();
       try{
-        const r=await fetch('/api/offers?game=sab&q='+encodeURIComponent(name)),j=await r.json();
+        const r=await fetch('/api/offers?game=sab&q='+encodeURIComponent(name)),j=await r.json().catch(()=>{throw new Error('the website was busy (HTTP '+r.status+')')});
         if(!r.ok)throw new Error(j.error||'Request failed');
-        if(j.offers.length)E.set(norm(name),Math.min(...j.offers.map(o=>o.price)));
-      }catch(e){fail=e.message}
+        const ok=j.offers.filter(o=>o.price>0&&o.ratings>=mr);
+        if(ok.length)E.set(norm(name),Math.min(...ok.map(o=>o.price)));
+        else{few.push(name);pets.forEach(p=>{if(p.usd>0&&find(p,NM)===name){p.usd=0;p.price=''}})}  // looked up fine, but no seller has enough reviews
+      }catch(e){fail=e.message;failed.push(name)}
       $('er').textContent='Checked '+(++done)+' of '+n+' items...';
     }
   }));
-  if(fail)$('m').textContent='Some prices failed to load: '+fail+'. Click Update prices from Eldorado.';else $('m').textContent='';
+  await check();
+  // A few lookups can fail when the website is busy or restarting: ask again for only those, up to 3 times.
+  for(const s of [3,8,20]){
+    if(!failed.length)break;
+    $('er').textContent='Trying '+failed.length+' failed lookups again...';
+    await new Promise(r=>setTimeout(r,s*1000));
+    queue.push(...failed);done-=failed.length;fail='';failed=[];
+    await check();
+  }
+  return {mr,few,failed,fail};
 }
 // all=true re-prices every item; otherwise only items that have no Eldorado price yet.
 async function getEldorado(all){
@@ -148,9 +160,10 @@ async function getEldorado(all){
   if(all===true)E.clear();
   $('eld').disabled=true;$('er').textContent='Loading from Eldorado...';
   try{
-    await loadEldorado();applyPrices();refresh();
-    const miss=(pull?missing():pets.filter(needs)).map(p=>p.name);
-    $('er').textContent=(pets.length-miss.length)+' of '+pets.length+' items priced.'+(miss.length?' Not found on Eldorado: '+miss.join(', ')+'.':'');
+    const {mr,few,failed,fail}=await loadEldorado();applyPrices();refresh();
+    const miss=pull?missing():pets.filter(needs),names=l=>l.map(p=>p.name).join(', '),is=l=>p=>l.includes(find(p,NM));
+    const low=miss.filter(is(few)),bad=miss.filter(is(failed)),none=miss.filter(p=>!find(p,NM));
+    $('er').textContent=(pets.length-miss.length)+' of '+pets.length+' items priced.'+(low.length?' No seller with '+mr+' or more reviews: '+names(low)+'.':'')+(none.length?' Not found on Eldorado: '+names(none)+'.':'')+(bad.length?' Could not check (price not changed): '+names(bad)+' ('+fail+'). Click the button again later.':'');
   }catch(e){$('er').textContent='Could not get prices: '+e.message+'. Open this page through npm start.'}
   $('eld').disabled=false;busy=pull=false;swap.clear();
 }

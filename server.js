@@ -121,7 +121,7 @@ function slugOf(x) {
 async function offersFor(item) {
   if (!item.slug) throw new Error('no item page address in the list data');
   return cached('o:' + item.slug, async () => {
-  const q = new URLSearchParams({ pageIndex: 1, pageSize: 10, offerSortingCriterion: 'Price', isAscending: true, useAutoDeliveryScores: true });
+  const q = new URLSearchParams({ pageIndex: 1, pageSize: 50, offerSortingCriterion: 'Price', isAscending: true, useAutoDeliveryScores: true });
   const r = await eldo('https://www.eldorado.gg/api/v1/item-management/products/' + item.slug + '?' + q);
   if (!r.ok) throw new Error('Eldorado answered HTTP ' + r.status);
   return ((await r.json()).results || []).map(o => {
