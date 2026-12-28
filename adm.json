@@ -1,6 +1,6 @@
 {
- "rev": 180,
- "saved": "2026-12-28T12:19:30.726Z",
+ "rev": 181,
+ "saved": "2026-12-28T12:19:37.316Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -504,12 +504,12 @@
   },
   {
    "name": "Owl",
-   "price": "4000.136",
+   "price": "3000",
    "on": true,
-   "usd": 81.97,
+   "usd": 0,
    "rank": 102,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=97a65dfda92579a2a16255d3babe09688584e251bb28b0a084ac250a54e11909"
   },
   {
