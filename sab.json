@@ -1,6 +1,6 @@
 {
- "rev": 2,
- "saved": "2026-12-28T20:49:46.693Z",
+ "rev": 3,
+ "saved": "2026-12-28T20:49:51.787Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -105,7 +105,7 @@
   {
    "name": "Tictac Sahur",
    "price": "21.96",
-   "on": true,
+   "on": false,
    "usd": 0.45,
    "rank": 11,
    "own": true,
@@ -125,7 +125,7 @@
   {
    "name": "Tang Tang Keletang",
    "price": "17.08",
-   "on": true,
+   "on": false,
    "usd": 0.35,
    "rank": 13,
    "own": true,
@@ -135,7 +135,7 @@
   {
    "name": "Money Money Puggy",
    "price": "21.96",
-   "on": true,
+   "on": false,
    "usd": 0.45,
    "rank": 14,
    "own": true,
