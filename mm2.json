@@ -1,6 +1,6 @@
 {
- "rev": 45,
- "saved": "2026-12-28T22:42:24.927Z",
+ "rev": 46,
+ "saved": "2026-12-28T22:42:27.558Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -194,12 +194,12 @@
   },
   {
    "name": "Lightbringer",
-   "price": "43.92",
+   "price": "25",
    "on": true,
-   "usd": 0.9,
+   "usd": 0,
    "rank": 21,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f4e7f9b8e0a42e468c91e8cb0c5edd98877528e38ad1046fb8649dbe3f4835f0"
   },
   {
