@@ -1,6 +1,6 @@
 {
- "rev": 399,
- "saved": "2026-12-28T23:26:27.039Z",
+ "rev": 400,
+ "saved": "2026-12-28T23:26:29.602Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -281,6 +281,16 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=4a8f66a8dfcd631acb3642bc67b1de16e62137945f706b0a97eed3c17d9100bc"
+  },
+  {
+   "name": "Aurelicorn",
+   "price": "260.592",
+   "on": true,
+   "usd": 5.34,
+   "rank": 52,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=dfdf31aee60cc722226e5c1662c23633a89a9f43d700fce9d67b41c5c90b1200"
   },
   {
    "name": "Evil Unicorn",
