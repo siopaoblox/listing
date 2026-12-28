@@ -1,6 +1,6 @@
 {
- "rev": 38,
- "saved": "2026-12-28T22:41:56.094Z",
+ "rev": 39,
+ "saved": "2026-12-28T22:41:59.102Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -94,12 +94,12 @@
   },
   {
    "name": "Batwing (2018)",
-   "price": "67.344",
+   "price": "30",
    "on": true,
-   "usd": 1.38,
+   "usd": 0,
    "rank": 11,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=13ced4f1ad2d3c4768165d99fa34cd5a14828a08bf9413df293e0cd3e8c8d633"
   },
   {
