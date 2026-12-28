@@ -1,6 +1,6 @@
 {
- "rev": 235,
- "saved": "2026-12-28T22:01:18.499Z",
+ "rev": 236,
+ "saved": "2026-12-28T22:01:21.641Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -334,22 +334,22 @@
   },
   {
    "name": "Cryptid",
-   "price": "1824.632",
+   "price": "1500",
    "on": true,
-   "usd": 37.39,
+   "usd": 0,
    "rank": 66,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=37c50386e357c81fae919f82be1e5e055944275cfc5f2d6005493b0cc5e708c2"
   },
   {
    "name": "Evil Unicorn",
-   "price": "1902.712",
+   "price": "1500",
    "on": true,
-   "usd": 38.99,
+   "usd": 0,
    "rank": 67,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a32e08ff92216b1251932609d22a5ac2967536a873949ef6eab93e52d102c5f6"
   },
   {
