@@ -1,6 +1,6 @@
 {
- "rev": 7,
- "saved": "2026-12-28T20:50:17.694Z",
+ "rev": 8,
+ "saved": "2026-12-28T20:50:25.210Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -315,7 +315,7 @@
   {
    "name": "Chicleteira Bicicleteira",
    "price": "9.272",
-   "on": true,
+   "on": false,
    "usd": 0.19,
    "rank": 33,
    "own": true,
@@ -335,7 +335,7 @@
   {
    "name": "Nuclearo Dinossauro",
    "price": "14.152",
-   "on": true,
+   "on": false,
    "usd": 0.29,
    "rank": 35,
    "own": true,
