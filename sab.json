@@ -1,6 +1,6 @@
 {
- "rev": 9,
- "saved": "2026-12-28T20:50:33.208Z",
+ "rev": 10,
+ "saved": "2026-12-28T20:50:36.639Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -375,7 +375,7 @@
   {
    "name": "Globatron",
    "price": "48.312",
-   "on": true,
+   "on": false,
    "usd": 0.99,
    "rank": 39,
    "own": true,
