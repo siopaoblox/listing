@@ -1,6 +1,6 @@
 {
- "rev": 88,
- "saved": "2026-12-28T22:45:30.524Z",
+ "rev": 89,
+ "saved": "2026-12-28T22:45:32.968Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -724,7 +724,7 @@
   },
   {
    "name": "Gingerscope (2023)",
-   "price": "1",
+   "price": "13000",
    "on": true,
    "usd": 0,
    "rank": 100,
