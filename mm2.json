@@ -1,6 +1,6 @@
 {
- "rev": 50,
- "saved": "2026-12-28T22:42:40.477Z",
+ "rev": 51,
+ "saved": "2026-12-28T22:42:54.179Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -244,22 +244,22 @@
   },
   {
    "name": "Laser",
-   "price": "34.648",
+   "price": "20",
    "on": true,
-   "usd": 0.71,
+   "usd": 0,
    "rank": 28,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dc29d137d256c6bdbe5ecc79661a0098bf4d554fc9042e3aedbccab2a32057cf"
   },
   {
    "name": "Corrupt",
-   "price": "274.744",
+   "price": "200",
    "on": true,
-   "usd": 5.63,
+   "usd": 0,
    "rank": 29,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=35745b9372fd2b7b7d419b5a700844a6cd54a2b64c5dfd7c02077bf50480250f"
   },
   {
