@@ -1,6 +1,6 @@
 {
- "rev": 54,
- "saved": "2026-12-28T22:43:05.388Z",
+ "rev": 55,
+ "saved": "2026-12-28T22:43:07.952Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -304,12 +304,12 @@
   },
   {
    "name": "Raygun (2025)",
-   "price": "1968.592",
+   "price": "1700",
    "on": true,
-   "usd": 40.34,
+   "usd": 0,
    "rank": 34,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=6a30abe43fb9e061273227c99128892e290b80a66a96e5c29ecfad1cc8736081"
   },
   {
