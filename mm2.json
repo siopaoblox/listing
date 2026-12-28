@@ -1,6 +1,6 @@
 {
- "rev": 63,
- "saved": "2026-12-28T22:43:33.596Z",
+ "rev": 64,
+ "saved": "2026-12-28T22:43:38.407Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -334,12 +334,12 @@
   },
   {
    "name": "Shark",
-   "price": "28.792",
+   "price": "15",
    "on": true,
-   "usd": 0.59,
+   "usd": 0,
    "rank": 37,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9c3dfd97d6ad6423f35cc0fd5646578a825df1df90cf74c9a01d7c87e6dbbd68"
   },
   {
