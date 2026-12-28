@@ -1,6 +1,6 @@
 {
- "rev": 70,
- "saved": "2026-12-28T22:44:03.929Z",
+ "rev": 71,
+ "saved": "2026-12-28T22:44:06.481Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -504,12 +504,12 @@
   },
   {
    "name": "Cookiecane (2022)",
-   "price": "33.672",
+   "price": "15",
    "on": true,
-   "usd": 0.69,
+   "usd": 0,
    "rank": 57,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c8ebcba9e86d2c7da2725819a114941dea970a3f581d212e42a88819465843b7"
   },
   {
