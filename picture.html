@@ -148,28 +148,37 @@ async function getEldorado(all){
   const ranking=rankPets();
   const mr=Math.max(parseInt($('minrev').value)||0,1);
   if(all===true){E.clear();legacy=false}
-  const queue=pets.filter(p=>norm(p.name)&&!find(p)&&(pull||needs(p))),n=queue.length;let done=0,bad=0,fail='';
+  const queue=pets.filter(p=>norm(p.name)&&!find(p)&&(pull||needs(p))),n=queue.length;let done=0,bad=0,fail='',failed=[];
   $('eld').disabled=true;$('er').textContent='Loading from Eldorado...';
-  try{
-    await Promise.all(Array.from({length:4},async()=>{
+  const check=()=>Promise.all(Array.from({length:4},async()=>{
       while(queue.length){
         const p=queue.shift(),k=norm(p.name);
         try{
-          const r=await fetch('/api/offers?q='+encodeURIComponent(p.name)),j=await r.json();
+          const r=await fetch('/api/offers?q='+encodeURIComponent(p.name)),j=await r.json().catch(()=>{throw new Error('the website was busy (HTTP '+r.status+')')});
           if(!r.ok)throw new Error(j.error||'Request failed');
           const ok=j.offers.filter(o=>norm(o.title)===k&&o.price>0&&o.ratings>=mr);
           if(ok.length)E.set(k,Math.min(...ok.map(o=>o.price)));
           else if(p.usd>0){p.usd=0;p.price=''}  // looked up fine, but no seller has enough reviews
-        }catch(e){bad++;fail=e.message}
+        }catch(e){bad++;fail=e.message;failed.push(p)}
         done++;$('er').textContent='Checked '+done+' of '+n+' pets...';
       }
     }));
+  try{
+    await check();
+    // A few lookups can fail when the website is busy or restarting: ask again for only those, up to 3 times.
+    for(const s of [3,8,20]){
+      if(!bad||(bad===n&&n>1))break;   // everything failed: the old method below takes over
+      $('er').textContent='Trying '+bad+' failed lookups again...';
+      await new Promise(r=>setTimeout(r,s*1000));
+      queue.push(...failed);done-=bad;bad=0;fail='';failed=[];
+      await check();
+    }
     let note='';
     if(n&&bad===n){await legacyLoad();note=' WARNING: the review filter did not work (this server has no working /api/offers: '+fail+'), so these are the lowest prices of any seller.'}
-    else if(bad)note=' '+bad+' lookups failed: '+fail+'.';
+    else if(bad)note=' Could not check (price not changed): '+failed.map(p=>p.name).join(', ')+' ('+fail+'). Click the button again later.';
     await ranking;applyPrices();refresh();
-    const miss=(pull?missing():pets.filter(needs)).map(p=>p.name);
-    $('er').textContent=(pets.length-miss.length)+' of '+pets.length+' pets priced.'+(miss.length?' No qualifying offer found for: '+miss.join(', ')+'.':'')+note;
+    const miss=(pull?missing():pets.filter(needs)).filter(p=>legacy||!failed.includes(p)).map(p=>p.name);
+    $('er').textContent=(pets.length-miss.length-(legacy?0:bad))+' of '+pets.length+' pets priced.'+(miss.length?' No qualifying offer found for: '+miss.join(', ')+'.':'')+note;
   }catch(e){$('er').textContent='Could not get prices: '+e.message+'. Open this page through npm start.'}
   $('eld').disabled=false;busy=pull=false;swap.clear();
 }

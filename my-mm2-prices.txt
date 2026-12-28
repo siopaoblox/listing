@@ -1,0 +1,80 @@
+Icewing (2018) 15
+Harvester (2021) 250
+Icepiercer (2022) 230
+Candy (2015) 110
+Icecream (2026) 70
+Bat (2022) 100
+Batwing (2018) 30
+Sands (2026) 50
+Snowcannon (2025) 800
+Beachy (2026) 50
+Sugar (2015) 25
+Treat (2026) 150
+Heart Wand (2026) 300
+Darkbringer 25
+Icebreaker (2020) 50
+Sweet (2026) 150
+Red Luger (2015) 20
+Lightbringer 20
+Heartblade 40
+Immortal (2026) 80
+Laser 20
+Corrupt 200
+Iceblaster (2020) 20
+Candleflame (2021) 20
+Nightblade 20
+Mortal (2026) 80
+Raygun (2025) 1700
+Elderwood Scythe (2019) 20
+Elderwood Revolver (2019) 20
+Shark 20
+Deathshard 15
+Snow Dagger (2025) 200
+Watergun 100
+Hallowscythe (2020) 20
+Ginger Luger (2018) 20
+Gemstone 10
+Gingerblade (2018) 10
+Black 5
+Spirit (2024) 400
+Blizzard (2025) 200
+Flora 300
+Soul (2024) 350
+Sunset (2025) 550
+Fang 10
+Swirly Gun (2021) 20
+Cookiecane (2022) 20
+Snowstorm (2025) 250
+Flowerwood Gun 170
+Green Luger (2015) 20
+Slasher 10
+Vampire's Axe (2024) 1000
+Flowerwood 200
+Sunrise (2025) 600
+Ornament (2025) 40
+Icebeam (2021) 15
+Ocean 150
+Elderwood Blade (2022) 20
+Waves 150
+Borealis (2024) 50
+Gingerscope (2023) 12500
+Darksword (2023) 1200
+sakura 900
+Celestial (2024) 1800
+Pearlshine 40
+Rainbow Gun 300
+Rainbow 300
+Xenoshot (2025) 300
+Bauble (2024) 700
+Blossom 900
+Darkshot (2023) 1100
+Pearl 50
+Xenoknife (2025) 300
+Australis (2024) 60
+Alienbeam (2025) 1500
+Turkey 1700
+Evergreen (2023) 2500
+Vampire's Gun (2024) 1300
+Evergun (2023) 3000
+Constellation (2024) 2200
+Latte 100
