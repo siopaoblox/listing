@@ -1,6 +1,6 @@
 {
- "rev": 109,
- "saved": "2026-12-28T23:00:56.520Z",
+ "rev": 110,
+ "saved": "2026-12-28T23:01:07.099Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -194,12 +194,12 @@
   },
   {
    "name": "Emberbow (2026)",
-   "price": "513.376",
+   "price": "400",
    "on": true,
-   "usd": 10.52,
+   "usd": 0,
    "rank": 21,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=0773caaf45fa67fe7e47721539c362c5ab8893f6c3659d88b15fd09647be7366"
   },
   {
