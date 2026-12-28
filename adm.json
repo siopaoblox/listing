@@ -1,6 +1,6 @@
 {
- "rev": 326,
- "saved": "2026-12-28T23:17:38.585Z",
+ "rev": 327,
+ "saved": "2026-12-28T23:17:49.710Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -833,6 +833,36 @@
    "img": "/api/saved/pic?h=3a19480b1ea517c57680e3f3a288ed019c57bc61cffc1c85779572293a24ecdb"
   },
   {
+   "name": "Super Age-Up Potion",
+   "price": "450.424",
+   "on": true,
+   "usd": 9.23,
+   "rank": 185,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=3a936a7ca20b0e165224b1485405fc159adad873548c942781eb2ef7075e5038"
+  },
+  {
+   "name": "Candyfloss Chick",
+   "price": "462.624",
+   "on": true,
+   "usd": 9.48,
+   "rank": 187,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=fc1461edd556d6fab50df6a85f723c88e2b1416e93333b7fe3750ef710dcda26"
+  },
+  {
+   "name": "Mermicorn",
+   "price": "631.96",
+   "on": true,
+   "usd": 12.95,
+   "rank": 188,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=aa552a4c7e470a54d451311122f28c68c8a6c507932ac4c16fd8cd354800f1e8"
+  },
+  {
    "name": "Giant Panda",
    "price": "2746.952",
    "on": true,
@@ -943,5 +973,5 @@
    "img": "/api/saved/pic?h=ccdec75edd2361a7500371572ff4c917f21cffc7200a03d489c10a4ba4e64237"
   }
  ],
- "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg\nPig\nFallow Deer\nTilcayo\nLlama\nFrost Phoenix\nRose Dragon\nStrawberry Penguin\nFrost Unicorn\nHyena\nOwlbear\nGiant Panda\nDancing Dragon\nLavender Dragon"
+ "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg\nPig\nFallow Deer\nTilcayo\nLlama\nFrost Phoenix\nRose Dragon\nStrawberry Penguin\nFrost Unicorn\nHyena\nOwlbear\nGiant Panda\nDancing Dragon\nLavender Dragon\nSuper Age-Up Potion\nCandyfloss Chick\nMermicorn"
 }
