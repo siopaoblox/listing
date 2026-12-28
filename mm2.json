@@ -1,6 +1,6 @@
 {
- "rev": 26,
- "saved": "2026-12-28T22:38:19.000Z",
+ "rev": 27,
+ "saved": "2026-12-28T22:38:34.986Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -161,6 +161,16 @@
    "own": false,
    "hand": false,
    "img": "/api/saved/pic?h=cf38a4099506a5c11e761593976afb862e6a0861d4781956e364c9506b8590e4"
+  },
+  {
+   "name": "Icing (2026)",
+   "price": "209.84",
+   "on": true,
+   "usd": 4.3,
+   "rank": 18,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=b98fc0d602b295b56ad2731059b996d966dee11e83f947a23a8746cfe4295f43"
   },
   {
    "name": "Icebreaker (2020)",
@@ -823,5 +833,5 @@
    "img": "/api/saved/pic?h=0d32ddd3684dd8bb86865f3baa493385b572ef806442912cdb561818b3101997"
   }
  ],
- "mine": "Harvester\nLollipop (2026)\nGingerspray (2026)"
+ "mine": "Harvester\nLollipop (2026)\nGingerspray (2026)\nIcing (2026)"
 }
