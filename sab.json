@@ -1,6 +1,6 @@
 {
- "rev": 13,
- "saved": "2026-12-28T20:50:53.503Z",
+ "rev": 14,
+ "saved": "2026-12-28T20:50:57.694Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -405,7 +405,7 @@
   {
    "name": "La Ginger Sekolah",
    "price": "48.312",
-   "on": true,
+   "on": false,
    "usd": 0.99,
    "rank": 42,
    "own": true,
@@ -415,7 +415,7 @@
   {
    "name": "Caylusaurus",
    "price": "97.6",
-   "on": true,
+   "on": false,
    "usd": 2,
    "rank": 43,
    "own": true,
