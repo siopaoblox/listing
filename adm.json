@@ -1,6 +1,6 @@
 {
- "rev": 132,
- "saved": "2026-12-28T12:14:26.717Z",
+ "rev": 133,
+ "saved": "2026-12-28T12:14:29.762Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -255,7 +255,7 @@
   {
    "name": "Polar Bear",
    "price": "63.44",
-   "on": false,
+   "on": true,
    "usd": 1.3,
    "rank": 49,
    "own": false,
@@ -265,7 +265,7 @@
   {
    "name": "Munchkin Cat",
    "price": "265.96",
-   "on": false,
+   "on": true,
    "usd": 5.45,
    "rank": 50,
    "own": false,
@@ -275,7 +275,7 @@
   {
    "name": "Bunny Swirl",
    "price": "53.68",
-   "on": false,
+   "on": true,
    "usd": 1.1,
    "rank": 51,
    "own": false,
@@ -285,7 +285,7 @@
   {
    "name": "Frost Dragon",
    "price": "4823.88",
-   "on": false,
+   "on": true,
    "usd": 98.85,
    "rank": 52,
    "own": false,
