@@ -1,6 +1,6 @@
 {
- "rev": 204,
- "saved": "2026-12-28T12:21:34.548Z",
+ "rev": 205,
+ "saved": "2026-12-28T12:21:40.598Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -794,22 +794,22 @@
   },
   {
    "name": "Zombie Buffalo",
-   "price": "86.376",
+   "price": "70",
    "on": true,
-   "usd": 1.77,
+   "usd": 0,
    "rank": 171,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d262ea867ccb88f6667164b7896e9856d87bf73bd9716fc16a0e99a00db70d4a"
   },
   {
    "name": "Giraffe",
-   "price": "6846.152",
+   "price": "5000",
    "on": true,
-   "usd": 140.29,
+   "usd": 0,
    "rank": 173,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a445dcf1197fde86b559b70ec623f1c77ce339e591527eb594e1bee0c0782ea5"
   },
   {
