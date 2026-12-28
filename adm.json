@@ -1,6 +1,6 @@
 {
- "rev": 379,
- "saved": "2026-12-28T23:24:17.980Z",
+ "rev": 380,
+ "saved": "2026-12-28T23:24:20.855Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -451,6 +451,26 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=34880cf2045d27e3c41df3b99f35d15244020a24e81bfd42810d12f248e290fc"
+  },
+  {
+   "name": "Matcha Cat",
+   "price": "114.68",
+   "on": true,
+   "usd": 2.35,
+   "rank": 85,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=fff8d4e3bae4767dca4c776ec6fa800a7e980add0a88bae31055ff78e7e59d17"
+  },
+  {
+   "name": "Pink Cat",
+   "price": "170.312",
+   "on": true,
+   "usd": 3.49,
+   "rank": 89,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=ce735ee3e7fa523776fed404ffbd11b7f69d0d3de04b2efe3c262ddd1a0ed6ed"
   },
   {
    "name": "Alley Cat",
@@ -943,5 +963,5 @@
    "img": "/api/saved/pic?h=ccdec75edd2361a7500371572ff4c917f21cffc7200a03d489c10a4ba4e64237"
   }
  ],
- "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg\nPig\nFallow Deer\nTilcayo\nLlama\nFrost Phoenix\nRose Dragon\nStrawberry Penguin\nFrost Unicorn\nHyena\nOwlbear\nGiant Panda\nDancing Dragon\nLavender Dragon\nSuper Age-Up Potion\nCandyfloss Chick\nMermicorn\nShrew\nSakura Spirit\nLion Cub\nZombie Buffalo\nGiraffe\nMeerkat\nBlue Dog\nGerman Shepherd\nShadow Dragon\nAlpaca\nBallet Swan\nBat Dragon\nFlamingo\nGolden Penguin\nHedgehog\nS'mores Raccoon\nLatte Kitsune\nWerewolf\nCorn Doggo\nCupid Dragon\nBorder Collie\nMidnight Dragon\nCrow\nSugar Glider\nGrim Dragon\nLava Dragon\nLion\nChristmas Pudding Pup\nBalloon Unicorn\nMini Pig\nArctic Dusk Dragon\nShark Puppy\nBrown Bear\nHarp Seal"
+ "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg\nPig\nFallow Deer\nTilcayo\nLlama\nFrost Phoenix\nRose Dragon\nStrawberry Penguin\nFrost Unicorn\nHyena\nOwlbear\nGiant Panda\nDancing Dragon\nLavender Dragon\nSuper Age-Up Potion\nCandyfloss Chick\nMermicorn\nShrew\nSakura Spirit\nLion Cub\nZombie Buffalo\nGiraffe\nMeerkat\nBlue Dog\nGerman Shepherd\nShadow Dragon\nAlpaca\nBallet Swan\nBat Dragon\nFlamingo\nGolden Penguin\nHedgehog\nS'mores Raccoon\nLatte Kitsune\nWerewolf\nCorn Doggo\nCupid Dragon\nBorder Collie\nMidnight Dragon\nCrow\nSugar Glider\nGrim Dragon\nLava Dragon\nLion\nChristmas Pudding Pup\nBalloon Unicorn\nMini Pig\nArctic Dusk Dragon\nShark Puppy\nBrown Bear\nHarp Seal\nMatcha Cat\nPink Cat"
 }
