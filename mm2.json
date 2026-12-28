@@ -1,6 +1,6 @@
 {
- "rev": 100,
- "saved": "2026-12-28T22:46:12.391Z",
+ "rev": 101,
+ "saved": "2026-12-28T22:46:18.429Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -814,7 +814,7 @@
   },
   {
    "name": "Vampire's Gun (2024)",
-   "price": "11",
+   "price": "1200",
    "on": true,
    "usd": 0,
    "rank": 131,
