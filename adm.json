@@ -1,6 +1,6 @@
 {
- "rev": 272,
- "saved": "2026-12-28T22:04:13.502Z",
+ "rev": 273,
+ "saved": "2026-12-28T22:04:18.046Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -944,7 +944,7 @@
   },
   {
    "name": "Tilcayo",
-   "price": "1",
+   "price": "120",
    "on": true,
    "usd": 0,
    "rank": 233,
@@ -954,22 +954,22 @@
   },
   {
    "name": "Llama",
-   "price": "61",
+   "price": "30",
    "on": true,
-   "usd": 1.25,
+   "usd": 0,
    "rank": 239,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4615c7b41a55176ca93074d15e273797eeda2d0bcbc033bf855acbfc7312a30d"
   },
   {
    "name": "Frost Phoenix",
-   "price": "42.944",
+   "price": "20",
    "on": true,
-   "usd": 0.88,
+   "usd": 0,
    "rank": 245,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=1c52c953290379a0a871712cbe8209dcbd99347693e3ce9cd2ab4d866257693d"
   }
  ],
