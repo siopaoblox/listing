@@ -1,6 +1,6 @@
 {
- "rev": 7,
- "saved": "2026-12-28T21:54:08.068Z",
+ "rev": 8,
+ "saved": "2026-12-28T21:54:29.112Z",
  "items": [
   {
    "name": "Icewing (2018)",
@@ -34,12 +34,12 @@
   },
   {
    "name": "Candy (2015)",
-   "price": "145.912",
+   "price": "100",
    "on": true,
-   "usd": 2.99,
+   "usd": 0,
    "rank": 5,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=cf7ff36b254be7da8d97749bcc86505773c1b9997d80d0d2e9c23b6094989873"
   },
   {
