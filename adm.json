@@ -1,6 +1,6 @@
 {
- "rev": 411,
- "saved": "2026-12-28T23:27:31.337Z",
+ "rev": 412,
+ "saved": "2026-12-28T23:27:34.517Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -151,26 +151,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=2600d1996543d2403c73127f3881031bfe11edfd65e63f5de85f73f6144fc933"
-  },
-  {
-   "name": "Jester Dragon",
-   "price": "80",
-   "on": true,
-   "usd": 0,
-   "rank": 36,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=dd087c13f567776da7e50c0c7ed428554daca8aa5d68e0fd66e21098e86e81a7"
-  },
-  {
-   "name": "Arctic Reindeer",
-   "price": "850",
-   "on": true,
-   "usd": 0,
-   "rank": 37,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=d122eab36c48feeb51cc9371d81aef4c7c57895a372d50d3888b8adb4554064e"
   },
   {
    "name": "Cerberus",
