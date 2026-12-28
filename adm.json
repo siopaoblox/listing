@@ -1,6 +1,6 @@
 {
- "rev": 281,
- "saved": "2026-12-28T23:09:34.761Z",
+ "rev": 282,
+ "saved": "2026-12-28T23:09:37.412Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -31,6 +31,16 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=dc2d6e2129e751c1a24d1e8356156c4ec36a8b394ab9d24431fd9cc7df28b79e"
+  },
+  {
+   "name": "Unicorn",
+   "price": "20.984",
+   "on": true,
+   "usd": 0.43,
+   "rank": 7,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=0f2c114565faabc72afca76d55f90070eb3c9e5067f3c75688c3c8b3acf4e4ac"
   },
   {
    "name": "Dango Penguins",
@@ -963,5 +973,5 @@
    "img": "/api/saved/pic?h=4615c7b41a55176ca93074d15e273797eeda2d0bcbc033bf855acbfc7312a30d"
   }
  ],
- "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings"
+ "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn"
 }
