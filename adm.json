@@ -1,6 +1,6 @@
 {
- "rev": 228,
- "saved": "2026-12-28T22:00:48.487Z",
+ "rev": 229,
+ "saved": "2026-12-28T22:00:51.577Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -164,7 +164,7 @@
   },
   {
    "name": "Strawberry Tortle",
-   "price": "15",
+   "price": "150",
    "on": true,
    "usd": 0,
    "rank": 33,
@@ -174,12 +174,12 @@
   },
   {
    "name": "Fairy Bat Dragon",
-   "price": "497.76",
+   "price": "400",
    "on": true,
-   "usd": 10.2,
+   "usd": 0,
    "rank": 35,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=363a27d9aa8ef7c25665beed782f36ac4bc51157677de6bb2c25559ff602cdae"
   },
   {
