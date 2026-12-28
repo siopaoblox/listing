@@ -1,6 +1,6 @@
 {
- "rev": 262,
- "saved": "2026-12-28T22:03:35.552Z",
+ "rev": 263,
+ "saved": "2026-12-28T22:03:38.587Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -854,12 +854,12 @@
   },
   {
    "name": "Dancing Dragon",
-   "price": "62.952",
+   "price": "30",
    "on": true,
-   "usd": 1.29,
+   "usd": 0,
    "rank": 190,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ca9273bdca9d2d336fea43bf52ef5f78dff73afc20897c52d743c643964bdf1f"
   },
   {
