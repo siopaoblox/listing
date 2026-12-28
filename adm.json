@@ -1,6 +1,6 @@
 {
- "rev": 221,
- "saved": "2026-12-28T22:00:26.940Z",
+ "rev": 222,
+ "saved": "2026-12-28T22:00:29.754Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -34,7 +34,7 @@
   },
   {
    "name": "Unicorn",
-   "price": "1",
+   "price": "10",
    "on": true,
    "usd": 0,
    "rank": 7,
@@ -44,22 +44,22 @@
   },
   {
    "name": "Dango Penguins",
-   "price": "27.816",
+   "price": "10",
    "on": true,
-   "usd": 0.57,
+   "usd": 0,
    "rank": 11,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=04109e8cad925fe839767d88aa2262d5ec31e590df5728d216ca34f148fc26ee"
   },
   {
    "name": "Dragonfruit Fox",
-   "price": "30.256",
+   "price": "15",
    "on": true,
-   "usd": 0.62,
+   "usd": 0,
    "rank": 13,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fce93f9f0547c2693a840796b282dc5dfb37735c424d79dc7e7e7049d70e3420"
   },
   {
