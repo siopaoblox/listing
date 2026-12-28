@@ -1,6 +1,6 @@
 {
- "rev": 220,
- "saved": "2026-12-28T22:00:23.584Z",
+ "rev": 221,
+ "saved": "2026-12-28T22:00:26.940Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -24,22 +24,22 @@
   },
   {
    "name": "Strawberry Hatchlings",
-   "price": "175.192",
+   "price": "120",
    "on": true,
-   "usd": 3.59,
+   "usd": 0,
    "rank": 5,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ad5e8416d4b1624787803283ebb5020930627a5b92edde1ef7bb641bbeac90e0"
   },
   {
    "name": "Unicorn",
-   "price": "21.96",
+   "price": "1",
    "on": true,
-   "usd": 0.45,
+   "usd": 0,
    "rank": 7,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=6e0368ca28091d15aedb049f91cff052909a294924bf8051ef737d1d13ee10c0"
   },
   {
