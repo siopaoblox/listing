@@ -1,6 +1,6 @@
 {
- "rev": 10,
- "saved": "2026-12-28T20:50:36.639Z",
+ "rev": 11,
+ "saved": "2026-12-28T20:50:40.366Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -355,7 +355,7 @@
   {
    "name": "Fragola La La La",
    "price": "45.384 ",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 37,
    "own": true,
@@ -365,7 +365,7 @@
   {
    "name": "Renito Cabinito",
    "price": "34.16",
-   "on": true,
+   "on": false,
    "usd": 0.7,
    "rank": 38,
    "own": true,
