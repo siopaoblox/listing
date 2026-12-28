@@ -1,6 +1,6 @@
 {
- "rev": 227,
- "saved": "2026-12-28T22:00:45.769Z",
+ "rev": 228,
+ "saved": "2026-12-28T22:00:48.487Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -154,22 +154,22 @@
   },
   {
    "name": "Chocolate Chip Bat Dragon",
-   "price": "771.04",
+   "price": "650",
    "on": true,
-   "usd": 15.8,
+   "usd": 0,
    "rank": 32,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a847f3337cfd73d80ee7b5e6d539fe085d7c9c00b73ce986a5344bac2ab712f6"
   },
   {
    "name": "Strawberry Tortle",
-   "price": "257.176",
+   "price": "15",
    "on": true,
-   "usd": 5.27,
+   "usd": 0,
    "rank": 33,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=1f4a102b2a0b84f1cbd0cd9b4d1fdafff26141285e6eed67e7d54079f9430965"
   },
   {
