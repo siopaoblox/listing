@@ -1,6 +1,6 @@
 {
- "rev": 395,
- "saved": "2026-12-28T23:26:11.864Z",
+ "rev": 396,
+ "saved": "2026-12-28T23:26:14.764Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -261,26 +261,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=6e3b8fcc39e8d8fdb233cf7c5f31a5c4efd8fe6518361db72f500bfb2829534d"
-  },
-  {
-   "name": "Aurelicorn",
-   "price": "120",
-   "on": true,
-   "usd": 0,
-   "rank": 52,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=dfdf31aee60cc722226e5c1662c23633a89a9f43d700fce9d67b41c5c90b1200"
-  },
-  {
-   "name": "Frost Dragon",
-   "price": "4000",
-   "on": true,
-   "usd": 0,
-   "rank": 53,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=3a935506466486790f6a48e89437edd9ab2ae194c905240b2cbf03ce678cae15"
   },
   {
    "name": "Munchkin Cat",
