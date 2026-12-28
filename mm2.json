@@ -1,6 +1,6 @@
 {
- "rev": 58,
- "saved": "2026-12-28T22:43:16.200Z",
+ "rev": 59,
+ "saved": "2026-12-28T22:43:21.714Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -394,32 +394,32 @@
   },
   {
    "name": "Gemstone",
-   "price": "19.52",
+   "price": "10",
    "on": true,
-   "usd": 0.4,
+   "usd": 0,
    "rank": 43,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ff51a706857fab3fe2e3bf21efc3f6619468878b958ce4d8e33917b04ee3b614"
   },
   {
    "name": "Gingerblade (2018)",
-   "price": "21.472",
+   "price": "10",
    "on": true,
-   "usd": 0.44,
+   "usd": 0,
    "rank": 44,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8900593b734d6e1c1c79ab76915fbb0a28ad792002c3845f536591fb5368a4c2"
   },
   {
    "name": "Ginger Luger (2018)",
-   "price": "39.528",
+   "price": "25",
    "on": true,
-   "usd": 0.81,
+   "usd": 0,
    "rank": 46,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c6fb05ace6a168b0fc1ce25a0641b9cfba8c115eca51ac0e47d492af152a5025"
   },
   {
