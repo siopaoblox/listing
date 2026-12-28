@@ -1,6 +1,6 @@
 {
- "rev": 141,
- "saved": "2026-12-28T12:16:05.792Z",
+ "rev": 142,
+ "saved": "2026-12-28T12:16:16.369Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -84,42 +84,42 @@
   },
   {
    "name": "Kangaroo",
-   "price": "424.56",
+   "price": "315",
    "on": true,
-   "usd": 8.7,
+   "usd": 0,
    "rank": 17,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=34e9e5b776b36d6f21ab3075cf76750440f1c0c850ac96634ae849d08e4e4877"
   },
   {
    "name": "Frost Fury",
-   "price": "160.064",
+   "price": "130",
    "on": true,
-   "usd": 3.28,
+   "usd": 0,
    "rank": 18,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=1b815cdae1ad98ffe793f8eadb9eccdf9f6a11e12b3e58bdf37e088b611a039c"
   },
   {
    "name": "Cow",
-   "price": "756.4",
+   "price": "600",
    "on": true,
-   "usd": 15.5,
+   "usd": 0,
    "rank": 19,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ad00aad3725a1694d0dcb5c40697a657b1cc7aac2d124d2b1910713e9d3b8203"
   },
   {
    "name": "Candicorn",
-   "price": "422.12",
+   "price": "30",
    "on": true,
-   "usd": 8.65,
+   "usd": 0,
    "rank": 25,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5713016680e18e73b95c5e49ef5195d05ae8dad210f8aef8e3b339e1dc0abc40"
   },
   {
