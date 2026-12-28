@@ -1,6 +1,6 @@
 {
- "rev": 23,
- "saved": "2026-12-28T22:30:32.897Z",
+ "rev": 24,
+ "saved": "2026-12-28T22:32:23.063Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -154,9 +154,9 @@
   },
   {
    "name": "Heart Wand (2026)",
-   "price": "317.2",
+   "price": "335.744",
    "on": true,
-   "usd": 6.5,
+   "usd": 6.88,
    "rank": 17,
    "own": false,
    "hand": false,
@@ -404,9 +404,9 @@
   },
   {
    "name": "Spirit (2024)",
-   "price": "463.6",
+   "price": "520.208",
    "on": true,
-   "usd": 9.5,
+   "usd": 10.66,
    "rank": 49,
    "own": false,
    "hand": false,
@@ -414,9 +414,9 @@
   },
   {
    "name": "Sunset (2025)",
-   "price": "610",
+   "price": "612.44",
    "on": true,
-   "usd": 12.5,
+   "usd": 12.55,
    "rank": 50,
    "own": false,
    "hand": false,
