@@ -1,6 +1,6 @@
 {
- "rev": 340,
- "saved": "2026-12-28T23:20:14.657Z",
+ "rev": 341,
+ "saved": "2026-12-28T23:20:17.164Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -754,9 +754,9 @@
   },
   {
    "name": "German Shepherd",
-   "price": "",
+   "price": "57.584",
    "on": true,
-   "usd": 0,
+   "usd": 1.18,
    "rank": 162,
    "own": true,
    "hand": false,
@@ -764,9 +764,9 @@
   },
   {
    "name": "Shadow Dragon",
-   "price": "",
+   "price": "8784",
    "on": true,
-   "usd": 0,
+   "usd": 180,
    "rank": 165,
    "own": true,
    "hand": false,
