@@ -1,6 +1,6 @@
 {
- "rev": 186,
- "saved": "2026-12-28T12:20:05.302Z",
+ "rev": 187,
+ "saved": "2026-12-28T12:20:09.938Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -554,7 +554,7 @@
   },
   {
    "name": "Shark Puppy",
-   "price": "200",
+   "price": "210",
    "on": true,
    "usd": 0,
    "rank": 118,
