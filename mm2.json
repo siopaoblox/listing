@@ -1,6 +1,6 @@
 {
- "rev": 71,
- "saved": "2026-12-28T22:44:06.481Z",
+ "rev": 72,
+ "saved": "2026-12-28T22:44:13.447Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -514,32 +514,32 @@
   },
   {
    "name": "Snowstorm (2025)",
-   "price": "301.584",
+   "price": "200",
    "on": true,
-   "usd": 6.18,
+   "usd": 0,
    "rank": 58,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=1640f826a93198ba8733d22ea3135bba714568352bc0542e5725f03411c7826c"
   },
   {
    "name": "Flowerwood Gun",
-   "price": "271.816",
+   "price": "200",
    "on": true,
-   "usd": 5.57,
+   "usd": 0,
    "rank": 60,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f698ead6868cfe25d3e79b4bb1a12b5c66fb9543c83488d73c04cd893236b81b"
   },
   {
    "name": "Green Luger (2015)",
-   "price": "31.72",
+   "price": "20",
    "on": true,
-   "usd": 0.65,
+   "usd": 0,
    "rank": 61,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9cd7aa0f0eb0257d9567d975a2722a27de1afdb0f0afd4016f62d712e4b80b88"
   },
   {
