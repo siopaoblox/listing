@@ -1,0 +1,167 @@
+{
+ "rev": 1,
+ "saved": "2026-12-28T12:26:23.729Z",
+ "items": [
+  {
+   "name": "Garama and Madundung",
+   "price": "48.312",
+   "on": true,
+   "usd": 0.99,
+   "rank": 1,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=dd017e7e71b149028dbb51922ea84e495b0e7e5461c2fa3dd7273655c55998d2"
+  },
+  {
+   "name": "Dragon Cannelloni",
+   "price": "668.56",
+   "on": true,
+   "usd": 13.7,
+   "rank": 2,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=54955ab1516e6ef8cd987b483f60154ef4a50f43c6ad67178cf21cef891978ce"
+  },
+  {
+   "name": "Star Lucky Block",
+   "price": "4.392",
+   "on": true,
+   "usd": 0.09,
+   "rank": 3,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=ab51e1508d9e150510ee830496ac0246ca028b7e91d6d283841fc2e7d178cc0b"
+  },
+  {
+   "name": "Cerberus",
+   "price": "184.464",
+   "on": true,
+   "usd": 3.78,
+   "rank": 4,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=67d67ddba7961c7faba70ff86200a249008a895977fae4ad7a51979e94130ebb"
+  },
+  {
+   "name": "Burguro And Fryuro",
+   "price": "96.136",
+   "on": true,
+   "usd": 1.97,
+   "rank": 5,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=7b001c757c589f35bd110a40f3658f87fef0433774a870a5d5d441ceef1abb19"
+  },
+  {
+   "name": "Capitano Moby",
+   "price": "146.4",
+   "on": true,
+   "usd": 3,
+   "rank": 6,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=9fccbb857e65061020084cf197c2101b24bff52f8b9403bd3af6f30847790720"
+  },
+  {
+   "name": "La Secret Combinasion",
+   "price": "38.552",
+   "on": true,
+   "usd": 0.79,
+   "rank": 7,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=e7f339dba7bf606a4468d422e4d5550bc3662195edd17719381ca3ec52609d9e"
+  },
+  {
+   "name": "Cash or Card",
+   "price": "64.904",
+   "on": true,
+   "usd": 1.33,
+   "rank": 8,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=6e403488515eb790906dc8745b9be61735ea8a00407307a8f9c50aa1aa639405"
+  },
+  {
+   "name": "Pizza and Ranch",
+   "price": "85.4",
+   "on": true,
+   "usd": 1.75,
+   "rank": 13,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=4ca68f4733e1e7b425529525d338fe601e247c4aa9b19ec5950a8eebca32fd48"
+  },
+  {
+   "name": "Hydra Serpent",
+   "price": "302.072",
+   "on": true,
+   "usd": 6.19,
+   "rank": 15,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=6471d31630a2b088abe7bdc5f0cdf660d624a0a576173e98ef5faad8d1f96119"
+  },
+  {
+   "name": "Rudo Frigo",
+   "price": "431.392",
+   "on": true,
+   "usd": 8.84,
+   "rank": 16,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=28b3e9557a28a6400c143860c168f66df5c277f84898165a3bf04f5c3d9398ef"
+  },
+  {
+   "name": "Spooky and Pumpky",
+   "price": "170.312",
+   "on": true,
+   "usd": 3.49,
+   "rank": 18,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=fde15f66a720110abd4537618c8f6885540d34683c168e837eeb72fd2a79e51b"
+  },
+  {
+   "name": "Popcuru and Fizzuru",
+   "price": "96.136",
+   "on": true,
+   "usd": 1.97,
+   "rank": 20,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=56656a4a1e21be5bd17725f11bee626790832100e7ffa5e92310e620e33866de"
+  },
+  {
+   "name": "Hydra Dragon Cannelloni",
+   "price": "975.024",
+   "on": true,
+   "usd": 19.98,
+   "rank": 22,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=40424610458b74d7708f363be6654aed8f1459cd2f9a370647c72cba441961f7"
+  },
+  {
+   "name": "Cooki and Milki",
+   "price": "190.32",
+   "on": true,
+   "usd": 3.9,
+   "rank": 23,
+   "own": false,
+   "hand": false,
+   "img": "/api/saved/pic?h=b5d6fa7ffb36717f60c0e30b344f7a94ba92494d29096d2f5e5b866ee787597c"
+  },
+  {
+   "name": "Fragrama and Chocrama",
+   "price": "165.432",
+   "on": true,
+   "usd": 3.39,
+   "rank": 24,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=7800bd2e8b72be92f6806f06c39173449a8f7160f3ed91f2df304085e9c44a42"
+  }
+ ],
+ "mine": ""
+}
