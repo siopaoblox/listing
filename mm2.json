@@ -1,6 +1,6 @@
 {
- "rev": 30,
- "saved": "2026-12-28T22:40:06.026Z",
+ "rev": 31,
+ "saved": "2026-12-28T22:40:33.014Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -425,7 +425,7 @@
   {
    "name": "Black",
    "price": "9.76",
-   "on": true,
+   "on": false,
    "usd": 0.2,
    "rank": 47,
    "own": false,
