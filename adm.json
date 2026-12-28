@@ -1,6 +1,6 @@
 {
- "rev": 263,
- "saved": "2026-12-28T22:03:38.587Z",
+ "rev": 264,
+ "saved": "2026-12-28T22:03:41.172Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -834,22 +834,22 @@
   },
   {
    "name": "Candyfloss Chick",
-   "price": "438.712",
+   "price": "300",
    "on": true,
-   "usd": 8.99,
+   "usd": 0,
    "rank": 182,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=0ec3c55e25bae5b5b50d6491c57b2f3c949042d837470ca9d51bd0c50ed49256"
   },
   {
    "name": "Giant Panda",
-   "price": "3025.6",
+   "price": "2400",
    "on": true,
-   "usd": 62,
+   "usd": 0,
    "rank": 183,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e5b12e8c37662373dfa29990b6d6c187c981a4f8127360480d9750f8df85109f"
   },
   {
