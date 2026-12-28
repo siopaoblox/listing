@@ -1,6 +1,6 @@
 {
- "rev": 325,
- "saved": "2026-12-28T23:17:26.636Z",
+ "rev": 326,
+ "saved": "2026-12-28T23:17:38.585Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -831,36 +831,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=3a19480b1ea517c57680e3f3a288ed019c57bc61cffc1c85779572293a24ecdb"
-  },
-  {
-   "name": "Super Age Up Potion",
-   "price": "453.84",
-   "on": false,
-   "usd": 9.3,
-   "rank": 185,
-   "own": false,
-   "hand": false,
-   "img": "/api/saved/pic?h=507dc7ae821cdf6f7d58c39ecc048ab2a7863f1bc1f41f11f10f25171d6935ce"
-  },
-  {
-   "name": "Candyfloss Chick",
-   "price": "300",
-   "on": true,
-   "usd": 0,
-   "rank": 187,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=0ec3c55e25bae5b5b50d6491c57b2f3c949042d837470ca9d51bd0c50ed49256"
-  },
-  {
-   "name": "Mermicorn",
-   "price": "500",
-   "on": true,
-   "usd": 0,
-   "rank": 188,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=c8348cd2f595fe62fc5f1bb16db7f3be39e9720244fead06b2f6670262337aff"
   },
   {
    "name": "Giant Panda",
