@@ -1,6 +1,6 @@
 {
- "rev": 214,
- "saved": "2026-12-28T12:56:08.537Z",
+ "rev": 215,
+ "saved": "2026-12-28T13:36:29.770Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -694,7 +694,7 @@
   },
   {
    "name": "Alpaca",
-   "price": "750",
+   "price": "650",
    "on": true,
    "usd": 0,
    "rank": 151,
