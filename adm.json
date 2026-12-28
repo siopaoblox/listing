@@ -1,6 +1,6 @@
 {
- "rev": 368,
- "saved": "2026-12-28T23:23:19.636Z",
+ "rev": 369,
+ "saved": "2026-12-28T23:23:22.067Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -501,16 +501,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=97a65dfda92579a2a16255d3babe09688584e251bb28b0a084ac250a54e11909"
-  },
-  {
-   "name": "Shark Puppy",
-   "price": "200",
-   "on": true,
-   "usd": 0,
-   "rank": 110,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=ec648587e7ffce9346a690c426a77a12125483e6ccce89c3662f70d1e32a7bab"
   },
   {
    "name": "Brown Bear",
