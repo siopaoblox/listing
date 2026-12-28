@@ -1,6 +1,6 @@
 {
- "rev": 276,
- "saved": "2026-12-28T23:09:13.042Z",
+ "rev": 277,
+ "saved": "2026-12-28T23:09:18.368Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -11,16 +11,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=99169d4b910116886cdde254924417c73ca9030fc6c3e110f0b5f659a5090096"
-  },
-  {
-   "name": "Fly Potion",
-   "price": "30",
-   "on": true,
-   "usd": 0,
-   "rank": 4,
-   "own": false,
-   "hand": true,
-   "img": ""
   },
   {
    "name": "Strawberry Hatchlings",
