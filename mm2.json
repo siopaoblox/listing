@@ -1,6 +1,6 @@
 {
- "rev": 102,
- "saved": "2026-12-28T22:46:21.462Z",
+ "rev": 103,
+ "saved": "2026-12-28T22:46:26.429Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -804,12 +804,12 @@
   },
   {
    "name": "Evergreen (2023)",
-   "price": "2727.432",
+   "price": "1500",
    "on": true,
-   "usd": 55.89,
+   "usd": 0,
    "rank": 124,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=76d37ce2a4aa592ae7ebcd4de45e211a0509f2a13a468410991a3b9a98e8da22"
   },
   {
