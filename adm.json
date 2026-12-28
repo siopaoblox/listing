@@ -1,6 +1,6 @@
 {
- "rev": 305,
- "saved": "2026-12-28T23:14:50.332Z",
+ "rev": 306,
+ "saved": "2026-12-28T23:15:02.528Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -121,6 +121,16 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=e0a349e4b202a73f26d34d38c99d70d35edf1763930cd166ef1ab73f8de08538"
+  },
+  {
+   "name": "Aussie Egg",
+   "price": "103.944",
+   "on": true,
+   "usd": 2.13,
+   "rank": 26,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=7d22a53d039486e1515b3ec55229c93907dc0f8e7a470ca1119557c7a62ec7a7"
   },
   {
    "name": "Fallow Deer",
@@ -953,5 +963,5 @@
    "img": "/api/saved/pic?h=4615c7b41a55176ca93074d15e273797eeda2d0bcbc033bf855acbfc7312a30d"
   }
  ],
- "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn"
+ "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg"
 }
