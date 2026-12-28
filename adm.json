@@ -1,6 +1,6 @@
 {
- "rev": 349,
- "saved": "2026-12-28T23:20:55.891Z",
+ "rev": 350,
+ "saved": "2026-12-28T23:21:07.323Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -661,26 +661,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=8cd5bbe8ae8b55c336d4151fca9fa59509f5ee7c32b21815352ddc1155cd47a1"
-  },
-  {
-   "name": "S'mores Raccoon",
-   "price": "20",
-   "on": true,
-   "usd": 0,
-   "rank": 142,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=e8325540ebdac88bc5cdc8ead60c6ca7b369e66b0d53f6160def01caabd8b8c5"
-  },
-  {
-   "name": "Latte Kitsune",
-   "price": "20",
-   "on": true,
-   "usd": 0,
-   "rank": 144,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=62749b5abbf2b11b035d0cd38bd3a299e45c961121ce7f556f3d86504521aba1"
   },
   {
    "name": "Flamingo",
