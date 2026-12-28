@@ -1,6 +1,6 @@
 {
- "rev": 207,
- "saved": "2026-12-28T12:21:46.601Z",
+ "rev": 208,
+ "saved": "2026-12-28T12:21:49.611Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -884,22 +884,22 @@
   },
   {
    "name": "Frost Unicorn",
-   "price": "338.184",
+   "price": "250",
    "on": true,
-   "usd": 6.93,
+   "usd": 0,
    "rank": 200,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=978f9fe729a5592096e3a09aba3c6d30943be7cd503747f7a778ca54573c1f45"
   },
   {
    "name": "Hyena",
-   "price": "62.464",
+   "price": "5",
    "on": true,
-   "usd": 1.28,
+   "usd": 0,
    "rank": 210,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=af84d951eaaa258efffd8f51bc81a9b56db8ccc6df84ddfb71bb9c7259ea018f"
   },
   {
