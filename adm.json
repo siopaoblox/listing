@@ -1,6 +1,6 @@
 {
- "rev": 353,
- "saved": "2026-12-28T23:21:54.976Z",
+ "rev": 354,
+ "saved": "2026-12-28T23:21:58.995Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -631,26 +631,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=7713fdf695ec6a5e39a49d74826ae9f1f049aa4a0cc98ab41ccaddf11b57cae0"
-  },
-  {
-   "name": "Cupid Dragon",
-   "price": "150",
-   "on": true,
-   "usd": 0,
-   "rank": 136,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=29b439a76e385e4e52386794c473e8c8180874627ab2296a8c12802c0d3e5785"
-  },
-  {
-   "name": "Border Collie",
-   "price": "200",
-   "on": true,
-   "usd": 0,
-   "rank": 140,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=65c13071619f80b9847b51800c69b7de8b78fc542045d42cea8fb13075874790"
   },
   {
    "name": "S'mores Raccoon",
