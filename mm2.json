@@ -1,6 +1,6 @@
 {
- "rev": 131,
- "saved": "2026-12-28T23:08:17.548Z",
+ "rev": 132,
+ "saved": "2026-12-28T23:08:23.020Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -81,16 +81,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=eda8530f90139e3fa7ea023a3e6074b60f18dbdbb8f9c18a5d61ad8be2e39654"
-  },
-  {
-   "name": "Sands (2026)",
-   "price": "50",
-   "on": true,
-   "usd": 0,
-   "rank": 10,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=64851657b152db68051d2f77c251d281a8cba145cec1a43fa0f4960566150ce3"
   },
   {
    "name": "Batwing (2018)",
