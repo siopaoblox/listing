@@ -1,6 +1,6 @@
 {
- "rev": 103,
- "saved": "2026-12-28T22:46:26.429Z",
+ "rev": 104,
+ "saved": "2026-12-28T22:46:28.940Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -794,12 +794,12 @@
   },
   {
    "name": "Turkey",
-   "price": "1931.504",
+   "price": "1700",
    "on": true,
-   "usd": 39.58,
+   "usd": 0,
    "rank": 121,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f64b1cedd71f1023906eb606b915c0b6034433eea5de04e51f75bde6ec73430e"
   },
   {
