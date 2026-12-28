@@ -1,6 +1,6 @@
 {
- "rev": 302,
- "saved": "2026-12-28T23:14:30.680Z",
+ "rev": 303,
+ "saved": "2026-12-28T23:14:33.506Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -111,6 +111,16 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=d907fb78ecc5395d483da25088f275cc5b492680be671d37b754e821ca5774bd"
+  },
+  {
+   "name": "Candicorn",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 25,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=e0a349e4b202a73f26d34d38c99d70d35edf1763930cd166ef1ab73f8de08538"
   },
   {
    "name": "Aussie Egg",
@@ -963,5 +973,5 @@
    "img": "/api/saved/pic?h=4615c7b41a55176ca93074d15e273797eeda2d0bcbc033bf855acbfc7312a30d"
   }
  ],
- "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow"
+ "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn"
 }
