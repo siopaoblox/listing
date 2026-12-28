@@ -1,6 +1,6 @@
 {
- "rev": 251,
- "saved": "2026-12-28T22:02:46.793Z",
+ "rev": 252,
+ "saved": "2026-12-28T22:02:49.558Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -634,7 +634,7 @@
   },
   {
    "name": "Latte Kitsune",
-   "price": "30",
+   "price": "20",
    "on": true,
    "usd": 0,
    "rank": 138,
