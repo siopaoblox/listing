@@ -1,6 +1,6 @@
 {
- "rev": 188,
- "saved": "2026-12-28T12:20:13.038Z",
+ "rev": 189,
+ "saved": "2026-12-28T12:20:16.251Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -584,22 +584,22 @@
   },
   {
    "name": "Lion",
-   "price": "292.8",
+   "price": "200",
    "on": true,
-   "usd": 6,
+   "usd": 0,
    "rank": 126,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d1e23c504939604cd475411cc40fc8d5289cb7f501911be3de292b63e847ee06"
   },
   {
    "name": "Midnight Dragon",
-   "price": "162.016",
+   "price": "1",
    "on": true,
-   "usd": 3.32,
+   "usd": 0,
    "rank": 130,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8cd5bbe8ae8b55c336d4151fca9fa59509f5ee7c32b21815352ddc1155cd47a1"
   },
   {
