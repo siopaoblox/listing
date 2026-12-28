@@ -1,6 +1,6 @@
 {
- "rev": 139,
- "saved": "2026-12-28T12:15:59.790Z",
+ "rev": 140,
+ "saved": "2026-12-28T12:16:02.767Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -74,7 +74,7 @@
   },
   {
    "name": "Turtle",
-   "price": "507.52",
+   "price": "450",
    "on": true,
    "usd": 0,
    "rank": 16,
