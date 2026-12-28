@@ -1,6 +1,6 @@
 {
- "rev": 300,
- "saved": "2026-12-28T23:11:02.408Z",
+ "rev": 301,
+ "saved": "2026-12-28T23:11:07.057Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -101,6 +101,16 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=12e0b083b73c01c2d9f3651423a497a3a5a8eaabbaff8d637ee23a2ddda2d179"
+  },
+  {
+   "name": "Cow",
+   "price": "722.24",
+   "on": true,
+   "usd": 14.8,
+   "rank": 20,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=d907fb78ecc5395d483da25088f275cc5b492680be671d37b754e821ca5774bd"
   },
   {
    "name": "Candicorn",
@@ -963,5 +973,5 @@
    "img": "/api/saved/pic?h=4615c7b41a55176ca93074d15e273797eeda2d0bcbc033bf855acbfc7312a30d"
   }
  ],
- "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury"
+ "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow"
 }
