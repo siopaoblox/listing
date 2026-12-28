@@ -1,6 +1,6 @@
 {
- "rev": 171,
- "saved": "2026-12-28T12:18:20.656Z",
+ "rev": 172,
+ "saved": "2026-12-28T12:18:25.121Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -384,7 +384,7 @@
   },
   {
    "name": "Peppermint Penguin",
-   "price": "607.072",
+   "price": "550",
    "on": true,
    "usd": 0,
    "rank": 73,
