@@ -1,6 +1,6 @@
 {
- "rev": 166,
- "saved": "2026-12-28T12:18:02.202Z",
+ "rev": 167,
+ "saved": "2026-12-28T12:18:05.724Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -344,22 +344,22 @@
   },
   {
    "name": "Copycat",
-   "price": "122.976",
+   "price": "100",
    "on": true,
-   "usd": 2.52,
+   "usd": 0,
    "rank": 67,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fac116494c46e18a59e331a92f8af160564e5d553bc54ff573ae27b829cd7e5d"
   },
   {
    "name": "Cryptid",
-   "price": "1824.144",
+   "price": "1500",
    "on": true,
-   "usd": 37.38,
+   "usd": 0,
    "rank": 68,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=37c50386e357c81fae919f82be1e5e055944275cfc5f2d6005493b0cc5e708c2"
   },
   {
