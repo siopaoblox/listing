@@ -1,6 +1,6 @@
 {
- "rev": 270,
- "saved": "2026-12-28T22:04:07.711Z",
+ "rev": 271,
+ "saved": "2026-12-28T22:04:10.587Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -914,32 +914,32 @@
   },
   {
    "name": "Strawberry Penguin",
-   "price": "170.8",
+   "price": "100",
    "on": true,
-   "usd": 3.5,
+   "usd": 0,
    "rank": 217,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e25f27b8bec76c13492a77c93ffdcd95eac894f459869ee0d68112a10ccd2ed8"
   },
   {
    "name": "Rose Dragon",
-   "price": "135.664",
+   "price": "70",
    "on": true,
-   "usd": 2.78,
+   "usd": 0,
    "rank": 224,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=63e8fc747407bd9a2ec2ffb33e742bb6ee9dbbf59ed74772cebe2b1669179817"
   },
   {
    "name": "Owlbear",
-   "price": "93.208",
+   "price": "4",
    "on": true,
-   "usd": 1.91,
+   "usd": 0,
    "rank": 229,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2d6418d378c7405e1d296d1c7fcf341bce0891d4822fb53cf867d4fbbc9f858a"
   },
   {
