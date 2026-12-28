@@ -1,6 +1,6 @@
 {
- "rev": 160,
- "saved": "2026-12-28T12:17:39.404Z",
+ "rev": 161,
+ "saved": "2026-12-28T12:17:43.933Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -264,7 +264,7 @@
   },
   {
    "name": "Munchkin Cat",
-   "price": "200",
+   "price": "2",
    "on": true,
    "usd": 0,
    "rank": 50,
