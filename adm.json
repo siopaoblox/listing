@@ -1,6 +1,6 @@
 {
- "rev": 388,
- "saved": "2026-12-28T23:25:16.877Z",
+ "rev": 389,
+ "saved": "2026-12-28T23:25:37.833Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -331,66 +331,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=790828077255d4b9de71d4ae603a7c5b8f005ae69bbc0dcc06ad3645e0652c99"
-  },
-  {
-   "name": "Evil Unicorn",
-   "price": "1500",
-   "on": true,
-   "usd": 0,
-   "rank": 66,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=a32e08ff92216b1251932609d22a5ac2967536a873949ef6eab93e52d102c5f6"
-  },
-  {
-   "name": "goose",
-   "price": "700",
-   "on": true,
-   "usd": 0,
-   "rank": 67,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=47d9447603d1a68bf8a9f14540d48b4b7bb454167137fca8a121e50a15f4cde6"
-  },
-  {
-   "name": "Copycat",
-   "price": "70",
-   "on": true,
-   "usd": 0,
-   "rank": 68,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=fac116494c46e18a59e331a92f8af160564e5d553bc54ff573ae27b829cd7e5d"
-  },
-  {
-   "name": "Crocodile",
-   "price": "200",
-   "on": true,
-   "usd": 0,
-   "rank": 69,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=197a076c2e4cdb73d4c9922935af1b625b3b4cd2db043d717d69b327c9716e57"
-  },
-  {
-   "name": "Cryptid",
-   "price": "1500",
-   "on": true,
-   "usd": 0,
-   "rank": 70,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=37c50386e357c81fae919f82be1e5e055944275cfc5f2d6005493b0cc5e708c2"
-  },
-  {
-   "name": "Albino Monkey",
-   "price": "300",
-   "on": true,
-   "usd": 0,
-   "rank": 71,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=19397562b533d126b60d96968c6d61e0207351b3a3613bddc81463eeccf1dd98"
   },
   {
    "name": "Chicken",
