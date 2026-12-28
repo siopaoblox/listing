@@ -1,6 +1,6 @@
 {
- "rev": 332,
- "saved": "2026-12-28T23:18:38.266Z",
+ "rev": 333,
+ "saved": "2026-12-28T23:19:13.214Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -771,36 +771,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=91d19be9dc9219fea59210a42a0351de5f9c1001288ad65a9cce2150df79e273"
-  },
-  {
-   "name": "Zombie Buffalo",
-   "price": "40",
-   "on": true,
-   "usd": 0,
-   "rank": 166,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=d262ea867ccb88f6667164b7896e9856d87bf73bd9716fc16a0e99a00db70d4a"
-  },
-  {
-   "name": "Giraffe",
-   "price": "5000",
-   "on": true,
-   "usd": 0,
-   "rank": 168,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=a445dcf1197fde86b559b70ec623f1c77ce339e591527eb594e1bee0c0782ea5"
-  },
-  {
-   "name": "Meerkat",
-   "price": "70",
-   "on": true,
-   "usd": 0,
-   "rank": 170,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=a3dd8cc38204c936b4c3fba050b335dccf3f53baeb51a8e061a20c6e1ad55618"
   },
   {
    "name": "Shrew",
