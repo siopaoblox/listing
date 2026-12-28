@@ -1,6 +1,6 @@
 {
- "rev": 215,
- "saved": "2026-12-28T13:36:29.770Z",
+ "rev": 216,
+ "saved": "2026-12-28T13:46:10.306Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -234,7 +234,7 @@
   },
   {
    "name": "Cabbit",
-   "price": "770",
+   "price": "650",
    "on": true,
    "usd": 0,
    "rank": 46,
