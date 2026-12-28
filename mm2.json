@@ -1,6 +1,6 @@
 {
- "rev": 72,
- "saved": "2026-12-28T22:44:13.447Z",
+ "rev": 73,
+ "saved": "2026-12-28T22:44:16.375Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -544,12 +544,12 @@
   },
   {
    "name": "Slasher",
-   "price": "17.08",
+   "price": "10",
    "on": true,
-   "usd": 0.35,
+   "usd": 0,
    "rank": 65,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=de4888ca8e959702186cd35ee9b48904ef056e60c26b1c17012d448a746f6eaf"
   },
   {
