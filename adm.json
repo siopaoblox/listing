@@ -1,6 +1,6 @@
 {
- "rev": 131,
- "saved": "2026-12-28T12:14:19.912Z",
+ "rev": 132,
+ "saved": "2026-12-28T12:14:26.717Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -335,7 +335,7 @@
   {
    "name": "Evil Unicorn",
    "price": "1989.088",
-   "on": false,
+   "on": true,
    "usd": 40.76,
    "rank": 66,
    "own": false,
@@ -345,7 +345,7 @@
   {
    "name": "Copycat",
    "price": "141.032",
-   "on": false,
+   "on": true,
    "usd": 2.89,
    "rank": 67,
    "own": false,
@@ -355,7 +355,7 @@
   {
    "name": "Cryptid",
    "price": "1938.824",
-   "on": false,
+   "on": true,
    "usd": 39.73,
    "rank": 68,
    "own": false,
@@ -365,7 +365,7 @@
   {
    "name": "Albino Monkey",
    "price": "379.176",
-   "on": false,
+   "on": true,
    "usd": 7.77,
    "rank": 70,
    "own": false,
@@ -395,7 +395,7 @@
   {
    "name": "Panda",
    "price": "26.352",
-   "on": false,
+   "on": true,
    "usd": 0.54,
    "rank": 75,
    "own": false,
