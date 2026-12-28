@@ -1,6 +1,6 @@
 {
- "rev": 344,
- "saved": "2026-12-28T23:20:36.178Z",
+ "rev": 345,
+ "saved": "2026-12-28T23:20:45.080Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -681,26 +681,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=62749b5abbf2b11b035d0cd38bd3a299e45c961121ce7f556f3d86504521aba1"
-  },
-  {
-   "name": "Flamingo",
-   "price": "300",
-   "on": true,
-   "usd": 0,
-   "rank": 146,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=7f571442b334347abd1f12496b9a4771031b1d05c8014979c204a85f0a2728f7"
-  },
-  {
-   "name": "Golden Penguin",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 151,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=e4ff13b91a9b7d1fa58c1a14710582d46ad81e48b3bc9b5b839d88253ac86d7b"
   },
   {
    "name": "Hedgehog",
