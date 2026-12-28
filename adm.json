@@ -1,6 +1,6 @@
 {
- "rev": 375,
- "saved": "2026-12-28T23:23:39.147Z",
+ "rev": 376,
+ "saved": "2026-12-28T23:24:03.741Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -441,16 +441,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=2da0f490688369bfb71eb7c5656b912746a554ba753ce9e12f6dc2591690a3dc"
-  },
-  {
-   "name": "Harp Seal",
-   "price": "20",
-   "on": true,
-   "usd": 0,
-   "rank": 84,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=5250a124aec81d698ab86258b5359c5eb11ae2ef9980a376dfb10e63e4ac626e"
   },
   {
    "name": "Matcha Cat",
