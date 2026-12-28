@@ -1,6 +1,6 @@
 {
- "rev": 83,
- "saved": "2026-12-28T22:45:04.869Z",
+ "rev": 84,
+ "saved": "2026-12-28T22:45:08.254Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -664,12 +664,12 @@
   },
   {
    "name": "Rainbow Gun",
-   "price": "373.32",
+   "price": "300",
    "on": true,
-   "usd": 7.65,
+   "usd": 0,
    "rank": 87,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=32bafff347157463ad907468411ff133afe99ebb92c1aeeed8631f3dbccf2f27"
   },
   {
