@@ -1,6 +1,6 @@
 {
- "rev": 261,
- "saved": "2026-12-28T22:03:31.141Z",
+ "rev": 262,
+ "saved": "2026-12-28T22:03:35.552Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -864,12 +864,12 @@
   },
   {
    "name": "Mermicorn",
-   "price": "631.96",
+   "price": "500",
    "on": true,
-   "usd": 12.95,
+   "usd": 0,
    "rank": 194,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c8348cd2f595fe62fc5f1bb16db7f3be39e9720244fead06b2f6670262337aff"
   },
   {
