@@ -1,6 +1,6 @@
 {
- "rev": 13,
- "saved": "2026-12-28T21:54:48.949Z",
+ "rev": 14,
+ "saved": "2026-12-28T21:54:52.160Z",
  "items": [
   {
    "name": "Icewing (2018)",
@@ -64,32 +64,32 @@
   },
   {
    "name": "Sands (2026)",
-   "price": "82.96",
+   "price": "50",
    "on": true,
-   "usd": 1.7,
+   "usd": 0,
    "rank": 10,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=64851657b152db68051d2f77c251d281a8cba145cec1a43fa0f4960566150ce3"
   },
   {
    "name": "Batwing (2018)",
-   "price": "67.344",
+   "price": "30",
    "on": true,
-   "usd": 1.38,
+   "usd": 0,
    "rank": 11,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=13ced4f1ad2d3c4768165d99fa34cd5a14828a08bf9413df293e0cd3e8c8d633"
   },
   {
    "name": "Beachy (2026)",
-   "price": "85.888",
+   "price": "50",
    "on": true,
-   "usd": 1.76,
+   "usd": 0,
    "rank": 12,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4e911e843f7e8c1e9d3c69e8de6bbc492a027251613d124c5234aa0fb35730de"
   },
   {
