@@ -1,6 +1,6 @@
 {
- "rev": 33,
- "saved": "2026-12-28T22:41:39.325Z",
+ "rev": 34,
+ "saved": "2026-12-28T22:41:42.330Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -34,12 +34,12 @@
   },
   {
    "name": "Icepiercer (2022)",
-   "price": "268.4",
+   "price": "210",
    "on": true,
-   "usd": 5.5,
+   "usd": 0,
    "rank": 4,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=537db31552e13688a231ca7a4e96f442743c3c2b90cf3deb319ae1e3882ac24f"
   },
   {
