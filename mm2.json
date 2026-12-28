@@ -1,6 +1,6 @@
 {
- "rev": 118,
- "saved": "2026-12-28T23:07:19.049Z",
+ "rev": 119,
+ "saved": "2026-12-28T23:07:24.823Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -31,6 +31,16 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=94ff76c0f1b1a34831b1a94ed0f528074051474002bfd1d15fe716e65047ce12"
+  },
+  {
+   "name": "Icepiercer (2022)",
+   "price": "268.4",
+   "on": true,
+   "usd": 5.5,
+   "rank": 4,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=961182eb45e9bf01e24b95913a2914e253067eeca0c755328a3ac70f8358e63f"
   },
   {
    "name": "Candy (2015)",
