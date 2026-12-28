@@ -1,6 +1,6 @@
 {
- "rev": 39,
- "saved": "2026-12-28T22:41:59.102Z",
+ "rev": 40,
+ "saved": "2026-12-28T22:42:02.011Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -94,7 +94,7 @@
   },
   {
    "name": "Batwing (2018)",
-   "price": "30",
+   "price": "40",
    "on": true,
    "usd": 0,
    "rank": 11,
@@ -104,12 +104,12 @@
   },
   {
    "name": "Snowcannon (2025)",
-   "price": "892.064",
+   "price": "800",
    "on": true,
-   "usd": 18.28,
+   "usd": 0,
    "rank": 12,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=de99e941cf7da6d49b39dcea45fe909faafb1b7488e5232dc0e0c642e53e3966"
   },
   {
