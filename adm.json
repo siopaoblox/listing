@@ -1,6 +1,6 @@
 {
- "rev": 385,
- "saved": "2026-12-28T23:25:03.272Z",
+ "rev": 386,
+ "saved": "2026-12-28T23:25:10.888Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -391,6 +391,46 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=19397562b533d126b60d96968c6d61e0207351b3a3613bddc81463eeccf1dd98"
+  },
+  {
+   "name": "Chicken",
+   "price": "55.144",
+   "on": true,
+   "usd": 1.13,
+   "rank": 72,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=78def11976c7a228fb86dfa0be20e7a008cbd4dd66fcb7212f599807a925f76e"
+  },
+  {
+   "name": "Panda",
+   "price": "26.84",
+   "on": true,
+   "usd": 0.55,
+   "rank": 74,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=dd60887526d38dda69fb862628c2e63d5dc0951a318b968bd4344f548baad3f2"
+  },
+  {
+   "name": "Peppermint Penguin",
+   "price": "592.92",
+   "on": true,
+   "usd": 12.15,
+   "rank": 77,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=4eec44ebc9836f24c8d2dfb4c9cb72f263cbf66498406e15fb3eab28d66b4d2e"
+  },
+  {
+   "name": "Dalmatian",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 82,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=0de2bfc1bdc03032caaf47c7a58bdeaf515eb3f7002a9c99b7205f03cd9b2a5e"
   },
   {
    "name": "Harp Seal",
@@ -923,5 +963,5 @@
    "img": "/api/saved/pic?h=ccdec75edd2361a7500371572ff4c917f21cffc7200a03d489c10a4ba4e64237"
   }
  ],
- "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg\nPig\nFallow Deer\nTilcayo\nLlama\nFrost Phoenix\nRose Dragon\nStrawberry Penguin\nFrost Unicorn\nHyena\nOwlbear\nGiant Panda\nDancing Dragon\nLavender Dragon\nSuper Age-Up Potion\nCandyfloss Chick\nMermicorn\nShrew\nSakura Spirit\nLion Cub\nZombie Buffalo\nGiraffe\nMeerkat\nBlue Dog\nGerman Shepherd\nShadow Dragon\nAlpaca\nBallet Swan\nBat Dragon\nFlamingo\nGolden Penguin\nHedgehog\nS'mores Raccoon\nLatte Kitsune\nWerewolf\nCorn Doggo\nCupid Dragon\nBorder Collie\nMidnight Dragon\nCrow\nSugar Glider\nGrim Dragon\nLava Dragon\nLion\nChristmas Pudding Pup\nBalloon Unicorn\nMini Pig\nArctic Dusk Dragon\nShark Puppy\nBrown Bear\nHarp Seal\nMatcha Cat\nPink Cat\nVampire Dragon\nAlley Cat\nOwl"
+ "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg\nPig\nFallow Deer\nTilcayo\nLlama\nFrost Phoenix\nRose Dragon\nStrawberry Penguin\nFrost Unicorn\nHyena\nOwlbear\nGiant Panda\nDancing Dragon\nLavender Dragon\nSuper Age-Up Potion\nCandyfloss Chick\nMermicorn\nShrew\nSakura Spirit\nLion Cub\nZombie Buffalo\nGiraffe\nMeerkat\nBlue Dog\nGerman Shepherd\nShadow Dragon\nAlpaca\nBallet Swan\nBat Dragon\nFlamingo\nGolden Penguin\nHedgehog\nS'mores Raccoon\nLatte Kitsune\nWerewolf\nCorn Doggo\nCupid Dragon\nBorder Collie\nMidnight Dragon\nCrow\nSugar Glider\nGrim Dragon\nLava Dragon\nLion\nChristmas Pudding Pup\nBalloon Unicorn\nMini Pig\nArctic Dusk Dragon\nShark Puppy\nBrown Bear\nHarp Seal\nMatcha Cat\nPink Cat\nVampire Dragon\nAlley Cat\nOwl\nPanda\nChicken\nPeppermint Penguin\nDalmatian"
 }
