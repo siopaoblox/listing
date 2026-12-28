@@ -1,6 +1,6 @@
 {
- "rev": 128,
- "saved": "2026-12-28T12:14:10.580Z",
+ "rev": 129,
+ "saved": "2026-12-28T12:14:13.660Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -545,7 +545,7 @@
   {
    "name": "Crow",
    "price": "2906.528",
-   "on": false,
+   "on": true,
    "usd": 59.56,
    "rank": 117,
    "own": false,
@@ -635,7 +635,7 @@
   {
    "name": "Werewolf",
    "price": "230.336",
-   "on": false,
+   "on": true,
    "usd": 4.72,
    "rank": 140,
    "own": false,
@@ -645,7 +645,7 @@
   {
    "name": "Border Collie",
    "price": "310.856",
-   "on": false,
+   "on": true,
    "usd": 6.37,
    "rank": 141,
    "own": false,
@@ -655,7 +655,7 @@
   {
    "name": "Corn Doggo",
    "price": "67.832",
-   "on": false,
+   "on": true,
    "usd": 1.39,
    "rank": 142,
    "own": false,
