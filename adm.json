@@ -1,6 +1,6 @@
 {
- "rev": 127,
- "saved": "2026-12-28T12:14:07.407Z",
+ "rev": 128,
+ "saved": "2026-12-28T12:14:10.580Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -565,7 +565,7 @@
   {
    "name": "Sugar Glider",
    "price": "764.208",
-   "on": false,
+   "on": true,
    "usd": 15.66,
    "rank": 119,
    "own": false,
@@ -575,7 +575,7 @@
   {
    "name": "Lava Dragon",
    "price": "86.864",
-   "on": false,
+   "on": true,
    "usd": 1.78,
    "rank": 121,
    "own": true,
@@ -585,7 +585,7 @@
   {
    "name": "Lion",
    "price": "308.416",
-   "on": false,
+   "on": true,
    "usd": 6.32,
    "rank": 126,
    "own": false,
@@ -595,7 +595,7 @@
   {
    "name": "Midnight Dragon",
    "price": "161.04",
-   "on": false,
+   "on": true,
    "usd": 3.3,
    "rank": 130,
    "own": false,
@@ -605,7 +605,7 @@
   {
    "name": "Christmas Pudding Pup",
    "price": "94.672",
-   "on": false,
+   "on": true,
    "usd": 1.94,
    "rank": 133,
    "own": false,
@@ -615,7 +615,7 @@
   {
    "name": "Cupid Dragon",
    "price": "249.368",
-   "on": false,
+   "on": true,
    "usd": 5.11,
    "rank": 134,
    "own": false,
@@ -625,7 +625,7 @@
   {
    "name": "Latte Kitsune",
    "price": "58.072",
-   "on": false,
+   "on": true,
    "usd": 1.19,
    "rank": 135,
    "own": false,
