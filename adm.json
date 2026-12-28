@@ -1,6 +1,6 @@
 {
- "rev": 259,
- "saved": "2026-12-28T22:03:25.568Z",
+ "rev": 260,
+ "saved": "2026-12-28T22:03:28.585Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -754,22 +754,22 @@
   },
   {
    "name": "Flamingo",
-   "price": "460.672",
+   "price": "300",
    "on": true,
-   "usd": 9.44,
+   "usd": 0,
    "rank": 162,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7f571442b334347abd1f12496b9a4771031b1d05c8014979c204a85f0a2728f7"
   },
   {
    "name": "Shadow Dragon",
-   "price": "9613.112",
+   "price": "8500",
    "on": true,
-   "usd": 196.99,
+   "usd": 0,
    "rank": 163,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=91d19be9dc9219fea59210a42a0351de5f9c1001288ad65a9cce2150df79e273"
   },
   {
