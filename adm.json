@@ -1,6 +1,6 @@
 {
- "rev": 236,
- "saved": "2026-12-28T22:01:21.641Z",
+ "rev": 237,
+ "saved": "2026-12-28T22:01:24.771Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -354,22 +354,22 @@
   },
   {
    "name": "Copycat",
-   "price": "116.632",
+   "price": "70",
    "on": true,
-   "usd": 2.39,
+   "usd": 0,
    "rank": 68,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fac116494c46e18a59e331a92f8af160564e5d553bc54ff573ae27b829cd7e5d"
   },
   {
    "name": "Crocodile",
-   "price": "305",
+   "price": "200",
    "on": true,
-   "usd": 6.25,
+   "usd": 0,
    "rank": 69,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=197a076c2e4cdb73d4c9922935af1b625b3b4cd2db043d717d69b327c9716e57"
   },
   {
