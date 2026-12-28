@@ -1,6 +1,6 @@
 {
- "rev": 44,
- "saved": "2026-12-28T22:42:22.308Z",
+ "rev": 45,
+ "saved": "2026-12-28T22:42:24.927Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -174,22 +174,22 @@
   },
   {
    "name": "Icebreaker (2020)",
-   "price": "84.912",
+   "price": "50",
    "on": true,
-   "usd": 1.74,
+   "usd": 0,
    "rank": 19,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d373dbeb476fbb51d747fa1728ee5a3df14450d3d4efaab47f5fd68e2327b79d"
   },
   {
    "name": "Sweet (2026)",
-   "price": "197.152",
+   "price": "150",
    "on": true,
-   "usd": 4.04,
+   "usd": 0,
    "rank": 20,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=70ffbe6ad371a7c8fb8a053646d8a20a7f1741e8e539cc09683f639f6ff62f62"
   },
   {
