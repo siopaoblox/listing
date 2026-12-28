@@ -1,6 +1,6 @@
 {
- "rev": 352,
- "saved": "2026-12-28T23:21:15.715Z",
+ "rev": 353,
+ "saved": "2026-12-28T23:21:54.976Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -651,16 +651,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=65c13071619f80b9847b51800c69b7de8b78fc542045d42cea8fb13075874790"
-  },
-  {
-   "name": "Midnight Dragon",
-   "price": "100",
-   "on": true,
-   "usd": 0,
-   "rank": 141,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=8cd5bbe8ae8b55c336d4151fca9fa59509f5ee7c32b21815352ddc1155cd47a1"
   },
   {
    "name": "S'mores Raccoon",
