@@ -1,6 +1,6 @@
 {
- "rev": 55,
- "saved": "2026-12-28T22:43:07.952Z",
+ "rev": 56,
+ "saved": "2026-12-28T22:43:10.580Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -314,12 +314,12 @@
   },
   {
    "name": "Elderwood Scythe (2019)",
-   "price": "53.68",
+   "price": "25",
    "on": true,
-   "usd": 1.1,
+   "usd": 0,
    "rank": 35,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=621c9c53bc9377df05fcb4eb424a5090dae7ba83ccc484599b084184879f6383"
   },
   {
