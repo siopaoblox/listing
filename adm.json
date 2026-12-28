@@ -1,6 +1,6 @@
 {
- "rev": 269,
- "saved": "2026-12-28T22:04:04.800Z",
+ "rev": 270,
+ "saved": "2026-12-28T22:04:07.711Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -904,12 +904,12 @@
   },
   {
    "name": "Hyena",
-   "price": "67.832",
+   "price": "30",
    "on": true,
-   "usd": 1.39,
+   "usd": 0,
    "rank": 207,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=af84d951eaaa258efffd8f51bc81a9b56db8ccc6df84ddfb71bb9c7259ea018f"
   },
   {
