@@ -1,6 +1,6 @@
 {
- "rev": 120,
- "saved": "2026-12-28T11:52:37.951Z",
+ "rev": 121,
+ "saved": "2026-12-28T11:52:40.623Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -135,7 +135,7 @@
   {
    "name": "Pig",
    "price": "176.656",
-   "on": false,
+   "on": true,
    "usd": 3.62,
    "rank": 27,
    "own": false,
@@ -145,7 +145,7 @@
   {
    "name": "Fallow Deer",
    "price": "185.44",
-   "on": false,
+   "on": true,
    "usd": 3.8,
    "rank": 31,
    "own": false,
