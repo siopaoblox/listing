@@ -1,6 +1,6 @@
 {
- "rev": 174,
- "saved": "2026-12-28T12:18:38.585Z",
+ "rev": 175,
+ "saved": "2026-12-28T12:18:57.828Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -424,22 +424,22 @@
   },
   {
    "name": "Parrot",
-   "price": "3073.424",
+   "price": "2500",
    "on": true,
-   "usd": 62.98,
+   "usd": 0,
    "rank": 83,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2da0f490688369bfb71eb7c5656b912746a554ba753ce9e12f6dc2591690a3dc"
   },
   {
    "name": "Harp Seal",
-   "price": "48.312",
+   "price": "20",
    "on": true,
-   "usd": 0.99,
+   "usd": 0,
    "rank": 86,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5250a124aec81d698ab86258b5359c5eb11ae2ef9980a376dfb10e63e4ac626e"
   },
   {
