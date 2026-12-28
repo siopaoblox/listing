@@ -1,6 +1,6 @@
 {
- "rev": 56,
- "saved": "2026-12-28T22:43:10.580Z",
+ "rev": 57,
+ "saved": "2026-12-28T22:43:13.668Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -324,12 +324,12 @@
   },
   {
    "name": "Elderwood Revolver (2019)",
-   "price": "42.944",
+   "price": "30",
    "on": true,
-   "usd": 0.88,
+   "usd": 0,
    "rank": 36,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=6b9781af4023794de3ce7e20a8ad5d72401c9087b25f8cadf2b28b1abca7f886"
   },
   {
@@ -434,12 +434,12 @@
   },
   {
    "name": "Spirit (2024)",
-   "price": "520.208",
+   "price": "4",
    "on": true,
-   "usd": 10.66,
+   "usd": 0,
    "rank": 49,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=13b97213aa788d54bcd8d530ee48723bee6479a99b7514234bcfee189ddb36f3"
   },
   {
