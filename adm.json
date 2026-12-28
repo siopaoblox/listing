@@ -1,6 +1,6 @@
 {
- "rev": 133,
- "saved": "2026-12-28T12:14:29.762Z",
+ "rev": 134,
+ "saved": "2026-12-28T12:14:32.943Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -225,7 +225,7 @@
   {
    "name": "Siamese Cat",
    "price": "627.08",
-   "on": false,
+   "on": true,
    "usd": 12.85,
    "rank": 44,
    "own": false,
@@ -235,7 +235,7 @@
   {
    "name": "Cabbit",
    "price": "877.912",
-   "on": false,
+   "on": true,
    "usd": 17.99,
    "rank": 46,
    "own": false,
@@ -245,7 +245,7 @@
   {
    "name": "Pupcake",
    "price": "40.992",
-   "on": false,
+   "on": true,
    "usd": 0.84,
    "rank": 47,
    "own": false,
