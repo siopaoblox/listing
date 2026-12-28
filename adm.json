@@ -1,6 +1,6 @@
 {
- "rev": 167,
- "saved": "2026-12-28T12:18:05.724Z",
+ "rev": 168,
+ "saved": "2026-12-28T12:18:11.531Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -364,22 +364,22 @@
   },
   {
    "name": "Albino Monkey",
-   "price": "378.688",
+   "price": "310",
    "on": true,
-   "usd": 7.76,
+   "usd": 0,
    "rank": 70,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=19397562b533d126b60d96968c6d61e0207351b3a3613bddc81463eeccf1dd98"
   },
   {
    "name": "Crocodile",
-   "price": "305",
+   "price": "2",
    "on": true,
-   "usd": 6.25,
+   "usd": 0,
    "rank": 71,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=197a076c2e4cdb73d4c9922935af1b625b3b4cd2db043d717d69b327c9716e57"
   },
   {
