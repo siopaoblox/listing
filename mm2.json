@@ -1,6 +1,6 @@
 {
- "rev": 69,
- "saved": "2026-12-28T22:44:01.230Z",
+ "rev": 70,
+ "saved": "2026-12-28T22:44:03.929Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -494,12 +494,12 @@
   },
   {
    "name": "Fang",
-   "price": "20.496",
+   "price": "10",
    "on": true,
-   "usd": 0.42,
+   "usd": 0,
    "rank": 55,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f6b3a704ca438ec2f35e6f2431705611682d1879de4c0b6ede9a973eb84c5b10"
   },
   {
