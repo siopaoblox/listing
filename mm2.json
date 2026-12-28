@@ -1,15 +1,15 @@
 {
- "rev": 6,
- "saved": "2026-12-28T21:54:05.139Z",
+ "rev": 7,
+ "saved": "2026-12-28T21:54:08.068Z",
  "items": [
   {
    "name": "Icewing (2018)",
-   "price": "23.912",
+   "price": "15",
    "on": true,
-   "usd": 0.49,
+   "usd": 0,
    "rank": 2,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4e90fcf94f4230d6e0c9d683cc74d50c8c20be6ddfc0def269b12b3f60ab8540"
   },
   {
