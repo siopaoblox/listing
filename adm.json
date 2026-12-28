@@ -1,6 +1,6 @@
 {
- "rev": 187,
- "saved": "2026-12-28T12:20:09.938Z",
+ "rev": 188,
+ "saved": "2026-12-28T12:20:13.038Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -564,22 +564,22 @@
   },
   {
    "name": "Sugar Glider",
-   "price": "706.136",
+   "price": "500",
    "on": true,
-   "usd": 14.47,
+   "usd": 0,
    "rank": 119,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=10b5f9238fbfe7304594c99237c5c23e39654a751edce31f23692aabf599c8e4"
   },
   {
    "name": "Lava Dragon",
-   "price": "86.864",
+   "price": "60",
    "on": true,
-   "usd": 1.78,
+   "usd": 0,
    "rank": 121,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=bef3e593392a4362f24fa03b9184191a773652cb32fd8d63d25f831d58961d06"
   },
   {
