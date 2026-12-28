@@ -1,6 +1,6 @@
 {
- "rev": 19,
- "saved": "2026-12-28T22:22:29.899Z",
+ "rev": 20,
+ "saved": "2026-12-28T22:23:47.557Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -51,6 +51,16 @@
    "own": false,
    "hand": false,
    "img": "/api/saved/pic?h=cf7ff36b254be7da8d97749bcc86505773c1b9997d80d0d2e9c23b6094989873"
+  },
+  {
+   "name": "Gingerspray (2026)",
+   "price": "526.552",
+   "on": true,
+   "usd": 10.79,
+   "rank": 6,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=7110b173bc1248d44410272096f474a4464e783df3d7de739d8764c1b262e974"
   },
   {
    "name": "Icecream (2026)",
@@ -813,5 +823,5 @@
    "img": "/api/saved/pic?h=0d32ddd3684dd8bb86865f3baa493385b572ef806442912cdb561818b3101997"
   }
  ],
- "mine": "Harvester\nLollipop (2026)"
+ "mine": "Harvester\nLollipop (2026)\nGingerspray (2026)"
 }
