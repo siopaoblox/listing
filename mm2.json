@@ -1,6 +1,6 @@
 {
- "rev": 34,
- "saved": "2026-12-28T22:41:42.330Z",
+ "rev": 35,
+ "saved": "2026-12-28T22:41:45.370Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -44,22 +44,22 @@
   },
   {
    "name": "Candy (2015)",
-   "price": "145.912",
+   "price": "110",
    "on": true,
-   "usd": 2.99,
+   "usd": 0,
    "rank": 5,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=cf7ff36b254be7da8d97749bcc86505773c1b9997d80d0d2e9c23b6094989873"
   },
   {
    "name": "Gingerspray (2026)",
-   "price": "529.48",
+   "price": "400",
    "on": true,
-   "usd": 10.85,
+   "usd": 0,
    "rank": 6,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7110b173bc1248d44410272096f474a4464e783df3d7de739d8764c1b262e974"
   },
   {
