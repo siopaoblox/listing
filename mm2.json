@@ -1,6 +1,6 @@
 {
- "rev": 79,
- "saved": "2026-12-28T22:44:51.756Z",
+ "rev": 80,
+ "saved": "2026-12-28T22:44:56.259Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -584,12 +584,12 @@
   },
   {
    "name": "Ornament (2025)",
-   "price": "71.736",
+   "price": "4",
    "on": true,
-   "usd": 1.47,
+   "usd": 0,
    "rank": 72,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=edc024bc3d11d1ff1f67afc87bb3ffa8ea484654637880e7a8d68c44b5f44ab1"
   },
   {
