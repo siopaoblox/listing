@@ -1,6 +1,6 @@
 {
- "rev": 158,
- "saved": "2026-12-28T12:17:33.538Z",
+ "rev": 159,
+ "saved": "2026-12-28T12:17:36.439Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -254,22 +254,22 @@
   },
   {
    "name": "Polar Bear",
-   "price": "78.08",
+   "price": "30",
    "on": true,
-   "usd": 1.6,
+   "usd": 0,
    "rank": 49,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9775175eb0b8691f4f9eefcdeadc94bb97982cc9104da294080d82571e28b439"
   },
   {
    "name": "Munchkin Cat",
-   "price": "253.76",
+   "price": "20",
    "on": true,
-   "usd": 5.2,
+   "usd": 0,
    "rank": 50,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fcded328c493198770b267aff98bbbc72c186f1d0681fb6fd0ea2ca3f60517a7"
   },
   {
