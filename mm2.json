@@ -1,6 +1,6 @@
 {
- "rev": 28,
- "saved": "2026-12-28T22:38:50.974Z",
+ "rev": 29,
+ "saved": "2026-12-28T22:39:18.975Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -221,6 +221,16 @@
    "own": false,
    "hand": false,
    "img": "/api/saved/pic?h=370a04e1854b0e806ace4f8ea7fc877ee9eae62ad5455c011a6379c2cbc22c84"
+  },
+  {
+   "name": "Cookiegun (2026)",
+   "price": "280.112",
+   "on": true,
+   "usd": 5.74,
+   "rank": 26,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=ab9ac149199d5dc45762f4a0ad72249d6d215089d8dc579f6d6530693e8e0351"
   },
   {
    "name": "Heartblade",
@@ -843,5 +853,5 @@
    "img": "/api/saved/pic?h=0d32ddd3684dd8bb86865f3baa493385b572ef806442912cdb561818b3101997"
   }
  ],
- "mine": "Harvester\nLollipop (2026)\nGingerspray (2026)\nIcing (2026)\nFrosting (2026)"
+ "mine": "Harvester\nLollipop (2026)\nGingerspray (2026)\nIcing (2026)\nFrosting (2026)\nCookiegun (2026)"
 }
