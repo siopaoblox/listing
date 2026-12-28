@@ -1,6 +1,6 @@
 {
- "rev": 357,
- "saved": "2026-12-28T23:22:10.155Z",
+ "rev": 358,
+ "saved": "2026-12-28T23:22:13.052Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -633,6 +633,26 @@
    "img": "/api/saved/pic?h=998e5370cdb5561039e71313c2e38b77601d27f2905af895f4ba0f5b3009faeb"
   },
   {
+   "name": "Cupid Dragon",
+   "price": "219.6",
+   "on": true,
+   "usd": 4.5,
+   "rank": 136,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=bd16d559f40b0c2232207da5267f3351201b19a58099b914fe59f216dfa114c9"
+  },
+  {
+   "name": "Border Collie",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 140,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=d3c5c68d76b2dc6b7a173c77024cc1f1c4fbb94c7293821dba9cd9d3033a628f"
+  },
+  {
    "name": "S'mores Raccoon",
    "price": "46.848",
    "on": true,
@@ -943,5 +963,5 @@
    "img": "/api/saved/pic?h=ccdec75edd2361a7500371572ff4c917f21cffc7200a03d489c10a4ba4e64237"
   }
  ],
- "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg\nPig\nFallow Deer\nTilcayo\nLlama\nFrost Phoenix\nRose Dragon\nStrawberry Penguin\nFrost Unicorn\nHyena\nOwlbear\nGiant Panda\nDancing Dragon\nLavender Dragon\nSuper Age-Up Potion\nCandyfloss Chick\nMermicorn\nShrew\nSakura Spirit\nLion Cub\nZombie Buffalo\nGiraffe\nMeerkat\nBlue Dog\nGerman Shepherd\nShadow Dragon\nAlpaca\nBallet Swan\nBat Dragon\nFlamingo\nGolden Penguin\nHedgehog\nS'mores Raccoon\nLatte Kitsune\nWerewolf\nCorn Doggo"
+ "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg\nPig\nFallow Deer\nTilcayo\nLlama\nFrost Phoenix\nRose Dragon\nStrawberry Penguin\nFrost Unicorn\nHyena\nOwlbear\nGiant Panda\nDancing Dragon\nLavender Dragon\nSuper Age-Up Potion\nCandyfloss Chick\nMermicorn\nShrew\nSakura Spirit\nLion Cub\nZombie Buffalo\nGiraffe\nMeerkat\nBlue Dog\nGerman Shepherd\nShadow Dragon\nAlpaca\nBallet Swan\nBat Dragon\nFlamingo\nGolden Penguin\nHedgehog\nS'mores Raccoon\nLatte Kitsune\nWerewolf\nCorn Doggo\nCupid Dragon\nBorder Collie"
 }
