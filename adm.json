@@ -1,17 +1,7 @@
 {
- "rev": 273,
- "saved": "2026-12-28T22:04:18.046Z",
+ "rev": 274,
+ "saved": "2026-12-28T23:09:02.711Z",
  "items": [
-  {
-   "name": "Ride Potion",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 2,
-   "own": false,
-   "hand": true,
-   "img": ""
-  },
   {
    "name": "Fly Potion",
    "price": "30",
