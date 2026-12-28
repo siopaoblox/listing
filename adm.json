@@ -1,6 +1,6 @@
 {
- "rev": 244,
- "saved": "2026-12-28T22:01:55.652Z",
+ "rev": 245,
+ "saved": "2026-12-28T22:01:58.888Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -484,32 +484,32 @@
   },
   {
    "name": "Balloon Unicorn",
-   "price": "3220.8",
+   "price": "2500",
    "on": true,
-   "usd": 66,
+   "usd": 0,
    "rank": 98,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=80c931c00d48574f5cc1da3bcec9c585d3cece10fae5f6b97f4759b77af4abbb"
   },
   {
    "name": "Pink Cat ",
-   "price": "163.968",
+   "price": "100",
    "on": true,
-   "usd": 3.36,
+   "usd": 0,
    "rank": 99,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=50cf225e7ba0437ccaa53f43a5a79dd114dd379c11b49349d176cadf661fada0"
   },
   {
    "name": "Mini Pig",
-   "price": "926.712",
+   "price": "800",
    "on": true,
-   "usd": 18.99,
+   "usd": 0,
    "rank": 102,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a2af70fec9f6163e30254b8aeb0679d3b1eda0efe162c685900614130ddf324f"
   },
   {
