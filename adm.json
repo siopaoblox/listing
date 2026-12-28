@@ -1,6 +1,6 @@
 {
- "rev": 396,
- "saved": "2026-12-28T23:26:14.764Z",
+ "rev": 397,
+ "saved": "2026-12-28T23:26:18.807Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -261,36 +261,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=6e3b8fcc39e8d8fdb233cf7c5f31a5c4efd8fe6518361db72f500bfb2829534d"
-  },
-  {
-   "name": "Munchkin Cat",
-   "price": "200",
-   "on": true,
-   "usd": 0,
-   "rank": 54,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=fcded328c493198770b267aff98bbbc72c186f1d0681fb6fd0ea2ca3f60517a7"
-  },
-  {
-   "name": "Elephant",
-   "price": "300",
-   "on": true,
-   "usd": 0,
-   "rank": 63,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=402b97c9a46a589a9f08858e953a17f0603b7ee7e6583dc6d882c7e96cefd8ca"
-  },
-  {
-   "name": "Flash Weasel",
-   "price": "25",
-   "on": true,
-   "usd": 0,
-   "rank": 64,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=790828077255d4b9de71d4ae603a7c5b8f005ae69bbc0dcc06ad3645e0652c99"
   },
   {
    "name": "Evil Unicorn",
