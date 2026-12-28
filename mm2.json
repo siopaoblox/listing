@@ -1,6 +1,6 @@
 {
- "rev": 9,
- "saved": "2026-12-28T21:54:35.183Z",
+ "rev": 10,
+ "saved": "2026-12-28T21:54:38.379Z",
  "items": [
   {
    "name": "Icewing (2018)",
@@ -14,7 +14,7 @@
   },
   {
    "name": "Harvester (2021)",
-   "price": "290",
+   "price": "280",
    "on": true,
    "usd": 0,
    "rank": 3,
