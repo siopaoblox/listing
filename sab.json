@@ -1,6 +1,6 @@
 {
- "rev": 1,
- "saved": "2026-12-28T12:26:23.729Z",
+ "rev": 2,
+ "saved": "2026-12-28T20:49:46.693Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -25,7 +25,7 @@
   {
    "name": "Star Lucky Block",
    "price": "4.392",
-   "on": true,
+   "on": false,
    "usd": 0.09,
    "rank": 3,
    "own": true,
@@ -43,24 +43,24 @@
    "img": "/api/saved/pic?h=67d67ddba7961c7faba70ff86200a249008a895977fae4ad7a51979e94130ebb"
   },
   {
-   "name": "Burguro And Fryuro",
-   "price": "96.136",
-   "on": true,
-   "usd": 1.97,
-   "rank": 5,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=7b001c757c589f35bd110a40f3658f87fef0433774a870a5d5d441ceef1abb19"
-  },
-  {
    "name": "Capitano Moby",
    "price": "146.4",
    "on": true,
    "usd": 3,
-   "rank": 6,
+   "rank": 5,
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=9fccbb857e65061020084cf197c2101b24bff52f8b9403bd3af6f30847790720"
+  },
+  {
+   "name": "Burguro And Fryuro",
+   "price": "96.136",
+   "on": true,
+   "usd": 1.97,
+   "rank": 6,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=7b001c757c589f35bd110a40f3658f87fef0433774a870a5d5d441ceef1abb19"
   },
   {
    "name": "La Secret Combinasion",
@@ -83,14 +83,64 @@
    "img": "/api/saved/pic?h=6e403488515eb790906dc8745b9be61735ea8a00407307a8f9c50aa1aa639405"
   },
   {
+   "name": "Ketchuru and Musturu",
+   "price": "21.96",
+   "on": false,
+   "usd": 0.45,
+   "rank": 9,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=ef81244816199b107121854b1f4f056cb197c43d6b4b985e6060dbea2d6052d3"
+  },
+  {
+   "name": "Ketupat Kepat",
+   "price": "17.08",
+   "on": false,
+   "usd": 0.35,
+   "rank": 10,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=72d3493d4b42f8d86c37f69910ef43c9903bcd088eb9919c26d4353ca6cdfa0f"
+  },
+  {
+   "name": "Tictac Sahur",
+   "price": "21.96",
+   "on": true,
+   "usd": 0.45,
+   "rank": 11,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=3f41b50139fe6f96cfea16c5e413a1e04d8ad906f2d3d874978301a6e874b1e6"
+  },
+  {
    "name": "Pizza and Ranch",
    "price": "85.4",
    "on": true,
    "usd": 1.75,
-   "rank": 13,
+   "rank": 12,
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=4ca68f4733e1e7b425529525d338fe601e247c4aa9b19ec5950a8eebca32fd48"
+  },
+  {
+   "name": "Tang Tang Keletang",
+   "price": "17.08",
+   "on": true,
+   "usd": 0.35,
+   "rank": 13,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=8fc57a09de05a87c3afb66b6dc4d3958105fedd44cca23d9cd9b85139243fb66"
+  },
+  {
+   "name": "Money Money Puggy",
+   "price": "21.96",
+   "on": true,
+   "usd": 0.45,
+   "rank": 14,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=04316f790002f69ce84479adf08d7ef295b3e556e52ad2fd17b11c64ea56437d"
   },
   {
    "name": "Hydra Serpent",
@@ -113,11 +163,31 @@
    "img": "/api/saved/pic?h=28b3e9557a28a6400c143860c168f66df5c277f84898165a3bf04f5c3d9398ef"
   },
   {
+   "name": "Lavadorito Spinito",
+   "price": "20.496",
+   "on": false,
+   "usd": 0.42,
+   "rank": 17,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=a41d094ac4dffb5c178fa17bbd2678b82ad77dc3e0f6e4a3c1acc2f97d46f3b9"
+  },
+  {
+   "name": "Los Puggies",
+   "price": "29.28",
+   "on": true,
+   "usd": 0.6,
+   "rank": 18,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=a1e6afae12a1872f65ca122b67d3e91ed1572bfd79a4b35c0045456437ca40ca"
+  },
+  {
    "name": "Spooky and Pumpky",
    "price": "170.312",
    "on": true,
    "usd": 3.49,
-   "rank": 18,
+   "rank": 19,
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=fde15f66a720110abd4537618c8f6885540d34683c168e837eeb72fd2a79e51b"
@@ -131,6 +201,16 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=56656a4a1e21be5bd17725f11bee626790832100e7ffa5e92310e620e33866de"
+  },
+  {
+   "name": "Ventoliero Pavonero",
+   "price": "21.96",
+   "on": true,
+   "usd": 0.45,
+   "rank": 21,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=ff1e1f5bc98add09c4fb845929980f53927b378b4ee9f7a23528dc702b80b1cd"
   },
   {
    "name": "Hydra Dragon Cannelloni",
@@ -161,6 +241,376 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=7800bd2e8b72be92f6806f06c39173449a8f7160f3ed91f2df304085e9c44a42"
+  },
+  {
+   "name": "Tang Tang Krampulang",
+   "price": "14.64",
+   "on": true,
+   "usd": 0.3,
+   "rank": 26,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=6e5478dd0752cda37777e33b0c5eae3a06166b5c1e712b40e0f87a5aa5c3c4c7"
+  },
+  {
+   "name": "Reinito Sleighito",
+   "price": "165.432",
+   "on": true,
+   "usd": 3.39,
+   "rank": 27,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=1a3f37b57c6b52b8cceed98840f9aac6df109a83d37ce2b00048d3037aba45e5"
+  },
+  {
+   "name": "Spaghetti Tualetti",
+   "price": "21.96",
+   "on": true,
+   "usd": 0.45,
+   "rank": 28,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=199e33e14d3725d7d92c025f18ca69b6b093bc00f4df36fa1760a3ade0b35a59"
+  },
+  {
+   "name": "Tang Bros",
+   "price": "48.8",
+   "on": true,
+   "usd": 1,
+   "rank": 29,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=c4e2ced749639f7282c338e63da932ecd31b991c1c6ce83491e3029de70081b4"
+  },
+  {
+   "name": "Celestial Pegasus",
+   "price": "146.4",
+   "on": true,
+   "usd": 3,
+   "rank": 30,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=775292b4d819f3a9772af5411dd4a2bc876760e63668b12edfc693db37383ddf"
+  },
+  {
+   "name": "La Casa Boo",
+   "price": "458.232",
+   "on": true,
+   "usd": 9.39,
+   "rank": 31,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=ba45b68ceaedf05c4478ad4f655f6f3f11d9bc9898109cae9e48842d243ab072"
+  },
+  {
+   "name": "Spinny Bros",
+   "price": "84.912",
+   "on": true,
+   "usd": 1.74,
+   "rank": 32,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=eca9219ea9beb309b4f3b8aaead4cee96aedffc3aca3ffb2e9f09fa413e374b8"
+  },
+  {
+   "name": "Chicleteira Bicicleteira",
+   "price": "9.272",
+   "on": true,
+   "usd": 0.19,
+   "rank": 33,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=e6b863f68360a9fc3a5dc89e1244bb85314400a53fd00e9f73229f347bfeaefe"
+  },
+  {
+   "name": "Foxini Lanternini",
+   "price": "314.76",
+   "on": true,
+   "usd": 6.45,
+   "rank": 34,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=9be58505fc52a0aae67773a7250d8c4545a2770adb26bd3f689cd06ada1535fd"
+  },
+  {
+   "name": "Nuclearo Dinossauro",
+   "price": "14.152",
+   "on": true,
+   "usd": 0.29,
+   "rank": 35,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=21068131f17b6c9abdcf397f851a856bc363b38bd75723367aa3ee702db571cd"
+  },
+  {
+   "name": "La Taco Combinasion",
+   "price": "72.224",
+   "on": true,
+   "usd": 1.48,
+   "rank": 36,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=1b2bba8bb01e175f3983ef14050f0efefa83ab740028bddebaf6c863d5ee444f"
+  },
+  {
+   "name": "Fragola La La La",
+   "price": "45.384",
+   "on": true,
+   "usd": 0.93,
+   "rank": 37,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=2efa3220d3455e9a4ad0ca6bf0f40e795a40b2425adf6262fee577da19213a2a"
+  },
+  {
+   "name": "Renito Cabinito",
+   "price": "34.16",
+   "on": true,
+   "usd": 0.7,
+   "rank": 38,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=f1945e42aab494e72e0409e80b047b42dbc436026e6382a9c8524431273a7c26"
+  },
+  {
+   "name": "Globatron",
+   "price": "48.312",
+   "on": true,
+   "usd": 0.99,
+   "rank": 39,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=90538ef2d7fa8db518bd50f02bb215087f470970a7ea72cb2f23671f26ba30e3"
+  },
+  {
+   "name": "Mi Gatito",
+   "price": "43.432",
+   "on": true,
+   "usd": 0.89,
+   "rank": 40,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=dd3357a9395a155f6257caf72b16ca3cca2d752ecac344ba92f206d5cf264e45"
+  },
+  {
+   "name": "Eviledon",
+   "price": "56.12",
+   "on": true,
+   "usd": 1.15,
+   "rank": 41,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=65c3e42cd3a1eeca6a64b937dc13ccaa953652af0f4c70642abe04f1a99a0c4d"
+  },
+  {
+   "name": "La Ginger Sekolah",
+   "price": "48.312",
+   "on": true,
+   "usd": 0.99,
+   "rank": 42,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=ef05843d80274d502eaba046875e0ae805a9718e8eb184c1eddcbddd585ea686"
+  },
+  {
+   "name": "Caylusaurus",
+   "price": "97.6",
+   "on": true,
+   "usd": 2,
+   "rank": 43,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=35d58ace8b48f2b3ac9fa8c9e66308886cf4b7f3ac256774ec8cc7557b76893e"
+  },
+  {
+   "name": "Esok Sekolah",
+   "price": "10.736",
+   "on": true,
+   "usd": 0.22,
+   "rank": 44,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=76bf929603d21bd92e0e455da6021aa9f4c59a6c69d5980d2e9c81077afedda5"
+  },
+  {
+   "name": "Flying Dutchman",
+   "price": "175.192",
+   "on": true,
+   "usd": 3.59,
+   "rank": 45,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=1b5cd2c7b793165bd18553f83202100af40262190010d357d0b399e5b4092bdf"
+  },
+  {
+   "name": "Puppetmaster",
+   "price": "419.192",
+   "on": true,
+   "usd": 8.59,
+   "rank": 46,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=f4812ed15070dd149df4f0c7f075f533b15eb4f5eeca5076e6654ffe426c4b95"
+  },
+  {
+   "name": "Sammyni Fattini",
+   "price": "103.456",
+   "on": true,
+   "usd": 2.12,
+   "rank": 47,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=05d575bb70473678d06254db67acccb2d6a9607407bc0780516950ed331ad186"
+  },
+  {
+   "name": "X-Mas Spirit",
+   "price": "155.672",
+   "on": true,
+   "usd": 3.19,
+   "rank": 48,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=54d288f4f066f034aca430a5eac1177d2839c3c2f00b6cdcfff1136d408ba35e"
+  },
+  {
+   "name": "Job Job Job Sahur",
+   "price": "5.856",
+   "on": true,
+   "usd": 0.12,
+   "rank": 49,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=18c610951b579835cc71892772259c516f5b0633dc93531c3b3e0a3e3da20b62"
+  },
+  {
+   "name": "Los Tictacs",
+   "price": "32.696",
+   "on": true,
+   "usd": 0.67,
+   "rank": 50,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=856d1046e25af8f7a7d19a73a522756bd904c76b0afd9f72c28e81749c8cb16d"
+  },
+  {
+   "name": "Scorpi Bros",
+   "price": "244",
+   "on": true,
+   "usd": 5,
+   "rank": 51,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=008d02ca5cc7d080786b38494b8fdf9577c4026682d970f252ea81f7dd7e5edf"
+  },
+  {
+   "name": "Nacho Bros",
+   "price": "91.744",
+   "on": true,
+   "usd": 1.88,
+   "rank": 52,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=622bc739355597d0bbfe45ff1bf048f68727c91330bcb44af3f599177532079f"
+  },
+  {
+   "name": "Steakini Fattini",
+   "price": "86.376",
+   "on": true,
+   "usd": 1.77,
+   "rank": 53,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=c7922541272d32f679bd05b7d8b5c2037078912023446dfa2ac80fddf574d9ec"
+  },
+  {
+   "name": "Chicli Chicla",
+   "price": "41.48",
+   "on": true,
+   "usd": 0.85,
+   "rank": 54,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=cd4d7a05b37be6fd517f0a692208b34193d61b09d0502afe906394cc9646106f"
+  },
+  {
+   "name": "Venuspino",
+   "price": "546.56",
+   "on": true,
+   "usd": 11.2,
+   "rank": 55,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=05c8e05c4373ad87074b6a18f89ebe50e950c63d3f9136b6fe9e0cf2f7150dbf"
+  },
+  {
+   "name": "Rosey and Teddy",
+   "price": "341.6",
+   "on": true,
+   "usd": 7,
+   "rank": 56,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=31a264ce6dd68cc175f01b83df171cec562ebcd2f65b577d317594a1c1cfd353"
+  },
+  {
+   "name": "La Food Combinasion",
+   "price": "146.4",
+   "on": true,
+   "usd": 3,
+   "rank": 57,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=40b667d322c81578ba66a7e31ccda1496658b7aab854bea836107887df6ca496"
+  },
+  {
+   "name": "Globa Steppa",
+   "price": "70.76",
+   "on": true,
+   "usd": 1.45,
+   "rank": 58,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=0bb86f9c8f3aa1cfbdf02cac742254c555542a9ceb2b194da0f69facc3c88d09"
+  },
+  {
+   "name": "La Anniversary Grande",
+   "price": "48.8",
+   "on": true,
+   "usd": 1,
+   "rank": 59,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=3f04205290add5a64024b360c724f38c9d3a4e4ec388b7878d226e75436a7987"
+  },
+  {
+   "name": "Nacho Spyder",
+   "price": "39.04",
+   "on": true,
+   "usd": 0.8,
+   "rank": 60,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=ff1a0f0c9edb900b27bf7c9b0912718adfae4308f8cff98efa69a153751f53a2"
+  },
+  {
+   "name": "La Lucky Grande",
+   "price": "21.96",
+   "on": true,
+   "usd": 0.45,
+   "rank": 61,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=b14144bb1f2a3cd4dd6e6440e15bb650ddfd01ba51ff7f0a49f14267e9b1967e"
+  },
+  {
+   "name": "Ball Bros",
+   "price": "287.92",
+   "on": true,
+   "usd": 5.9,
+   "rank": 62,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=fc4ed142df08528671155c03c31592fae550d866a97b16c6acc23bd33d2ae8e5"
   }
  ],
  "mine": ""
