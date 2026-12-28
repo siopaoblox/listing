@@ -1,6 +1,6 @@
 {
- "rev": 280,
- "saved": "2026-12-28T23:09:29.589Z",
+ "rev": 281,
+ "saved": "2026-12-28T23:09:34.761Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -31,16 +31,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=dc2d6e2129e751c1a24d1e8356156c4ec36a8b394ab9d24431fd9cc7df28b79e"
-  },
-  {
-   "name": "Unicorn",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 7,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=6e0368ca28091d15aedb049f91cff052909a294924bf8051ef737d1d13ee10c0"
   },
   {
    "name": "Dango Penguins",
