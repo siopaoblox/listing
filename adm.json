@@ -1,6 +1,6 @@
 {
- "rev": 193,
- "saved": "2026-12-28T12:20:33.500Z",
+ "rev": 194,
+ "saved": "2026-12-28T12:20:36.602Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -654,22 +654,22 @@
   },
   {
    "name": "Corn Doggo",
-   "price": "81.984",
+   "price": "30",
    "on": true,
-   "usd": 1.68,
+   "usd": 0,
    "rank": 142,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7713fdf695ec6a5e39a49d74826ae9f1f049aa4a0cc98ab41ccaddf11b57cae0"
   },
   {
    "name": "Golden Penguin",
-   "price": "40.504",
+   "price": "10",
    "on": true,
-   "usd": 0.83,
+   "usd": 0,
    "rank": 146,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e4ff13b91a9b7d1fa58c1a14710582d46ad81e48b3bc9b5b839d88253ac86d7b"
   },
   {
