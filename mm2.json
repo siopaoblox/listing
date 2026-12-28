@@ -1,6 +1,6 @@
 {
- "rev": 90,
- "saved": "2026-12-28T22:45:35.588Z",
+ "rev": 91,
+ "saved": "2026-12-28T22:45:38.267Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -744,12 +744,12 @@
   },
   {
    "name": "Australis (2024)",
-   "price": "115.168",
+   "price": "70",
    "on": true,
-   "usd": 2.36,
+   "usd": 0,
    "rank": 104,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=cd8ccb075bfbc8d2d945bdc168966260c805853d7cc2f4edf067b917757c22f8"
   },
   {
