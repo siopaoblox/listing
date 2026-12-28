@@ -1,6 +1,6 @@
 {
- "rev": 95,
- "saved": "2026-12-28T22:45:53.508Z",
+ "rev": 96,
+ "saved": "2026-12-28T22:45:55.967Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -844,12 +844,12 @@
   },
   {
    "name": "Latte",
-   "price": "171.288",
+   "price": "120",
    "on": true,
-   "usd": 3.51,
+   "usd": 0,
    "rank": 166,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=0d32ddd3684dd8bb86865f3baa493385b572ef806442912cdb561818b3101997"
   },
   {
