@@ -1,6 +1,6 @@
 {
- "rev": 384,
- "saved": "2026-12-28T23:24:42.787Z",
+ "rev": 385,
+ "saved": "2026-12-28T23:25:03.272Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -391,56 +391,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=19397562b533d126b60d96968c6d61e0207351b3a3613bddc81463eeccf1dd98"
-  },
-  {
-   "name": "Chicken",
-   "price": "30",
-   "on": true,
-   "usd": 0,
-   "rank": 72,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=8852940e05ee2f4a0c18b803b7b5f115aff27ac466b345c26b92358c0821d517"
-  },
-  {
-   "name": "Panda",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 74,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=1589242e8d2f669acd87e232681f589e62a6e7f622df22c4ffb66e337cd67ebb"
-  },
-  {
-   "name": "Peppermint Penguin",
-   "price": "500",
-   "on": true,
-   "usd": 0,
-   "rank": 77,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=d8b9c05aee3d9571c05a3babba85ed5addd98e640ff7b05fe4775585c9232ad1"
-  },
-  {
-   "name": "Dalmatian",
-   "price": "900",
-   "on": true,
-   "usd": 0,
-   "rank": 82,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=9b3577f939bc323acd4dc113c1aa280a73ecd914cd4da464068f26eb681859d2"
-  },
-  {
-   "name": "Parrot",
-   "price": "2500",
-   "on": true,
-   "usd": 0,
-   "rank": 83,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=2da0f490688369bfb71eb7c5656b912746a554ba753ce9e12f6dc2591690a3dc"
   },
   {
    "name": "Harp Seal",
