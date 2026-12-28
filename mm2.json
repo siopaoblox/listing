@@ -1,6 +1,6 @@
 {
- "rev": 98,
- "saved": "2026-12-28T22:46:07.192Z",
+ "rev": 99,
+ "saved": "2026-12-28T22:46:09.912Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -814,12 +814,12 @@
   },
   {
    "name": "Vampire's Gun (2024)",
-   "price": "1417.152",
+   "price": "1200",
    "on": true,
-   "usd": 29.04,
+   "usd": 0,
    "rank": 131,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ae858050796b825f1323a4566579dd2112068f718f3b1e202507a07178e1e8f5"
   },
   {
