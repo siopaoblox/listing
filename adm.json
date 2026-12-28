@@ -1,6 +1,6 @@
 {
- "rev": 155,
- "saved": "2026-12-28T12:17:22.620Z",
+ "rev": 156,
+ "saved": "2026-12-28T12:17:27.608Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -244,12 +244,12 @@
   },
   {
    "name": "Pupcake",
-   "price": "48.312",
+   "price": "20",
    "on": true,
-   "usd": 0.99,
+   "usd": 0,
    "rank": 47,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=b23e9807c99913a2f5ad85dcec0f75ce411e091a6a2064e5306022609bea0f0b"
   },
   {
