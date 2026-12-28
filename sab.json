@@ -1,6 +1,6 @@
 {
- "rev": 3,
- "saved": "2026-12-28T20:49:51.787Z",
+ "rev": 4,
+ "saved": "2026-12-28T20:50:01.534Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -204,12 +204,12 @@
   },
   {
    "name": "Ventoliero Pavonero",
-   "price": "21.96",
+   "price": "21.96 ",
    "on": true,
-   "usd": 0.45,
+   "usd": 0,
    "rank": 21,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ff1e1f5bc98add09c4fb845929980f53927b378b4ee9f7a23528dc702b80b1cd"
   },
   {
