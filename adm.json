@@ -1,6 +1,6 @@
 {
- "rev": 210,
- "saved": "2026-12-28T12:21:57.101Z",
+ "rev": 211,
+ "saved": "2026-12-28T12:22:07.121Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -924,52 +924,52 @@
   },
   {
    "name": "Owlbear",
-   "price": "95.648",
+   "price": "40",
    "on": true,
-   "usd": 1.96,
+   "usd": 0,
    "rank": 226,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2d6418d378c7405e1d296d1c7fcf341bce0891d4822fb53cf867d4fbbc9f858a"
   },
   {
    "name": "Llama",
-   "price": "62.464",
+   "price": "30",
    "on": true,
-   "usd": 1.28,
+   "usd": 0,
    "rank": 233,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4615c7b41a55176ca93074d15e273797eeda2d0bcbc033bf855acbfc7312a30d"
   },
   {
    "name": "Tilcayo",
-   "price": "255.224",
+   "price": "150",
    "on": true,
-   "usd": 5.23,
+   "usd": 0,
    "rank": 234,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ed9b03097ee8d33266654c658990cdc0d257d899f2822c27dc5358ebb4adfd61"
   },
   {
    "name": "Frost Phoenix",
-   "price": "43.432",
+   "price": "20",
    "on": true,
-   "usd": 0.89,
+   "usd": 0,
    "rank": 248,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=1c52c953290379a0a871712cbe8209dcbd99347693e3ce9cd2ab4d866257693d"
   },
   {
    "name": "Aurelicorn",
-   "price": "191.784",
+   "price": "150",
    "on": true,
-   "usd": 3.93,
+   "usd": 0,
    "rank": 303,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dfdf31aee60cc722226e5c1662c23633a89a9f43d700fce9d67b41c5c90b1200"
   }
  ],
