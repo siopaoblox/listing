@@ -1,6 +1,6 @@
 {
- "rev": 257,
- "saved": "2026-12-28T22:03:19.760Z",
+ "rev": 258,
+ "saved": "2026-12-28T22:03:22.575Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -724,22 +724,22 @@
   },
   {
    "name": "Meerkat",
-   "price": "161.04",
+   "price": "70",
    "on": true,
-   "usd": 3.3,
+   "usd": 0,
    "rank": 157,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a3dd8cc38204c936b4c3fba050b335dccf3f53baeb51a8e061a20c6e1ad55618"
   },
   {
    "name": "Ballet Swan",
-   "price": "107.36",
+   "price": "70",
    "on": true,
-   "usd": 2.2,
+   "usd": 0,
    "rank": 160,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7c8ad4d7dc2c506436358cef1ce855f7eaac988d0826518a4fc7ab1303648057"
   },
   {
