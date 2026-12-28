@@ -1,6 +1,6 @@
 {
- "rev": 410,
- "saved": "2026-12-28T23:27:28.215Z",
+ "rev": 411,
+ "saved": "2026-12-28T23:27:31.337Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -151,26 +151,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=2600d1996543d2403c73127f3881031bfe11edfd65e63f5de85f73f6144fc933"
-  },
-  {
-   "name": "Chocolate Chip Bat Dragon",
-   "price": "650",
-   "on": true,
-   "usd": 0,
-   "rank": 33,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=a847f3337cfd73d80ee7b5e6d539fe085d7c9c00b73ce986a5344bac2ab712f6"
-  },
-  {
-   "name": "Fairy Bat Dragon",
-   "price": "400",
-   "on": true,
-   "usd": 0,
-   "rank": 35,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=363a27d9aa8ef7c25665beed782f36ac4bc51157677de6bb2c25559ff602cdae"
   },
   {
    "name": "Jester Dragon",
