@@ -1,6 +1,6 @@
 {
- "rev": 351,
- "saved": "2026-12-28T23:21:13.088Z",
+ "rev": 352,
+ "saved": "2026-12-28T23:21:15.715Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -673,6 +673,16 @@
    "img": "/api/saved/pic?h=19ce632afc2eb3fbb77cd0ebeff0c0e9a3820bb2d021bdff5051e8756da8b8dd"
   },
   {
+   "name": "Latte Kitsune",
+   "price": "62.464",
+   "on": true,
+   "usd": 1.28,
+   "rank": 144,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=f5a7fb7ab3dee16a70c4d4c20fe703fa55c7517ccebe85a508395348006d1f86"
+  },
+  {
    "name": "Flamingo",
    "price": "459.696",
    "on": true,
@@ -963,5 +973,5 @@
    "img": "/api/saved/pic?h=ccdec75edd2361a7500371572ff4c917f21cffc7200a03d489c10a4ba4e64237"
   }
  ],
- "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg\nPig\nFallow Deer\nTilcayo\nLlama\nFrost Phoenix\nRose Dragon\nStrawberry Penguin\nFrost Unicorn\nHyena\nOwlbear\nGiant Panda\nDancing Dragon\nLavender Dragon\nSuper Age-Up Potion\nCandyfloss Chick\nMermicorn\nShrew\nSakura Spirit\nLion Cub\nZombie Buffalo\nGiraffe\nMeerkat\nBlue Dog\nGerman Shepherd\nShadow Dragon\nAlpaca\nBallet Swan\nBat Dragon\nFlamingo\nGolden Penguin\nHedgehog\nS'mores Raccoon"
+ "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg\nPig\nFallow Deer\nTilcayo\nLlama\nFrost Phoenix\nRose Dragon\nStrawberry Penguin\nFrost Unicorn\nHyena\nOwlbear\nGiant Panda\nDancing Dragon\nLavender Dragon\nSuper Age-Up Potion\nCandyfloss Chick\nMermicorn\nShrew\nSakura Spirit\nLion Cub\nZombie Buffalo\nGiraffe\nMeerkat\nBlue Dog\nGerman Shepherd\nShadow Dragon\nAlpaca\nBallet Swan\nBat Dragon\nFlamingo\nGolden Penguin\nHedgehog\nS'mores Raccoon\nLatte Kitsune"
 }
