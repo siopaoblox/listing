@@ -1,6 +1,6 @@
 {
- "rev": 341,
- "saved": "2026-12-28T23:20:17.164Z",
+ "rev": 342,
+ "saved": "2026-12-28T23:20:26.938Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -711,36 +711,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=c64d64da7d9d06d64a71554fbe2b14c8bd7a4807549fab5726291f7408c82690"
-  },
-  {
-   "name": "Alpaca",
-   "price": "650",
-   "on": true,
-   "usd": 0,
-   "rank": 154,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=e323b0e555bf7c16d0ec4934b90ea590bbc891991c1fc1c4972a877355f64675"
-  },
-  {
-   "name": "Ballet Swan",
-   "price": "70",
-   "on": true,
-   "usd": 0,
-   "rank": 158,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=7c8ad4d7dc2c506436358cef1ce855f7eaac988d0826518a4fc7ab1303648057"
-  },
-  {
-   "name": "Bat Dragon",
-   "price": "11000",
-   "on": true,
-   "usd": 0,
-   "rank": 159,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=8b2071f55520c69ed28d6660f6921b991076ad3b2745cc0020a5aedfa93d3848"
   },
   {
    "name": "Blue Dog",
