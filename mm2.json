@@ -1,6 +1,6 @@
 {
- "rev": 91,
- "saved": "2026-12-28T22:45:38.267Z",
+ "rev": 92,
+ "saved": "2026-12-28T22:45:40.837Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -754,12 +754,12 @@
   },
   {
    "name": "Darkshot (2023)",
-   "price": "1440.088",
+   "price": "1200",
    "on": true,
-   "usd": 29.51,
+   "usd": 0,
    "rank": 105,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d80654c5f3516e39465daf760f00f178e489ff3352169f925f6aaa9df98a130d"
   },
   {
