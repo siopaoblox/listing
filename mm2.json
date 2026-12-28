@@ -1,6 +1,6 @@
 {
- "rev": 74,
- "saved": "2026-12-28T22:44:19.224Z",
+ "rev": 75,
+ "saved": "2026-12-28T22:44:23.598Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -644,12 +644,12 @@
   },
   {
    "name": "Borealis (2024)",
-   "price": "120.536",
+   "price": "70",
    "on": true,
-   "usd": 2.47,
+   "usd": 0,
    "rank": 85,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=60096f2c65b56fa59f613d721b8f10baa0f11bd75d3caa63e1f3f1580816ab29"
   },
   {
