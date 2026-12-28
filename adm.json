@@ -1,6 +1,6 @@
 {
- "rev": 243,
- "saved": "2026-12-28T22:01:52.999Z",
+ "rev": 244,
+ "saved": "2026-12-28T22:01:55.652Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -454,32 +454,32 @@
   },
   {
    "name": "Alley Cat",
-   "price": "96.136",
+   "price": "40",
    "on": true,
-   "usd": 1.97,
+   "usd": 0,
    "rank": 93,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e5ccf9a32152c3a3e6dabb2ee8c2d6e50324e0c69a688a5da000f96227971902"
   },
   {
    "name": "Vampire Dragon",
-   "price": "213.256",
+   "price": "150",
    "on": true,
-   "usd": 4.37,
+   "usd": 0,
    "rank": 95,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3893bc243f38a911b49aa9fdd1ab52349736968442f3afbebab5934bf676150c"
   },
   {
    "name": "Arctic Dusk Dragon",
-   "price": "100.528",
+   "price": "60",
    "on": true,
-   "usd": 2.06,
+   "usd": 0,
    "rank": 96,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e09d8afb9dfca3969c53dc0625506793f0f6f6ffe625a9a4b7c74c8c9050b742"
   },
   {
