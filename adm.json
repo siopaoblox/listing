@@ -1,6 +1,6 @@
 {
- "rev": 304,
- "saved": "2026-12-28T23:14:39.062Z",
+ "rev": 305,
+ "saved": "2026-12-28T23:14:50.332Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -121,26 +121,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=e0a349e4b202a73f26d34d38c99d70d35edf1763930cd166ef1ab73f8de08538"
-  },
-  {
-   "name": "Aussie Egg",
-   "price": "180",
-   "on": true,
-   "usd": 0,
-   "rank": 26,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=cf5ce22153f88b9e5ec0ea931ba05c82e2191f41547cadd7c384e0bf4eba6ce2"
-  },
-  {
-   "name": "Pig",
-   "price": "150",
-   "on": true,
-   "usd": 0,
-   "rank": 27,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=f9c528ae5372bc02b348f0cc4195d719cd227d2b58832756f3d2356842d0b4b4"
   },
   {
    "name": "Fallow Deer",
