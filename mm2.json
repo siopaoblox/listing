@@ -1,6 +1,6 @@
 {
- "rev": 61,
- "saved": "2026-12-28T22:43:26.732Z",
+ "rev": 62,
+ "saved": "2026-12-28T22:43:29.316Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -364,17 +364,17 @@
   },
   {
    "name": "Snow Dagger (2025)",
-   "price": "247.904",
+   "price": "200",
    "on": true,
-   "usd": 5.08,
+   "usd": 0,
    "rank": 40,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9c6073593444a01f44e25537ef37a9bac3e88a6f8dc4ba8af70253653ae22c51"
   },
   {
    "name": "Deathshard",
-   "price": "10",
+   "price": "1015",
    "on": true,
    "usd": 0,
    "rank": 41,
