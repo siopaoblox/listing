@@ -1,6 +1,6 @@
 {
- "rev": 206,
- "saved": "2026-12-28T12:21:43.592Z",
+ "rev": 207,
+ "saved": "2026-12-28T12:21:46.601Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -774,22 +774,22 @@
   },
   {
    "name": "Sakura Spirit",
-   "price": "165.92",
+   "price": "100",
    "on": true,
-   "usd": 3.4,
+   "usd": 0,
    "rank": 167,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9da691cb45a15b1d0dc59607178f7c031fba7cfaaa8a94d0f1c8f958f8728a1a"
   },
   {
    "name": "Shrew",
-   "price": "97.6",
+   "price": "60",
    "on": true,
-   "usd": 2,
+   "usd": 0,
    "rank": 170,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ee493bb91ca899125b243328fdb8f0ee88a4c1adc6c9f7595c1340031121d98b"
   },
   {
