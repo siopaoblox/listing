@@ -1,6 +1,6 @@
 {
- "rev": 79,
- "saved": "2026-12-29T17:16:12.232Z",
+ "rev": 80,
+ "saved": "2026-12-29T17:16:19.354Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -504,32 +504,32 @@
   },
   {
    "name": "Globa Steppa",
-   "price": "56.12",
+   "price": "20",
    "on": true,
-   "usd": 1.15,
+   "usd": 0,
    "rank": 52,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a4bfeb1864bf57097fff7a08dda25d41ded48d90caf016d8bb7fc2804014af1b"
   },
   {
    "name": "Nacho Bros",
-   "price": "48.312",
+   "price": "20",
    "on": true,
-   "usd": 0.99,
+   "usd": 0,
    "rank": 53,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=622bc739355597d0bbfe45ff1bf048f68727c91330bcb44af3f599177532079f"
   },
   {
    "name": "Rosey and Teddy",
-   "price": "360.632",
+   "price": "300",
    "on": true,
-   "usd": 7.39,
+   "usd": 0,
    "rank": 54,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f1c5a1cbc84c3e2693b9541194a0d8af3f320002fca701ae28b5e63f85dd1edc"
   },
   {
