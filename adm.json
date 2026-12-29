@@ -1,6 +1,6 @@
 {
- "rev": 535,
- "saved": "2026-12-29T23:13:16.573Z",
+ "rev": 536,
+ "saved": "2026-12-29T23:13:20.526Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1721,26 +1721,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=e16954a45c22f51f2c7e5ea6da7de16f46a431cf2649c2ece51b3d4dc98b3d1a"
-  },
-  {
-   "name": "Danger Egg",
-   "price": "21.472",
-   "on": true,
-   "usd": 0.44,
-   "rank": 238,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=3a656df8cad0ce0eeb31c974127f90278862a94c6842fbbfd36442a7c933e0d8"
-  },
-  {
-   "name": "Ermine",
-   "price": "4.392",
-   "on": true,
-   "usd": 0.09,
-   "rank": 239,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=2a5d4fbde8bf8531bb714c4508e1cd1140f6e20bb06a09830cf70ffa80c82a1d"
   },
   {
    "name": "Frost Phoenix",
