@@ -100,7 +100,22 @@ const NAV = cur => '<style>.bl{max-width:1100px;box-sizing:border-box;margin:0 a
   '.bl a{display:inline-flex;align-items:center;gap:6px;min-height:40px;box-sizing:border-box;padding:0 13px;border-radius:12px;color:#e6e6f5;text-decoration:none;transition:background .15s}' +
   '.bl a:hover{background:#2e2e48}.bl a:focus-visible{outline:2px solid #c4a6ff;outline-offset:2px}.bl a.on{background:#7c3aed;color:#fff}@media(max-width:600px){.bl b{width:100%}}</style><nav class="bl" aria-label="Menu">' +
   NAV_LINKS.map(([title, links]) => '<div><b>' + title + '</b>' + links.map(l => '<a href="' + l[0] + '"' + (l[0] === cur ? ' class="on" aria-current="page"' : '') + '>' + l[2] + ' ' + l[1] + '</a>').join('') + '</div>').join('') + '</nav>';
-const inject = (html, cur) => html.replace(/<head[^>]*>/i, m => m + HEAD).replace(/<body[^>]*>/i, m => m + NAV(cur));
+// ---- Every person has their own lists, pictures and design ----
+// Runs first on every picture page. What a browser remembers is kept apart for each person; the owner ("main") keeps the old names.
+const WHO_JS = `{
+  const S = Storage.prototype, get = S.getItem, set = S.setItem, del = S.removeItem, SHARED = ['who', 'who-name', 'websave-code', 'fx'];
+  let who = ''; try { who = get.call(localStorage, 'who') || ''; } catch (e) {}
+  window.WHO = who;
+  window.whoKey = k => who && who !== 'main' && !SHARED.includes(k) ? who + '|' + k : k;
+  const key = (s, k) => s === localStorage ? whoKey(k) : k;
+  S.getItem = function (k) { return get.call(this, key(this, k)); };
+  S.setItem = function (k, v) { return set.call(this, key(this, k), v); };
+  S.removeItem = function (k) { return del.call(this, key(this, k)); };
+  // A new person's lists start as they chose, without the automatic first items.
+  if (who && who !== 'main') try { ['neonstart', 'megastart', 'sabtop', 'mm2usdfix'].forEach(k => localStorage.getItem(k) || localStorage.setItem(k, '1')); } catch (e) {}
+}`;
+const withWho = html => html.replace(/<head[^>]*>/i, m => m + '<script src="/who.js"></script>');
+const inject = (html, cur) => withWho(html).replace(/<head[^>]*>/i, m => m + HEAD).replace(/<body[^>]*>/i, m => m + NAV(cur));
 
 const getPage = (game, page) => cached(game.id + ':' + page, async () => {
   const p = new URLSearchParams({ gameId: game.id, category: 'CustomItem', pageIndex: page, pageSize: 24, useOfferAttributeSearch: 'true', includeDeliveryMedians: 'true', useAutoDeliveryScores: 'true' });
@@ -390,12 +405,40 @@ function readBody(req, max) {
   });
 }
 let saving = Promise.resolve();   // one save at a time
-async function savedApi(req, page) {
+async function checkCode(req) {
   if (setupError) throw fail(503, setupError);
-  if (!SAVE_PAGES.includes(page)) throw fail(400, 'Unknown page');
   if (req.headers['x-code'] === undefined) throw fail(401, 'Save code needed');
   let given = ''; try { given = decodeURIComponent(req.headers['x-code']); } catch (e) {}
   if (CODE && !sameCode(given)) { await sleep(1000); throw fail(401, 'Wrong save code'); }
+}
+// people.json: everyone besides the owner. Their files are called u1-adm.json, u2-adm.json and so on; the owner's keep the old names.
+async function peopleApi(req) {
+  await checkCode(req);
+  const load = async head => JSON.parse(await readSaved('people.json', head) || '{"people":[]}').people;
+  if (req.method === 'GET') return { people: await load(online && await headCommit()) };
+  if (req.method !== 'POST') throw fail(405, 'Not allowed');
+  let b; const text = await readBody(req, 1e4);
+  try { b = JSON.parse(text); } catch (e) { throw fail(400, 'Bad data'); }
+  const name = String((b && b.name) || '').replace(/\s+/g, ' ').trim().slice(0, 30);
+  if (!name) throw fail(400, 'Type a name first');
+  const job = saving.then(async () => {
+    const head = online && await headCommit(), people = await load(head);
+    if (people.some(p => p.name.toLowerCase() === name.toLowerCase())) throw fail(400, 'That name is already there');
+    if (people.length >= 20) throw fail(400, 'There are 20 people already');
+    const me = { id: 'u' + (Math.max(0, ...people.map(p => +p.id.slice(1))) + 1), name }, files = [];
+    if (b.copy) for (const p of SAVE_PAGES) { const t = await readSaved(p + '.json', head); if (t) files.push([me.id + '-' + p + '.json', t]); }   // photos are shared, so only the lists are copied
+    files.push(['people.json', JSON.stringify({ people: [...people, me] }, null, 1)]);
+    await writeSaved(files, head, 'Add a person');
+    return me;
+  });
+  saving = job.catch(() => {});
+  return job;
+}
+async function savedApi(req, name, who) {
+  if (!SAVE_PAGES.includes(name)) throw fail(400, 'Unknown page');
+  if (who !== 'main' && !/^u\d{1,3}$/.test(who || '')) throw fail(400, 'This page is an old version. Refresh it');   // never guess whose list it is
+  await checkCode(req);
+  const page = who === 'main' ? name : who + '-' + name;
   const load = async head => JSON.parse(await readSaved(page + '.json', head) || '{"rev":0,"items":[],"mine":""}');
   if (req.method === 'GET') return load(online && await headCommit());
   if (req.method !== 'POST') throw fail(405, 'Not allowed');
@@ -478,10 +521,17 @@ http.createServer(async (req, res) => {
   }
   if (u.pathname === '/api/saved') {
     res.setHeader('content-type', 'application/json'); res.setHeader('cache-control', 'no-store');
-    try { res.end(JSON.stringify(await savedApi(req, u.searchParams.get('page')))); }
+    try { res.end(JSON.stringify(await savedApi(req, u.searchParams.get('page'), u.searchParams.get('who')))); }
     catch (e) { res.statusCode = e.status || 502; res.end(JSON.stringify({ error: e.message })); }
     return;
   }
+  if (u.pathname === '/api/people') {
+    res.setHeader('content-type', 'application/json'); res.setHeader('cache-control', 'no-store');
+    try { res.end(JSON.stringify(await peopleApi(req))); }
+    catch (e) { res.statusCode = e.status || 502; res.end(JSON.stringify({ error: e.message })); }
+    return;
+  }
+  if (u.pathname === '/who.js') { res.setHeader('content-type', 'text/javascript; charset=utf-8'); res.setHeader('cache-control', 'no-cache'); return res.end(WHO_JS); }
   if (u.pathname === '/api/saved/pic') {
     const h = u.searchParams.get('h') || '';
     if (setupError || !/^[0-9a-f]{64}$/.test(h)) { res.statusCode = 400; return res.end('bad name'); }
@@ -544,7 +594,7 @@ http.createServer(async (req, res) => {
   if (u.pathname === '/neon-picture.html' || u.pathname === '/mega-picture.html') {   // one file for both
     const kind = u.pathname.slice(1, 5);
     const html = fs.readFileSync(__dirname + '/neon-picture.html', 'utf8').replace(/%%KIND%%/g, kind).replace(/%%NAME%%/g, kind === 'mega' ? 'Mega' : 'Neon');
-    return res.end(u.searchParams.has('part') ? html : inject(html, '/neon-mega.html'));   // part: shown inside neon-mega.html, without the menu
+    return res.end(u.searchParams.has('part') ? withWho(html) : inject(html, '/neon-mega.html'));   // part: shown inside neon-mega.html, without the menu
   }
   if (u.pathname === '/neon-mega.html') return res.end(inject(fs.readFileSync(__dirname + '/neon-mega.html', 'utf8'), '/neon-mega.html'));
   if (u.pathname === '/hot-picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/hot-picture.html', 'utf8'), '/hot-picture.html'));

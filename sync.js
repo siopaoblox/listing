@@ -46,11 +46,47 @@
   mine.addEventListener('input', () => { if (code !== null) later(); });
 
   async function call(body) {
-    const r = await fetch('/api/saved?page=' + PAGE, { method: body ? 'POST' : 'GET', headers: { 'x-code': encodeURIComponent(code || '') }, body: body && JSON.stringify(body) });
+    const r = await fetch('/api/saved?page=' + PAGE + '&who=' + WHO, { method: body ? 'POST' : 'GET', headers: { 'x-code': encodeURIComponent(code || '') }, body: body && JSON.stringify(body) });
     const j = await r.json().catch(() => ({}));
     if (!r.ok) throw Object.assign(new Error(j.error || 'HTTP ' + r.status), { status: r.status });
     return j;
   }
+
+  // ---------- whose lists are these? Asked once on every device ----------
+  async function people(body) {
+    const r = await fetch('/api/people', { method: body ? 'POST' : 'GET', headers: { 'x-code': encodeURIComponent(code || '') }, body: body && JSON.stringify(body) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw Object.assign(new Error(j.error || 'HTTP ' + r.status), { status: r.status });
+    return j;
+  }
+  function choose(all) {
+    const D = window.top.document; if (D.getElementById('who-box')) return;   // neon and mega are one page: ask once
+    const wrap = D.createElement('div'); wrap.id = 'who-box'; wrap.setAttribute('role', 'dialog'); wrap.setAttribute('aria-modal', 'true'); wrap.setAttribute('aria-label', 'Whose list is this?');
+    wrap.innerHTML = `<style>
+#who-box{position:fixed;inset:0;z-index:99;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(8,8,16,.82);font:500 15px/1.45 system-ui,sans-serif;color:#f2f2ff}
+#who-box form{box-sizing:border-box;width:100%;max-width:420px;max-height:100%;overflow:auto;padding:22px;border-radius:18px;background:#1e1e30;border:1px solid #3d3d5c}
+#who-box h2{margin:0 0 4px;padding:0;font-size:20px;background:none;color:#fff}#who-box p{margin:0 0 14px;color:#b9b9d6}
+#who-box button{display:block;width:100%;min-height:46px;margin:0 0 8px;padding:0 16px;border:1px solid #3d3d5c;border-radius:12px;background:#28283f;color:#f2f2ff;font:600 15px/1.2 system-ui,sans-serif;text-align:left;cursor:pointer}
+#who-box button:hover{background:#34344f}#who-box button:focus-visible,#who-box input:focus-visible{outline:2px solid #c4a6ff;outline-offset:2px}
+#who-box button.go{margin:12px 0 0;background:#7c3aed;border-color:#7c3aed;text-align:center}#who-box button.no{margin:8px 0 0;background:transparent;text-align:center}
+#who-box hr{border:0;border-top:1px solid #3d3d5c;margin:16px 0}#who-box label{display:flex;gap:8px;align-items:center;margin-top:10px}
+#who-box input[type=text]{box-sizing:border-box;width:100%;min-height:44px;padding:0 12px;border:1px solid #3d3d5c;border-radius:12px;background:#14141f;color:#fff;font:inherit}
+#who-box input[type=checkbox]{width:18px;height:18px;accent-color:#7c3aed}#who-box [hidden]{display:none!important}#who-box span[role=status]{display:block;margin-top:10px;color:#ffd23f}
+</style><form><h2>Whose list is this?</h2><p>Everyone has their own pictures, prices and design. This device remembers your choice.</p><div></div><hr><b>New person</b><input type="text" maxlength="30" placeholder="Your name" aria-label="Your name" style="margin-top:8px"><label><input type="checkbox" checked> Start with a copy of the main list</label><button class="go">Add me</button><button type="button" class="no" hidden>Cancel</button><span role="status"></span></form>`;
+    const form = wrap.querySelector('form'), rows = wrap.querySelector('div'), name = wrap.querySelector('input[type=text]'), copy = wrap.querySelector('input[type=checkbox]'), msg = wrap.querySelector('span'), go = wrap.querySelector('.go'), no = wrap.querySelector('.no');
+    const pick = p => { try { localStorage.setItem('who', p.id); localStorage.setItem('who-name', p.name); } catch (e) { msg.textContent = 'This browser cannot remember your choice: its storage is full or off.'; return; } window.top.location.reload(); };
+    [{ id: 'main', name: 'Main list' }, ...all].forEach(p => {
+      const b = D.createElement('button'); b.type = 'button'; b.textContent = p.name + (p.id === 'main' ? ' (owner only)' : '') + (p.id === WHO ? ' - open now' : '');
+      b.onclick = () => { if (p.id !== 'main' || WHO === 'main' || window.top.confirm('The main list belongs to the owner. Are you the owner?')) pick(p); }; rows.append(b);
+    });
+    form.onsubmit = async e => { e.preventDefault(); if (go.disabled) return; go.disabled = true; msg.textContent = 'Making your lists...'; try { pick(await people({ name: name.value, copy: copy.checked })); } catch (x) { msg.textContent = x.message; } go.disabled = false; };
+    if (WHO) { no.hidden = false; no.onclick = () => wrap.remove(); }
+    D.body.append(wrap); (rows.querySelector('button') || name).focus();
+  }
+  const whose = document.createElement('button'); whose.type = 'button'; whose.id = 'who-open'; whose.hidden = !WHO;
+  let whoName = ''; try { whoName = localStorage.getItem('who-name') || ''; } catch (e) {}
+  whose.textContent = 'List: ' + (WHO === 'main' ? 'Main list' : whoName) + ' (switch)'; box.append(whose);
+  whose.onclick = async () => { try { choose((await people()).people); } catch (e) { say('Could not open the names: ' + e.message, true); } };
 
   // Put the web copy together with whatever was changed on this device.
   function merge(web) {
@@ -112,6 +148,7 @@
     if (running) { again = true; return; }
     running = true; say('Saving on web...');
     try {
+      if (!WHO) { choose((await people()).people); say('Choose whose list this is.', true); running = again = false; return; }   // nothing is saved before that
       for (let n = 0; ; n++) {
         const web = await call();
         if (last && web.rev < last.rev) last = null;   // the web copy was reset: join both instead of deleting here

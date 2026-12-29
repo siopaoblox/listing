@@ -190,7 +190,7 @@ form#ap{border:1px solid #2f6f69}.st-panel{border:1px solid #3d3d5c}
   const later = () => { if (connected) { clearTimeout(timer); timer = setTimeout(share, 1500); } };
   async function call(body) {
     let code = ''; try { code = JSON.parse(localStorage.getItem('websave-code')) || ''; } catch (e) {}
-    const r = await fetch('/api/saved?page=style', { method: body ? 'POST' : 'GET', headers: { 'x-code': encodeURIComponent(code) }, body: body && JSON.stringify(body) });
+    const r = await fetch('/api/saved?page=style&who=' + WHO, { method: body ? 'POST' : 'GET', headers: { 'x-code': encodeURIComponent(code) }, body: body && JSON.stringify(body) });
     const j = await r.json(); if (!r.ok) throw Object.assign(new Error(j.error), { status: r.status }); return j;
   }
   async function share() {
@@ -212,7 +212,7 @@ form#ap{border:1px solid #2f6f69}.st-panel{border:1px solid #3d3d5c}
   document.addEventListener('websaved', () => { if (!connected || sync.dirty) { connected = true; share(); } });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) later(); });
   // Neon and Mega are shown together: a design change in one is drawn in the other at once.
-  if (PAGE === 'neon' || PAGE === 'mega') addEventListener('storage', e => { if (e.key !== KEY || !e.newValue) return; try { const s = JSON.parse(e.newValue); Object.assign(st, s.st); sync = { ...sync, ...s.sync }; paint(); draw(); } catch (x) {} });
+  if (PAGE === 'neon' || PAGE === 'mega') addEventListener('storage', e => { if (e.key !== whoKey(KEY) || !e.newValue) return; try { const s = JSON.parse(e.newValue); Object.assign(st, s.st); sync = { ...sync, ...s.sync }; paint(); draw(); } catch (x) {} });
   paint(); draw();
 }
 
@@ -340,7 +340,7 @@ form#ap{border:1px solid #2f6f69}.st-panel{border:1px solid #3d3d5c}
     // Names that were added before, kept on the web for all devices, so an item you delete does not come back.
     async function seenApi(body) {
       let code = ''; try { code = JSON.parse(localStorage.getItem('websave-code')) || ''; } catch (e) {}
-      const r = await fetch('/api/saved?page=' + PAGE + 'top', { method: body ? 'POST' : 'GET', headers: { 'x-code': encodeURIComponent(code) }, body: body && JSON.stringify(body) });
+      const r = await fetch('/api/saved?page=' + PAGE + 'top&who=' + WHO, { method: body ? 'POST' : 'GET', headers: { 'x-code': encodeURIComponent(code) }, body: body && JSON.stringify(body) });
       const j = await r.json(); if (!r.ok) throw Object.assign(new Error(j.error), { status: r.status }); return j;
     }
     const split = j => new Set(String(j.mine || '').split('\n').filter(Boolean));
