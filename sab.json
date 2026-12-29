@@ -1,6 +1,6 @@
 {
- "rev": 45,
- "saved": "2026-12-29T17:11:56.362Z",
+ "rev": 46,
+ "saved": "2026-12-29T17:12:43.409Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -173,126 +173,6 @@
    "img": "/api/saved/pic?h=a41d094ac4dffb5c178fa17bbd2678b82ad77dc3e0f6e4a3c1acc2f97d46f3b9"
   },
   {
-   "name": "Popcuru and Fizzuru",
-   "price": "96.136",
-   "on": true,
-   "usd": 1.97,
-   "rank": 18,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=56656a4a1e21be5bd17725f11bee626790832100e7ffa5e92310e620e33866de"
-  },
-  {
-   "name": "Spooky and Pumpky",
-   "price": "170.312",
-   "on": true,
-   "usd": 3.49,
-   "rank": 19,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=fde15f66a720110abd4537618c8f6885540d34683c168e837eeb72fd2a79e51b"
-  },
-  {
-   "name": "Los Puggies",
-   "price": "29.28",
-   "on": true,
-   "usd": 0.6,
-   "rank": 20,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=a1e6afae12a1872f65ca122b67d3e91ed1572bfd79a4b35c0045456437ca40ca"
-  },
-  {
-   "name": "Ventoliero Pavonero",
-   "price": "21.96 ",
-   "on": true,
-   "usd": 0,
-   "rank": 21,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=ff1e1f5bc98add09c4fb845929980f53927b378b4ee9f7a23528dc702b80b1cd"
-  },
-  {
-   "name": "Hydra Dragon Cannelloni",
-   "price": "975.024",
-   "on": true,
-   "usd": 19.98,
-   "rank": 22,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=40424610458b74d7708f363be6654aed8f1459cd2f9a370647c72cba441961f7"
-  },
-  {
-   "name": "Cooki and Milki",
-   "price": "190.32",
-   "on": true,
-   "usd": 3.9,
-   "rank": 23,
-   "own": false,
-   "hand": false,
-   "img": "/api/saved/pic?h=b5d6fa7ffb36717f60c0e30b344f7a94ba92494d29096d2f5e5b866ee787597c"
-  },
-  {
-   "name": "Fragrama and Chocrama",
-   "price": "165.432",
-   "on": true,
-   "usd": 3.39,
-   "rank": 24,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=7800bd2e8b72be92f6806f06c39173449a8f7160f3ed91f2df304085e9c44a42"
-  },
-  {
-   "name": "Tang Tang Krampulang",
-   "price": "14.64",
-   "on": true,
-   "usd": 0.3,
-   "rank": 26,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=6e5478dd0752cda37777e33b0c5eae3a06166b5c1e712b40e0f87a5aa5c3c4c7"
-  },
-  {
-   "name": "Spaghetti Tualetti",
-   "price": "21.96",
-   "on": true,
-   "usd": 0.45,
-   "rank": 27,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=199e33e14d3725d7d92c025f18ca69b6b093bc00f4df36fa1760a3ade0b35a59"
-  },
-  {
-   "name": "Reinito Sleighito",
-   "price": "165.432",
-   "on": true,
-   "usd": 3.39,
-   "rank": 28,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=1a3f37b57c6b52b8cceed98840f9aac6df109a83d37ce2b00048d3037aba45e5"
-  },
-  {
-   "name": "Celestial Pegasus",
-   "price": "146.4",
-   "on": true,
-   "usd": 3,
-   "rank": 29,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=775292b4d819f3a9772af5411dd4a2bc876760e63668b12edfc693db37383ddf"
-  },
-  {
-   "name": "Tang Bros",
-   "price": "48.8",
-   "on": true,
-   "usd": 1,
-   "rank": 30,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=c4e2ced749639f7282c338e63da932ecd31b991c1c6ce83491e3029de70081b4"
-  },
-  {
    "name": "La Casa Boo",
    "price": "458.232",
    "on": true,
@@ -311,16 +191,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=e6b863f68360a9fc3a5dc89e1244bb85314400a53fd00e9f73229f347bfeaefe"
-  },
-  {
-   "name": "Foxini Lanternini",
-   "price": "314.76",
-   "on": true,
-   "usd": 6.45,
-   "rank": 33,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=9be58505fc52a0aae67773a7250d8c4545a2770adb26bd3f689cd06ada1535fd"
   },
   {
    "name": "Fragola La La La",
