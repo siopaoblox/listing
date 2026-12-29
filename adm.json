@@ -1,6 +1,6 @@
 {
- "rev": 543,
- "saved": "2026-12-29T23:19:59.407Z",
+ "rev": 544,
+ "saved": "2026-12-29T23:20:07.724Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1551,16 +1551,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=93007591ef04dfaf4494de593d25281d1e9a81f4705a1f8f7eff38c9bb420f63"
-  },
-  {
-   "name": "Holly Moth",
-   "price": "4.392",
-   "on": true,
-   "usd": 0.09,
-   "rank": 221,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=680f2e6e8f9c54b2a6c6744c467f2c661fbebe62b42b0ec524e2ac9ba2d58992"
   },
   {
    "name": "Lamb",
