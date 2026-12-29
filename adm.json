@@ -1,6 +1,6 @@
 {
- "rev": 583,
- "saved": "2026-12-29T23:22:54.208Z",
+ "rev": 584,
+ "saved": "2026-12-29T23:22:57.498Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -364,12 +364,12 @@
   },
   {
    "name": "Dodo",
-   "price": "43.432",
+   "price": "15",
    "on": true,
-   "usd": 0.89,
+   "usd": 0,
    "rank": 59,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=aaf19d0b31d22b88fba3b18989a7358cf26bad04d041e7301f00a748dfa01782"
   },
   {
