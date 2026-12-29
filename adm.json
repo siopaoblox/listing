@@ -1,6 +1,6 @@
 {
- "rev": 440,
- "saved": "2026-12-29T11:06:41.972Z",
+ "rev": 441,
+ "saved": "2026-12-29T11:06:45.010Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -304,22 +304,22 @@
   },
   {
    "name": "Munchkin Cat",
-   "price": "253.272",
+   "price": "180",
    "on": true,
-   "usd": 5.19,
+   "usd": 0,
    "rank": 54,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a5c5b950680884db03e6efc2a220d308153832ae82cae3d49fea4f67adbcdb7d"
   },
   {
    "name": "Elephant",
-   "price": "395.28",
+   "price": "300",
    "on": true,
-   "usd": 8.1,
+   "usd": 0,
    "rank": 63,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=623dd25d62b209b180873306a583934059d3fefa32bdc5f693033d2fd72d3e0f"
   },
   {
