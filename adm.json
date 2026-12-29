@@ -1,6 +1,6 @@
 {
- "rev": 492,
- "saved": "2026-12-29T23:06:28.286Z",
+ "rev": 493,
+ "saved": "2026-12-29T23:06:31.271Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -51,16 +51,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=3ab1237e54b488c7c177a7d106be41dae5f4e64133b3b5887ac4e77cbe02ac8c"
-  },
-  {
-   "name": "Snowy Fox",
-   "price": "2.44",
-   "on": true,
-   "usd": 0.05,
-   "rank": 13,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=82a5cb6b5d7f2894a7ad5f8b1141c79351500a205c93b092f7f27eb73faa84cc"
   },
   {
    "name": "Turtle",
