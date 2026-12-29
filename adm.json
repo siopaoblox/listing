@@ -1,6 +1,6 @@
 {
- "rev": 478,
- "saved": "2026-12-29T11:09:46.831Z",
+ "rev": 479,
+ "saved": "2026-12-29T11:09:49.778Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -914,12 +914,12 @@
   },
   {
    "name": "Owlbear",
-   "price": "97.112",
+   "price": "40",
    "on": true,
-   "usd": 1.99,
+   "usd": 0,
    "rank": 217,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e9d2a653ae0d4012d2381cf0725f836fd2252c707a2a4778f1aa4dd3ad20f3d8"
   },
   {
