@@ -1,6 +1,6 @@
 {
- "rev": 501,
- "saved": "2026-12-29T23:07:21.395Z",
+ "rev": 502,
+ "saved": "2026-12-29T23:07:27.865Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -393,16 +393,6 @@
    "img": "/api/saved/pic?h=ef334c4b9bd6f07c684a2a9ffb16760e245e08ee96878c695ae6da026e56c2fe"
   },
   {
-   "name": "Ant",
-   "price": "0.976",
-   "on": true,
-   "usd": 0.02,
-   "rank": 62,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=269f1c1bc10b4a066385576077b94fe24e70b0e3c28407dd8d7e7f5702bf2970"
-  },
-  {
    "name": "Copycat",
    "price": "123.464",
    "on": true,
@@ -421,16 +411,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=9c08f35f401d1f1c95fd9f7e219b9e389f67e49829dedca1d712ee5296cd589a"
-  },
-  {
-   "name": "Fairytale Egg",
-   "price": "0.244",
-   "on": true,
-   "usd": 0.005,
-   "rank": 65,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=fab1eb184be3fd370e9951dcfe56f3b6e9216a922c92255aa6539dd7fffc4236"
   },
   {
    "name": "Snowy Walrus",
