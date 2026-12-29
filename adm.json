@@ -1,6 +1,6 @@
 {
- "rev": 620,
- "saved": "2026-12-29T23:25:42.414Z",
+ "rev": 621,
+ "saved": "2026-12-29T23:25:45.086Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -674,7 +674,7 @@
   },
   {
    "name": "Mini Pig",
-   "price": "7",
+   "price": "750",
    "on": true,
    "usd": 0,
    "rank": 105,
@@ -685,7 +685,7 @@
   {
    "name": "Crow",
    "price": "2635.2",
-   "on": true,
+   "on": false,
    "usd": 54,
    "rank": 106,
    "own": true,
