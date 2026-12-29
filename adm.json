@@ -1,6 +1,6 @@
 {
- "rev": 655,
- "saved": "2026-12-29T23:28:33.863Z",
+ "rev": 656,
+ "saved": "2026-12-29T23:28:36.458Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1034,12 +1034,12 @@
   },
   {
    "name": "Golden Penguin",
-   "price": "43.432",
+   "price": "10",
    "on": true,
-   "usd": 0.89,
+   "usd": 0,
    "rank": 167,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=269eb407b6b2ef8e576c580631c132d929725ccc5455cffae5aefaec916d264d"
   },
   {
