@@ -1,6 +1,6 @@
 {
- "rev": 532,
- "saved": "2026-12-29T23:11:40.670Z",
+ "rev": 533,
+ "saved": "2026-12-29T23:12:42.521Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1003,16 +1003,6 @@
    "img": "/api/saved/pic?h=989facb38ec693e332f6f2ee54160092cc07ab6c1380b776a4123b62a26f5073"
   },
   {
-   "name": "Choco Penguin",
-   "price": "8.296",
-   "on": true,
-   "usd": 0.17,
-   "rank": 163,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=6e1fbe0fd572c8f6636785e2999620f1fcec707a3fe59dcb33e07d9199c688eb"
-  },
-  {
    "name": "Hedgehog",
    "price": "1316.624",
    "on": true,
@@ -1051,16 +1041,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=ae6832e7ffe7d6039e06d33787ea9786c76dc7eb12a4b74590d8270ddb22cf89"
-  },
-  {
-   "name": "Unicorn Ducky",
-   "price": "2.44",
-   "on": true,
-   "usd": 0.05,
-   "rank": 168,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=cb644121caff2b2ce5a1dd6e00b0a941fc624ba2f31a88375f2507a772f1ba14"
   },
   {
    "name": "Blue Dog",
