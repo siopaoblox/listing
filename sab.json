@@ -1,6 +1,6 @@
 {
- "rev": 60,
- "saved": "2026-12-29T17:14:48.535Z",
+ "rev": 61,
+ "saved": "2026-12-29T17:14:57.453Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -154,22 +154,22 @@
   },
   {
    "name": "Rudo Frigo",
-   "price": "433.832",
+   "price": "30",
    "on": true,
-   "usd": 8.89,
+   "usd": 0,
    "rank": 16,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=009b51a498d8a23a8bc490d368178bcfc6cdb6b9b3493871f6072844a74ecd0c"
   },
   {
    "name": "Lavadorito Spinito",
-   "price": "17.08",
+   "price": "10",
    "on": true,
-   "usd": 0.35,
+   "usd": 0,
    "rank": 17,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a41d094ac4dffb5c178fa17bbd2678b82ad77dc3e0f6e4a3c1acc2f97d46f3b9"
   },
   {
