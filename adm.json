@@ -1,6 +1,6 @@
 {
- "rev": 622,
- "saved": "2026-12-29T23:25:50.387Z",
+ "rev": 623,
+ "saved": "2026-12-29T23:25:52.910Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -704,12 +704,12 @@
   },
   {
    "name": "Axolotl",
-   "price": "29.28",
+   "price": "10",
    "on": true,
-   "usd": 0.6,
+   "usd": 0,
    "rank": 111,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=71064876304b7c30144566454bafafdba85928e89c5b8211d7a0b0c6d2be7c60"
   },
   {
