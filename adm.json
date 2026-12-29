@@ -1,6 +1,6 @@
 {
- "rev": 526,
- "saved": "2026-12-29T23:09:51.227Z",
+ "rev": 527,
+ "saved": "2026-12-29T23:11:13.508Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -941,16 +941,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=f9353188c0a7e4b9de75d0fc7fdf5eac7d325863c809d8dd6882ecd625297a77"
-  },
-  {
-   "name": "Throwback Egg",
-   "price": "0.976",
-   "on": true,
-   "usd": 0.02,
-   "rank": 149,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=a25a1f57432b9bae9723a73aa361df1aa461202e0e35a06d4d66b9555bfe8d92"
   },
   {
    "name": "Border Collie",
