@@ -1,6 +1,6 @@
 {
- "rev": 31,
- "saved": "2026-12-29T17:04:03.099Z",
+ "rev": 32,
+ "saved": "2026-12-29T17:04:17.447Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -21,36 +21,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=ab51e1508d9e150510ee830496ac0246ca028b7e91d6d283841fc2e7d178cc0b"
-  },
-  {
-   "name": "Burguro And Fryuro",
-   "price": "96.136",
-   "on": true,
-   "usd": 1.97,
-   "rank": 6,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=7b001c757c589f35bd110a40f3658f87fef0433774a870a5d5d441ceef1abb19"
-  },
-  {
-   "name": "La Secret Combinasion",
-   "price": "38.552",
-   "on": true,
-   "usd": 0.79,
-   "rank": 7,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=e7f339dba7bf606a4468d422e4d5550bc3662195edd17719381ca3ec52609d9e"
-  },
-  {
-   "name": "Cash or Card",
-   "price": "64.904",
-   "on": true,
-   "usd": 1.33,
-   "rank": 8,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=6e403488515eb790906dc8745b9be61735ea8a00407307a8f9c50aa1aa639405"
   },
   {
    "name": "Pizza and Ranch",
