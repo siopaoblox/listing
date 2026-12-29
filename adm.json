@@ -1,6 +1,6 @@
 {
- "rev": 531,
- "saved": "2026-12-29T23:11:34.388Z",
+ "rev": 532,
+ "saved": "2026-12-29T23:11:40.670Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -961,16 +961,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=e03c65e9f3a28bee1f79dd78ccb95c642cf8195ca40691d42b862c975f0628b3"
-  },
-  {
-   "name": "Clockwork Mouse",
-   "price": "0.488",
-   "on": true,
-   "usd": 0.01,
-   "rank": 158,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=130ca668fbd54b3668f79a6bedb7285e09a2f65bd94ecb165bbde0898e863b46"
   },
   {
    "name": "German Shepherd",
