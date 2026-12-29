@@ -1,6 +1,6 @@
 {
- "rev": 510,
- "saved": "2026-12-29T23:08:17.610Z",
+ "rev": 511,
+ "saved": "2026-12-29T23:08:21.697Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -651,26 +651,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=596fa6f178233ac93a1c52e036926bbd70caa62704d16269719ecc1ba37476a7"
-  },
-  {
-   "name": "Koala",
-   "price": "12.688",
-   "on": true,
-   "usd": 0.26,
-   "rank": 100,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=627621f1207706b3d60ec94715b0935aaf79a759da7e9efc236756d1ca012ffd"
-  },
-  {
-   "name": "Golden Egg",
-   "price": "8.784",
-   "on": true,
-   "usd": 0.18,
-   "rank": 101,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=d0ecded0c6382ad8dc6b2b1002fcda14028451eebc358ed8d5de51abbf72b615"
   },
   {
    "name": "Chocolate Dutch Guinea Pig",
