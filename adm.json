@@ -1,6 +1,6 @@
 {
- "rev": 713,
- "saved": "2026-12-29T23:50:57.360Z",
+ "rev": 714,
+ "saved": "2026-12-29T23:51:00.426Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1221,16 +1221,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=3b56357714406926757a80012d6d5d4ec52ebf8d6d8895090f00911f3ae65899"
-  },
-  {
-   "name": "Diamond Griffin",
-   "price": "4.392",
-   "on": false,
-   "usd": 0.09,
-   "rank": 198,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=a7102054c0474f23a9e6ecc37e15c6dafb2f284704e6b65ac3f9ca629f843b19"
   },
   {
    "name": "2D Kitty",
