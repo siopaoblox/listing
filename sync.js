@@ -10,10 +10,12 @@
 
   const box = document.createElement('form');
   box.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0';
-  box.innerHTML = '<input type="password" placeholder="Your save code" aria-label="Your save code" autocomplete="current-password"><button>Save on web</button><span role="status"></span><button type="button">Disconnect this device</button>';
+  box.innerHTML = '<span role="status"></span><button type="button" id="who-in">Sign in</button><button type="button" id="who-up">Sign up</button><b id="who-name"></b><button type="button" id="who-reset">Family passwords</button><button type="button" id="who-out">Sign out</button>';
   document.querySelector('.bar').after(box);
-  const [field, connect, note, leave] = box.children;
-  const paint = () => { field.hidden = connect.hidden = code !== null; leave.hidden = !code; };
+  const [note, signIn, signUp, whose, family, leave] = box.children;
+  let whoName = ''; try { whoName = localStorage.getItem('who-name') || ''; } catch (e) {}
+  whose.textContent = WHO ? 'List: ' + (WHO === 'main' ? 'Main list' : whoName) : ''; whose.style.cssText = 'padding:0 6px;color:#c4a6ff';
+  const paint = () => { const on = !!WHO && code !== null; signIn.hidden = signUp.hidden = on; whose.hidden = leave.hidden = !on; family.hidden = !on || WHO !== 'main' || !code; };
   const say = (t, bad) => { note.textContent = t; note.style.color = bad ? '#ffd23f' : '#3cf0c5'; };
 
   // An item is recognised by its name; a second one with the same name gets #2.
@@ -52,41 +54,83 @@
     return j;
   }
 
-  // ---------- whose lists are these? Asked once on every device ----------
-  async function people(body) {
-    const r = await fetch('/api/people', { method: body ? 'POST' : 'GET', headers: { 'x-code': encodeURIComponent(code || '') }, body: body && JSON.stringify(body) });
+  // ---------- sign in, sign up ----------
+  async function account(body) {
+    const r = await fetch('/api/account', { method: body ? 'POST' : 'GET', headers: code ? { 'x-code': encodeURIComponent(code) } : {}, body: body && JSON.stringify(body) });
     const j = await r.json().catch(() => ({}));
     if (!r.ok) throw Object.assign(new Error(j.error || 'HTTP ' + r.status), { status: r.status });
     return j;
   }
-  function choose(all) {
+  const forget = used => { try { if (get(CODEKEY, null) === used) localStorage.removeItem(CODEKEY); } catch (e) {} };   // not when another tab just signed in
+  async function open(tab) {
     const D = window.top.document; if (D.getElementById('who-box')) return;   // neon and mega are one page: ask once
-    const wrap = D.createElement('div'); wrap.id = 'who-box'; wrap.setAttribute('role', 'dialog'); wrap.setAttribute('aria-modal', 'true'); wrap.setAttribute('aria-label', 'Whose list is this?');
+    const wrap = D.createElement('div'); wrap.id = 'who-box'; wrap.setAttribute('role', 'dialog'); wrap.setAttribute('aria-modal', 'true'); wrap.setAttribute('aria-labelledby', 'who-title');
     wrap.innerHTML = `<style>
 #who-box{position:fixed;inset:0;z-index:99;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(8,8,16,.82);font:500 15px/1.45 system-ui,sans-serif;color:#f2f2ff}
 #who-box form{box-sizing:border-box;width:100%;max-width:420px;max-height:100%;overflow:auto;padding:22px;border-radius:18px;background:#1e1e30;border:1px solid #3d3d5c}
-#who-box h2{margin:0 0 4px;padding:0;font-size:20px;background:none;color:#fff}#who-box p{margin:0 0 14px;color:#b9b9d6}
-#who-box button{display:block;width:100%;min-height:46px;margin:0 0 8px;padding:0 16px;border:1px solid #3d3d5c;border-radius:12px;background:#28283f;color:#f2f2ff;font:600 15px/1.2 system-ui,sans-serif;text-align:left;cursor:pointer}
-#who-box button:hover{background:#34344f}#who-box button:focus-visible,#who-box input:focus-visible{outline:2px solid #c4a6ff;outline-offset:2px}
-#who-box button.go{margin:12px 0 0;background:#7c3aed;border-color:#7c3aed;text-align:center}#who-box button.no{margin:8px 0 0;background:transparent;text-align:center}
-#who-box hr{border:0;border-top:1px solid #3d3d5c;margin:16px 0}#who-box label{display:flex;gap:8px;align-items:center;margin-top:10px}
-#who-box input[type=text]{box-sizing:border-box;width:100%;min-height:44px;padding:0 12px;border:1px solid #3d3d5c;border-radius:12px;background:#14141f;color:#fff;font:inherit}
-#who-box input[type=checkbox]{width:18px;height:18px;accent-color:#7c3aed}#who-box [hidden]{display:none!important}#who-box span[role=status]{display:block;margin-top:10px;color:#ffd23f}
-</style><form><h2>Whose list is this?</h2><p>Everyone has their own pictures, prices and design. This device remembers your choice.</p><div></div><hr><b>New person</b><input type="text" maxlength="30" placeholder="Your name" aria-label="Your name" style="margin-top:8px"><label><input type="checkbox" checked> Start with a copy of the main list</label><button class="go">Add me</button><button type="button" class="no" hidden>Cancel</button><span role="status"></span></form>`;
-    const form = wrap.querySelector('form'), rows = wrap.querySelector('div'), name = wrap.querySelector('input[type=text]'), copy = wrap.querySelector('input[type=checkbox]'), msg = wrap.querySelector('span'), go = wrap.querySelector('.go'), no = wrap.querySelector('.no');
-    const pick = p => { try { localStorage.setItem('who', p.id); localStorage.setItem('who-name', p.name); } catch (e) { msg.textContent = 'This browser cannot remember your choice: its storage is full or off.'; return; } window.top.location.reload(); };
-    [{ id: 'main', name: 'Main list' }, ...all].forEach(p => {
-      const b = D.createElement('button'); b.type = 'button'; b.textContent = p.name + (p.id === 'main' ? ' (owner only)' : '') + (p.id === WHO ? ' - open now' : '');
-      b.onclick = () => { if (p.id !== 'main' || WHO === 'main' || window.top.confirm('The main list belongs to the owner. Are you the owner?')) pick(p); }; rows.append(b);
-    });
-    form.onsubmit = async e => { e.preventDefault(); if (go.disabled) return; go.disabled = true; msg.textContent = 'Making your lists...'; try { pick(await people({ name: name.value, copy: copy.checked })); } catch (x) { msg.textContent = x.message; } go.disabled = false; };
-    if (WHO) { no.hidden = false; no.onclick = () => wrap.remove(); }
-    D.body.append(wrap); (rows.querySelector('button') || name).focus();
+#who-box h2{margin:0 0 4px;padding:0;font-size:20px;background:none;color:#fff}#who-box p{margin:0 0 12px;color:#b9b9d6}
+#who-box nav{display:flex;gap:6px;margin:0 0 16px;padding:4px;border-radius:14px;background:#14141f}
+#who-box button{flex:1;width:100%;min-height:46px;margin:0;padding:0 12px;border:1px solid #3d3d5c;border-radius:12px;background:#28283f;color:#f2f2ff;font:600 15px/1.2 system-ui,sans-serif;text-align:center;cursor:pointer}
+#who-box nav button{min-height:40px;border-color:transparent;background:transparent}#who-box nav button[aria-pressed=true]{background:#3a3a5a}
+#who-box button:hover{background:#34344f}#who-box button:focus-visible,#who-box input:focus-visible,#who-box select:focus-visible{outline:2px solid #c4a6ff;outline-offset:2px}
+#who-box button.go{margin-top:16px;background:#7c3aed;border-color:#7c3aed}#who-box button.no{margin-top:8px;background:transparent}
+#who-box label{display:block;margin-top:10px;font-weight:600}#who-box label.tick{display:flex;gap:8px;align-items:center;font-weight:500}
+#who-box input:not([type=checkbox]),#who-box select{box-sizing:border-box;display:block;width:100%;min-height:44px;margin:4px 0 0;padding:0 12px;border:1px solid #3d3d5c;border-radius:12px;background:#14141f;color:#fff;font:500 16px system-ui,sans-serif}
+#who-box input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:#7c3aed}#who-box [hidden]{display:none!important}#who-box span[role=status]{display:block;margin-top:10px;color:#ffd23f}
+</style><form><h2 id="who-title"></h2><p></p><nav aria-label="Account"><button type="button" data-t="in">Sign in</button><button type="button" data-t="up">Sign up</button><button type="button" data-t="owner">Owner</button></nav>
+<label data-f="name">Your name<input name="username" type="text" maxlength="30" autocomplete="username" autocapitalize="words"></label>
+<label data-f="who">Who forgot their password?<select><option value="">Choose a person</option></select></label>
+<label data-f="pw"><span></span><input name="password" type="password" maxlength="200"></label>
+<label data-f="code">Family code<input name="family-code" type="password" maxlength="200" autocomplete="off"></label>
+<label class="tick" data-f="pw"><input type="checkbox" data-c="show"> Show what I type</label>
+<label class="tick" data-f="copy"><input type="checkbox" data-c="copy" checked> Start with a copy of the main list</label>
+<button class="go"></button><button type="button" class="no">Not now</button><span role="status"></span></form>`;
+    const q = s => wrap.querySelector(s), form = q('form'), msg = q('span[role=status]'), go = q('.go'), name = q('[name=username]'), pw = q('[name=password]'), fam = q('[name=family-code]'), sel = q('select');
+    let pc = false;
+    const TEXT = {
+      in: ['Sign in', 'Open your own list on this device.', 'Sign in', 'Password', ['name', 'pw']],
+      up: ['Sign up', 'Get your own pictures, prices and design. Nobody else can change them.', 'Make my list', 'Make a password (8 or more characters)', ['name', 'pw', 'code', 'copy']],
+      owner: ['Owner', 'Only the owner of the website can open the main list.', 'Open the main list', 'Owner password', ['pw']],
+      reset: ['Family passwords', 'Give someone a new password. Their list stays the same.', 'Save new password', 'New password (8 or more characters)', ['who', 'pw']]
+    };
+    const show = t => {
+      tab = t; const x = TEXT[t], f = pc ? x[4].filter(i => i !== 'code' && !(t === 'owner' && i === 'pw')) : x[4];
+      q('h2').textContent = x[0]; q('p').textContent = x[1]; go.textContent = x[2]; q('[data-f=pw] span').textContent = x[3]; msg.textContent = '';
+      wrap.querySelectorAll('[data-f]').forEach(e => { e.hidden = !f.includes(e.dataset.f); });
+      q('nav').hidden = t === 'reset'; wrap.querySelectorAll('nav button').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === t));
+      pw.autocomplete = t === 'up' || t === 'reset' ? 'new-password' : 'current-password'; pw.value = '';
+      const first = [name, sel, pw].find(e => !e.closest('[hidden]') && !e.value) || go; first.focus();
+    };
+    wrap.querySelectorAll('nav button').forEach(b => { b.onclick = () => show(b.dataset.t); });
+    q('[data-c=show]').onchange = e => { pw.type = fam.type = e.target.checked ? 'text' : 'password'; };
+    q('.no').onclick = () => wrap.remove();
+    wrap.onkeydown = e => { if (e.key === 'Escape') wrap.remove(); };
+    form.onsubmit = async e => {
+      e.preventDefault(); if (go.disabled) return;
+      if (tab === 'reset' && !sel.value) { msg.textContent = 'Choose a person first.'; return; }
+      go.disabled = true; msg.textContent = tab === 'up' ? 'Making your list...' : 'One moment...';
+      try {
+        const p = await account({ do: tab, name: tab === 'reset' ? sel.value : name.value, password: pw.value, code: fam.value.trim(), copy: q('[data-c=copy]').checked });
+        if (tab === 'reset') { pw.value = ''; msg.textContent = 'Saved. Tell ' + p.name + ' the new password.'; }
+        else {
+          try { localStorage.setItem('who', p.id); localStorage.setItem('who-name', p.name); localStorage.setItem(CODEKEY, JSON.stringify(p.pass)); } catch (x) { throw new Error('This browser cannot remember you: its storage is full or off.'); }
+          window.top.location.reload(); return;
+        }
+      } catch (x) { msg.textContent = x.message; }
+      go.disabled = false;
+    };
+    if (WHO && WHO !== 'main') name.value = whoName;
+    D.body.append(wrap); show(tab);
+    try {
+      const a = await account(); pc = a.pc;
+      if (tab === 'reset') { (a.names || []).forEach(n => { const o = D.createElement('option'); o.textContent = n; sel.append(o); }); if (sel.options.length < 2) { msg.textContent = 'Nobody has signed up yet.'; go.disabled = true; } }
+      else if (pc) show(tab);
+    } catch (e) { if (tab === 'reset') msg.textContent = e.message; }
   }
-  const whose = document.createElement('button'); whose.type = 'button'; whose.id = 'who-open'; whose.hidden = !WHO;
-  let whoName = ''; try { whoName = localStorage.getItem('who-name') || ''; } catch (e) {}
-  whose.textContent = 'List: ' + (WHO === 'main' ? 'Main list' : whoName) + ' (switch)'; box.append(whose);
-  whose.onclick = async () => { try { choose((await people()).people); } catch (e) { say('Could not open the names: ' + e.message, true); } };
+  signIn.onclick = () => open(WHO === 'main' ? 'owner' : 'in'); signUp.onclick = () => open('up'); family.onclick = () => open('reset');
+  leave.onclick = () => { if (changed() && !window.top.confirm('Your last changes are not saved on the web yet. Sign out anyway?')) return; try { ['who', 'who-name', CODEKEY].forEach(k => localStorage.removeItem(k)); } catch (e) {} window.top.location.reload(); };
+  // Tell the owner while the main list has no password of its own.
+  if (WHO === 'main') document.addEventListener('websaved', async () => { try { const a = await account(); if (!a.pc && !a.locked) { const w = document.createElement('span'); w.style.color = '#ffd23f'; w.textContent = 'The main list is not locked yet: add OWNER_PASSWORD on Render.'; box.append(w); } } catch (e) {} }, { once: true });
 
   // Put the web copy together with whatever was changed on this device.
   function merge(web) {
@@ -146,9 +190,9 @@
   async function sync() {
     if (code === null) return;
     if (running) { again = true; return; }
-    running = true; say('Saving on web...');
+    if (!WHO) { code = null; paint(); say('Sign in to see and save your own list.', true); open('in'); return; }   // nothing is saved before that
+    running = true; say('Saving on web...'); const used = code;
     try {
-      if (!WHO) { choose((await people()).people); say('Choose whose list this is.', true); running = again = false; return; }   // nothing is saved before that
       for (let n = 0; ; n++) {
         const web = await call();
         if (last && web.rev < last.rev) last = null;   // the web copy was reset: join both instead of deleting here
@@ -161,16 +205,15 @@
       say('Saved on web: ' + pets.length + ' items, ' + pics + ' pictures.');
       document.dispatchEvent(new Event('websaved'));   // studio.js shares the design after this
     } catch (e) {
-      if (e.status === 401) { code = null; try { localStorage.removeItem(CODEKEY); } catch (x) {} paint(); say(field.dataset.tried ? 'Wrong save code. Try again.' : 'Type your save code to see your saved pictures here.', true); }
+      if (e.status === 401) { code = null; forget(used); paint(); say('Sign in to see and save your own list.', true); open(WHO === 'main' ? 'owner' : 'in'); }
       else say('Not saved on web: ' + e.message + '. Your items are still saved in this browser.', true);
     }
     running = false;
     if (again) { again = false; later(); }
   }
 
-  box.onsubmit = e => { e.preventDefault(); if (!field.value) return; code = field.value; field.value = ''; field.dataset.tried = 1; put(CODEKEY, code); paint(); sync(); };
-  leave.onclick = () => { code = null; try { localStorage.removeItem(CODEKEY); } catch (e) {} paint(); say('Not connected. New changes stay in this browser only.', true); };
+  box.onsubmit = e => e.preventDefault();
   document.addEventListener('visibilitychange', () => { if (!document.hidden && code !== null) later(); });
-  if (code === null) code = '';   // your own PC needs no code; the website answers "code needed"
+  if (code === null) code = '';   // your own PC needs no password; the website answers "sign in"
   paint(); sync();
 }

@@ -44,6 +44,6 @@ document.getElementById('both').onclick=async()=>{
   document.getElementById('cv').toBlob(b=>{const l=document.createElement('a');l.href=URL.createObjectURL(b);l.download='my-neon-mega-pets.png';l.click();say('Picture downloaded: neon above, mega below.')});
 };
 document.getElementById('prices').onclick=()=>{say('');frames.forEach(f=>{const b=part(f,'eld');if(b)b.click()})};
-// Type the save code in one part and the other one gets it too.
+// Sign in in one part and the other one gets it too.
 addEventListener('storage',e=>{if(e.key==='websave-code'&&e.newValue&&!e.oldValue)frames.forEach(f=>{if(!String(e.url).includes(f.getAttribute('src')))f.contentWindow.location.reload()})});
 </script></body></html>

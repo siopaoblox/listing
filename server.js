@@ -106,7 +106,7 @@ const WHO_JS = `{
   const S = Storage.prototype, get = S.getItem, set = S.setItem, del = S.removeItem, SHARED = ['who', 'who-name', 'websave-code', 'fx'];
   let who = ''; try { who = get.call(localStorage, 'who') || ''; } catch (e) {}
   window.WHO = who;
-  window.whoKey = k => who && who !== 'main' && !SHARED.includes(k) ? who + '|' + k : k;
+  window.whoKey = k => who === 'main' || SHARED.includes(k) ? k : (who || 'guest') + '|' + k;   // signed out is a separate corner too, so nobody edits the owner's list there
   const key = (s, k) => s === localStorage ? whoKey(k) : k;
   S.getItem = function (k) { return get.call(this, key(this, k)); };
   S.setItem = function (k, v) { return set.call(this, key(this, k), v); };
@@ -354,9 +354,10 @@ const kindPage = key => KIND_TPL.replace(/%%HEAD%%/g, HEAD).replace(/%%NAV%%/g, 
 
 // ---- Saved on the web: the picture pages keep their items and photos here, so every device shows the same ones ----
 // On Render the disk is wiped at every restart, so they are kept in your own GitHub repository, on the separate branch "saved-pictures".
-// Needs two Environment values on Render: GITHUB_TOKEN and SAVE_CODE. On your PC, without them, the folder "saved" is used.
+// Needs three Environment values on Render: GITHUB_TOKEN, OWNER_PASSWORD (opens the main list, only for the owner)
+// and SAVE_CODE (the family code: only needed to sign up). On your PC, without them, the folder "saved" is used.
 const crypto = require('crypto'), fs = require('fs');
-const TOKEN = process.env.GITHUB_TOKEN, REPO = process.env.GITHUB_REPO || process.env.RENDER_GIT_REPO_SLUG, CODE = process.env.SAVE_CODE || '';
+const TOKEN = process.env.GITHUB_TOKEN, REPO = process.env.GITHUB_REPO || process.env.RENDER_GIT_REPO_SLUG, CODE = process.env.SAVE_CODE || '', OWNER = process.env.OWNER_PASSWORD || '';
 const GITHUB = process.env.GITHUB_API || 'https://api.github.com', BRANCH = 'saved-pictures', SAVE_PAGES = ['adm', 'neon', 'mega', 'mm2', 'sab', 'hot', 'toy', 'style', 'admtop', 'mm2top', 'sabtop'];
 const online = !!(process.env.RENDER || TOKEN);
 const setupError = !online ? '' : !TOKEN ? 'GITHUB_TOKEN is missing on Render' : !REPO ? 'GITHUB_REPO is missing on Render' : CODE.length < 8 ? 'SAVE_CODE is missing on Render, or shorter than 8 characters' : '';
@@ -396,7 +397,7 @@ async function writeSaved(files, head, message) {
   newest = { sha: c.sha, t: Date.now() };
 }
 const fail = (status, message) => Object.assign(new Error(message), { status });
-const sameCode = s => { const h = x => crypto.createHash('sha256').update(String(x)).digest(); return crypto.timingSafeEqual(h(s), h(CODE)); };
+const same = (a, b) => { const h = x => crypto.createHash('sha256').update(String(x)).digest(); return crypto.timingSafeEqual(h(a), h(b)); };
 function readBody(req, max) {
   return new Promise((ok, no) => {
     const parts = []; let size = 0;
@@ -405,31 +406,84 @@ function readBody(req, max) {
   });
 }
 let saving = Promise.resolve();   // one save at a time
-async function checkCode(req) {
+// ---- Accounts ----
+// people.json: everyone besides the owner, { id, name, salt, hash }. Their files are called u1-adm.json, u2-adm.json and so on; the owner's keep the old names.
+// The repository is public, so passwords are only kept as slow scrypt hashes mixed with SAVE_CODE. The owner's password is never written anywhere.
+const ownerError = !online || !OWNER ? '' : OWNER.length < 8 ? 'OWNER_PASSWORD on Render is shorter than 8 characters' : OWNER === CODE ? 'OWNER_PASSWORD on Render must be different from SAVE_CODE' : '';
+const loadPeople = async head => JSON.parse(await readSaved('people.json', head) || '{"people":[]}').people;
+const hashOf = (password, salt) => new Promise((ok, no) => crypto.scrypt(crypto.createHmac('sha256', 'pw|' + CODE).update(password).digest(), salt, 32, { N: 32768, r: 8, p: 1, maxmem: 67108864 }, (e, k) => e ? no(e) : ok(k.toString('hex'))));
+const newPass = async password => { const salt = crypto.randomBytes(16).toString('hex'); return { salt, hash: await hashOf(password, salt) }; };
+// What a signed-in device keeps instead of the password. It stops working when that password changes.
+const passOf = (id, secret) => id + '.' + crypto.createHmac('sha256', 'pass|' + (TOKEN || 'pc')).update(id + '|' + secret).digest('hex');
+const ownerPass = () => passOf('main', OWNER || CODE);
+const given = req => { try { return decodeURIComponent(req.headers['x-code'] || ''); } catch (e) { return ''; } };
+async function checkPass(req, who) {
   if (setupError) throw fail(503, setupError);
-  if (req.headers['x-code'] === undefined) throw fail(401, 'Save code needed');
-  let given = ''; try { given = decodeURIComponent(req.headers['x-code']); } catch (e) {}
-  if (CODE && !sameCode(given)) { await sleep(1000); throw fail(401, 'Wrong save code'); }
+  if (req.headers['x-code'] === undefined) throw fail(401, 'Sign in first');
+  if (!online) return;   // your own PC
+  const g = given(req);
+  if (who === 'main') {
+    if (ownerError) throw fail(503, ownerError);
+    if (same(g, ownerPass()) || !OWNER && same(g, CODE)) return;   // until OWNER_PASSWORD is set, the save code opens the main list as before
+  } else {
+    const p = (await loadPeople(await headCommit())).find(p => p.id === who);
+    if (p && p.hash && same(g, passOf(p.id, p.hash))) return;
+  }
+  await sleep(500); throw fail(401, 'Sign in first');
 }
-// people.json: everyone besides the owner. Their files are called u1-adm.json, u2-adm.json and so on; the owner's keep the old names.
-async function peopleApi(req) {
-  await checkCode(req);
-  const load = async head => JSON.parse(await readSaved('people.json', head) || '{"people":[]}').people;
-  if (req.method === 'GET') return { people: await load(online && await headCommit()) };
+const tries = new Map();   // 10 wrong passwords per name, then wait 10 minutes
+function attempt(key) {
+  const now = Date.now(); if (tries.size > 5000) tries.clear();
+  let t = tries.get(key); if (!t || now - t.t > 600000) tries.set(key, t = { t: now, n: 0 });
+  if (++t.n > 10) throw fail(429, 'Too many wrong tries. Wait 10 minutes');
+  return () => tries.delete(key);
+}
+const clean = s => String(s || '').normalize('NFC').replace(/\s+/g, ' ').trim().slice(0, 30);
+const nameKey = s => clean(s).toLowerCase();
+async function accountApi(req) {
+  if (setupError) throw fail(503, setupError);
+  if (req.method === 'GET') {
+    const out = { pc: !online, locked: !!OWNER };
+    if (req.headers['x-code'] && online) { await checkPass(req, 'main'); out.names = (await loadPeople(await headCommit())).map(p => p.name); }
+    return out;
+  }
   if (req.method !== 'POST') throw fail(405, 'Not allowed');
   let b; const text = await readBody(req, 1e4);
   try { b = JSON.parse(text); } catch (e) { throw fail(400, 'Bad data'); }
-  const name = String((b && b.name) || '').replace(/\s+/g, ' ').trim().slice(0, 30);
+  const word = String((b && b.password) || '').slice(0, 200), name = clean(b && b.name);
+  if (b && b.do === 'owner') {
+    if (ownerError) throw fail(503, ownerError);
+    if (online) { const ok = attempt('owner'); if (!same(word, OWNER || CODE)) throw fail(401, 'Wrong password'); ok(); }
+    return { id: 'main', name: 'Main list', pass: ownerPass() };
+  }
   if (!name) throw fail(400, 'Type a name first');
+  if (b.do === 'in') {
+    const ok = attempt('in|' + nameKey(name)), p = (await loadPeople(online && await headCommit())).find(p => nameKey(p.name) === nameKey(name));
+    if (!p || !p.hash || !same(await hashOf(word, p.salt), p.hash)) throw fail(401, 'Wrong name or password');
+    ok(); return { id: p.id, name: p.name, pass: passOf(p.id, p.hash) };
+  }
+  if (b.do !== 'up' && b.do !== 'reset') throw fail(400, 'Bad data');
+  if (b.do === 'reset') await checkPass(req, 'main');
+  else if (online) { const ok = attempt('code'); if (!same(b.code || '', CODE)) throw fail(401, 'Wrong family code. Ask the owner'); ok(); }
+  if (word.length < 8) throw fail(400, 'Use a password of at least 8 characters');
+  if (OWNER && same(word, OWNER) || CODE && same(word, CODE)) throw fail(400, 'Choose a different password');
+  const secret = await newPass(word);
   const job = saving.then(async () => {
-    const head = online && await headCommit(), people = await load(head);
-    if (people.some(p => p.name.toLowerCase() === name.toLowerCase())) throw fail(400, 'That name is already there');
-    if (people.length >= 20) throw fail(400, 'There are 20 people already');
-    const me = { id: 'u' + (Math.max(0, ...people.map(p => +p.id.slice(1))) + 1), name }, files = [];
-    if (b.copy) for (const p of SAVE_PAGES) { const t = await readSaved(p + '.json', head); if (t) files.push([me.id + '-' + p + '.json', t]); }   // photos are shared, so only the lists are copied
-    files.push(['people.json', JSON.stringify({ people: [...people, me] }, null, 1)]);
-    await writeSaved(files, head, 'Add a person');
-    return me;
+    const head = online && await headCommit(), people = await loadPeople(head), files = [];
+    let me = people.find(p => nameKey(p.name) === nameKey(name));
+    if (b.do === 'reset') { if (!me) throw fail(400, 'Nobody has that name'); }
+    else {
+      if (['main', 'main list', 'owner'].includes(nameKey(name)) || me && me.hash) throw fail(400, 'That name is taken. Choose another, or sign in');
+      if (!me) {
+        if (people.length >= 20) throw fail(400, 'There are 20 people already');
+        people.push(me = { id: 'u' + (Math.max(0, ...people.map(p => +p.id.slice(1))) + 1), name });
+        if (b.copy) for (const p of SAVE_PAGES) { const t = await readSaved(p + '.json', head); if (t) files.push([me.id + '-' + p + '.json', t]); }   // photos are shared, so only the lists are copied
+      }
+    }
+    Object.assign(me, secret);
+    files.push(['people.json', JSON.stringify({ people }, null, 1)]);
+    await writeSaved(files, head, b.do === 'reset' ? 'New password' : 'Add a person');
+    return b.do === 'reset' ? { name: me.name } : { id: me.id, name: me.name, pass: passOf(me.id, me.hash) };
   });
   saving = job.catch(() => {});
   return job;
@@ -437,7 +491,7 @@ async function peopleApi(req) {
 async function savedApi(req, name, who) {
   if (!SAVE_PAGES.includes(name)) throw fail(400, 'Unknown page');
   if (who !== 'main' && !/^u\d{1,3}$/.test(who || '')) throw fail(400, 'This page is an old version. Refresh it');   // never guess whose list it is
-  await checkCode(req);
+  await checkPass(req, who);
   const page = who === 'main' ? name : who + '-' + name;
   const load = async head => JSON.parse(await readSaved(page + '.json', head) || '{"rev":0,"items":[],"mine":""}');
   if (req.method === 'GET') return load(online && await headCommit());
@@ -525,9 +579,9 @@ http.createServer(async (req, res) => {
     catch (e) { res.statusCode = e.status || 502; res.end(JSON.stringify({ error: e.message })); }
     return;
   }
-  if (u.pathname === '/api/people') {
+  if (u.pathname === '/api/account') {
     res.setHeader('content-type', 'application/json'); res.setHeader('cache-control', 'no-store');
-    try { res.end(JSON.stringify(await peopleApi(req))); }
+    try { res.end(JSON.stringify(await accountApi(req))); }
     catch (e) { res.statusCode = e.status || 502; res.end(JSON.stringify({ error: e.message })); }
     return;
   }

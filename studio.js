@@ -345,7 +345,7 @@ form#ap{border:1px solid #2f6f69}.st-panel{border:1px solid #3d3d5c}
     }
     const split = j => new Set(String(j.mine || '').split('\n').filter(Boolean));
     make.onclick = async () => {
-      if (!ready) return tell('Your saved list is not here yet. Wait a moment, or type your save code first.');
+      if (!ready) return tell('Your saved list is not here yet. Wait a moment, or sign in first.');
       make.disabled = true; tell('Looking for new items on Eldorado...');
       try {
         let web = await seenApi(), seen = split(web);
