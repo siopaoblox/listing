@@ -1,6 +1,6 @@
 {
- "rev": 43,
- "saved": "2026-12-29T17:11:45.138Z",
+ "rev": 44,
+ "saved": "2026-12-29T17:11:48.150Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -591,16 +591,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=e9d7f832892a812936619adf85e137fd4417dd0178c7bbfe11021f329b2577a3"
-  },
-  {
-   "name": "Ball Bros",
-   "price": "287.92",
-   "on": false,
-   "usd": 5.9,
-   "rank": 66,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=fc4ed142df08528671155c03c31592fae550d866a97b16c6acc23bd33d2ae8e5"
   }
  ],
  "mine": ""
