@@ -1,6 +1,6 @@
 {
- "rev": 89,
- "saved": "2026-12-29T17:17:00.642Z",
+ "rev": 90,
+ "saved": "2026-12-29T17:17:05.360Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -345,7 +345,7 @@
   {
    "name": "Renito Cabinito",
    "price": "10",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 36,
    "own": true,
@@ -355,7 +355,7 @@
   {
    "name": "Nuclearo Dinossauro",
    "price": "5",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 37,
    "own": true,
