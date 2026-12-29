@@ -1,6 +1,6 @@
 {
- "rev": 75,
- "saved": "2026-12-29T17:15:59.844Z",
+ "rev": 76,
+ "saved": "2026-12-29T17:16:03.123Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -454,12 +454,12 @@
   },
   {
    "name": "Sammyni Fattini",
-   "price": "87.352",
+   "price": "50",
    "on": true,
-   "usd": 1.79,
+   "usd": 0,
    "rank": 47,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=05d575bb70473678d06254db67acccb2d6a9607407bc0780516950ed331ad186"
   },
   {
