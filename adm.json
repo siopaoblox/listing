@@ -1,6 +1,6 @@
 {
- "rev": 657,
- "saved": "2026-12-29T23:28:38.976Z",
+ "rev": 658,
+ "saved": "2026-12-29T23:28:41.465Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1054,12 +1054,12 @@
   },
   {
    "name": "Winged Horse",
-   "price": "19.52",
+   "price": "5",
    "on": true,
-   "usd": 0.4,
+   "usd": 0,
    "rank": 170,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=27d5b4510594fb51a01a80314cb016b98d33e20137f87c0ad83a2c437ff99059"
   },
   {
