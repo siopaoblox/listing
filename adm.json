@@ -1,6 +1,6 @@
 {
- "rev": 709,
- "saved": "2026-12-29T23:50:41.984Z",
+ "rev": 710,
+ "saved": "2026-12-29T23:50:49.241Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1101,16 +1101,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=3b63f8eb9106ad72ac92d671fcc376e8d317e8c1d5370a7720868bc49eea6b8c"
-  },
-  {
-   "name": "Wolf",
-   "price": "6.832",
-   "on": false,
-   "usd": 0.14,
-   "rank": 178,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=9239c217bf3d1ee71dd051e271b333aad399097c750d058962189a6f30def281"
   },
   {
    "name": "Lion Cub",
