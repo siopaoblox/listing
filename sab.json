@@ -1,6 +1,6 @@
 {
- "rev": 39,
- "saved": "2026-12-29T17:10:22.321Z",
+ "rev": 40,
+ "saved": "2026-12-29T17:10:25.991Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -111,26 +111,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=3f41b50139fe6f96cfea16c5e413a1e04d8ad906f2d3d874978301a6e874b1e6"
-  },
-  {
-   "name": "Money Money Puggy",
-   "price": "21.96",
-   "on": true,
-   "usd": 0.45,
-   "rank": 15,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=04316f790002f69ce84479adf08d7ef295b3e556e52ad2fd17b11c64ea56437d"
-  },
-  {
-   "name": "Rudo Frigo",
-   "price": "431.392",
-   "on": true,
-   "usd": 8.84,
-   "rank": 16,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=28b3e9557a28a6400c143860c168f66df5c277f84898165a3bf04f5c3d9398ef"
   },
   {
    "name": "Lavadorito Spinito",
