@@ -1,6 +1,6 @@
 {
- "rev": 521,
- "saved": "2026-12-29T23:09:13.696Z",
+ "rev": 522,
+ "saved": "2026-12-29T23:09:19.115Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -841,16 +841,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=044512379862f7c811812758ae78923ae29d920e85ad85b64dd4d41371059dc6"
-  },
-  {
-   "name": "Diamond Unicorn",
-   "price": "11.224",
-   "on": true,
-   "usd": 0.23,
-   "rank": 134,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=c7bbd7c0f613978770434eb64b8313336d6f9b510c7edc6471861ed53db6dba6"
   },
   {
    "name": "Lion",
