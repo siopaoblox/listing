@@ -1,6 +1,6 @@
 {
- "rev": 86,
- "saved": "2026-12-29T17:16:46.707Z",
+ "rev": 87,
+ "saved": "2026-12-29T17:16:49.589Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -605,7 +605,7 @@
   {
    "name": "Nacho Spyder",
    "price": "10",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 62,
    "own": true,
