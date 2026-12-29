@@ -1,6 +1,6 @@
 {
- "rev": 135,
- "saved": "2026-12-28T23:08:48.266Z",
+ "rev": 136,
+ "saved": "2026-12-29T22:42:23.092Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -111,46 +111,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=8e163906ebab65fb568654a101eba5105c66ce547035af22c39dab2ee75cad84"
-  },
-  {
-   "name": "Beachy (2026)",
-   "price": "50",
-   "on": true,
-   "usd": 0,
-   "rank": 13,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=4e911e843f7e8c1e9d3c69e8de6bbc492a027251613d124c5234aa0fb35730de"
-  },
-  {
-   "name": "Sugar (2015)",
-   "price": "20",
-   "on": true,
-   "usd": 0,
-   "rank": 14,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=17d32e24549f447f7f2e73b2db024c771cb3dc58577f8ed6a52a4caf98383940"
-  },
-  {
-   "name": "Treat (2026)",
-   "price": "150",
-   "on": true,
-   "usd": 0,
-   "rank": 15,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=a12e6b5f6d174c53207b5e66f40518fe698f167af15d401ffcbb4fdf2d3181c0"
-  },
-  {
-   "name": "Darkbringer",
-   "price": "30",
-   "on": true,
-   "usd": 0,
-   "rank": 16,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=f7640c560acd1a8a412d81e4d262583858a46f8238657aa506bbf30ba83f204d"
   },
   {
    "name": "Heart Wand (2026)",
