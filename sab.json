@@ -1,6 +1,6 @@
 {
- "rev": 95,
- "saved": "2026-12-29T17:17:29.119Z",
+ "rev": 96,
+ "saved": "2026-12-29T17:17:31.757Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -115,7 +115,7 @@
   {
    "name": "Tictac Sahur",
    "price": "10",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 12,
    "own": true,
@@ -125,7 +125,7 @@
   {
    "name": "Tang Tang Keletang",
    "price": "10",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 13,
    "own": true,
