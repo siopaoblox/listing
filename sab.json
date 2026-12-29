@@ -1,6 +1,6 @@
 {
- "rev": 63,
- "saved": "2026-12-29T17:15:02.877Z",
+ "rev": 64,
+ "saved": "2026-12-29T17:15:05.628Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -114,22 +114,22 @@
   },
   {
    "name": "Tictac Sahur",
-   "price": "19.032",
+   "price": "10",
    "on": true,
-   "usd": 0.39,
+   "usd": 0,
    "rank": 12,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3f41b50139fe6f96cfea16c5e413a1e04d8ad906f2d3d874978301a6e874b1e6"
   },
   {
    "name": "Tang Tang Keletang",
-   "price": "17.08",
+   "price": "10",
    "on": true,
-   "usd": 0.35,
+   "usd": 0,
    "rank": 13,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=eb36cdcc91f2e897576236a0350d1be25be35f0295db19a7f88de098b03b6106"
   },
   {
