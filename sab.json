@@ -1,6 +1,6 @@
 {
- "rev": 84,
- "saved": "2026-12-29T17:16:30.669Z",
+ "rev": 85,
+ "saved": "2026-12-29T17:16:39.370Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -555,7 +555,7 @@
   {
    "name": "La Anniversary Grande",
    "price": "39.04",
-   "on": true,
+   "on": false,
    "usd": 0.8,
    "rank": 57,
    "own": true,
