@@ -1,6 +1,6 @@
 {
- "rev": 33,
- "saved": "2026-12-29T17:04:24.337Z",
+ "rev": 34,
+ "saved": "2026-12-29T17:04:33.293Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -21,6 +21,16 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=ab51e1508d9e150510ee830496ac0246ca028b7e91d6d283841fc2e7d178cc0b"
+  },
+  {
+   "name": "Cash or Card",
+   "price": "58.56",
+   "on": true,
+   "usd": 1.2,
+   "rank": 8,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=2e91a8503057462e9a0d148e33f2ce8e0619c2ee0275f0803fbf0a77d267dd2f"
   },
   {
    "name": "Ketchuru and Musturu",
