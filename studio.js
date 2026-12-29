@@ -136,21 +136,28 @@ form#ap{border:1px solid #2f6f69}.st-panel{border:1px solid #3d3d5c}
   const download = $('dl').onclick, finished = async () => { let w; do { w = last; await w; } while (w !== last); };
   $('dl').onclick = async e => { await finished(); download.call($('dl'), e); };
   window.pictureReady = async () => { await finished(); return $('cv'); };
+  // How many items go in each row. The rows share them evenly and each row is as wide as the picture, so nothing stays empty.
+  function rowsFor(n, W, H) {
+    const size = r => Math.min(W / Math.ceil(n / r) / 155, H / r / 128); let best = 1;
+    for (let r = 2; r <= n; r++) if (size(r) > size(best)) best = r;
+    let even = 0; for (let r = 1; r <= n; r++) if (n % r === 0 && size(r) >= size(best) * .9 && (!even || size(r) > size(even))) even = r;   // a grid that comes out even looks neater
+    return even || best;
+  }
+  const spread = (n, r) => Array.from({ length: r }, (_, i) => Math.floor(n / r) + (i < n % r ? 1 : 0));
   function render(on, back, got, early) {
-    const cv = $('cv'), g = cv.getContext('2d'), W = 1920; let H = 1080, cols = 1, s = 0;
-    for (let c = 1; c <= on.length; c++) { const k = Math.min((W - 24) / c / 155, (H - 24) / Math.ceil(on.length / c) / 128); if (k > s) { s = k; cols = c; } }
-    if (PART) { cols = Math.max(cols, 3); s = (W - 24) / cols / 155; H = Math.round(Math.ceil(on.length / cols) * 128 * s + 24); cv.dataset.count = on.length; }
+    const cv = $('cv'), g = cv.getContext('2d'), W = 1920; let H = 1080, rows = rowsFor(on.length, W - 24, H - 24);
+    if (PART) { const cols = Math.max(Math.ceil(on.length / rows), 3); rows = Math.ceil(on.length / cols); H = Math.round(rows * 128 * (W - 24) / cols / 155 + 24); cv.dataset.count = on.length; }
     cv.width = W; cv.height = H; cv.classList.toggle('st-see', st.clear);
     if (!st.clear) { g.fillStyle = st.bg; g.fillRect(0, 0, W, H); }
     if (back && !st.clear) { const k = Math.max(W / back.width, H / back.height); g.drawImage(back, (W - back.width * k) / 2, (H - back.height * k) / 2, back.width * k, back.height * k); }
     if (!on.length) return;
-    const rows = Math.ceil(on.length / cols), same = ['adm', 'neon', 'mega'].includes(PAGE), w = same ? 155 * s : (W - 24) / cols, h = same ? 128 * s : (H - 24) / rows, x0 = (W - cols * w) / 2, y0 = (H - rows * h) / 2;
-    s = Math.min(w / 155, h / 128);
+    const cells = [], h = (H - 24) / rows, counts = spread(on.length, rows), s = Math.min((W - 24) / counts[0] / 155, h / 128);   // s: one size of text for all
+    counts.forEach((c, r) => { for (let i = 0; i < c; i++) cells.push([12 + i * (W - 24) / c, 12 + r * h, (W - 24) / c]); });
     const plain = st.bg === PLAIN.bg && !st.pic && !st.clear;   // the original background: photos stay exactly as they are
     const halo = plain && !light(st.price) ? PLAIN.bg : light(st.price) ? '#000000' : '#ffffff';
     const words = (text, x, y, size, room) => { g.font = 'bold ' + Math.round(size) + 'px Arial,sans-serif'; g.lineJoin = 'round'; g.lineWidth = size * .16; g.strokeStyle = halo; g.fillStyle = st.price; g.strokeText(text, x, y, room); g.fillText(text, x, y, room); };
     on.forEach((p, i) => {
-      const x = x0 + (i % cols) * w, y = y0 + Math.floor(i / cols) * h, raw = got[i], ps = 32 * s * st.priceSize / 100;
+      const [x, y, w] = cells[i], raw = got[i], ps = 32 * s * st.priceSize / 100;
       if (raw) { const im = st.cut && !plain ? cutOut(raw) : raw, k = Math.min(w * .96 / im.width, h * .96 / im.height); g.drawImage(im, x + (w - im.width * k) / 2, y + (h - im.height * k) / 2, im.width * k, im.height * k); }
       if ((!raw && !early) || st.names) { g.textAlign = 'center'; words(p.name, x + w / 2, raw ? y + 17 * s : y + h / 2, (raw ? 13 : 16) * s, w - 8 * s); g.textAlign = 'left'; }
       const icons = { neon: [['N', '#5fbf1f']], mega: [['M', '#8b2be2']] }[PAGE];
