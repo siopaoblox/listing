@@ -1,6 +1,6 @@
 {
- "rev": 541,
- "saved": "2026-12-29T23:19:48.245Z",
+ "rev": 542,
+ "saved": "2026-12-29T23:19:52.195Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1661,16 +1661,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=f008aca1a3f44bbba8ba2f144989921b15bb3b11620764fa995ab2abc6d27327"
-  },
-  {
-   "name": "Bauble Buddies",
-   "price": "25.376",
-   "on": true,
-   "usd": 0.52,
-   "rank": 234,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=b7bfa599e18fd45e91ebdd3eadedcc8f9a030db3ee7f2c43b3abdb50af3623bb"
   },
   {
    "name": "Jellyfish",
