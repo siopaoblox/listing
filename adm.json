@@ -1,6 +1,6 @@
 {
- "rev": 591,
- "saved": "2026-12-29T23:23:33.642Z",
+ "rev": 592,
+ "saved": "2026-12-29T23:23:36.816Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -434,7 +434,7 @@
   },
   {
    "name": "Crocodile",
-   "price": "24",
+   "price": "230",
    "on": true,
    "usd": 0,
    "rank": 69,
@@ -455,7 +455,7 @@
   {
    "name": "Evil Unicorn",
    "price": "1853.912",
-   "on": true,
+   "on": false,
    "usd": 37.99,
    "rank": 71,
    "own": true,
