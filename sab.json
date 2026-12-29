@@ -1,6 +1,6 @@
 {
- "rev": 73,
- "saved": "2026-12-29T17:15:51.684Z",
+ "rev": 74,
+ "saved": "2026-12-29T17:15:54.644Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -424,22 +424,22 @@
   },
   {
    "name": "Puppetmaster",
-   "price": "407.968",
+   "price": "300",
    "on": true,
-   "usd": 8.36,
+   "usd": 0,
    "rank": 44,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f4812ed15070dd149df4f0c7f075f533b15eb4f5eeca5076e6654ffe426c4b95"
   },
   {
    "name": "Mi Gatito",
-   "price": "45.872",
+   "price": "20",
    "on": true,
-   "usd": 0.94,
+   "usd": 0,
    "rank": 45,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dd3357a9395a155f6257caf72b16ca3cca2d752ecac344ba92f206d5cf264e45"
   },
   {
