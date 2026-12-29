@@ -1,6 +1,6 @@
 {
- "rev": 674,
- "saved": "2026-12-29T23:29:56.442Z",
+ "rev": 675,
+ "saved": "2026-12-29T23:29:59.246Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1245,7 +1245,7 @@
   {
    "name": "Diamond Griffin",
    "price": "4.392",
-   "on": true,
+   "on": false,
    "usd": 0.09,
    "rank": 198,
    "own": true,
