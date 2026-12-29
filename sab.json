@@ -1,6 +1,6 @@
 {
- "rev": 24,
- "saved": "2026-12-29T17:03:19.289Z",
+ "rev": 25,
+ "saved": "2026-12-29T17:03:22.384Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -335,7 +335,7 @@
   {
    "name": "Nuclearo Dinossauro",
    "price": "14.152",
-   "on": false,
+   "on": true,
    "usd": 0.29,
    "rank": 35,
    "own": true,
@@ -345,7 +345,7 @@
   {
    "name": "La Taco Combinasion",
    "price": "72.224",
-   "on": false,
+   "on": true,
    "usd": 1.48,
    "rank": 36,
    "own": true,
@@ -355,7 +355,7 @@
   {
    "name": "Fragola La La La",
    "price": "45.384 ",
-   "on": false,
+   "on": true,
    "usd": 0,
    "rank": 37,
    "own": true,
