@@ -1,6 +1,6 @@
 {
- "rev": 495,
- "saved": "2026-12-29T23:06:48.563Z",
+ "rev": 496,
+ "saved": "2026-12-29T23:06:52.255Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -191,16 +191,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=a3a9976226a1a3fc0b15ebe710127b3b66ea2c8d603e80e5a3f35decf33d12b7"
-  },
-  {
-   "name": "Stray Cat Dragon",
-   "price": "1.952",
-   "on": true,
-   "usd": 0.04,
-   "rank": 33,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=6a52b24e6112228f92f904cad8e3d029c6903e641eae93f783be6eccef86c1f5"
   },
   {
    "name": "Chocolate Chip Bat Dragon",
