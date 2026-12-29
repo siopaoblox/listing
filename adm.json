@@ -1,6 +1,6 @@
 {
- "rev": 717,
- "saved": "2026-12-29T23:52:13.988Z",
+ "rev": 718,
+ "saved": "2026-12-29T23:52:41.758Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -461,16 +461,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=e1de225f51a3c5eb0bcc7ef3c282bebe48ce3659bd8ef47a9422334803bd8e60"
-  },
-  {
-   "name": "Glormy Dolphin",
-   "price": "14.64",
-   "on": true,
-   "usd": 0.3,
-   "rank": 72,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=b5e8f2b25e6740d518babeeb3b60ed33ef059a1700ccaaf2fad2726044964ce1"
   },
   {
    "name": "Albino Monkey",
