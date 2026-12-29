@@ -1,6 +1,6 @@
 {
- "rev": 55,
- "saved": "2026-12-29T17:14:16.174Z",
+ "rev": 56,
+ "saved": "2026-12-29T17:14:25.040Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -54,42 +54,42 @@
   },
   {
    "name": "Burguro And Fryuro",
-   "price": "98.088",
+   "price": "60",
    "on": true,
-   "usd": 2.01,
+   "usd": 0,
    "rank": 6,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a4f5c024b098b80d34758e6b1209b13f0495c03b9f56eb8266aef3cbfb44d624"
   },
   {
    "name": "La Secret Combinasion",
-   "price": "48.8",
+   "price": "30",
    "on": true,
-   "usd": 1,
+   "usd": 0,
    "rank": 7,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e3a2c9f999ff81ee51bbca0aaa562e6d54cf59e40013ce0b9af64ccd5ae9a48c"
   },
   {
    "name": "Cash or Card",
-   "price": "58.56",
+   "price": "30",
    "on": true,
-   "usd": 1.2,
+   "usd": 0,
    "rank": 8,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2e91a8503057462e9a0d148e33f2ce8e0619c2ee0275f0803fbf0a77d267dd2f"
   },
   {
    "name": "Ketchuru and Musturu",
-   "price": "21.96",
+   "price": "10",
    "on": true,
-   "usd": 0.45,
+   "usd": 0,
    "rank": 9,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3520b7a7209661942c545d69429eb6a738788d1f445cde18d0e9bc219a028235"
   },
   {
