@@ -1,6 +1,6 @@
 {
- "rev": 567,
- "saved": "2026-12-29T23:21:43.675Z",
+ "rev": 568,
+ "saved": "2026-12-29T23:21:46.677Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -234,7 +234,7 @@
   },
   {
    "name": "Cerberus",
-   "price": "1",
+   "price": "20",
    "on": true,
    "usd": 0,
    "rank": 41,
