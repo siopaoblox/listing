@@ -1,6 +1,6 @@
 {
- "rev": 70,
- "saved": "2026-12-29T17:15:36.407Z",
+ "rev": 71,
+ "saved": "2026-12-29T17:15:41.540Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -374,22 +374,22 @@
   },
   {
    "name": "Globatron",
-   "price": "26.84",
+   "price": "10",
    "on": true,
-   "usd": 0.55,
+   "usd": 0,
    "rank": 39,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=573ec987c1306bf136a2f4cdfa4848c336c9c12de826eeacb7d318749a1c7b83"
   },
   {
    "name": "Eviledon",
-   "price": "43.92",
+   "price": "20",
    "on": true,
-   "usd": 0.9,
+   "usd": 0,
    "rank": 40,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=65c3e42cd3a1eeca6a64b937dc13ccaa953652af0f4c70642abe04f1a99a0c4d"
   },
   {
