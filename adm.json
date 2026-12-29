@@ -1,6 +1,6 @@
 {
- "rev": 569,
- "saved": "2026-12-29T23:21:49.703Z",
+ "rev": 570,
+ "saved": "2026-12-29T23:21:52.745Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1101,16 +1101,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=3b63f8eb9106ad72ac92d671fcc376e8d317e8c1d5370a7720868bc49eea6b8c"
-  },
-  {
-   "name": "Snowball Pug",
-   "price": "28.304",
-   "on": true,
-   "usd": 0.58,
-   "rank": 177,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=534caa7c126f4046a3f7918e73c56bfbb285c7bbbc14ad91ce360d1fe057fc80"
   },
   {
    "name": "Wolf",
