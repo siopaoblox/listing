@@ -1,6 +1,6 @@
 {
- "rev": 500,
- "saved": "2026-12-29T23:07:09.869Z",
+ "rev": 501,
+ "saved": "2026-12-29T23:07:21.395Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -361,16 +361,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=c0d29f411bac1f5fe25a23a5fe11397fc158192b54062d7c85578d76206dc9ff"
-  },
-  {
-   "name": "Purrowl",
-   "price": "1.464",
-   "on": true,
-   "usd": 0.03,
-   "rank": 58,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=b7f6184cbc6b994bb6c92bc1b89b5c7cc5ab19caf331fce07466bc4164293c08"
   },
   {
    "name": "Elephant",
