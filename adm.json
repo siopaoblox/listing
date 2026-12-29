@@ -1,6 +1,6 @@
 {
- "rev": 725,
- "saved": "2026-12-29T23:58:25.593Z",
+ "rev": 726,
+ "saved": "2026-12-29T23:59:03.938Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1101,16 +1101,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=632639a92ccd4ff6855d23d05e5d0ea947eec1f3f98a345183521c47496b50e6"
-  },
-  {
-   "name": "Ocean Egg",
-   "price": "29.28",
-   "on": true,
-   "usd": 0.6,
-   "rank": 187,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=3b56357714406926757a80012d6d5d4ec52ebf8d6d8895090f00911f3ae65899"
   },
   {
    "name": "Candyfloss Chick",
