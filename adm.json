@@ -1,6 +1,6 @@
 {
- "rev": 632,
- "saved": "2026-12-29T23:26:30.983Z",
+ "rev": 633,
+ "saved": "2026-12-29T23:26:33.662Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -814,12 +814,12 @@
   },
   {
    "name": "Woodland Egg",
-   "price": "48.312",
+   "price": "15",
    "on": true,
-   "usd": 0.99,
+   "usd": 0,
    "rank": 130,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8c270917a346b4713522f4d411670ce12bdfd1d1ff2e2f836f594ccc4c4845f8"
   },
   {
