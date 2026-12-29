@@ -1,6 +1,6 @@
 {
- "rev": 44,
- "saved": "2026-12-29T17:11:48.150Z",
+ "rev": 45,
+ "saved": "2026-12-29T17:11:56.362Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -591,6 +591,26 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=e9d7f832892a812936619adf85e137fd4417dd0178c7bbfe11021f329b2577a3"
+  },
+  {
+   "name": "La Lucky Grande",
+   "price": "19.52",
+   "on": true,
+   "usd": 0.4,
+   "rank": 61,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=03f7d4dfc68d10159e1d55af1830c7e44d18a4d5543cd57786d75dfbee53d32c"
+  },
+  {
+   "name": "Nacho Spyder",
+   "price": "33.184",
+   "on": true,
+   "usd": 0.68,
+   "rank": 62,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=a98c7ed7f4d888768870e458b7e01cae23cbe28103ce3f655d946905f9106bef"
   }
  ],
  "mine": ""
