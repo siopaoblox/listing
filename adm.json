@@ -1,6 +1,6 @@
 {
- "rev": 587,
- "saved": "2026-12-29T23:23:12.743Z",
+ "rev": 588,
+ "saved": "2026-12-29T23:23:23.386Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -404,12 +404,12 @@
   },
   {
    "name": "Flash Weasel",
-   "price": "43.92",
+   "price": "15",
    "on": true,
-   "usd": 0.9,
+   "usd": 0,
    "rank": 64,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9c08f35f401d1f1c95fd9f7e219b9e389f67e49829dedca1d712ee5296cd589a"
   },
   {
