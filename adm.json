@@ -1,6 +1,6 @@
 {
- "rev": 608,
- "saved": "2026-12-29T23:25:00.842Z",
+ "rev": 609,
+ "saved": "2026-12-29T23:25:04.233Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -574,12 +574,12 @@
   },
   {
    "name": "Fossil Egg",
-   "price": "24.4",
+   "price": "5",
    "on": true,
-   "usd": 0.5,
+   "usd": 0,
    "rank": 87,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5860275386ff2b72776cddc50689a5126226a7fecaf32859b298ee07b69e1910"
   },
   {
