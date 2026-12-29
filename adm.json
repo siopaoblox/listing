@@ -1,6 +1,6 @@
 {
- "rev": 528,
- "saved": "2026-12-29T23:11:21.564Z",
+ "rev": 529,
+ "saved": "2026-12-29T23:11:28.403Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -971,26 +971,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=a0c66e60713af680fb13f39b431aff970a190079aa843a9e89f1d83b4f132721"
-  },
-  {
-   "name": "Little Lamb",
-   "price": "1.464",
-   "on": true,
-   "usd": 0.03,
-   "rank": 155,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=bcd57d24467d2c4f38b16567a875690e1a180b4703edaeb2e8fe0a7dac8aac89"
-  },
-  {
-   "name": "White Choccybunny",
-   "price": "1.464",
-   "on": true,
-   "usd": 0.03,
-   "rank": 156,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=825ac30d6bf31d68724d0c42a90d25d41f6335c2691aa672d8d2022e486ce678"
   },
   {
    "name": "Zombie Buffalo",
