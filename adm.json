@@ -1,6 +1,6 @@
 {
- "rev": 724,
- "saved": "2026-12-29T23:58:21.515Z",
+ "rev": 725,
+ "saved": "2026-12-29T23:58:25.593Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1351,16 +1351,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=285dd910ec689f7ec3c1f390e8819efeb16fe1c5a7c141b51218f9414bb8556b"
-  },
-  {
-   "name": "Goldhorn",
-   "price": "31.232",
-   "on": true,
-   "usd": 0.64,
-   "rank": 231,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=1ba215976b97ff1832102b06988fb6e6975ec5667e333dea817e44c8d3df6579"
   },
   {
    "name": "Queen Bee",
