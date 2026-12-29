@@ -1,6 +1,6 @@
 {
- "rev": 94,
- "saved": "2026-12-29T17:17:20.868Z",
+ "rev": 95,
+ "saved": "2026-12-29T17:17:29.119Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -165,7 +165,7 @@
   {
    "name": "Lavadorito Spinito",
    "price": "10",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 17,
    "own": true,
