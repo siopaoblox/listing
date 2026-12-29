@@ -1,6 +1,6 @@
 {
- "rev": 581,
- "saved": "2026-12-29T23:22:48.187Z",
+ "rev": 582,
+ "saved": "2026-12-29T23:22:51.164Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -344,12 +344,12 @@
   },
   {
    "name": "Bunny Swirl",
-   "price": "48.8",
+   "price": "10",
    "on": true,
-   "usd": 1,
+   "usd": 0,
    "rank": 56,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d15077f494394ea13338f0dd014ea1fa6e01ef6d45577a3310a420ab77aa2fa2"
   },
   {
