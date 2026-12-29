@@ -1,6 +1,6 @@
 {
- "rev": 138,
- "saved": "2026-12-29T22:43:03.725Z",
+ "rev": 139,
+ "saved": "2026-12-29T22:43:15.163Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -861,7 +861,17 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=ae858050796b825f1323a4566579dd2112068f718f3b1e202507a07178e1e8f5"
+  },
+  {
+   "name": "Latte",
+   "price": "176.168",
+   "on": true,
+   "usd": 3.61,
+   "rank": 170,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=5d603dc43c6f0d38701cfcc633a5306bb297b06c13216f583bf33f8c4ec7fdf3"
   }
  ],
- "mine": "Harvester\nLollipop (2026)\nGingerspray (2026)\nIcing (2026)\nFrosting (2026)\nCookiegun (2026)\nPeppermint Hammer (2026)\nPixel\nEmberbow (2026)\nEmbersickle (2026)\nIcewing (2018)\nHarvester (2021)\nIcepiercer (2022)\nCandy (2015)\nIcecream (2026)\nBat (2022)\nSnowcannon (2025)\nBatwing (2018)\nSands (2026)\nBeachy (2026)\nRaygun (2025)\nDarkbringer\nTreat (2026)\nSugar (2015)"
+ "mine": "Harvester\nLollipop (2026)\nGingerspray (2026)\nIcing (2026)\nFrosting (2026)\nCookiegun (2026)\nPeppermint Hammer (2026)\nPixel\nEmberbow (2026)\nEmbersickle (2026)\nIcewing (2018)\nHarvester (2021)\nIcepiercer (2022)\nCandy (2015)\nIcecream (2026)\nBat (2022)\nSnowcannon (2025)\nBatwing (2018)\nSands (2026)\nBeachy (2026)\nRaygun (2025)\nDarkbringer\nTreat (2026)\nSugar (2015)\nLatte"
 }
