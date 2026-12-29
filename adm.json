@@ -1,6 +1,6 @@
 {
- "rev": 559,
- "saved": "2026-12-29T23:21:12.517Z",
+ "rev": 560,
+ "saved": "2026-12-29T23:21:15.676Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1271,16 +1271,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=e45f92cb3b05f810b37a49512370fbf161afe974e6ccc251d42e32269d1148f8"
-  },
-  {
-   "name": "Starfish",
-   "price": "0.488",
-   "on": true,
-   "usd": 0.01,
-   "rank": 193,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=7ef886baa5b27ea8bd2e40ebf8bb4e8cb9ecc045984baf54844991ba1b31cd32"
   },
   {
    "name": "Diamond Griffin",
