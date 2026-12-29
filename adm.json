@@ -1,6 +1,6 @@
 {
- "rev": 435,
- "saved": "2026-12-29T11:05:40.778Z",
+ "rev": 436,
+ "saved": "2026-12-29T11:05:56.429Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -234,32 +234,32 @@
   },
   {
    "name": "Cabbit",
-   "price": "851.56",
+   "price": "700",
    "on": true,
-   "usd": 17.45,
+   "usd": 0,
    "rank": 45,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=907d236bab25470ceee7370e1a8d7e7dee1fd932db68ee756784aa26b433707d"
   },
   {
    "name": "Pupcake",
-   "price": "42.944",
+   "price": "20",
    "on": true,
-   "usd": 0.88,
+   "usd": 0,
    "rank": 46,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=36bf6c76afcc4d05ec121b4a28f9ab6c0a7c59882ad80717ce4535050d957410"
   },
   {
    "name": "Bunny Swirl",
-   "price": "48.312",
+   "price": "20",
    "on": true,
-   "usd": 0.99,
+   "usd": 0,
    "rank": 49,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d15077f494394ea13338f0dd014ea1fa6e01ef6d45577a3310a420ab77aa2fa2"
   },
   {
