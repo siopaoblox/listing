@@ -1,6 +1,6 @@
 {
- "rev": 678,
- "saved": "2026-12-29T23:30:17.399Z",
+ "rev": 679,
+ "saved": "2026-12-29T23:30:27.188Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1284,22 +1284,22 @@
   },
   {
    "name": "Owlbear",
-   "price": "92.72",
+   "price": "50",
    "on": true,
-   "usd": 1.9,
+   "usd": 0,
    "rank": 205,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e9d2a653ae0d4012d2381cf0725f836fd2252c707a2a4778f1aa4dd3ad20f3d8"
   },
   {
    "name": "Rose Dragon",
-   "price": "144.448",
+   "price": "100",
    "on": true,
-   "usd": 2.96,
+   "usd": 0,
    "rank": 207,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=340096dc93f1e70d1ee4105a1256ec5ab04e481059588987efe20136322aeb53"
   },
   {
