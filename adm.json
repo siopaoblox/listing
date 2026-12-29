@@ -1,6 +1,6 @@
 {
- "rev": 658,
- "saved": "2026-12-29T23:28:41.465Z",
+ "rev": 659,
+ "saved": "2026-12-29T23:28:44.070Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1064,12 +1064,12 @@
   },
   {
    "name": "Ballet Swan",
-   "price": "122",
+   "price": "90",
    "on": true,
-   "usd": 2.5,
+   "usd": 0,
    "rank": 171,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a3e47f87f2f35c838b09b06f15f8dffaef55a50df36a37caa296f2572f4d8ee7"
   },
   {
