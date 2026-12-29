@@ -1,6 +1,6 @@
 {
- "rev": 508,
- "saved": "2026-12-29T23:08:09.560Z",
+ "rev": 509,
+ "saved": "2026-12-29T23:08:14.277Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -641,26 +641,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=3e999d27847370107010a84fb3d3fb7f02b5a545e2bf75a739aae1a9e49175d6"
-  },
-  {
-   "name": "Frog",
-   "price": "11.224",
-   "on": true,
-   "usd": 0.23,
-   "rank": 96,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=3549947c4ec5db505827124ae27be805a6cb9d77a7d4f1997b6b2648215cfe1b"
-  },
-  {
-   "name": "Teddy Bear Friend",
-   "price": "2.44",
-   "on": true,
-   "usd": 0.05,
-   "rank": 97,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=54d51353b559d5f85b4e6ba53b7b5c3acc20eccac53810506f8065f2649831ff"
   },
   {
    "name": "Alley Cat",
