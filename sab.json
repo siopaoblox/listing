@@ -1,6 +1,6 @@
 {
- "rev": 30,
- "saved": "2026-12-29T17:03:59.714Z",
+ "rev": 31,
+ "saved": "2026-12-29T17:04:03.099Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -21,26 +21,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=ab51e1508d9e150510ee830496ac0246ca028b7e91d6d283841fc2e7d178cc0b"
-  },
-  {
-   "name": "Cerberus",
-   "price": "184.464",
-   "on": true,
-   "usd": 3.78,
-   "rank": 4,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=67d67ddba7961c7faba70ff86200a249008a895977fae4ad7a51979e94130ebb"
-  },
-  {
-   "name": "Capitano Moby",
-   "price": "146.4",
-   "on": true,
-   "usd": 3,
-   "rank": 5,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=9fccbb857e65061020084cf197c2101b24bff52f8b9403bd3af6f30847790720"
   },
   {
    "name": "Burguro And Fryuro",
