@@ -1,6 +1,6 @@
 {
- "rev": 496,
- "saved": "2026-12-29T23:06:52.255Z",
+ "rev": 497,
+ "saved": "2026-12-29T23:06:55.403Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -211,16 +211,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=cb6a0ed98d576bbe11f6989fc3353e713c09f3bd155a1d4e70874cd7ef11dea3"
-  },
-  {
-   "name": "Snowshoe Hare",
-   "price": "3.904",
-   "on": true,
-   "usd": 0.08,
-   "rank": 36,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=9b5632f0f605bc8f7abbac11cb6a2f35d0ab5ccebee38b892e964ec34ee4d2c2"
   },
   {
    "name": "Jester Dragon",
