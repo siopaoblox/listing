@@ -1,6 +1,6 @@
 {
- "rev": 503,
- "saved": "2026-12-29T23:07:31.648Z",
+ "rev": 504,
+ "saved": "2026-12-29T23:07:46.107Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -491,26 +491,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=78def11976c7a228fb86dfa0be20e7a008cbd4dd66fcb7212f599807a925f76e"
-  },
-  {
-   "name": "Stitches",
-   "price": "2.44",
-   "on": true,
-   "usd": 0.05,
-   "rank": 75,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=a0dcaa833578bea2e632887558a393389eb4cef8e379c4fa7904f85dd360a61a"
-  },
-  {
-   "name": "Kiwi Kiwi",
-   "price": "3.904",
-   "on": true,
-   "usd": 0.08,
-   "rank": 76,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=5caabb6deb83c29dc59c001baaf3ea0fd5475c0bbbe1940c6c54a1cc85e2be68"
   },
   {
    "name": "Burger Bear",
