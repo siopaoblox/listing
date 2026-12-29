@@ -1,6 +1,6 @@
 {
- "rev": 23,
- "saved": "2026-12-29T17:03:13.827Z",
+ "rev": 24,
+ "saved": "2026-12-29T17:03:19.289Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -365,7 +365,7 @@
   {
    "name": "Renito Cabinito",
    "price": "34.16",
-   "on": false,
+   "on": true,
    "usd": 0.7,
    "rank": 38,
    "own": true,
@@ -375,7 +375,7 @@
   {
    "name": "Globatron",
    "price": "48.312",
-   "on": false,
+   "on": true,
    "usd": 0.99,
    "rank": 39,
    "own": true,
