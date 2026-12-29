@@ -1,6 +1,6 @@
 {
- "rev": 711,
- "saved": "2026-12-29T23:50:51.930Z",
+ "rev": 712,
+ "saved": "2026-12-29T23:50:54.710Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1185,7 +1185,7 @@
   {
    "name": "Guardian Lion",
    "price": "14.64",
-   "on": false,
+   "on": true,
    "usd": 0.3,
    "rank": 191,
    "own": true,
