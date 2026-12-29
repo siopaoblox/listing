@@ -1,6 +1,6 @@
 {
- "rev": 570,
- "saved": "2026-12-29T23:21:52.745Z",
+ "rev": 571,
+ "saved": "2026-12-29T23:21:55.599Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1111,16 +1111,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=9239c217bf3d1ee71dd051e271b333aad399097c750d058962189a6f30def281"
-  },
-  {
-   "name": "Drake",
-   "price": "20.496",
-   "on": true,
-   "usd": 0.42,
-   "rank": 179,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=50e6e85ae171e69a6164e9ef5f7dff14d1a4f9bec2e91f14608d5693082199e7"
   },
   {
    "name": "Lion Cub",
