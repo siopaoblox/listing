@@ -1,6 +1,6 @@
 {
- "rev": 536,
- "saved": "2026-12-29T23:13:20.526Z",
+ "rev": 537,
+ "saved": "2026-12-29T23:14:20.360Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1711,16 +1711,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=ccdec75edd2361a7500371572ff4c917f21cffc7200a03d489c10a4ba4e64237"
-  },
-  {
-   "name": "Tuxedo Cat",
-   "price": "35.136",
-   "on": true,
-   "usd": 0.72,
-   "rank": 237,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=e16954a45c22f51f2c7e5ea6da7de16f46a431cf2649c2ece51b3d4dc98b3d1a"
   },
   {
    "name": "Frost Phoenix",
