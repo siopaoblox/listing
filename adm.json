@@ -1,6 +1,6 @@
 {
- "rev": 517,
- "saved": "2026-12-29T23:08:49.556Z",
+ "rev": 518,
+ "saved": "2026-12-29T23:08:57.596Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -751,16 +751,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=e108899ed4fd616380402861fa7e218a715611a1f67fe119f1aaedb152cb0f14"
-  },
-  {
-   "name": "Tealwood Monster",
-   "price": "10.736",
-   "on": true,
-   "usd": 0.22,
-   "rank": 121,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=fa8d4afe62bfbcadd7f60f2cb03cecca7e9625a10ac9aa41278e9eabd50e93df"
   },
   {
    "name": "Sea Turtle",
