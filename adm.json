@@ -1,6 +1,6 @@
 {
- "rev": 600,
- "saved": "2026-12-29T23:24:14.770Z",
+ "rev": 601,
+ "saved": "2026-12-29T23:24:20.931Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -455,7 +455,7 @@
   {
    "name": "Cryptid",
    "price": "1897.344",
-   "on": false,
+   "on": true,
    "usd": 38.88,
    "rank": 71,
    "own": true,
