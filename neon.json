@@ -1,15 +1,15 @@
 {
- "rev": 3,
- "saved": "2026-12-29T18:51:00.505Z",
+ "rev": 4,
+ "saved": "2026-12-29T18:51:03.538Z",
  "items": [
   {
    "name": "Strawberry Hatchlings",
-   "price": "734",
+   "price": "500",
    "on": true,
-   "usd": 15.06,
+   "usd": 0,
    "rank": 5,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dc2d6e2129e751c1a24d1e8356156c4ec36a8b394ab9d24431fd9cc7df28b79e"
   },
   {
