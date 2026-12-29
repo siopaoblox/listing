@@ -1,6 +1,6 @@
 {
- "rev": 90,
- "saved": "2026-12-29T17:17:05.360Z",
+ "rev": 91,
+ "saved": "2026-12-29T17:17:08.236Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -335,7 +335,7 @@
   {
    "name": "Spinny Bros",
    "price": "20",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 35,
    "own": true,
@@ -385,7 +385,7 @@
   {
    "name": "Eviledon",
    "price": "20",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 40,
    "own": true,
