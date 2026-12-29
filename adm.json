@@ -1,6 +1,6 @@
 {
- "rev": 454,
- "saved": "2026-12-29T11:07:59.403Z",
+ "rev": 455,
+ "saved": "2026-12-29T11:08:02.631Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -544,12 +544,12 @@
   },
   {
    "name": "Brown Bear",
-   "price": "68.808",
+   "price": "40",
    "on": true,
-   "usd": 1.41,
+   "usd": 0,
    "rank": 114,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9849d2de9f9e8d3be863b8fa1c1c7bc55a7347c68bafb67787a83e22f21cc4d1"
   },
   {
@@ -654,12 +654,12 @@
   },
   {
    "name": "Midnight Dragon",
-   "price": "162.016",
+   "price": "100",
    "on": true,
-   "usd": 3.32,
+   "usd": 0,
    "rank": 141,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=b4fa2811bc02c58e4040727741248420179fb03d7cc775fb86ed2823a46f696f"
   },
   {
