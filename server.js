@@ -90,7 +90,7 @@ const ICON = makeIcon();
 const HEAD = '<link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="icon" type="image/png" href="/apple-touch-icon.png">' +
   '<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">' +
   '<meta name="apple-mobile-web-app-title" content="Buying List"><meta name="theme-color" content="#7fd4ff">';
-const NAV_LINKS = [['/', 'Adopt Me', '&#128062;'], ['/petwear', 'Pet Wear', '&#127913;'], ['/toys', 'Toys', '&#129528;'], ['/mm2', 'Murder Mystery 2', '&#128298;'], ['/sab', 'Steal a Brainrot', '&#129504;'], ['/picture.html', 'Adopt Me Picture', '&#128247;'], ['/neon-picture.html', 'Neon Picture', '&#128247;'], ['/mega-picture.html', 'Mega Picture', '&#128247;'], ['/hot-picture.html', 'Pet Wear Picture', '&#128247;'], ['/toys-picture.html', 'Toys Picture', '&#128247;'], ['/mm2-picture.html', 'MM2 Picture', '&#128247;'], ['/sab-picture.html', 'Brainrot Picture', '&#128247;']];
+const NAV_LINKS = [['/', 'Adopt Me', '&#128062;'], ['/petwear', 'Pet Wear', '&#127913;'], ['/toys', 'Toys', '&#129528;'], ['/mm2', 'Murder Mystery 2', '&#128298;'], ['/sab', 'Steal a Brainrot', '&#129504;'], ['/picture.html', 'Adopt Me Picture', '&#128247;'], ['/neon-mega.html', 'Neon + Mega Picture', '&#128247;'], ['/hot-picture.html', 'Pet Wear Picture', '&#128247;'], ['/toys-picture.html', 'Toys Picture', '&#128247;'], ['/mm2-picture.html', 'MM2 Picture', '&#128247;'], ['/sab-picture.html', 'Brainrot Picture', '&#128247;']];
 const NAV = cur => '<style>.bl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 12px;font:700 14px Fredoka,"Trebuchet MS",system-ui,sans-serif}' +
   '.bl a{display:inline-block;padding:9px 14px;border:3px solid #3b3a5a;border-radius:14px;background:#fff;color:#3b3a5a;text-decoration:none;box-shadow:0 4px 0 #3b3a5a;transition:transform .08s,box-shadow .08s}' +
   '.bl a:active{transform:translateY(3px);box-shadow:0 1px 0 #3b3a5a}.bl a.on{background:#ff5fa8;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.25)}</style><nav class="bl">' +
@@ -538,8 +538,10 @@ http.createServer(async (req, res) => {
   if (u.pathname === '/picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/picture.html', 'utf8'), '/picture.html'));
   if (u.pathname === '/neon-picture.html' || u.pathname === '/mega-picture.html') {   // one file for both
     const kind = u.pathname.slice(1, 5);
-    return res.end(inject(fs.readFileSync(__dirname + '/neon-picture.html', 'utf8').replace(/%%KIND%%/g, kind).replace(/%%NAME%%/g, kind === 'mega' ? 'Mega' : 'Neon'), u.pathname));
+    const html = fs.readFileSync(__dirname + '/neon-picture.html', 'utf8').replace(/%%KIND%%/g, kind).replace(/%%NAME%%/g, kind === 'mega' ? 'Mega' : 'Neon');
+    return res.end(u.searchParams.has('part') ? html : inject(html, '/neon-mega.html'));   // part: shown inside neon-mega.html, without the menu
   }
+  if (u.pathname === '/neon-mega.html') return res.end(inject(fs.readFileSync(__dirname + '/neon-mega.html', 'utf8'), '/neon-mega.html'));
   if (u.pathname === '/hot-picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/hot-picture.html', 'utf8'), '/hot-picture.html'));
   if (u.pathname === '/toys-picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/toys-picture.html', 'utf8'), '/toys-picture.html'));
   if (u.pathname === '/mm2-picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/mm2-picture.html', 'utf8'), '/mm2-picture.html'));

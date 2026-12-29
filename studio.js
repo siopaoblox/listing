@@ -185,6 +185,8 @@
   }
   document.addEventListener('websaved', () => { if (!connected || sync.dirty) { connected = true; share(); } });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) later(); });
+  // Neon and Mega are shown together: a design change in one is drawn in the other at once.
+  if (PAGE === 'neon' || PAGE === 'mega') addEventListener('storage', e => { if (e.key !== KEY || !e.newValue) return; try { const s = JSON.parse(e.newValue); Object.assign(st, s.st); sync = { ...sync, ...s.sync }; paint(); draw(); } catch (x) {} });
   paint(); draw();
 }
 

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neon + Mega picture maker</title>
+<style>
+body{margin:0;padding:16px;background:#14141f;color:#f2f2ff;font:600 15px system-ui,sans-serif}
+.top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+button{font:inherit;padding:10px 16px;border-radius:10px;border:2px solid #444466;background:#22223a;color:#fff;cursor:pointer}
+#both{background:#b26bff;color:#000;border-color:#b26bff}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:16px;align-items:start}
+section{border:2px solid #444466;border-radius:14px;overflow:hidden;min-width:0}
+h2{margin:0;padding:10px 16px;font-size:18px}
+#neon h2{background:#5fbf1f;color:#0b1a02}#mega h2{background:#8b2be2;color:#fff}
+iframe{display:block;width:100%;height:900px;border:0}
+</style></head><body>
+<div class="top"><button id="both">Download 2 pictures</button><button id="prices">Update prices of both</button><span id="say" role="status"></span></div>
+<div class="two">
+<section id="neon"><h2>Neon (NFR)</h2><iframe title="Neon picture" src="/neon-picture.html?part=1"></iframe></section>
+<section id="mega"><h2>Mega (MFR)</h2><iframe title="Mega picture" src="/mega-picture.html?part=1"></iframe></section>
+</div>
+<script>
+// The two picture pages, side by side. Each one keeps its own pets and prices.
+const frames=[...document.querySelectorAll('iframe')],say=t=>{document.getElementById('say').textContent=t};
+const part=(f,id)=>f.contentDocument&&f.contentDocument.getElementById(id);
+// Each part is as tall as what is in it, so there is only one scroll bar.
+frames.forEach(f=>{
+  const fit=()=>{const b=f.contentDocument&&f.contentDocument.body;if(!b)return;const size=()=>{f.style.height=Math.ceil(b.offsetHeight)+'px'};new f.contentWindow.ResizeObserver(size).observe(b);size()};
+  f.addEventListener('load',fit);if(f.contentDocument&&f.contentDocument.readyState==='complete'&&part(f,'dl'))fit();
+});
+document.getElementById('both').onclick=async()=>{
+  if(!frames.every(f=>part(f,'dl')))return say('Still loading. Try again in a moment.');
+  for(const f of frames){part(f,'dl').click();await new Promise(r=>setTimeout(r,1000))}   // one after the other, so the browser keeps both
+  say('2 pictures downloaded: neon and mega. If you got only one, allow multiple downloads in your browser.');
+};
+document.getElementById('prices').onclick=()=>{say('');frames.forEach(f=>{const b=part(f,'eld');if(b)b.click()})};
+// Type the save code in one part and the other one gets it too.
+addEventListener('storage',e=>{if(e.key==='websave-code'&&e.newValue&&!e.oldValue)frames.forEach(f=>{if(!String(e.url).includes(f.getAttribute('src')))f.contentWindow.location.reload()})});
+</script></body></html>
