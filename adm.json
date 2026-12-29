@@ -1,6 +1,6 @@
 {
- "rev": 519,
- "saved": "2026-12-29T23:09:05.833Z",
+ "rev": 520,
+ "saved": "2026-12-29T23:09:08.482Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -791,16 +791,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=a094ac1d706e307fcb59be4ca612ebf176a9b1d9dbf9beba4be4a81b2bc55d23"
-  },
-  {
-   "name": "River Otter",
-   "price": "4.88",
-   "on": true,
-   "usd": 0.1,
-   "rank": 127,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=3137744efbd0fe8e2d1f9845567ebe192e442e520f1afe7d516a81a8e107b37c"
   },
   {
    "name": "Cupid Dragon",
