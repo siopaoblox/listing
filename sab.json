@@ -1,6 +1,6 @@
 {
- "rev": 87,
- "saved": "2026-12-29T17:16:49.589Z",
+ "rev": 88,
+ "saved": "2026-12-29T17:16:54.089Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -495,7 +495,7 @@
   {
    "name": "Los Tictacs",
    "price": "10",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 51,
    "own": true,
