@@ -1,6 +1,6 @@
 {
- "rev": 32,
- "saved": "2026-12-29T17:04:17.447Z",
+ "rev": 33,
+ "saved": "2026-12-29T17:04:24.337Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -21,6 +21,16 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=ab51e1508d9e150510ee830496ac0246ca028b7e91d6d283841fc2e7d178cc0b"
+  },
+  {
+   "name": "Ketchuru and Musturu",
+   "price": "21.96",
+   "on": true,
+   "usd": 0.45,
+   "rank": 9,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=3520b7a7209661942c545d69429eb6a738788d1f445cde18d0e9bc219a028235"
   },
   {
    "name": "Pizza and Ranch",
