@@ -1,6 +1,6 @@
 {
- "rev": 618,
- "saved": "2026-12-29T23:25:35.499Z",
+ "rev": 619,
+ "saved": "2026-12-29T23:25:38.174Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -664,12 +664,12 @@
   },
   {
    "name": "Brown Bear",
-   "price": "66.368",
+   "price": "40",
    "on": true,
-   "usd": 1.36,
+   "usd": 0,
    "rank": 103,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9849d2de9f9e8d3be863b8fa1c1c7bc55a7347c68bafb67787a83e22f21cc4d1"
   },
   {
