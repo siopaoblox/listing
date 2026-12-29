@@ -1,6 +1,6 @@
 {
- "rev": 699,
- "saved": "2026-12-29T23:31:39.474Z",
+ "rev": 700,
+ "saved": "2026-12-29T23:31:41.960Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1504,12 +1504,12 @@
   },
   {
    "name": "Tilcayo",
-   "price": "254.736",
+   "price": "1",
    "on": true,
-   "usd": 5.22,
+   "usd": 0,
    "rank": 259,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9297bc91935a7c5f1c6002171420a044e83d27365047af8497ef406f3256c117"
   }
  ],
