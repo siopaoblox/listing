@@ -1,6 +1,6 @@
 {
- "rev": 552,
- "saved": "2026-12-29T23:20:46.333Z",
+ "rev": 553,
+ "saved": "2026-12-29T23:20:49.260Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1461,16 +1461,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=1235461a4207d274be9ce4957adbd8d9553c00af716f77a0819cd5064c9f701c"
-  },
-  {
-   "name": "Rubber Ducky",
-   "price": "0.4392",
-   "on": true,
-   "usd": 0.009,
-   "rank": 212,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=2157578e1b4ecd0792c8a9d9a6b5f23f5e215e4aecdd6a3e3e70c47980f04515"
   },
   {
    "name": "Happy Duckling",
