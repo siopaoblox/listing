@@ -1,6 +1,6 @@
 {
- "rev": 680,
- "saved": "2026-12-29T23:30:29.663Z",
+ "rev": 681,
+ "saved": "2026-12-29T23:30:35.998Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1314,12 +1314,12 @@
   },
   {
    "name": "Happy Duckling",
-   "price": "17.568",
+   "price": "5",
    "on": true,
-   "usd": 0.36,
+   "usd": 0,
    "rank": 211,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c482ba9e98ae20bf9eb4d60faee7a880893f86f9ab81b1a3af4e2b8eeba888bf"
   },
   {
