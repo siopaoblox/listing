@@ -1,6 +1,6 @@
 {
- "rev": 427,
- "saved": "2026-12-29T11:05:13.776Z",
+ "rev": 428,
+ "saved": "2026-12-29T11:05:16.697Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -134,7 +134,7 @@
   },
   {
    "name": "Pig",
-   "price": "1",
+   "price": "150",
    "on": true,
    "usd": 0,
    "rank": 27,
@@ -144,22 +144,22 @@
   },
   {
    "name": "Fallow Deer",
-   "price": "194.712",
+   "price": "130",
    "on": true,
-   "usd": 3.99,
+   "usd": 0,
    "rank": 30,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2600d1996543d2403c73127f3881031bfe11edfd65e63f5de85f73f6144fc933"
   },
   {
    "name": "Strawberry Tortle",
-   "price": "256.2",
+   "price": "150",
    "on": true,
-   "usd": 5.25,
+   "usd": 0,
    "rank": 32,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a3a9976226a1a3fc0b15ebe710127b3b66ea2c8d603e80e5a3f35decf33d12b7"
   },
   {
