@@ -1,6 +1,6 @@
 {
- "rev": 695,
- "saved": "2026-12-29T23:31:26.049Z",
+ "rev": 696,
+ "saved": "2026-12-29T23:31:28.989Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1464,7 +1464,7 @@
   },
   {
    "name": "Ram",
-   "price": "1",
+   "price": "15",
    "on": true,
    "usd": 0,
    "rank": 234,
