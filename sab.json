@@ -1,6 +1,6 @@
 {
- "rev": 17,
- "saved": "2026-12-29T17:02:46.968Z",
+ "rev": 18,
+ "saved": "2026-12-29T17:02:57.621Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -125,7 +125,7 @@
   {
    "name": "Tang Tang Keletang",
    "price": "17.08",
-   "on": false,
+   "on": true,
    "usd": 0.35,
    "rank": 13,
    "own": true,
@@ -135,7 +135,7 @@
   {
    "name": "Money Money Puggy",
    "price": "21.96",
-   "on": false,
+   "on": true,
    "usd": 0.45,
    "rank": 14,
    "own": true,
@@ -165,7 +165,7 @@
   {
    "name": "Lavadorito Spinito",
    "price": "20.496",
-   "on": false,
+   "on": true,
    "usd": 0.42,
    "rank": 17,
    "own": true,
