@@ -90,11 +90,16 @@ const ICON = makeIcon();
 const HEAD = '<link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="icon" type="image/png" href="/apple-touch-icon.png">' +
   '<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">' +
   '<meta name="apple-mobile-web-app-title" content="Buying List"><meta name="theme-color" content="#7fd4ff">';
-const NAV_LINKS = [['/', 'Adopt Me', '&#128062;'], ['/petwear', 'Pet Wear', '&#127913;'], ['/toys', 'Toys', '&#129528;'], ['/mm2', 'Murder Mystery 2', '&#128298;'], ['/sab', 'Steal a Brainrot', '&#129504;'], ['/picture.html', 'Adopt Me Picture', '&#128247;'], ['/neon-mega.html', 'Neon + Mega Picture', '&#128247;'], ['/hot-picture.html', 'Pet Wear Picture', '&#128247;'], ['/toys-picture.html', 'Toys Picture', '&#128247;'], ['/mm2-picture.html', 'MM2 Picture', '&#128247;'], ['/sab-picture.html', 'Brainrot Picture', '&#128247;']];
-const NAV = cur => '<style>.bl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 12px;font:700 14px Fredoka,"Trebuchet MS",system-ui,sans-serif}' +
-  '.bl a{display:inline-block;padding:9px 14px;border:3px solid #3b3a5a;border-radius:14px;background:#fff;color:#3b3a5a;text-decoration:none;box-shadow:0 4px 0 #3b3a5a;transition:transform .08s,box-shadow .08s}' +
-  '.bl a:active{transform:translateY(3px);box-shadow:0 1px 0 #3b3a5a}.bl a.on{background:#ff5fa8;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.25)}</style><nav class="bl">' +
-  NAV_LINKS.map(l => '<a href="' + l[0] + '"' + (l[0] === cur ? ' class="on"' : '') + '>' + l[2] + ' ' + l[1] + '</a>').join('') + '</nav>';
+// Menu: two rows, price lists and pictures.
+const NAV_LINKS = [
+  ['Price lists', [['/', 'Adopt Me', '&#128062;'], ['/petwear', 'Pet Wear', '&#127913;'], ['/toys', 'Toys', '&#129528;'], ['/mm2', 'Murder Mystery 2', '&#128298;'], ['/sab', 'Steal a Brainrot', '&#129504;']]],
+  ['Pictures', [['/picture.html', 'Adopt Me', '&#128062;'], ['/neon-mega.html', 'Neon + Mega', '&#10024;'], ['/hot-picture.html', 'Pet Wear', '&#127913;'], ['/toys-picture.html', 'Toys', '&#129528;'], ['/mm2-picture.html', 'MM2', '&#128298;'], ['/sab-picture.html', 'Brainrot', '&#129504;']]]
+];
+const NAV = cur => '<style>.bl{max-width:1100px;box-sizing:border-box;margin:0 auto 16px;padding:12px 14px;border-radius:18px;background:#1e1e30;border:1px solid #34344f;box-shadow:0 6px 20px rgba(0,0,0,.18);font:600 14px/1.2 system-ui,sans-serif}' +
+  '.bl div{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.bl div+div{margin-top:8px;padding-top:8px;border-top:1px solid #34344f}.bl b{width:84px;font-size:12px;font-weight:600;color:#a9a9c8}' +
+  '.bl a{display:inline-flex;align-items:center;gap:6px;min-height:40px;box-sizing:border-box;padding:0 13px;border-radius:12px;color:#e6e6f5;text-decoration:none;transition:background .15s}' +
+  '.bl a:hover{background:#2e2e48}.bl a:focus-visible{outline:2px solid #c4a6ff;outline-offset:2px}.bl a.on{background:#7c3aed;color:#fff}@media(max-width:600px){.bl b{width:100%}}</style><nav class="bl" aria-label="Menu">' +
+  NAV_LINKS.map(([title, links]) => '<div><b>' + title + '</b>' + links.map(l => '<a href="' + l[0] + '"' + (l[0] === cur ? ' class="on" aria-current="page"' : '') + '>' + l[2] + ' ' + l[1] + '</a>').join('') + '</div>').join('') + '</nav>';
 const inject = (html, cur) => html.replace(/<head[^>]*>/i, m => m + HEAD).replace(/<body[^>]*>/i, m => m + NAV(cur));
 
 const getPage = (game, page) => cached(game.id + ':' + page, async () => {
@@ -337,7 +342,7 @@ const kindPage = key => KIND_TPL.replace(/%%HEAD%%/g, HEAD).replace(/%%NAV%%/g, 
 // Needs two Environment values on Render: GITHUB_TOKEN and SAVE_CODE. On your PC, without them, the folder "saved" is used.
 const crypto = require('crypto'), fs = require('fs');
 const TOKEN = process.env.GITHUB_TOKEN, REPO = process.env.GITHUB_REPO || process.env.RENDER_GIT_REPO_SLUG, CODE = process.env.SAVE_CODE || '';
-const GITHUB = process.env.GITHUB_API || 'https://api.github.com', BRANCH = 'saved-pictures', SAVE_PAGES = ['adm', 'neon', 'mega', 'mm2', 'sab', 'hot', 'toy', 'style'];
+const GITHUB = process.env.GITHUB_API || 'https://api.github.com', BRANCH = 'saved-pictures', SAVE_PAGES = ['adm', 'neon', 'mega', 'mm2', 'sab', 'hot', 'toy', 'style', 'admtop', 'mm2top', 'sabtop'];
 const online = !!(process.env.RENDER || TOKEN);
 const setupError = !online ? '' : !TOKEN ? 'GITHUB_TOKEN is missing on Render' : !REPO ? 'GITHUB_REPO is missing on Render' : CODE.length < 8 ? 'SAVE_CODE is missing on Render, or shorter than 8 characters' : '';
 async function gh(path, body, method) {

@@ -1,3 +1,25 @@
+// The look of the buttons and boxes, the same on every picture page.
+{
+  const css = document.createElement('style');
+  css.textContent = `
+button,label.b{min-height:42px;box-sizing:border-box;padding:0 16px;border:1px solid #3d3d5c;border-radius:12px;background:#28283f;color:#f2f2ff;font:600 14px/1.2 system-ui,sans-serif;transition:background .15s,border-color .15s}
+label.b{display:inline-flex;align-items:center}
+button:hover,label.b:hover{background:#34344f;border-color:#55557a}
+button:disabled{opacity:.55;cursor:default}
+button:focus-visible,label.b:focus-within,input:focus-visible,textarea:focus-visible{outline:2px solid #c4a6ff;outline-offset:2px}
+input:not([type=checkbox]):not([type=range]):not([type=color]){min-height:42px;box-sizing:border-box;border:1px solid #3d3d5c;border-radius:12px;background:#1b1b2b}
+input[type=checkbox]{width:18px;height:18px;accent-color:#7c3aed;vertical-align:-4px}
+textarea{background:#1b1b2b;color:#f2f2ff;border:1px solid #3d3d5c}
+.bar{align-items:center;padding:10px 0}#q{flex:1 1 180px;max-width:280px}#m{flex-basis:100%}#m:empty{display:none}
+#dl,#ap-make{background:#7c3aed;border-color:#7c3aed;color:#fff}#dl:hover,#ap-make:hover{background:#8b4ff5;border-color:#8b4ff5}
+#ap-make~#dl{background:transparent;border-color:#9b6bff;color:#d9c7ff}#ap-make~#dl:hover{background:#2f2450}
+.bar #ap-open,#ap #ap-go{background:#1d3b3a;border-color:#2f6f69;color:#8ff0dc}.bar #ap-open:hover,#ap #ap-go:hover{background:#25504d;border-color:#3f8d86}
+form#ap{border:1px solid #2f6f69}.st-panel{border:1px solid #3d3d5c}
+.c{border:1px solid #34344f;border-radius:14px}.c input[type=text]{min-height:36px}.c label{display:block;margin-top:8px}
+.c button{min-height:36px;background:transparent;border-color:#5a3040;color:#ff9aa8}.c button:hover{background:#3a1f2a;border-color:#8a4458}`;
+  document.head.append(css);
+}
+
 // Design buttons for every picture page: background, watermark, prices and lines, see-through photos.
 // At the end of this file: the Add pet button.
 // Loaded after sync.js. Uses the page's pets, imgs, load, list, draw, save, norm. The design is the same on all pages and devices.
@@ -309,6 +331,48 @@
     top.onclick = showTop;
     // Nothing saved yet, here or on the web: start with the top 60.
     document.addEventListener('websaved', () => { let seen = ''; try { seen = localStorage.getItem('sabtop'); } catch (e) {} if (!pets.length && !seen && !top.disabled) showTop(); }, { once: true });
+  }
+  // ----- Adopt Me, Murder Mystery 2 and Steal a Brainrot: everything on the first 10 pages of Eldorado's Recommended list, only when you click Generate picture -----
+  if (['adm', 'mm2', 'sab'].includes(PAGE)) {
+    const PAGES = 10, make = document.createElement('button'); make.type = 'button'; make.id = 'ap-make'; make.textContent = 'Generate picture'; $('dl').before(make);
+    const tell = t => { $('m').textContent = t; };
+    let ready = false;
+    // Names that were added before, kept on the web for all devices, so an item you delete does not come back.
+    async function seenApi(body) {
+      let code = ''; try { code = JSON.parse(localStorage.getItem('websave-code')) || ''; } catch (e) {}
+      const r = await fetch('/api/saved?page=' + PAGE + 'top', { method: body ? 'POST' : 'GET', headers: { 'x-code': encodeURIComponent(code) }, body: body && JSON.stringify(body) });
+      const j = await r.json(); if (!r.ok) throw Object.assign(new Error(j.error), { status: r.status }); return j;
+    }
+    const split = j => new Set(String(j.mine || '').split('\n').filter(Boolean));
+    make.onclick = async () => {
+      if (!ready) return tell('Your saved list is not here yet. Wait a moment, or type your save code first.');
+      make.disabled = true; tell('Looking for new items on Eldorado...');
+      try {
+        let web = await seenApi(), seen = split(web);
+        const r = await fetch('/api/items?game=' + GAME + '&from=1&to=' + PAGES), j = await r.json();
+        if (!r.ok) throw new Error(j.error || 'Request failed');
+        const top = new Map(); j.items.forEach((i, n) => { const k = norm(i.name); if (k && !top.has(k)) top.set(k, { name: i.name, rank: n + 1, file: i.img }); });   // two items with the same name: the first one
+        const has = k => pets.find(p => norm(p.name) === k), fresh = [...top].filter(([k]) => !seen.has(k) && !has(k)).map(([, x]) => x);
+        const todo = [...top].filter(([k, x]) => x.file && (has(k) ? !has(k).img : !seen.has(k))).map(([, x]) => x), n = todo.length; let done = 0, bad = 0;
+        await Promise.all(Array.from({ length: 6 }, async () => {
+          for (let x; (x = todo.shift());) { try { x.img = await photo('/api/itempic?game=' + GAME + '&f=' + encodeURIComponent(x.file)); } catch (e) { bad++; } tell('Loading photos from Eldorado... ' + (++done) + ' of ' + n); }
+        }));
+        await idle();
+        // Your own photos, prices and ticks stay as they are.
+        fresh.forEach(x => { if (!has(norm(x.name))) pets.push({ id: nid(), name: x.name, price: '', on: true, img: '' }); });
+        top.forEach((x, k) => { const p = has(k); if (!p) return; p.rank = x.rank; if (x.img && !p.img) { p.img = x.img; p.own = true; delete imgs[p.id]; } });
+        if (fresh.length || n) { applyPrices(); refresh(); }
+        tell((fresh.length ? fresh.length + ' new from Eldorado: ' + fresh.slice(0, 5).map(x => x.name).join(', ') + (fresh.length > 5 ? ' and more.' : '.') : 'Up to date with Eldorado\'s first ' + PAGES + ' pages.') + (bad ? ' ' + bad + ' photos did not load. Click Generate picture again to retry.' : ''));
+        if (pets.some(needs)) await getEldorado();
+        // Remember them last, so closing the page halfway never makes another device miss them.
+        for (let t = 0; [...top.keys()].some(k => !seen.has(k)); t++) {
+          try { top.forEach((x, k) => seen.add(k)); await seenApi({ rev: web.rev, items: [], mine: [...seen].join('\n') }); break; }
+          catch (e) { if (e.status !== 409 || t >= 4) throw e; web = await seenApi(); seen = split(web); }   // another device saved at the same time
+        }
+      } catch (e) { tell('Could not check Eldorado for new items: ' + e.message + '. Your list was kept. Try again in a minute.'); }
+      make.disabled = false;
+    };
+    document.addEventListener('websaved', () => { ready = true; }, { once: true });   // first your saved list; nothing is added until you click
   }
   // ----- Neon and Mega: photos come from Eldorado by themselves, and the first time the page starts with pets that sell well -----
   if (PAGE === 'neon' || PAGE === 'mega') {
