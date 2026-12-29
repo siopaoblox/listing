@@ -1,6 +1,6 @@
 {
- "rev": 518,
- "saved": "2026-12-29T23:08:57.596Z",
+ "rev": 519,
+ "saved": "2026-12-29T23:09:05.833Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -751,16 +751,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=e108899ed4fd616380402861fa7e218a715611a1f67fe119f1aaedb152cb0f14"
-  },
-  {
-   "name": "Sea Turtle",
-   "price": "4.392",
-   "on": true,
-   "usd": 0.09,
-   "rank": 122,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=5267b495336824472a67495486abcd3a0c4359e4edda38fd46cd3386f2a25a5b"
   },
   {
    "name": "Werewolf",
