@@ -1,6 +1,6 @@
 {
- "rev": 461,
- "saved": "2026-12-29T11:08:21.700Z",
+ "rev": 462,
+ "saved": "2026-12-29T11:08:31.699Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -664,62 +664,62 @@
   },
   {
    "name": "S'mores Raccoon",
-   "price": "46.848",
+   "price": "30",
    "on": true,
-   "usd": 0.96,
+   "usd": 0,
    "rank": 142,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=19ce632afc2eb3fbb77cd0ebeff0c0e9a3820bb2d021bdff5051e8756da8b8dd"
   },
   {
    "name": "Latte Kitsune",
-   "price": "62.464",
+   "price": "30",
    "on": true,
-   "usd": 1.28,
+   "usd": 0,
    "rank": 144,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f5a7fb7ab3dee16a70c4d4c20fe703fa55c7517ccebe85a508395348006d1f86"
   },
   {
    "name": "Flamingo",
-   "price": "459.696",
+   "price": "300",
    "on": true,
-   "usd": 9.42,
+   "usd": 0,
    "rank": 146,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=74d0b00139efb8754a100b78296d9b799c6e14c0ac78a90dd9fd20922153ba9d"
   },
   {
    "name": "Golden Penguin",
-   "price": "41.48",
+   "price": "10",
    "on": true,
-   "usd": 0.85,
+   "usd": 0,
    "rank": 151,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=269eb407b6b2ef8e576c580631c132d929725ccc5455cffae5aefaec916d264d"
   },
   {
    "name": "Hedgehog",
-   "price": "1631.872",
+   "price": "1100",
    "on": true,
-   "usd": 33.44,
+   "usd": 0,
    "rank": 152,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=17c5bdc3e0fc18686fcf7d8aca4d4eeb74cce55c5b964bf58320bf9b4697b962"
   },
   {
    "name": "Alpaca",
-   "price": "780.8",
+   "price": "600",
    "on": true,
-   "usd": 16,
+   "usd": 0,
    "rank": 154,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a0c66e60713af680fb13f39b431aff970a190079aa843a9e89f1d83b4f132721"
   },
   {
