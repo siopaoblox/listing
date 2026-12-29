@@ -1,6 +1,6 @@
 {
- "rev": 578,
- "saved": "2026-12-29T23:22:20.534Z",
+ "rev": 579,
+ "saved": "2026-12-29T23:22:38.724Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -304,22 +304,22 @@
   },
   {
    "name": "T-Rex",
-   "price": "40.016",
+   "price": "15",
    "on": true,
-   "usd": 0.82,
+   "usd": 0,
    "rank": 52,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=cffee311cb91a86b31eea95f11f80040d2cb4b16e681b68553ced6ce269fdbf3"
   },
   {
    "name": "Pupcake",
-   "price": "33.184",
+   "price": "10",
    "on": true,
-   "usd": 0.68,
+   "usd": 0,
    "rank": 53,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=36bf6c76afcc4d05ec121b4a28f9ab6c0a7c59882ad80717ce4535050d957410"
   },
   {
