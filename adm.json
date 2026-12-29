@@ -1,6 +1,6 @@
 {
- "rev": 710,
- "saved": "2026-12-29T23:50:49.241Z",
+ "rev": 711,
+ "saved": "2026-12-29T23:50:51.930Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1175,7 +1175,7 @@
   {
    "name": "Giant Panda",
    "price": "3077.816",
-   "on": false,
+   "on": true,
    "usd": 63.07,
    "rank": 190,
    "own": true,
@@ -1215,7 +1215,7 @@
   {
    "name": "Hot Doggo",
    "price": "841.8",
-   "on": false,
+   "on": true,
    "usd": 17.25,
    "rank": 194,
    "own": true,
