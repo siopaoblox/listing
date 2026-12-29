@@ -1,6 +1,6 @@
 {
- "rev": 529,
- "saved": "2026-12-29T23:11:28.403Z",
+ "rev": 530,
+ "saved": "2026-12-29T23:11:31.246Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -951,16 +951,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=18aeb70e3b322c86679deb2227f42b3a947df3e3828f44af7f0593c491a34d78"
-  },
-  {
-   "name": "Dog",
-   "price": "0.976",
-   "on": true,
-   "usd": 0.02,
-   "rank": 153,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=f370423b92f0f27a170fa85eb03ce9bac418d0b1372c47e23b40d5278a88620a"
   },
   {
    "name": "Alpaca",
