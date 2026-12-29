@@ -110,14 +110,18 @@
     const [back, ...got] = await Promise.all(all); if (t === turn) render(on, back, got);
   })();
   // Download waits until every photo is in the picture.
-  const download = $('dl').onclick;
-  $('dl').onclick = async e => { let w; do { w = last; await w; } while (w !== last); download.call($('dl'), e); };
+  const PART = new URLSearchParams(location.search).has('part');   // shown inside neon-mega.html
+  const download = $('dl').onclick, finished = async () => { let w; do { w = last; await w; } while (w !== last); };
+  $('dl').onclick = async e => { await finished(); download.call($('dl'), e); };
+  window.pictureReady = async () => { await finished(); return $('cv'); };
   function render(on, back, got, early) {
-    const cv = $('cv'), g = cv.getContext('2d'), W = 1920, H = 1080; cv.width = W; cv.height = H; cv.classList.toggle('st-see', st.clear);
+    const cv = $('cv'), g = cv.getContext('2d'), W = 1920; let H = 1080, cols = 1, s = 0;
+    for (let c = 1; c <= on.length; c++) { const k = Math.min((W - 24) / c / 155, (H - 24) / Math.ceil(on.length / c) / 128); if (k > s) { s = k; cols = c; } }
+    if (PART) { cols = Math.max(cols, 3); s = (W - 24) / cols / 155; H = Math.round(Math.ceil(on.length / cols) * 128 * s + 24); cv.dataset.count = on.length; }
+    cv.width = W; cv.height = H; cv.classList.toggle('st-see', st.clear);
     if (!st.clear) { g.fillStyle = st.bg; g.fillRect(0, 0, W, H); }
     if (back && !st.clear) { const k = Math.max(W / back.width, H / back.height); g.drawImage(back, (W - back.width * k) / 2, (H - back.height * k) / 2, back.width * k, back.height * k); }
     if (!on.length) return;
-    let cols = 1, s = 0; for (let c = 1; c <= on.length; c++) { const k = Math.min((W - 24) / c / 155, (H - 24) / Math.ceil(on.length / c) / 128); if (k > s) { s = k; cols = c; } }
     const rows = Math.ceil(on.length / cols), same = ['adm', 'neon', 'mega'].includes(PAGE), w = same ? 155 * s : (W - 24) / cols, h = same ? 128 * s : (H - 24) / rows, x0 = (W - cols * w) / 2, y0 = (H - rows * h) / 2;
     s = Math.min(w / 155, h / 128);
     const plain = st.bg === PLAIN.bg && !st.pic && !st.clear;   // the original background: photos stay exactly as they are
