@@ -1,6 +1,6 @@
 {
- "rev": 571,
- "saved": "2026-12-29T23:21:55.599Z",
+ "rev": 572,
+ "saved": "2026-12-29T23:21:58.392Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1121,16 +1121,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=da56cb33f3a41a68b2b75ab5d72d5a0a4ebbdc3237d81d06eecd5b8f73f75132"
-  },
-  {
-   "name": "Ladybug",
-   "price": "1.952",
-   "on": true,
-   "usd": 0.04,
-   "rank": 181,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=35b2a6b5dad6a63656f58cee813939391563c98fddbb71d9eba7bdc682406da4"
   },
   {
    "name": "Solaris",
