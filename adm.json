@@ -1,6 +1,6 @@
 {
- "rev": 533,
- "saved": "2026-12-29T23:12:42.521Z",
+ "rev": 534,
+ "saved": "2026-12-29T23:12:49.510Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1101,16 +1101,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=3b63f8eb9106ad72ac92d671fcc376e8d317e8c1d5370a7720868bc49eea6b8c"
-  },
-  {
-   "name": "Orca",
-   "price": "0.488",
-   "on": true,
-   "usd": 0.01,
-   "rank": 175,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=c9b5251e97f3896cec5c2acf2d04259b3197a06587e5bd424435652c2ae397f6"
   },
   {
    "name": "Red Panda",
