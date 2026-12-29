@@ -1,6 +1,6 @@
 {
- "rev": 451,
- "saved": "2026-12-29T11:07:31.844Z",
+ "rev": 452,
+ "saved": "2026-12-29T11:07:53.716Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -494,32 +494,32 @@
   },
   {
    "name": "Owl",
-   "price": "3908.88",
+   "price": "3200",
    "on": true,
-   "usd": 80.1,
+   "usd": 0,
    "rank": 96,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=639c191e93d358d4d4825f69971a8b7e5dc31ef960021d422a10b84874ca11f4"
   },
   {
    "name": "Balloon Unicorn",
-   "price": "3121.248",
+   "price": "2500",
    "on": true,
-   "usd": 63.96,
+   "usd": 0,
    "rank": 97,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3e999d27847370107010a84fb3d3fb7f02b5a545e2bf75a739aae1a9e49175d6"
   },
   {
    "name": "Mini Pig",
-   "price": "926.712",
+   "price": "800",
    "on": true,
-   "usd": 18.99,
+   "usd": 0,
    "rank": 101,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a12b378fa122f69703fcf6df00d49277f6c4d81292d2272c83b660faa2d900b2"
   },
   {
