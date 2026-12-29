@@ -1,0 +1,107 @@
+{
+ "rev": 1,
+ "saved": "2026-12-29T18:27:49.246Z",
+ "items": [
+  {
+   "name": "Unicorn",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 1,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=0f2c114565faabc72afca76d55f90070eb3c9e5067f3c75688c3c8b3acf4e4ac"
+  },
+  {
+   "name": "Bunny Swirl",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 2,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=d15077f494394ea13338f0dd014ea1fa6e01ef6d45577a3310a420ab77aa2fa2"
+  },
+  {
+   "name": "Pupcake",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 3,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=36bf6c76afcc4d05ec121b4a28f9ab6c0a7c59882ad80717ce4535050d957410"
+  },
+  {
+   "name": "Harp Seal",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 4,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Chocolate Dutch Guinea Pig",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 5,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Dango Penguins",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 6,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=3ab1237e54b488c7c177a7d106be41dae5f4e64133b3b5887ac4e77cbe02ac8c"
+  },
+  {
+   "name": "Dragonfruit Fox",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 7,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=9393bcf15742f5227f5e311494d00127fc43129dab07a1d596d7f0ff2b7d9b8a"
+  },
+  {
+   "name": "Munchkin Cat",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 8,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=a5c5b950680884db03e6efc2a220d308153832ae82cae3d49fea4f67adbcdb7d"
+  },
+  {
+   "name": "Kangaroo",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 9,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=52d1302c83f5ac64bf0604f208af31551bd0187ab31b7022d0d246fedc0b393c"
+  },
+  {
+   "name": "Candicorn",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 10,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=e0a349e4b202a73f26d34d38c99d70d35edf1763930cd166ef1ab73f8de08538"
+  }
+ ],
+ "mine": ""
+}
