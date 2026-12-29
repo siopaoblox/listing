@@ -1,6 +1,6 @@
 {
- "rev": 450,
- "saved": "2026-12-29T11:07:23.249Z",
+ "rev": 451,
+ "saved": "2026-12-29T11:07:31.844Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -454,42 +454,42 @@
   },
   {
    "name": "Matcha Cat",
-   "price": "114.68",
+   "price": "70",
    "on": true,
-   "usd": 2.35,
+   "usd": 0,
    "rank": 85,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fff8d4e3bae4767dca4c776ec6fa800a7e980add0a88bae31055ff78e7e59d17"
   },
   {
    "name": "Pink Cat",
-   "price": "170.312",
+   "price": "100",
    "on": true,
-   "usd": 3.49,
+   "usd": 0,
    "rank": 89,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ce735ee3e7fa523776fed404ffbd11b7f69d0d3de04b2efe3c262ddd1a0ed6ed"
   },
   {
    "name": "Vampire Dragon",
-   "price": "209.352",
+   "price": "150",
    "on": true,
-   "usd": 4.29,
+   "usd": 0,
    "rank": 92,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=da0afca9d945ae6a34694d34aa90ae6b5fe31c25af197edc9725a194a3a9b2bf"
   },
   {
    "name": "Alley Cat",
-   "price": "54.656",
+   "price": "20",
    "on": true,
-   "usd": 1.12,
+   "usd": 0,
    "rank": 94,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=596fa6f178233ac93a1c52e036926bbd70caa62704d16269719ecc1ba37476a7"
   },
   {
