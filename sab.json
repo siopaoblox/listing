@@ -1,6 +1,6 @@
 {
- "rev": 92,
- "saved": "2026-12-29T17:17:11.303Z",
+ "rev": 93,
+ "saved": "2026-12-29T17:17:18.162Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -285,7 +285,7 @@
   {
    "name": "Tang Bros",
    "price": "20",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 30,
    "own": true,
