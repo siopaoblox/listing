@@ -1,6 +1,6 @@
 {
- "rev": 525,
- "saved": "2026-12-29T23:09:46.163Z",
+ "rev": 526,
+ "saved": "2026-12-29T23:09:51.227Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -851,16 +851,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=08ece40295a38178a47144319de328c9e0e6fe660df4cfdc4d53f92b9792f2a7"
-  },
-  {
-   "name": "Mr. Whiskerpips",
-   "price": "23.912",
-   "on": true,
-   "usd": 0.49,
-   "rank": 136,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=f6d1adca42d2e32a34a160285894e6711345139276973de60782d80dd8a99577"
   },
   {
    "name": "Snow Monkey",
