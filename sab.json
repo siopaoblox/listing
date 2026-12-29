@@ -1,6 +1,6 @@
 {
- "rev": 58,
- "saved": "2026-12-29T17:14:43.070Z",
+ "rev": 59,
+ "saved": "2026-12-29T17:14:45.760Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -194,12 +194,12 @@
   },
   {
    "name": "Los Puggies",
-   "price": "28.792",
+   "price": "10",
    "on": true,
-   "usd": 0.59,
+   "usd": 0,
    "rank": 20,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=04c44aa178de812b04ad70cab2e59bc9071beabf1dc5051eb5d9933884d9e066"
   },
   {
