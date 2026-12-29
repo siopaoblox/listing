@@ -1,6 +1,6 @@
 {
- "rev": 580,
- "saved": "2026-12-29T23:22:43.325Z",
+ "rev": 581,
+ "saved": "2026-12-29T23:22:48.187Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -334,12 +334,12 @@
   },
   {
    "name": "Kitsune",
-   "price": "26.352",
+   "price": "10",
    "on": true,
-   "usd": 0.54,
+   "usd": 0,
    "rank": 55,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=bb38019d78aaa5a7aeae5426c82f0d2f9bd7778f3ec6c6b39ed2ac721d18b651"
   },
   {
