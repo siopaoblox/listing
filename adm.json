@@ -1,6 +1,6 @@
 {
- "rev": 506,
- "saved": "2026-12-29T23:07:59.810Z",
+ "rev": 507,
+ "saved": "2026-12-29T23:08:05.594Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -611,16 +611,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=da0afca9d945ae6a34694d34aa90ae6b5fe31c25af197edc9725a194a3a9b2bf"
-  },
-  {
-   "name": "Dire Wolf",
-   "price": "10.248",
-   "on": true,
-   "usd": 0.21,
-   "rank": 91,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=19fbe1e5ed468e18745511790af80fbb38ab73abedb3e866827851902175e96c"
   },
   {
    "name": "Owl",
