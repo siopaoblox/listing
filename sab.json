@@ -1,6 +1,6 @@
 {
- "rev": 25,
- "saved": "2026-12-29T17:03:22.384Z",
+ "rev": 26,
+ "saved": "2026-12-29T17:03:28.529Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -471,16 +471,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=54d288f4f066f034aca430a5eac1177d2839c3c2f00b6cdcfff1136d408ba35e"
-  },
-  {
-   "name": "Job Job Job Sahur",
-   "price": "5.856",
-   "on": true,
-   "usd": 0.12,
-   "rank": 49,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=18c610951b579835cc71892772259c516f5b0633dc93531c3b3e0a3e3da20b62"
   },
   {
    "name": "Los Tictacs",
