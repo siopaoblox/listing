@@ -1,6 +1,6 @@
 {
- "rev": 607,
- "saved": "2026-12-29T23:24:56.563Z",
+ "rev": 608,
+ "saved": "2026-12-29T23:25:00.842Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -564,12 +564,12 @@
   },
   {
    "name": "Moon Egg",
-   "price": "11.224",
+   "price": "5",
    "on": true,
-   "usd": 0.23,
+   "usd": 0,
    "rank": 85,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3554e040aa45ebd8a38b8fefec04a4a596850d48453f8a3d88054a597be5f1ba"
   },
   {
