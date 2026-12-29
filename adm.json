@@ -1,6 +1,6 @@
 {
- "rev": 698,
- "saved": "2026-12-29T23:31:36.676Z",
+ "rev": 699,
+ "saved": "2026-12-29T23:31:39.474Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1494,12 +1494,12 @@
   },
   {
    "name": "Strawberry Penguin",
-   "price": "122",
+   "price": "70",
    "on": true,
-   "usd": 2.5,
+   "usd": 0,
    "rank": 258,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c68a3a95ef2fe7fbf03547fcacb40cc04f7c228666b9dead3e3180d527ec0868"
   },
   {
