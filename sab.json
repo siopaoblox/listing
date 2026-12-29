@@ -1,6 +1,6 @@
 {
- "rev": 93,
- "saved": "2026-12-29T17:17:18.162Z",
+ "rev": 94,
+ "saved": "2026-12-29T17:17:20.868Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -325,7 +325,7 @@
   {
    "name": "Fragola La La La",
    "price": "20",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 34,
    "own": true,
