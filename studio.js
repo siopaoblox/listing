@@ -118,7 +118,7 @@
     if (back && !st.clear) { const k = Math.max(W / back.width, H / back.height); g.drawImage(back, (W - back.width * k) / 2, (H - back.height * k) / 2, back.width * k, back.height * k); }
     if (!on.length) return;
     let cols = 1, s = 0; for (let c = 1; c <= on.length; c++) { const k = Math.min((W - 24) / c / 155, (H - 24) / Math.ceil(on.length / c) / 128); if (k > s) { s = k; cols = c; } }
-    const rows = Math.ceil(on.length / cols), same = PAGE === 'adm', w = same ? 155 * s : (W - 24) / cols, h = same ? 128 * s : (H - 24) / rows, x0 = (W - cols * w) / 2, y0 = (H - rows * h) / 2;
+    const rows = Math.ceil(on.length / cols), same = ['adm', 'neon', 'mega'].includes(PAGE), w = same ? 155 * s : (W - 24) / cols, h = same ? 128 * s : (H - 24) / rows, x0 = (W - cols * w) / 2, y0 = (H - rows * h) / 2;
     s = Math.min(w / 155, h / 128);
     const plain = st.bg === PLAIN.bg && !st.pic && !st.clear;   // the original background: photos stay exactly as they are
     const halo = plain && !light(st.price) ? PLAIN.bg : light(st.price) ? '#000000' : '#ffffff';
@@ -126,7 +126,12 @@
     on.forEach((p, i) => {
       const x = x0 + (i % cols) * w, y = y0 + Math.floor(i / cols) * h, raw = got[i], ps = 32 * s * st.priceSize / 100;
       if (raw) { const im = st.cut && !plain ? cutOut(raw) : raw, k = Math.min(w * .96 / im.width, h * .96 / im.height); g.drawImage(im, x + (w - im.width * k) / 2, y + (h - im.height * k) / 2, im.width * k, im.height * k); }
-      if ((!raw && !early) || st.names) { g.textAlign = 'center'; words(p.name, x + w / 2, raw ? y + 17 * s : y + h / 2, (raw ? 13 : 16) * s, w - 8 * s); g.textAlign = 'left'; }
+      const badge = { neon: ['N', '#2fd45e'], mega: ['M', '#9b3dff'] }[PAGE], side = badge && raw ? 13 * s : 0;   // room for the badge next to the name
+      if ((!raw && !early) || st.names) { g.textAlign = 'center'; words(p.name, x + w / 2 + side, raw ? y + 17 * s : y + h / 2, (raw ? 13 : 16) * s, w - 8 * s - 2 * side); g.textAlign = 'left'; }
+      if (badge) {   // green N or purple M in the corner
+        g.beginPath(); g.arc(x + 15 * s, y + 15 * s, 11 * s, 0, 7); g.fillStyle = badge[1]; g.fill(); g.lineWidth = 2 * s; g.strokeStyle = '#fff'; g.stroke();
+        g.font = 'bold ' + Math.round(15 * s) + 'px Arial,sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.fillText(badge[0], x + 15 * s, y + 16 * s); g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+      }
       if (st.lines) { g.strokeStyle = st.lineColor; g.lineWidth = 4; g.strokeRect(x, y, w, h); }
       words(p.price, x + 7 * s, y + h - 9 * s, ps, w - 14 * s);
     });
@@ -184,8 +189,8 @@
 
 // ---------- Add pet button: type a name, tap it, and the photo and price go into the picture by themselves ----------
 {
-  const PAGE = document.querySelector('script[data-page]').dataset.page, GAME = { adm: 'adoptme', mm2: 'mm2', sab: 'sab' }[PAGE];   // Pet Wear and Toys use their own hot list
-  const WHAT = PAGE === 'adm' ? 'pet' : 'item';
+  const PAGE = document.querySelector('script[data-page]').dataset.page, GAME = { adm: 'adoptme', neon: 'adoptme', mega: 'adoptme', mm2: 'mm2', sab: 'sab' }[PAGE];   // Pet Wear and Toys use their own hot list
+  const WHAT = GAME === 'adoptme' ? 'pet' : 'item';
   const open = document.createElement('button'); open.type = 'button'; open.id = 'ap-open'; open.textContent = '+ Add ' + WHAT; open.setAttribute('aria-expanded', 'false');
   $('all').before(open);
   const box = document.createElement('form'); box.id = 'ap'; box.hidden = true; box.autocomplete = 'off';
@@ -297,6 +302,33 @@
     top.onclick = showTop;
     // Nothing saved yet, here or on the web: start with the top 60.
     document.addEventListener('websaved', () => { let seen = ''; try { seen = localStorage.getItem('sabtop'); } catch (e) {} if (!pets.length && !seen && !top.disabled) showTop(); }, { once: true });
+  }
+  // ----- Neon and Mega: photos come from Eldorado by themselves, and the first time the page starts with pets that sell well -----
+  if (PAGE === 'neon' || PAGE === 'mega') {
+    const START = { neon: ['Unicorn', 'Strawberry Hatchlings', 'Kangaroo', 'Turtle', 'Candicorn', 'Cow', 'Munchkin Cat', 'Strawberry Shortcake Bat Dragon'],
+      mega: ['Unicorn', 'Bunny Swirl', 'Pupcake', 'Harp Seal', 'Chocolate Dutch Guinea Pig', 'Dango Penguins', 'Dragonfruit Fox', 'Munchkin Cat', 'Kangaroo', 'Candicorn'] }[PAGE];
+    const tell = t => { $('m').textContent = t; }; let filling = false;
+    const bare = () => pets.filter(p => p.on && !p.img && norm(p.name));
+    async function fill() {
+      if (filling || !bare().length) return; filling = true; tell('Loading photos from Eldorado...');
+      let end = false, error = ''; const tried = new Set(); names().catch(e => { error = e.message; }).finally(() => { end = true; });
+      for (;;) {   // each photo as soon as its name is there
+        const last = end, todo = bare().filter(p => !tried.has(norm(p.name)) && (exact(p.name) || {}).src);
+        for (const p of todo) {
+          const k = norm(p.name); tried.add(k); let img = ''; try { img = await photo(exact(p.name).src); } catch (e) {}
+          const now = pets.find(q => norm(q.name) === k); if (img && now && !now.img) { now.img = img; now.own = true; delete imgs[now.id]; refresh(); }
+        }
+        if (!bare().some(p => !tried.has(norm(p.name))) || last) break;
+        if (!todo.length) await new Promise(r => setTimeout(r, 300));
+      }
+      const left = bare().map(p => p.name); filling = false;
+      tell(left.length ? 'No photo for: ' + left.join(', ') + (error ? ' (' + error + ')' : '') + '. Check the spelling, or add your own.' : '');
+    }
+    $('use').addEventListener('click', fill);
+    document.addEventListener('websaved', async () => {
+      let seen = ''; try { seen = localStorage.getItem(PAGE + 'start'); localStorage.setItem(PAGE + 'start', '1'); } catch (e) {}
+      if (!pets.length && !seen) { START.forEach((name, i) => pets.push({ id: nid(), name, price: '', on: true, img: '', rank: i + 1 })); refresh(); fill(); await idle(); getEldorado(); } else fill();
+    }, { once: true });
   }
   open.onclick = () => { box.hidden = !box.hidden; open.setAttribute('aria-expanded', !box.hidden); if (!box.hidden) { field.focus(); ready(); } };
   const ready = async () => { try { if (!complete) { say('Loading names from Eldorado...'); await names(); if ($('ap-say').textContent.startsWith('Loading names')) say('Type a name, then tap the photo to add it.'); hits(); } return true; } catch (e) { say('Could not load the names: ' + e.message + '. Try again in a minute.'); return false; } };

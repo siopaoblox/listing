@@ -90,7 +90,7 @@ const ICON = makeIcon();
 const HEAD = '<link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="icon" type="image/png" href="/apple-touch-icon.png">' +
   '<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">' +
   '<meta name="apple-mobile-web-app-title" content="Buying List"><meta name="theme-color" content="#7fd4ff">';
-const NAV_LINKS = [['/', 'Adopt Me', '&#128062;'], ['/petwear', 'Pet Wear', '&#127913;'], ['/toys', 'Toys', '&#129528;'], ['/mm2', 'Murder Mystery 2', '&#128298;'], ['/sab', 'Steal a Brainrot', '&#129504;'], ['/picture.html', 'Adopt Me Picture', '&#128247;'], ['/hot-picture.html', 'Pet Wear Picture', '&#128247;'], ['/toys-picture.html', 'Toys Picture', '&#128247;'], ['/mm2-picture.html', 'MM2 Picture', '&#128247;'], ['/sab-picture.html', 'Brainrot Picture', '&#128247;']];
+const NAV_LINKS = [['/', 'Adopt Me', '&#128062;'], ['/petwear', 'Pet Wear', '&#127913;'], ['/toys', 'Toys', '&#129528;'], ['/mm2', 'Murder Mystery 2', '&#128298;'], ['/sab', 'Steal a Brainrot', '&#129504;'], ['/picture.html', 'Adopt Me Picture', '&#128247;'], ['/neon-picture.html', 'Neon Picture', '&#128247;'], ['/mega-picture.html', 'Mega Picture', '&#128247;'], ['/hot-picture.html', 'Pet Wear Picture', '&#128247;'], ['/toys-picture.html', 'Toys Picture', '&#128247;'], ['/mm2-picture.html', 'MM2 Picture', '&#128247;'], ['/sab-picture.html', 'Brainrot Picture', '&#128247;']];
 const NAV = cur => '<style>.bl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 12px;font:700 14px Fredoka,"Trebuchet MS",system-ui,sans-serif}' +
   '.bl a{display:inline-block;padding:9px 14px;border:3px solid #3b3a5a;border-radius:14px;background:#fff;color:#3b3a5a;text-decoration:none;box-shadow:0 4px 0 #3b3a5a;transition:transform .08s,box-shadow .08s}' +
   '.bl a:active{transform:translateY(3px);box-shadow:0 1px 0 #3b3a5a}.bl a.on{background:#ff5fa8;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.25)}</style><nav class="bl">' +
@@ -129,6 +129,26 @@ async function offersFor(item) {
     return { title: (n && n.value) || f.offerTitle, price: f.pricePerUnitInUSD && f.pricePerUnitInUSD.amount, ratings: (o.userOrderInfo && o.userOrderInfo.ratingCount) || 0 };
   }).filter(o => o.price > 0 && nm(o.title) === nm(item.name));
   });
+}
+// Neon and Mega: Eldorado cannot filter an item page by trait, so read all its offers and keep only the neon or the mega ones.
+async function traitOffers(item, trait) {
+  if (!item.slug) throw new Error('no item page address in the list data');
+  const all = await cached('t:' + item.slug, async () => {
+    const out = [];
+    for (let page = 1, pages = 1; page <= pages && page <= 12; page++) {
+      const q = new URLSearchParams({ pageIndex: page, pageSize: 50, offerSortingCriterion: 'Price', isAscending: true, useAutoDeliveryScores: true });
+      const r = await eldo('https://www.eldorado.gg/api/v1/item-management/products/' + item.slug + '?' + q);
+      if (!r.ok) throw new Error('Eldorado answered HTTP ' + r.status);
+      const j = await r.json(); pages = j.totalPages || 1;
+      (j.results || []).forEach(o => {
+        const f = o.offer || {}, n = (f.tradeEnvironmentValues || []).find(t => t.name === 'Item name');
+        const ids = (f.attributes || []).filter(a => /^adopt-me-traits/.test(a.id)).flatMap(a => a.values || []).map(v => String(v.id)).filter(v => v !== 'none').join('');
+        out.push({ title: (n && n.value) || f.offerTitle, price: f.pricePerUnitInUSD && f.pricePerUnitInUSD.amount, ratings: (o.userOrderInfo && o.userOrderInfo.ratingCount) || 0, trait: ids.includes('m') ? 'mega' : ids.includes('n') ? 'neon' : '' });
+      });
+    }
+    return out.filter(o => o.price > 0 && nm(o.title) === nm(item.name));
+  });
+  return all.filter(o => o.trait === trait);
 }
 const fx = {};   // last known local-currency-per-USD rate, by currency
 async function exactPrices(items) {
@@ -317,7 +337,7 @@ const kindPage = key => KIND_TPL.replace(/%%HEAD%%/g, HEAD).replace(/%%NAV%%/g, 
 // Needs two Environment values on Render: GITHUB_TOKEN and SAVE_CODE. On your PC, without them, the folder "saved" is used.
 const crypto = require('crypto'), fs = require('fs');
 const TOKEN = process.env.GITHUB_TOKEN, REPO = process.env.GITHUB_REPO || process.env.RENDER_GIT_REPO_SLUG, CODE = process.env.SAVE_CODE || '';
-const GITHUB = process.env.GITHUB_API || 'https://api.github.com', BRANCH = 'saved-pictures', SAVE_PAGES = ['adm', 'mm2', 'sab', 'hot', 'toy', 'style'];
+const GITHUB = process.env.GITHUB_API || 'https://api.github.com', BRANCH = 'saved-pictures', SAVE_PAGES = ['adm', 'neon', 'mega', 'mm2', 'sab', 'hot', 'toy', 'style'];
 const online = !!(process.env.RENDER || TOKEN);
 const setupError = !online ? '' : !TOKEN ? 'GITHUB_TOKEN is missing on Render' : !REPO ? 'GITHUB_REPO is missing on Render' : CODE.length < 8 ? 'SAVE_CODE is missing on Render, or shorter than 8 characters' : '';
 async function gh(path, body, method) {
@@ -490,7 +510,8 @@ http.createServer(async (req, res) => {
         if (i >= 0) found = { item: v.items[i], raw: v.raw[i] };
       }
       if (u.pathname === '/api/raw') return res.end(JSON.stringify(found || {}, null, 1));
-      res.end(JSON.stringify({ offers: found ? await offersFor(found.item) : [] }));
+      const trait = u.searchParams.get('trait');   // neon or mega
+      res.end(JSON.stringify({ offers: !found ? [] : trait ? await traitOffers(found.item, trait) : await offersFor(found.item) }));
     } catch (e) { res.statusCode = 502; res.end(JSON.stringify({ error: e.message })); }
     return;
   }
@@ -515,6 +536,10 @@ http.createServer(async (req, res) => {
   if (u.pathname === '/apple-touch-icon.png' || u.pathname === '/apple-touch-icon-precomposed.png' || u.pathname === '/favicon.ico') { res.setHeader('content-type', 'image/png'); res.setHeader('cache-control', 'public, max-age=86400'); return res.end(ICON); }
   res.setHeader('content-type', 'text/html; charset=utf-8');
   if (u.pathname === '/picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/picture.html', 'utf8'), '/picture.html'));
+  if (u.pathname === '/neon-picture.html' || u.pathname === '/mega-picture.html') {   // one file for both
+    const kind = u.pathname.slice(1, 5);
+    return res.end(inject(fs.readFileSync(__dirname + '/neon-picture.html', 'utf8').replace(/%%KIND%%/g, kind).replace(/%%NAME%%/g, kind === 'mega' ? 'Mega' : 'Neon'), u.pathname));
+  }
   if (u.pathname === '/hot-picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/hot-picture.html', 'utf8'), '/hot-picture.html'));
   if (u.pathname === '/toys-picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/toys-picture.html', 'utf8'), '/toys-picture.html'));
   if (u.pathname === '/mm2-picture.html') return res.end(inject(require('fs').readFileSync(__dirname + '/mm2-picture.html', 'utf8'), '/mm2-picture.html'));
