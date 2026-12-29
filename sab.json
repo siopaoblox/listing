@@ -1,6 +1,6 @@
 {
- "rev": 38,
- "saved": "2026-12-29T17:04:47.304Z",
+ "rev": 39,
+ "saved": "2026-12-29T17:10:22.321Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -111,26 +111,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=3f41b50139fe6f96cfea16c5e413a1e04d8ad906f2d3d874978301a6e874b1e6"
-  },
-  {
-   "name": "Tang Tang Keletang",
-   "price": "17.08",
-   "on": true,
-   "usd": 0.35,
-   "rank": 13,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=8fc57a09de05a87c3afb66b6dc4d3958105fedd44cca23d9cd9b85139243fb66"
-  },
-  {
-   "name": "Hydra Serpent",
-   "price": "302.072",
-   "on": true,
-   "usd": 6.19,
-   "rank": 14,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=6471d31630a2b088abe7bdc5f0cdf660d624a0a576173e98ef5faad8d1f96119"
   },
   {
    "name": "Money Money Puggy",
