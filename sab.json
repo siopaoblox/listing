@@ -1,6 +1,6 @@
 {
- "rev": 56,
- "saved": "2026-12-29T17:14:25.040Z",
+ "rev": 57,
+ "saved": "2026-12-29T17:14:31.112Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -94,22 +94,22 @@
   },
   {
    "name": "Pizza and Ranch",
-   "price": "86.376",
+   "price": "50",
    "on": true,
-   "usd": 1.77,
+   "usd": 0,
    "rank": 10,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4ca68f4733e1e7b425529525d338fe601e247c4aa9b19ec5950a8eebca32fd48"
   },
   {
    "name": "Ketupat Kepat",
-   "price": "16.592",
+   "price": "10",
    "on": true,
-   "usd": 0.34,
+   "usd": 0,
    "rank": 11,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=72d3493d4b42f8d86c37f69910ef43c9903bcd088eb9919c26d4353ca6cdfa0f"
   },
   {
