@@ -1,6 +1,6 @@
 {
- "rev": 723,
- "saved": "2026-12-29T23:57:53.682Z",
+ "rev": 724,
+ "saved": "2026-12-29T23:58:21.515Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1341,16 +1341,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=ccdec75edd2361a7500371572ff4c917f21cffc7200a03d489c10a4ba4e64237"
-  },
-  {
-   "name": "Snowball Pet",
-   "price": "30.744",
-   "on": true,
-   "usd": 0.63,
-   "rank": 228,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=c453c5fa8a6e3df66d8e1859a241ae0581dcb390fc5dc843840fbafb5a72de2a"
   },
   {
    "name": "Bush Elephant",
