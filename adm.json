@@ -1,6 +1,6 @@
 {
- "rev": 712,
- "saved": "2026-12-29T23:50:54.710Z",
+ "rev": 713,
+ "saved": "2026-12-29T23:50:57.360Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1181,16 +1181,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=8ad50f804f0fbd8a1a96014b7798767ab362e8fe3e6307fcc0b8a964d29787e8"
-  },
-  {
-   "name": "Guardian Lion",
-   "price": "14.64",
-   "on": true,
-   "usd": 0.3,
-   "rank": 191,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=8af7ab46328a2b5011118d7f97b0989bc8f2898f07318fe54aab36be918e5b7d"
   },
   {
    "name": "Halloween White Ghost Dragon",
