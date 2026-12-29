@@ -1,6 +1,6 @@
 {
- "rev": 67,
- "saved": "2026-12-29T17:15:24.234Z",
+ "rev": 68,
+ "saved": "2026-12-29T17:15:27.475Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -305,7 +305,7 @@
   {
    "name": "Chicleteira Bicicleteira",
    "price": "8.784",
-   "on": true,
+   "on": false,
    "usd": 0.18,
    "rank": 32,
    "own": true,
@@ -314,12 +314,12 @@
   },
   {
    "name": "Foxini Lanternini",
-   "price": "316.224",
+   "price": "250",
    "on": true,
-   "usd": 6.48,
+   "usd": 0,
    "rank": 33,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d05753c857685feb96b419f69b98bcfe4fe507e92002c1b58bb714358931a769"
   },
   {
