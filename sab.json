@@ -1,6 +1,6 @@
 {
- "rev": 47,
- "saved": "2026-12-29T17:13:04.840Z",
+ "rev": 48,
+ "saved": "2026-12-29T17:13:09.361Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -181,16 +181,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=ba45b68ceaedf05c4478ad4f655f6f3f11d9bc9898109cae9e48842d243ab072"
-  },
-  {
-   "name": "Chicleteira Bicicleteira",
-   "price": "9.272",
-   "on": true,
-   "usd": 0.19,
-   "rank": 32,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=e6b863f68360a9fc3a5dc89e1244bb85314400a53fd00e9f73229f347bfeaefe"
   },
   {
    "name": "Fragola La La La",
