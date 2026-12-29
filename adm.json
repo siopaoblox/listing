@@ -1,6 +1,6 @@
 {
- "rev": 668,
- "saved": "2026-12-29T23:29:29.645Z",
+ "rev": 669,
+ "saved": "2026-12-29T23:29:32.814Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1164,7 +1164,7 @@
   },
   {
    "name": "Candyfloss Chick",
-   "price": "46",
+   "price": "460",
    "on": true,
    "usd": 0,
    "rank": 188,
@@ -1174,12 +1174,12 @@
   },
   {
    "name": "Dancing Dragon",
-   "price": "81.496",
+   "price": "3",
    "on": true,
-   "usd": 1.67,
+   "usd": 0,
    "rank": 189,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=186d197e3a01fac7d7ebfb6b45ac33b4c39c60f95d19ffab7ec2b8e01f328949"
   },
   {
