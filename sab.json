@@ -1,6 +1,6 @@
 {
- "rev": 98,
- "saved": "2026-12-29T17:17:56.044Z",
+ "rev": 99,
+ "saved": "2026-12-29T17:18:05.049Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -105,7 +105,7 @@
   {
    "name": "Ketupat Kepat",
    "price": "10",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 11,
    "own": true,
