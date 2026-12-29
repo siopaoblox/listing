@@ -1,6 +1,6 @@
 {
- "rev": 511,
- "saved": "2026-12-29T23:08:21.697Z",
+ "rev": 512,
+ "saved": "2026-12-29T23:08:30.674Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -673,16 +673,6 @@
    "img": "/api/saved/pic?h=9849d2de9f9e8d3be863b8fa1c1c7bc55a7347c68bafb67787a83e22f21cc4d1"
   },
   {
-   "name": "Maine Coon",
-   "price": "14.152",
-   "on": true,
-   "usd": 0.29,
-   "rank": 104,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=ab79be3687c8090d224d6f7e59f00b0f794ccfe86ad362790f1ac4771449658c"
-  },
-  {
    "name": "Mini Pig",
    "price": "868.152",
    "on": true,
@@ -701,26 +691,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=dc666bb831ea4c7601ab33c8d0e63f3471dbabe701b7e745e056c9f5409ef7ec"
-  },
-  {
-   "name": "Golden Dragon",
-   "price": "4.392",
-   "on": true,
-   "usd": 0.09,
-   "rank": 107,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=8f835ec373b5678c8d6eed803488a36a56d0966f652a0b1e4911303a9d85fb91"
-  },
-  {
-   "name": "Garden Egg",
-   "price": "4.392",
-   "on": true,
-   "usd": 0.09,
-   "rank": 108,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=6ab08603f29ffd91ac09e25b55d112ace9310a4a252f5c12ad7aa40b18634be3"
   },
   {
    "name": "Phoenix",
