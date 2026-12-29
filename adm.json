@@ -1,6 +1,6 @@
 {
- "rev": 439,
- "saved": "2026-12-29T11:06:13.953Z",
+ "rev": 440,
+ "saved": "2026-12-29T11:06:41.972Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -284,7 +284,7 @@
   },
   {
    "name": "Aurelicorn",
-   "price": "150",
+   "price": "130",
    "on": true,
    "usd": 0,
    "rank": 52,
@@ -294,12 +294,12 @@
   },
   {
    "name": "Frost Dragon",
-   "price": "4806.8",
+   "price": "4000",
    "on": true,
-   "usd": 98.5,
+   "usd": 0,
    "rank": 53,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4c50f806f3feb3f0de4b4e05d09642828b9e61d9912894f4643802fb9e3249e0"
   },
   {
