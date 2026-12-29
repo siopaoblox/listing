@@ -1,6 +1,6 @@
 {
- "rev": 504,
- "saved": "2026-12-29T23:07:46.107Z",
+ "rev": 505,
+ "saved": "2026-12-29T23:07:56.803Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -551,16 +551,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=803784087ed1ca9dd10860672fc6a518a74796874b334769295c000ba1ef591f"
-  },
-  {
-   "name": "Diamond Dragon",
-   "price": "5.856",
-   "on": true,
-   "usd": 0.12,
-   "rank": 83,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=51e6a5b6b6f21fcd05daeaf9d246a80d47557cacdd80c59dbda1a20a19576c8a"
   },
   {
    "name": "Skele-Rex",
