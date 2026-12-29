@@ -1,6 +1,6 @@
 {
- "rev": 558,
- "saved": "2026-12-29T23:21:09.378Z",
+ "rev": 559,
+ "saved": "2026-12-29T23:21:12.517Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1281,16 +1281,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=7ef886baa5b27ea8bd2e40ebf8bb4e8cb9ecc045984baf54844991ba1b31cd32"
-  },
-  {
-   "name": "Urban Egg",
-   "price": "21.472",
-   "on": true,
-   "usd": 0.44,
-   "rank": 195,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=32dd1c028ee446d1faed4d55c40ffb160d78a5f4a989df3167acb5964bff1fb6"
   },
   {
    "name": "Diamond Griffin",
