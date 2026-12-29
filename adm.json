@@ -1,6 +1,6 @@
 {
- "rev": 683,
- "saved": "2026-12-29T23:30:45.338Z",
+ "rev": 684,
+ "saved": "2026-12-29T23:30:48.335Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1344,22 +1344,22 @@
   },
   {
    "name": "Lavender Dragon",
-   "price": "57.584",
+   "price": "15",
    "on": true,
-   "usd": 1.18,
+   "usd": 0,
    "rank": 216,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9ac926cdfd42dc0c2dc609d0f1a5d8930617c53d38277cab163ebeb602d0e63f"
   },
   {
    "name": "Lynx",
-   "price": "21.472",
+   "price": "5",
    "on": true,
-   "usd": 0.44,
+   "usd": 0,
    "rank": 217,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=752b3c55ba19443ea7dbabcb651b2485c5979365ee55844286c8b94a79e0b395"
   },
   {
