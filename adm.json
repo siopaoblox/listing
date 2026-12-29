@@ -1,6 +1,6 @@
 {
- "rev": 499,
- "saved": "2026-12-29T23:07:06.825Z",
+ "rev": 500,
+ "saved": "2026-12-29T23:07:09.869Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -261,16 +261,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=6dc8d071144908ff809881e0cfac9ac7f45eabf96a51e79f8e3baf3beddef434"
-  },
-  {
-   "name": "Three Blind Mice",
-   "price": "2.44",
-   "on": true,
-   "usd": 0.05,
-   "rank": 47,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=410c7da1944312023790478ea749936c8b8c644ff0e02b5c02526f3fca81c910"
   },
   {
    "name": "Cabbit",
