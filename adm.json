@@ -1,6 +1,6 @@
 {
- "rev": 534,
- "saved": "2026-12-29T23:12:49.510Z",
+ "rev": 535,
+ "saved": "2026-12-29T23:13:16.573Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1741,16 +1741,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=2a5d4fbde8bf8531bb714c4508e1cd1140f6e20bb06a09830cf70ffa80c82a1d"
-  },
-  {
-   "name": "Frostclaw",
-   "price": "13.176",
-   "on": true,
-   "usd": 0.27,
-   "rank": 240,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=4179824dae294b82e37a1dcf486a01be510514ef36e947eaf72a41da891433ff"
   },
   {
    "name": "Frost Phoenix",
