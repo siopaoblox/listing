@@ -1,6 +1,6 @@
 {
- "rev": 595,
- "saved": "2026-12-29T23:23:49.542Z",
+ "rev": 596,
+ "saved": "2026-12-29T23:23:54.747Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -484,12 +484,12 @@
   },
   {
    "name": "Chicken",
-   "price": "60.024",
+   "price": "25",
    "on": true,
-   "usd": 1.23,
+   "usd": 0,
    "rank": 74,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=78def11976c7a228fb86dfa0be20e7a008cbd4dd66fcb7212f599807a925f76e"
   },
   {
