@@ -1,6 +1,6 @@
 {
- "rev": 69,
- "saved": "2026-12-29T17:15:30.684Z",
+ "rev": 70,
+ "saved": "2026-12-29T17:15:36.407Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -334,42 +334,42 @@
   },
   {
    "name": "Spinny Bros",
-   "price": "39.04",
+   "price": "20",
    "on": true,
-   "usd": 0.8,
+   "usd": 0,
    "rank": 35,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=eca9219ea9beb309b4f3b8aaead4cee96aedffc3aca3ffb2e9f09fa413e374b8"
   },
   {
    "name": "Renito Cabinito",
-   "price": "23.424",
+   "price": "10",
    "on": true,
-   "usd": 0.48,
+   "usd": 0,
    "rank": 36,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f1945e42aab494e72e0409e80b047b42dbc436026e6382a9c8524431273a7c26"
   },
   {
    "name": "Nuclearo Dinossauro",
-   "price": "11.224",
+   "price": "5",
    "on": true,
-   "usd": 0.23,
+   "usd": 0,
    "rank": 37,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a4ebd2b1e14bb4ba4c2db14ef7f969096d3cb5c498d7f584df85b268114710fd"
   },
   {
    "name": "La Taco Combinasion",
-   "price": "57.584",
+   "price": "25",
    "on": true,
-   "usd": 1.18,
+   "usd": 0,
    "rank": 38,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=1b2bba8bb01e175f3983ef14050f0efefa83ab740028bddebaf6c863d5ee444f"
   },
   {
