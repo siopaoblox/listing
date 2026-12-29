@@ -1,6 +1,6 @@
 {
- "rev": 21,
- "saved": "2026-12-29T17:03:08.513Z",
+ "rev": 22,
+ "saved": "2026-12-29T17:03:11.035Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -425,7 +425,7 @@
   {
    "name": "Esok Sekolah",
    "price": "10.736",
-   "on": false,
+   "on": true,
    "usd": 0.22,
    "rank": 44,
    "own": true,
