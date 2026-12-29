@@ -1,6 +1,6 @@
 {
- "rev": 448,
- "saved": "2026-12-29T11:07:17.439Z",
+ "rev": 449,
+ "saved": "2026-12-29T11:07:20.405Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -334,22 +334,22 @@
   },
   {
    "name": "Evil Unicorn",
-   "price": "1951.512",
+   "price": "1500",
    "on": true,
-   "usd": 39.99,
+   "usd": 0,
    "rank": 66,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e1de225f51a3c5eb0bcc7ef3c282bebe48ce3659bd8ef47a9422334803bd8e60"
   },
   {
    "name": "Goose",
-   "price": "885.232",
+   "price": "700",
    "on": true,
-   "usd": 18.14,
+   "usd": 0,
    "rank": 67,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ac8e2278688b40783b53315777f979b5677901a8b452a7f14bf28fb158c47475"
   },
   {
