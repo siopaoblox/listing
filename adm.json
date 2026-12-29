@@ -1,6 +1,6 @@
 {
- "rev": 502,
- "saved": "2026-12-29T23:07:27.865Z",
+ "rev": 503,
+ "saved": "2026-12-29T23:07:31.648Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -411,16 +411,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=9c08f35f401d1f1c95fd9f7e219b9e389f67e49829dedca1d712ee5296cd589a"
-  },
-  {
-   "name": "Snowy Walrus",
-   "price": "0.488",
-   "on": true,
-   "usd": 0.01,
-   "rank": 66,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=3f7cec4f8f24936075c0e39b758a5ce1ca5db52baf74ec8d3d2397c76f8a5369"
   },
   {
    "name": "Goose",
