@@ -1,6 +1,6 @@
 {
- "rev": 682,
- "saved": "2026-12-29T23:30:38.610Z",
+ "rev": 683,
+ "saved": "2026-12-29T23:30:45.338Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1334,12 +1334,12 @@
   },
   {
    "name": "Puptune",
-   "price": "20.984",
+   "price": "5",
    "on": true,
-   "usd": 0.43,
+   "usd": 0,
    "rank": 213,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=1235461a4207d274be9ce4957adbd8d9553c00af716f77a0819cd5064c9f701c"
   },
   {
