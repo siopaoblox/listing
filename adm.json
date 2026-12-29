@@ -1,6 +1,6 @@
 {
- "rev": 599,
- "saved": "2026-12-29T23:24:04.762Z",
+ "rev": 600,
+ "saved": "2026-12-29T23:24:14.770Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -445,7 +445,7 @@
   {
    "name": "Evil Unicorn",
    "price": "1853.912",
-   "on": false,
+   "on": true,
    "usd": 37.99,
    "rank": 70,
    "own": true,
