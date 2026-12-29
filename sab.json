@@ -1,6 +1,6 @@
 {
- "rev": 99,
- "saved": "2026-12-29T17:18:05.049Z",
+ "rev": 100,
+ "saved": "2026-12-29T17:18:07.814Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -85,7 +85,7 @@
   {
    "name": "Ketchuru and Musturu",
    "price": "10",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 9,
    "own": true,
