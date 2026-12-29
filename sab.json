@@ -1,6 +1,6 @@
 {
- "rev": 91,
- "saved": "2026-12-29T17:17:08.236Z",
+ "rev": 92,
+ "saved": "2026-12-29T17:17:11.303Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -245,7 +245,7 @@
   {
    "name": "Tang Tang Krampulang",
    "price": "10",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 26,
    "own": true,
@@ -255,7 +255,7 @@
   {
    "name": "Spaghetti Tualetti",
    "price": "10",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 27,
    "own": true,
