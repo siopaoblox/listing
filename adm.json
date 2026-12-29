@@ -1,6 +1,6 @@
 {
- "rev": 672,
- "saved": "2026-12-29T23:29:46.853Z",
+ "rev": 673,
+ "saved": "2026-12-29T23:29:49.831Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1214,7 +1214,7 @@
   },
   {
    "name": "Hare",
-   "price": "2",
+   "price": "20",
    "on": true,
    "usd": 0,
    "rank": 193,
