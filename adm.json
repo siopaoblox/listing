@@ -1,6 +1,6 @@
 {
- "rev": 688,
- "saved": "2026-12-29T23:31:05.212Z",
+ "rev": 689,
+ "saved": "2026-12-29T23:31:07.854Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1404,12 +1404,12 @@
   },
   {
    "name": "Scarebear",
-   "price": "28.304",
+   "price": "5",
    "on": true,
-   "usd": 0.58,
+   "usd": 0,
    "rank": 225,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a1fbe0298dd1c0bbab46e06c4fc2774f89b7bcf9dd41a56f1cee922379c289d4"
   },
   {
