@@ -20,7 +20,7 @@ canvas{display:block;width:100%;max-width:1100px;margin:8px auto;border-radius:8
 <textarea id="mine" rows="6" style="width:100%;box-sizing:border-box;font:inherit;border-radius:10px;padding:8px" placeholder="Unicorn 270&#10;Kangaroo 1.4k&#10;Turtle"></textarea>
 <p><button id="use">Use my list</button> <span id="res" role="status"></span></p>
 <p>Discount % <input id="disc" type="number" value="20" style="width:80px"> PHP rate <input id="rate" type="number" value="61" step="0.01" style="width:90px"> Min reviews <input id="minrev" type="number" value="50" min="0" style="width:80px"> <button id="eld">Update prices from Eldorado</button> <span id="er" role="status"></span></p>
-<p>Every price is for a <b>%%NAME%%</b> pet: the cheapest %%NAME%% offer on Eldorado, with or without Fly and Ride, from a seller with enough reviews, or from any seller when Min reviews is 0 (USD, less discount, times PHP rate). Tick the pets you want in the picture. Prices stay the same until you click <b>Update prices from Eldorado</b>. Empty a price box to get the Eldorado price for that one pet. Pet names must match Eldorado names.</p>
+<p>Every price is for a <b>%%NAME%%</b> pet: the cheapest %%NAME%% Fly Ride offer on Eldorado, from a seller with enough reviews, or from any seller when Min reviews is 0 (USD, less discount, times PHP rate). Tick the pets you want in the picture. Prices stay the same until you click <b>Update prices from Eldorado</b>. Empty a price box to get the Eldorado price for that one pet. Pet names must match Eldorado names.</p>
 <div id="list"></div>
 <script>
 const BASE=[],KIND='%%KIND%%';   // neon or mega: each has its own saved pets and prices
@@ -163,7 +163,7 @@ async function getEldorado(all){
     const {mr,few,failed,fail}=await loadEldorado();applyPrices();refresh();
     const miss=pull?missing():pets.filter(needs),names=l=>l.map(p=>p.name).join(', '),is=l=>p=>l.includes(find(p,NM));
     const low=miss.filter(is(few)),bad=miss.filter(is(failed)),none=miss.filter(p=>!find(p,NM));
-    $('er').textContent=(pets.length-miss.length)+' of '+pets.length+' pets priced.'+(low.length?' No %%NAME%% offer'+(mr?' from a seller with '+mr+' or more reviews':'')+': '+names(low)+'.':'')+(none.length?' Not found on Eldorado: '+names(none)+'.':'')+(bad.length?' Could not check (price not changed): '+names(bad)+' ('+fail+'). Click the button again later.':'');
+    $('er').textContent=(pets.length-miss.length)+' of '+pets.length+' pets priced.'+(low.length?' No %%NAME%% Fly Ride offer'+(mr?' from a seller with '+mr+' or more reviews':'')+': '+names(low)+'.':'')+(none.length?' Not found on Eldorado: '+names(none)+'.':'')+(bad.length?' Could not check (price not changed): '+names(bad)+' ('+fail+'). Click the button again later.':'');
   }catch(e){$('er').textContent='Could not get prices: '+e.message+'. Open this page through npm start.'}
   $('eld').disabled=false;busy=pull=false;swap.clear();
 }

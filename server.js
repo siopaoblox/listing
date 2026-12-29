@@ -130,7 +130,7 @@ async function offersFor(item) {
   }).filter(o => o.price > 0 && nm(o.title) === nm(item.name));
   });
 }
-// Neon and Mega: Eldorado cannot filter an item page by trait, so read all its offers and keep only the neon or the mega ones.
+// Neon and Mega: Eldorado cannot filter an item page by trait, so read all its offers and keep only the NFR or the MFR ones.
 async function traitOffers(item, trait) {
   if (!item.slug) throw new Error('no item page address in the list data');
   const all = await cached('t:' + item.slug, async () => {
@@ -143,7 +143,7 @@ async function traitOffers(item, trait) {
       (j.results || []).forEach(o => {
         const f = o.offer || {}, n = (f.tradeEnvironmentValues || []).find(t => t.name === 'Item name');
         const ids = (f.attributes || []).filter(a => /^adopt-me-traits/.test(a.id)).flatMap(a => a.values || []).map(v => String(v.id)).filter(v => v !== 'none').join('');
-        out.push({ title: (n && n.value) || f.offerTitle, price: f.pricePerUnitInUSD && f.pricePerUnitInUSD.amount, ratings: (o.userOrderInfo && o.userOrderInfo.ratingCount) || 0, trait: ids.includes('m') ? 'mega' : ids.includes('n') ? 'neon' : '' });
+        out.push({ title: (n && n.value) || f.offerTitle, price: f.pricePerUnitInUSD && f.pricePerUnitInUSD.amount, ratings: (o.userOrderInfo && o.userOrderInfo.ratingCount) || 0, trait: !/f/.test(ids) || !/r/.test(ids) ? '' : ids.includes('m') ? 'mega' : ids.includes('n') ? 'neon' : '' });   // only Fly Ride ones: MFR and NFR
       });
     }
     return out.filter(o => o.price > 0 && nm(o.title) === nm(item.name));

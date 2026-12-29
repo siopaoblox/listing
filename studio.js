@@ -126,14 +126,15 @@
     on.forEach((p, i) => {
       const x = x0 + (i % cols) * w, y = y0 + Math.floor(i / cols) * h, raw = got[i], ps = 32 * s * st.priceSize / 100;
       if (raw) { const im = st.cut && !plain ? cutOut(raw) : raw, k = Math.min(w * .96 / im.width, h * .96 / im.height); g.drawImage(im, x + (w - im.width * k) / 2, y + (h - im.height * k) / 2, im.width * k, im.height * k); }
-      const badge = { neon: ['N', '#2fd45e'], mega: ['M', '#9b3dff'] }[PAGE], side = badge && raw ? 13 * s : 0;   // room for the badge next to the name
-      if ((!raw && !early) || st.names) { g.textAlign = 'center'; words(p.name, x + w / 2 + side, raw ? y + 17 * s : y + h / 2, (raw ? 13 : 16) * s, w - 8 * s - 2 * side); g.textAlign = 'left'; }
-      if (badge) {   // green N or purple M in the corner
-        g.beginPath(); g.arc(x + 15 * s, y + 15 * s, 11 * s, 0, 7); g.fillStyle = badge[1]; g.fill(); g.lineWidth = 2 * s; g.strokeStyle = '#fff'; g.stroke();
-        g.font = 'bold ' + Math.round(15 * s) + 'px Arial,sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.fillText(badge[0], x + 15 * s, y + 16 * s); g.textAlign = 'left'; g.textBaseline = 'alphabetic';
-      }
+      if ((!raw && !early) || st.names) { g.textAlign = 'center'; words(p.name, x + w / 2, raw ? y + 17 * s : y + h / 2, (raw ? 13 : 16) * s, w - 8 * s); g.textAlign = 'left'; }
+      const icons = { neon: [['N', '#5fbf1f']], mega: [['M', '#8b2be2']] }[PAGE];
+      if (icons) [...icons, ['F', '#2fa3d6'], ['R', '#ea2f6b']].forEach(([letter, color], n) => {   // N or M in a square, F and R in circles, bottom right
+        const r = 10 * s, cx = x + w - (57 - n * 22) * s, cy = y + h - 17 * s;
+        g.beginPath(); if (n) g.arc(cx, cy, r, 0, 7); else g.rect(cx - r, cy - r, 2 * r, 2 * r); g.fillStyle = color; g.fill();
+        g.font = 'bold ' + Math.round(14 * s) + 'px Arial,sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.fillText(letter, cx, cy + s); g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+      });
       if (st.lines) { g.strokeStyle = st.lineColor; g.lineWidth = 4; g.strokeRect(x, y, w, h); }
-      words(p.price, x + 7 * s, y + h - 9 * s, ps, w - 14 * s);
+      words(p.price, x + 7 * s, y + h - 9 * s, ps, w - (icons ? 80 : 14) * s);
     });
     const mark = st.wmText.trim();
     if (st.wm && mark) {   // repeated so it can't simply be cropped off
