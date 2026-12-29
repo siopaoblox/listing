@@ -1,6 +1,6 @@
 {
- "rev": 100,
- "saved": "2026-12-29T17:18:07.814Z",
+ "rev": 101,
+ "saved": "2026-12-29T17:18:11.279Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -195,7 +195,7 @@
   {
    "name": "Los Puggies",
    "price": "10",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 20,
    "own": true,
