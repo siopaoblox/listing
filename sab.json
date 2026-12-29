@@ -1,6 +1,6 @@
 {
- "rev": 77,
- "saved": "2026-12-29T17:16:06.183Z",
+ "rev": 78,
+ "saved": "2026-12-29T17:16:09.270Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -474,22 +474,22 @@
   },
   {
    "name": "X-Mas Spirit",
-   "price": "111.752",
+   "price": "50",
    "on": true,
-   "usd": 2.29,
+   "usd": 0,
    "rank": 49,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=54d288f4f066f034aca430a5eac1177d2839c3c2f00b6cdcfff1136d408ba35e"
   },
   {
    "name": "Scorpi Bros",
-   "price": "217.16",
+   "price": "150",
    "on": true,
-   "usd": 4.45,
+   "usd": 0,
    "rank": 50,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=385c6601528ec291451e591355749ac951e958c1bef0f84292a9eb2587fbbdc9"
   },
   {
