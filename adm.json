@@ -1,6 +1,6 @@
 {
- "rev": 481,
- "saved": "2026-12-29T11:09:58.122Z",
+ "rev": 482,
+ "saved": "2026-12-29T11:29:00.646Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -784,7 +784,7 @@
   },
   {
    "name": "Giraffe",
-   "price": "500",
+   "price": "5000",
    "on": true,
    "usd": 0,
    "rank": 168,
