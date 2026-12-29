@@ -1,6 +1,6 @@
 {
- "rev": 512,
- "saved": "2026-12-29T23:08:30.674Z",
+ "rev": 513,
+ "saved": "2026-12-29T23:08:33.871Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -701,16 +701,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=226a125008c57fcaf0f39a9c923e4e91eccec50b54ee5a5b3f1cb5bc512b716c"
-  },
-  {
-   "name": "Sloth",
-   "price": "10.736",
-   "on": true,
-   "usd": 0.22,
-   "rank": 110,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=2507df0788c3ff96f00d2bab09cb6be6de5b815729f9617736b846870071ecce"
   },
   {
    "name": "Axolotl",
