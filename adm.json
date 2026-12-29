@@ -1,6 +1,6 @@
 {
- "rev": 520,
- "saved": "2026-12-29T23:09:08.482Z",
+ "rev": 521,
+ "saved": "2026-12-29T23:09:13.696Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -831,16 +831,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=8577cdd4b1792a75dab797326bb9811d4b89e781b344621b0dd686d463b22816"
-  },
-  {
-   "name": "Mrs. Whiskerpips",
-   "price": "2.44",
-   "on": true,
-   "usd": 0.05,
-   "rank": 132,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=0c78c6c3ff652e9d9961a4b3d5f372e244070f1dbc35bc747a054cf90a9ce173"
   },
   {
    "name": "Shark",
