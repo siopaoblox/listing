@@ -1,6 +1,6 @@
 {
- "rev": 66,
- "saved": "2026-12-29T17:15:21.263Z",
+ "rev": 67,
+ "saved": "2026-12-29T17:15:24.234Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -284,22 +284,22 @@
   },
   {
    "name": "Tang Bros",
-   "price": "43.432",
+   "price": "20",
    "on": true,
-   "usd": 0.89,
+   "usd": 0,
    "rank": 30,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=51bbf78e44e7ae39e129d577fb4de4487224678b63a5185c48b9d5b31f0d0cc3"
   },
   {
    "name": "La Casa Boo",
-   "price": "458.72",
+   "price": "300",
    "on": true,
-   "usd": 9.4,
+   "usd": 0,
    "rank": 31,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ba45b68ceaedf05c4478ad4f655f6f3f11d9bc9898109cae9e48842d243ab072"
   },
   {
