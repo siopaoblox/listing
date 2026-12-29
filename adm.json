@@ -1,6 +1,6 @@
 {
- "rev": 436,
- "saved": "2026-12-29T11:05:56.429Z",
+ "rev": 437,
+ "saved": "2026-12-29T11:06:03.242Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -264,12 +264,12 @@
   },
   {
    "name": "Polar Bear",
-   "price": "77.592",
+   "price": "30",
    "on": true,
-   "usd": 1.59,
+   "usd": 0,
    "rank": 50,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=df7a3d2e22ca65e0c7f98a576e7f9d262f27b33a14370aff04ab0383c9693893"
   },
   {
