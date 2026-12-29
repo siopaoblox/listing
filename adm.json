@@ -1,6 +1,6 @@
 {
- "rev": 473,
- "saved": "2026-12-29T11:09:30.286Z",
+ "rev": 474,
+ "saved": "2026-12-29T11:09:33.085Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -794,22 +794,22 @@
   },
   {
    "name": "Meerkat",
-   "price": "150.304",
+   "price": "70",
    "on": true,
-   "usd": 3.08,
+   "usd": 0,
    "rank": 170,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=553e32455cfeb3443ae9add692faad1af59a1743247204b4d36d5bb65ec58fc8"
   },
   {
    "name": "Shrew",
-   "price": "97.6",
+   "price": "40",
    "on": true,
-   "usd": 2,
+   "usd": 0,
    "rank": 172,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3b63f8eb9106ad72ac92d671fcc376e8d317e8c1d5370a7720868bc49eea6b8c"
   },
   {
