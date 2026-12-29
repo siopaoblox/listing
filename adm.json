@@ -1,6 +1,6 @@
 {
- "rev": 514,
- "saved": "2026-12-29T23:08:36.897Z",
+ "rev": 515,
+ "saved": "2026-12-29T23:08:39.962Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -721,16 +721,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=5ecfcb9d72b43ed79c28da0fc4cbe78dc937c813ebddfd4e7f665962a3095b53"
-  },
-  {
-   "name": "Snowy Bear",
-   "price": "1.464",
-   "on": true,
-   "usd": 0.03,
-   "rank": 114,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=e7d0ca9f152d54b5b41ae3f260ab01a05dc808ea30b0b4813f6cd081cb449228"
   },
   {
    "name": "Christmas Spirit",
