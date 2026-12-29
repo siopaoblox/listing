@@ -1,6 +1,6 @@
 {
- "rev": 64,
- "saved": "2026-12-29T17:15:05.628Z",
+ "rev": 65,
+ "saved": "2026-12-29T17:15:18.017Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -224,52 +224,52 @@
   },
   {
    "name": "Cooki and Milki",
-   "price": "145.912",
+   "price": "100",
    "on": true,
-   "usd": 2.99,
+   "usd": 0,
    "rank": 23,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=643908823141a05e88ba2bf9fa381836bd084c38a87b80d3178a508cf24843da"
   },
   {
    "name": "Fragrama and Chocrama",
-   "price": "143.96",
+   "price": "100",
    "on": true,
-   "usd": 2.95,
+   "usd": 0,
    "rank": 24,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=725742b21164d44bf2c8f6741738989e7c0a9c64cc42cae9c5dbb92304bf4328"
   },
   {
    "name": "Tang Tang Krampulang",
-   "price": "18.056",
+   "price": "10",
    "on": true,
-   "usd": 0.37,
+   "usd": 0,
    "rank": 26,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9db4b7102940a8e4e87193f44b83f82966a6179e196efdfdae7320c94ea0c3bb"
   },
   {
    "name": "Spaghetti Tualetti",
-   "price": "17.08",
+   "price": "10",
    "on": true,
-   "usd": 0.35,
+   "usd": 0,
    "rank": 27,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=56ac24f2ea68a41211cf113c920038da42fa6d9ebe88686db68780eb7676c698"
   },
   {
    "name": "Reinito Sleighito",
-   "price": "189.344",
+   "price": "120",
    "on": true,
-   "usd": 3.88,
+   "usd": 0,
    "rank": 28,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2f4c36d9acda98d03f12c512cedda3b5a743d0e1d398897bfe3bd9e6e51b2090"
   },
   {
