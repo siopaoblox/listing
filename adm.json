@@ -1,6 +1,6 @@
 {
- "rev": 686,
- "saved": "2026-12-29T23:30:57.781Z",
+ "rev": 687,
+ "saved": "2026-12-29T23:31:02.625Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1384,12 +1384,12 @@
   },
   {
    "name": "Frost Unicorn",
-   "price": "341.112",
+   "price": "270",
    "on": true,
-   "usd": 6.99,
+   "usd": 0,
    "rank": 220,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c861cb3241bdb83c99b1ffd546919696554328fb9eb0d3ed6e48d3da17fad8d0"
   },
   {
