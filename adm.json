@@ -1,6 +1,6 @@
 {
- "rev": 458,
- "saved": "2026-12-29T11:08:12.872Z",
+ "rev": 459,
+ "saved": "2026-12-29T11:08:15.727Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -574,9 +574,9 @@
   },
   {
    "name": "Grim Dragon",
-   "price": "364.048",
+   "price": "",
    "on": true,
-   "usd": 7.46,
+   "usd": 0,
    "rank": 123,
    "own": true,
    "hand": false,
@@ -584,12 +584,12 @@
   },
   {
    "name": "Lava Dragon",
-   "price": "86.864",
+   "price": "40",
    "on": true,
-   "usd": 1.78,
+   "usd": 0,
    "rank": 127,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8577cdd4b1792a75dab797326bb9811d4b89e781b344621b0dd686d463b22816"
   },
   {
