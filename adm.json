@@ -1,6 +1,6 @@
 {
- "rev": 522,
- "saved": "2026-12-29T23:09:19.115Z",
+ "rev": 523,
+ "saved": "2026-12-29T23:09:21.925Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -871,16 +871,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=5f1db67f55e77e9e71d0ff2de33c16e16c8d2a3771ea3ea73f8ca93bfa8c0c87"
-  },
-  {
-   "name": "Ginger Cat",
-   "price": "0.976",
-   "on": true,
-   "usd": 0.02,
-   "rank": 138,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=02180b61289ecd68421126d59044d5c23a8620217c8abfbd47de95bcb03991d6"
   },
   {
    "name": "Albino Bat",
