@@ -1,6 +1,6 @@
 {
- "rev": 523,
- "saved": "2026-12-29T23:09:21.925Z",
+ "rev": 524,
+ "saved": "2026-12-29T23:09:25.355Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -871,16 +871,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=5f1db67f55e77e9e71d0ff2de33c16e16c8d2a3771ea3ea73f8ca93bfa8c0c87"
-  },
-  {
-   "name": "Albino Bat",
-   "price": "10.248",
-   "on": true,
-   "usd": 0.21,
-   "rank": 139,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=fe62f226ddf40180c0ca5b497e1b57a76dbc050d023e6d0e31d102fd978379ce"
   },
   {
    "name": "Latte Kitsune",
