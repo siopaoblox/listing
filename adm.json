@@ -1,6 +1,6 @@
 {
- "rev": 590,
- "saved": "2026-12-29T23:23:30.162Z",
+ "rev": 591,
+ "saved": "2026-12-29T23:23:33.642Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -434,12 +434,12 @@
   },
   {
    "name": "Crocodile",
-   "price": "283.04",
+   "price": "24",
    "on": true,
-   "usd": 5.8,
+   "usd": 0,
    "rank": 69,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2fea0111b014d064ff0b80d089e59f1d851cb7a9c353d5054f2b27df430f8f65"
   },
   {
