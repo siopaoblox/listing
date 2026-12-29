@@ -1,6 +1,6 @@
 {
- "rev": 722,
- "saved": "2026-12-29T23:57:50.357Z",
+ "rev": 723,
+ "saved": "2026-12-29T23:57:53.682Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -891,16 +891,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=d3c5c68d76b2dc6b7a173c77024cc1f1c4fbb94c7293821dba9cd9d3033a628f"
-  },
-  {
-   "name": "King Bee",
-   "price": "19.52",
-   "on": true,
-   "usd": 0.4,
-   "rank": 152,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=294a0d768a0751c7e189d484a6339a9214914477ba7e165e992ae6c5f77b9384"
   },
   {
    "name": "Alpaca",
