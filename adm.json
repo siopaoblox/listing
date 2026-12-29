@@ -1,6 +1,6 @@
 {
- "rev": 491,
- "saved": "2026-12-29T23:06:25.337Z",
+ "rev": 492,
+ "saved": "2026-12-29T23:06:28.286Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -51,16 +51,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=3ab1237e54b488c7c177a7d106be41dae5f4e64133b3b5887ac4e77cbe02ac8c"
-  },
-  {
-   "name": "Ancient Dragon",
-   "price": "1.952",
-   "on": true,
-   "usd": 0.04,
-   "rank": 12,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=be308e2a37b4e67dd29d581a9010d6bd36b33f753be8484538034f0670503573"
   },
   {
    "name": "Snowy Fox",
