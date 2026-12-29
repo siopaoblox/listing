@@ -1,6 +1,6 @@
 {
- "rev": 705,
- "saved": "2026-12-29T23:50:09.892Z",
+ "rev": 706,
+ "saved": "2026-12-29T23:50:12.624Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -545,7 +545,7 @@
   {
    "name": "Parrot",
    "price": "2879.2",
-   "on": false,
+   "on": true,
    "usd": 59,
    "rank": 82,
    "own": true,
