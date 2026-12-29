@@ -1,6 +1,6 @@
 {
- "rev": 676,
- "saved": "2026-12-29T23:30:12.052Z",
+ "rev": 677,
+ "saved": "2026-12-29T23:30:14.710Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1264,12 +1264,12 @@
   },
   {
    "name": "Capricorn",
-   "price": "30.256",
+   "price": "10",
    "on": true,
-   "usd": 0.62,
+   "usd": 0,
    "rank": 201,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4b35487a3cd8c5095f289c143ee0f7512fb53a1b79b864c450675b9423b6ccd3"
   },
   {
