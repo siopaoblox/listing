@@ -1,27 +1,7 @@
 {
- "rev": 537,
- "saved": "2026-12-29T23:14:20.360Z",
+ "rev": 538,
+ "saved": "2026-12-29T23:18:10.768Z",
  "items": [
-  {
-   "name": "Ride Potion",
-   "price": "19.52",
-   "on": true,
-   "usd": 0.4,
-   "rank": 2,
-   "own": false,
-   "hand": false,
-   "img": "/api/saved/pic?h=fbeae8871325b86492bc7beab41724f9b6b8986b3ba1857c059fb62737b4b8ab"
-  },
-  {
-   "name": "Fly Potion",
-   "price": "37.576",
-   "on": true,
-   "usd": 0.77,
-   "rank": 4,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=ed3c2d9a033761101854090d061c9a5b3a5a752aa4ceb5a7ca67bdb6c4fc5483"
-  },
   {
    "name": "Strawberry Hatchlings",
    "price": "175.68",
@@ -1741,6 +1721,26 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=9297bc91935a7c5f1c6002171420a044e83d27365047af8497ef406f3256c117"
+  },
+  {
+   "name": "Ride Potion",
+   "price": "19.52",
+   "on": true,
+   "usd": 0.4,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Fly Potion",
+   "price": "37.576",
+   "on": true,
+   "usd": 0.77,
+   "rank": 0,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=ed3c2d9a033761101854090d061c9a5b3a5a752aa4ceb5a7ca67bdb6c4fc5483"
   }
  ],
  "mine": "Aurelicorn\nRide Potion\nFly Potion\nStrawberry Hatchlings\nUnicorn\nDango Penguins\nDragonfruit Fox\nTurtle\nStrawberry Shortcake Bat Dragon\nKangaroo\nFrost Fury\nCow\nCandicorn\nAussie Egg\nPig\nFallow Deer\nTilcayo\nLlama\nFrost Phoenix\nRose Dragon\nStrawberry Penguin\nFrost Unicorn\nHyena\nOwlbear\nGiant Panda\nDancing Dragon\nLavender Dragon\nSuper Age-Up Potion\nCandyfloss Chick\nMermicorn\nShrew\nSakura Spirit\nLion Cub\nZombie Buffalo\nGiraffe\nMeerkat\nBlue Dog\nGerman Shepherd\nShadow Dragon\nAlpaca\nBallet Swan\nBat Dragon\nFlamingo\nGolden Penguin\nHedgehog\nS'mores Raccoon\nLatte Kitsune\nWerewolf\nCorn Doggo\nCupid Dragon\nBorder Collie\nMidnight Dragon\nCrow\nSugar Glider\nGrim Dragon\nLava Dragon\nLion\nChristmas Pudding Pup\nBalloon Unicorn\nMini Pig\nArctic Dusk Dragon\nShark Puppy\nBrown Bear\nHarp Seal\nMatcha Cat\nPink Cat\nVampire Dragon\nAlley Cat\nOwl\nPanda\nChicken\nPeppermint Penguin\nDalmatian\nParrot\nEvil Unicorn\nGoose\nCopycat\nCrocodile\nCryptid\nAlbino Monkey\nPolar Bear\nReindeer\nFrost Dragon\nMunchkin Cat\nElephant\nFlash Weasel\nSiamese Cat\nCabbit\nPupcake\nBunny Swirl\nStrawberry Tortle\nChocolate Chip Bat Dragon\nFairy Bat Dragon\nJester Dragon\nArctic Reindeer\nCerberus\nArctic Fox"
