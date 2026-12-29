@@ -1,6 +1,6 @@
 {
- "rev": 663,
- "saved": "2026-12-29T23:29:03.865Z",
+ "rev": 664,
+ "saved": "2026-12-29T23:29:06.873Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1124,12 +1124,12 @@
   },
   {
    "name": "Sakura Spirit",
-   "price": "189.832",
+   "price": "130",
    "on": true,
-   "usd": 3.89,
+   "usd": 0,
    "rank": 181,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d6cee65334f268850d4829f0afa7b583fb0acad222994785e7c81e8eeddf3fc6"
   },
   {
