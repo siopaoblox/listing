@@ -1,6 +1,6 @@
 {
- "rev": 516,
- "saved": "2026-12-29T23:08:42.821Z",
+ "rev": 517,
+ "saved": "2026-12-29T23:08:49.556Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -733,16 +733,6 @@
    "img": "/api/saved/pic?h=7c875205559a1e86d863b166a0c46e2a97379403d7eb68a010c8d35102fb89ad"
   },
   {
-   "name": "Toucan",
-   "price": "0.488",
-   "on": true,
-   "usd": 0.01,
-   "rank": 117,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=a56c9a66f7e3832874da3303b87b82e3b13853a7cf8d7ccaa9772f7e5ba07fa7"
-  },
-  {
    "name": "Arctic Dusk Dragon",
    "price": "91.744",
    "on": true,
@@ -751,16 +741,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=a3183574f724666dc854ab400f07047ea05f65211b9b8e72d06d11c0f0308e00"
-  },
-  {
-   "name": "Pain au Chat",
-   "price": "3.416",
-   "on": true,
-   "usd": 0.07,
-   "rank": 119,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=2f5ec34b97c589f1de711fe4f972ce873b603825e67c3b5bde96bccdf16772e8"
   },
   {
    "name": "Strawberry Shortcake Ducky",
