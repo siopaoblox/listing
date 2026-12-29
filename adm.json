@@ -1,6 +1,6 @@
 {
- "rev": 593,
- "saved": "2026-12-29T23:23:41.331Z",
+ "rev": 594,
+ "saved": "2026-12-29T23:23:44.360Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -464,12 +464,12 @@
   },
   {
    "name": "Glormy Dolphin",
-   "price": "14.64",
+   "price": "5",
    "on": true,
-   "usd": 0.3,
+   "usd": 0,
    "rank": 72,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=b5e8f2b25e6740d518babeeb3b60ed33ef059a1700ccaaf2fad2726044964ce1"
   },
   {
