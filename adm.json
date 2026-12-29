@@ -1,6 +1,6 @@
 {
- "rev": 493,
- "saved": "2026-12-29T23:06:31.271Z",
+ "rev": 494,
+ "saved": "2026-12-29T23:06:45.539Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -133,26 +133,6 @@
    "img": "/api/saved/pic?h=5e330d5c6e09088600f85306a87cb6229be4cb7dbba6295cbd1024902a604cc4"
   },
   {
-   "name": "Admin Abuse Egg",
-   "price": "0.976",
-   "on": true,
-   "usd": 0.02,
-   "rank": 22,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=8ee9ca19356210f07b8be806ce0a587de6820a31f4bebdc5d9d9b06834d11e6a"
-  },
-  {
-   "name": "Hooray",
-   "price": "7.808",
-   "on": true,
-   "usd": 0.16,
-   "rank": 23,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=e1dba56b8192671869d215df82d63ce290823b01765c440136718eae05828bee"
-  },
-  {
    "name": "Candicorn",
    "price": "383.568",
    "on": true,
@@ -161,16 +141,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=e0a349e4b202a73f26d34d38c99d70d35edf1763930cd166ef1ab73f8de08538"
-  },
-  {
-   "name": "Skelicorn",
-   "price": "1.952",
-   "on": true,
-   "usd": 0.04,
-   "rank": 25,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=48355b29e9158c9e9276ef1cc52e384a88e7e7f032497210dce382d9c6df6fb2"
   },
   {
    "name": "Aurelicorn",
@@ -191,16 +161,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=7d22a53d039486e1515b3ec55229c93907dc0f8e7a470ca1119557c7a62ec7a7"
-  },
-  {
-   "name": "Dragonfly",
-   "price": "0.976",
-   "on": true,
-   "usd": 0.02,
-   "rank": 28,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=0e935e98aa5ec703255b7c9eb45f8eae65e26e0967e50e4fbf31e0249a09736b"
   },
   {
    "name": "Dragon",
