@@ -1,6 +1,6 @@
 {
- "rev": 509,
- "saved": "2026-12-29T23:08:14.277Z",
+ "rev": 510,
+ "saved": "2026-12-29T23:08:17.610Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -651,16 +651,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=596fa6f178233ac93a1c52e036926bbd70caa62704d16269719ecc1ba37476a7"
-  },
-  {
-   "name": "Monkey",
-   "price": "2.928",
-   "on": true,
-   "usd": 0.06,
-   "rank": 99,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=28852243fa559057a3a2cedd935e0f66947c1613bb0c349fa4072b8818edf924"
   },
   {
    "name": "Koala",
