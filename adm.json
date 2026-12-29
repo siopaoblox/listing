@@ -1,6 +1,6 @@
 {
- "rev": 456,
- "saved": "2026-12-29T11:08:05.501Z",
+ "rev": 457,
+ "saved": "2026-12-29T11:08:09.888Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -614,22 +614,22 @@
   },
   {
    "name": "Werewolf",
-   "price": "225.456",
+   "price": "150",
    "on": true,
-   "usd": 4.62,
+   "usd": 0,
    "rank": 134,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2a5864564ae51e5872874d7176dfb6ffe82f5d576147df716c0e9f2a786b34e9"
   },
   {
    "name": "Corn Doggo",
-   "price": "82.96",
+   "price": "30",
    "on": true,
-   "usd": 1.7,
+   "usd": 0,
    "rank": 135,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=998e5370cdb5561039e71313c2e38b77601d27f2905af895f4ba0f5b3009faeb"
   },
   {
