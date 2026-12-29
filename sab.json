@@ -1,6 +1,6 @@
 {
- "rev": 81,
- "saved": "2026-12-29T17:16:22.075Z",
+ "rev": 82,
+ "saved": "2026-12-29T17:16:24.877Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -545,7 +545,7 @@
   {
    "name": "Chicli Chicla",
    "price": "10",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 56,
    "own": true,
