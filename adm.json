@@ -1,6 +1,6 @@
 {
- "rev": 542,
- "saved": "2026-12-29T23:19:52.195Z",
+ "rev": 543,
+ "saved": "2026-12-29T23:19:59.407Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1573,16 +1573,6 @@
    "img": "/api/saved/pic?h=fbc2d565828789049f37153351896776108e384b0acca24ee4541228fc9e5130"
   },
   {
-   "name": "Samoyed",
-   "price": "4.88",
-   "on": true,
-   "usd": 0.1,
-   "rank": 223,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=5f23710ccbd39772c02800e011efa496c0bddc1f9458fa481c5cc7661df70db7"
-  },
-  {
    "name": "Scarebear",
    "price": "27.816",
    "on": true,
@@ -1591,16 +1581,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=a1fbe0298dd1c0bbab46e06c4fc2774f89b7bcf9dd41a56f1cee922379c289d4"
-  },
-  {
-   "name": "Shadow Dragon Ducky",
-   "price": "9.76",
-   "on": true,
-   "usd": 0.2,
-   "rank": 225,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=6b6cd22b7c3207e125617ef1a723d04e306bea21b26e3256a0955f03d1f142a0"
   },
   {
    "name": "Snowball Pet",
