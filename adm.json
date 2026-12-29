@@ -1,6 +1,6 @@
 {
- "rev": 527,
- "saved": "2026-12-29T23:11:13.508Z",
+ "rev": 528,
+ "saved": "2026-12-29T23:11:21.564Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -901,26 +901,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=74d0b00139efb8754a100b78296d9b799c6e14c0ac78a90dd9fd20922153ba9d"
-  },
-  {
-   "name": "Bat",
-   "price": "8.784",
-   "on": true,
-   "usd": 0.18,
-   "rank": 144,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=6e259219ed20aa8bab463a52160559b9be0d43c45e8d4d47284b01b0411dfba9"
-  },
-  {
-   "name": "Huntsman Robin",
-   "price": "1.464",
-   "on": true,
-   "usd": 0.03,
-   "rank": 146,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=9ebbd7fb1825c0c8d04b918fd2d3521da09a186c0f7fd0c0e6f3e381af515245"
   },
   {
    "name": "Midnight Dragon",
