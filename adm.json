@@ -1,6 +1,6 @@
 {
- "rev": 524,
- "saved": "2026-12-29T23:09:25.355Z",
+ "rev": 525,
+ "saved": "2026-12-29T23:09:46.163Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -921,16 +921,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=6e259219ed20aa8bab463a52160559b9be0d43c45e8d4d47284b01b0411dfba9"
-  },
-  {
-   "name": "Golden Griffin",
-   "price": "2.44",
-   "on": true,
-   "usd": 0.05,
-   "rank": 145,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=1c0a8d4cdc4db43db8e06d308e17c48cc58bd4d86f4d0b3e86b1cbd5e6a060a4"
   },
   {
    "name": "Huntsman Robin",
