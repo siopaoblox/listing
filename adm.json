@@ -1,6 +1,6 @@
 {
- "rev": 498,
- "saved": "2026-12-29T23:06:58.414Z",
+ "rev": 499,
+ "saved": "2026-12-29T23:07:06.825Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -233,16 +233,6 @@
    "img": "/api/saved/pic?h=dfb6095267fec469e99146d2e19d3d40ac28123ca9b816697e0de85307277cd2"
   },
   {
-   "name": "Chihuahua",
-   "price": "7.32",
-   "on": true,
-   "usd": 0.15,
-   "rank": 40,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=a428580600e883fa6652c8f001d52193ad22b021915e1e3065209371b9586825"
-  },
-  {
    "name": "Cerberus",
    "price": "54.656",
    "on": true,
@@ -253,26 +243,6 @@
    "img": "/api/saved/pic?h=bbc78036b88eed3ba6e492b5527d1aa75a6c441c426f7fd6b52b1b577473205d"
   },
   {
-   "name": "Mochi Meow",
-   "price": "4.88",
-   "on": true,
-   "usd": 0.1,
-   "rank": 42,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=e2eb9f2ba0d2daf624276a7ba01c1d1d314c64f2fcf51c0bcb2b6a88a4d0111a"
-  },
-  {
-   "name": "Gingerbread Friend",
-   "price": "3.416",
-   "on": true,
-   "usd": 0.07,
-   "rank": 43,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=b435b5b0b9f59bf6e7892ae3c2ac617530733d796a93ef9dc38e95fe2b101874"
-  },
-  {
    "name": "Arctic Fox",
    "price": "181.536",
    "on": true,
@@ -281,16 +251,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=4c4efe8f1241f14c1df2e11048be5f912847eeac5f29a1a8ced7b97cc1acf2b4"
-  },
-  {
-   "name": "Pom Pom Lemming",
-   "price": "2.928",
-   "on": true,
-   "usd": 0.06,
-   "rank": 45,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=a82b081b48012bb7116a2c85fc08b432672736821ea79a122b558941b9a6256a"
   },
   {
    "name": "Siamese Cat",
