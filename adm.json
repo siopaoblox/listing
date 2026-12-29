@@ -1,6 +1,6 @@
 {
- "rev": 530,
- "saved": "2026-12-29T23:11:31.246Z",
+ "rev": 531,
+ "saved": "2026-12-29T23:11:34.388Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -941,16 +941,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=294a0d768a0751c7e189d484a6339a9214914477ba7e165e992ae6c5f77b9384"
-  },
-  {
-   "name": "Penguin",
-   "price": "9.272",
-   "on": true,
-   "usd": 0.19,
-   "rank": 152,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=18aeb70e3b322c86679deb2227f42b3a947df3e3828f44af7f0593c491a34d78"
   },
   {
    "name": "Alpaca",
