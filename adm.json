@@ -1,6 +1,6 @@
 {
- "rev": 694,
- "saved": "2026-12-29T23:31:23.126Z",
+ "rev": 695,
+ "saved": "2026-12-29T23:31:26.049Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1454,7 +1454,7 @@
   },
   {
    "name": "Queen Bee",
-   "price": "1",
+   "price": "15",
    "on": true,
    "usd": 0,
    "rank": 233,
@@ -1464,12 +1464,12 @@
   },
   {
    "name": "Ram",
-   "price": "55.632",
+   "price": "1",
    "on": true,
-   "usd": 1.14,
+   "usd": 0,
    "rank": 234,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f008aca1a3f44bbba8ba2f144989921b15bb3b11620764fa995ab2abc6d27327"
   },
   {
