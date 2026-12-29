@@ -1,6 +1,6 @@
 {
- "rev": 35,
- "saved": "2026-12-29T17:04:36.034Z",
+ "rev": 36,
+ "saved": "2026-12-29T17:04:41.782Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -21,6 +21,26 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=ab51e1508d9e150510ee830496ac0246ca028b7e91d6d283841fc2e7d178cc0b"
+  },
+  {
+   "name": "Capitano Moby",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 5,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=62242e592769cb7b3254e01abaf15e0121833d44bf053794e1dab5dd4300ec66"
+  },
+  {
+   "name": "Burguro And Fryuro",
+   "price": "98.088",
+   "on": true,
+   "usd": 2.01,
+   "rank": 6,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=a4f5c024b098b80d34758e6b1209b13f0495c03b9f56eb8266aef3cbfb44d624"
   },
   {
    "name": "La Secret Combinasion",
