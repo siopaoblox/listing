@@ -1,6 +1,6 @@
 {
- "rev": 16,
- "saved": "2026-12-28T20:51:14.031Z",
+ "rev": 17,
+ "saved": "2026-12-29T17:02:46.968Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -43,24 +43,24 @@
    "img": "/api/saved/pic?h=67d67ddba7961c7faba70ff86200a249008a895977fae4ad7a51979e94130ebb"
   },
   {
-   "name": "Capitano Moby",
-   "price": "146.4",
-   "on": true,
-   "usd": 3,
-   "rank": 5,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=9fccbb857e65061020084cf197c2101b24bff52f8b9403bd3af6f30847790720"
-  },
-  {
    "name": "Burguro And Fryuro",
    "price": "96.136",
    "on": true,
    "usd": 1.97,
-   "rank": 6,
+   "rank": 5,
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=7b001c757c589f35bd110a40f3658f87fef0433774a870a5d5d441ceef1abb19"
+  },
+  {
+   "name": "Capitano Moby",
+   "price": "146.4",
+   "on": true,
+   "usd": 3,
+   "rank": 6,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=9fccbb857e65061020084cf197c2101b24bff52f8b9403bd3af6f30847790720"
   },
   {
    "name": "La Secret Combinasion",
@@ -85,7 +85,7 @@
   {
    "name": "Ketchuru and Musturu",
    "price": "21.96",
-   "on": false,
+   "on": true,
    "usd": 0.45,
    "rank": 9,
    "own": true,
@@ -95,7 +95,7 @@
   {
    "name": "Ketupat Kepat",
    "price": "17.08",
-   "on": false,
+   "on": true,
    "usd": 0.35,
    "rank": 10,
    "own": true,
@@ -105,7 +105,7 @@
   {
    "name": "Tictac Sahur",
    "price": "21.96",
-   "on": false,
+   "on": true,
    "usd": 0.45,
    "rank": 11,
    "own": true,
@@ -117,7 +117,7 @@
    "price": "85.4",
    "on": true,
    "usd": 1.75,
-   "rank": 12,
+   "rank": 13,
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=4ca68f4733e1e7b425529525d338fe601e247c4aa9b19ec5950a8eebca32fd48"
@@ -187,7 +187,7 @@
    "price": "170.312",
    "on": true,
    "usd": 3.49,
-   "rank": 19,
+   "rank": 18,
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=fde15f66a720110abd4537618c8f6885540d34683c168e837eeb72fd2a79e51b"
