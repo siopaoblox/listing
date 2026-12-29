@@ -1,6 +1,6 @@
 {
- "rev": 497,
- "saved": "2026-12-29T23:06:55.403Z",
+ "rev": 498,
+ "saved": "2026-12-29T23:06:58.414Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -231,16 +231,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=dfb6095267fec469e99146d2e19d3d40ac28123ca9b816697e0de85307277cd2"
-  },
-  {
-   "name": "Golden Unicorn",
-   "price": "9.76",
-   "on": true,
-   "usd": 0.2,
-   "rank": 39,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=87c9b2743e79fe43456f5745ed338acee9f7047fb3c51287cfc58438ed6e562c"
   },
   {
    "name": "Chihuahua",
