@@ -1,6 +1,6 @@
 {
- "rev": 421,
- "saved": "2026-12-29T11:04:55.222Z",
+ "rev": 422,
+ "saved": "2026-12-29T11:04:58.472Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -44,12 +44,12 @@
   },
   {
    "name": "Dango Penguins",
-   "price": "27.328",
+   "price": "15",
    "on": true,
-   "usd": 0.56,
+   "usd": 0,
    "rank": 11,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3ab1237e54b488c7c177a7d106be41dae5f4e64133b3b5887ac4e77cbe02ac8c"
   },
   {
