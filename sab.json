@@ -1,6 +1,6 @@
 {
- "rev": 29,
- "saved": "2026-12-29T17:03:57.039Z",
+ "rev": 30,
+ "saved": "2026-12-29T17:03:59.714Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -11,16 +11,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=a7fc045bfd8edb0c216c94ef5f6eee74ffa092b87b75e93e37f0a4106e7f2213"
-  },
-  {
-   "name": "Dragon Cannelloni",
-   "price": "668.56",
-   "on": true,
-   "usd": 13.7,
-   "rank": 2,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=54955ab1516e6ef8cd987b483f60154ef4a50f43c6ad67178cf21cef891978ce"
   },
   {
    "name": "Star Lucky Block",
