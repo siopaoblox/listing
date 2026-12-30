@@ -1,6 +1,6 @@
 {
- "rev": 21,
- "saved": "2026-12-30T02:31:09.729Z",
+ "rev": 22,
+ "saved": "2026-12-30T02:31:12.438Z",
  "items": [
   {
    "name": "Strawberry Hatchlings",
@@ -114,12 +114,12 @@
   },
   {
    "name": "Munchkin Cat",
-   "price": "770",
+   "price": "550",
    "on": true,
-   "usd": 15.78,
+   "usd": 0,
    "rank": 54,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a5c5b950680884db03e6efc2a220d308153832ae82cae3d49fea4f67adbcdb7d"
   },
   {
