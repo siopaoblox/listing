@@ -1,6 +1,6 @@
 {
- "rev": 16,
- "saved": "2026-12-30T02:31:52.134Z",
+ "rev": 17,
+ "saved": "2026-12-30T02:31:54.585Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -114,17 +114,17 @@
   },
   {
    "name": "Munchkin Cat",
-   "price": "1951",
+   "price": "1",
    "on": true,
-   "usd": 39.98,
+   "usd": 0,
    "rank": 51,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a5c5b950680884db03e6efc2a220d308153832ae82cae3d49fea4f67adbcdb7d"
   },
   {
    "name": "Bunny Swirl",
-   "price": "2",
+   "price": "200",
    "on": true,
    "usd": 0,
    "rank": 52,
