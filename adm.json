@@ -1,6 +1,6 @@
 {
- "rev": 761,
- "saved": "2026-12-30T02:35:12.336Z",
+ "rev": 762,
+ "saved": "2026-12-30T02:35:15.354Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -364,22 +364,22 @@
   },
   {
    "name": "Dodo",
-   "price": "43.432",
+   "price": "20",
    "on": true,
-   "usd": 0.89,
+   "usd": 0,
    "rank": 59,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=aaf19d0b31d22b88fba3b18989a7358cf26bad04d041e7301f00a748dfa01782"
   },
   {
    "name": "Elephant",
-   "price": "380.64",
+   "price": "300",
    "on": true,
-   "usd": 7.8,
+   "usd": 0,
    "rank": 60,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=623dd25d62b209b180873306a583934059d3fefa32bdc5f693033d2fd72d3e0f"
   },
   {
