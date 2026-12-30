@@ -1,6 +1,6 @@
 {
- "rev": 18,
- "saved": "2026-12-30T02:30:49.266Z",
+ "rev": 19,
+ "saved": "2026-12-30T02:30:51.924Z",
  "items": [
   {
    "name": "Strawberry Hatchlings",
@@ -94,7 +94,7 @@
   },
   {
    "name": "Dragon",
-   "price": "40",
+   "price": "45",
    "on": true,
    "usd": 0,
    "rank": 28,
