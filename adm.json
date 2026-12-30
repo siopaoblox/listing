@@ -1,6 +1,6 @@
 {
- "rev": 786,
- "saved": "2026-12-30T02:38:27.832Z",
+ "rev": 787,
+ "saved": "2026-12-30T02:38:35.891Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -733,23 +733,13 @@
    "img": "/api/saved/pic?h=2a5864564ae51e5872874d7176dfb6ffe82f5d576147df716c0e9f2a786b34e9"
   },
   {
-   "name": "Pupcicle",
-   "price": "16.592",
-   "on": true,
-   "usd": 0.34,
-   "rank": 124,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=ed4a173f750e0d59deb77e11d90b4e3cca2fb42ca85e74ffb07f250d7723c3d8"
-  },
-  {
    "name": "Shark",
-   "price": "36.6",
+   "price": "10",
    "on": true,
-   "usd": 0.75,
+   "usd": 0,
    "rank": 125,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=044512379862f7c811812758ae78923ae29d920e85ad85b64dd4d41371059dc6"
   },
   {
