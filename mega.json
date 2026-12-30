@@ -1,7 +1,17 @@
 {
- "rev": 2,
- "saved": "2026-12-29T18:28:08.394Z",
+ "rev": 3,
+ "saved": "2026-12-30T02:21:25.416Z",
  "items": [
+  {
+   "name": "Reindeer Dragon",
+   "price": "170",
+   "on": true,
+   "usd": 3.5,
+   "rank": 3,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=72c38be5d608b15233b8a03bb43908c27275fa0bd20fde2321153ebab978bbbd"
+  },
   {
    "name": "Unicorn",
    "price": "356",
@@ -47,37 +57,47 @@
    "price": "3122",
    "on": true,
    "usd": 63.98,
-   "rank": 24,
+   "rank": 22,
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=e0a349e4b202a73f26d34d38c99d70d35edf1763930cd166ef1ab73f8de08538"
   },
   {
-   "name": "Pupcake",
-   "price": "351",
+   "name": "Skelicorn",
+   "price": "",
    "on": true,
-   "usd": 7.2,
-   "rank": 50,
+   "usd": 0,
+   "rank": 25,
    "own": true,
    "hand": false,
-   "img": "/api/saved/pic?h=36bf6c76afcc4d05ec121b4a28f9ab6c0a7c59882ad80717ce4535050d957410"
+   "img": "/api/saved/pic?h=8e30b28b0de56a5fe815101179e1257ec709ec48909e803737e5324fa7cafe63"
   },
   {
    "name": "Munchkin Cat",
    "price": "1951",
    "on": true,
    "usd": 39.98,
-   "rank": 51,
+   "rank": 54,
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=a5c5b950680884db03e6efc2a220d308153832ae82cae3d49fea4f67adbcdb7d"
+  },
+  {
+   "name": "Pupcake",
+   "price": "351",
+   "on": true,
+   "usd": 7.2,
+   "rank": 56,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=36bf6c76afcc4d05ec121b4a28f9ab6c0a7c59882ad80717ce4535050d957410"
   },
   {
    "name": "Bunny Swirl",
    "price": "419",
    "on": true,
    "usd": 8.59,
-   "rank": 52,
+   "rank": 58,
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=d15077f494394ea13338f0dd014ea1fa6e01ef6d45577a3310a420ab77aa2fa2"
@@ -87,7 +107,7 @@
    "price": "694",
    "on": true,
    "usd": 14.23,
-   "rank": 81,
+   "rank": 76,
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=34880cf2045d27e3c41df3b99f35d15244020a24e81bfd42810d12f248e290fc"
@@ -97,7 +117,7 @@
    "price": "668",
    "on": true,
    "usd": 13.7,
-   "rank": 101,
+   "rank": 98,
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=b305bf4ec6481c28edc9a4873455cdcdb4de5d9074087c73a812407f0cc2928e"
