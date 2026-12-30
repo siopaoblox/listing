@@ -1,6 +1,6 @@
 {
- "rev": 3,
- "saved": "2026-12-30T02:21:25.416Z",
+ "rev": 4,
+ "saved": "2026-12-30T02:21:28.272Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -64,13 +64,23 @@
   },
   {
    "name": "Skelicorn",
-   "price": "",
+   "price": "193",
    "on": true,
-   "usd": 0,
+   "usd": 3.96,
    "rank": 25,
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=8e30b28b0de56a5fe815101179e1257ec709ec48909e803737e5324fa7cafe63"
+  },
+  {
+   "name": "Dragon",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 28,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=5713352ad42d8dc6192990d5357f33f9f7497093fa1befaf1f2a05026972c083"
   },
   {
    "name": "Munchkin Cat",
