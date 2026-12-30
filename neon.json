@@ -1,6 +1,6 @@
 {
- "rev": 20,
- "saved": "2026-12-30T02:31:04.568Z",
+ "rev": 21,
+ "saved": "2026-12-30T02:31:09.729Z",
  "items": [
   {
    "name": "Strawberry Hatchlings",
@@ -104,7 +104,7 @@
   },
   {
    "name": "Kitsune",
-   "price": "133",
+   "price": "80",
    "on": true,
    "usd": 0,
    "rank": 53,
