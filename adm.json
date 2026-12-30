@@ -1,6 +1,6 @@
 {
- "rev": 817,
- "saved": "2026-12-30T02:40:57.207Z",
+ "rev": 818,
+ "saved": "2026-12-30T02:41:02.854Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1144,12 +1144,12 @@
   },
   {
    "name": "Hot Doggo",
-   "price": "841.8",
+   "price": "600",
    "on": true,
-   "usd": 17.25,
+   "usd": 0,
    "rank": 195,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=1182db08382e8bec6df201f2a1b0568b13dd26ab5c277ba72ab0733a831e23d8"
   },
   {
