@@ -1,6 +1,6 @@
 {
- "rev": 790,
- "saved": "2026-12-30T02:38:50.767Z",
+ "rev": 791,
+ "saved": "2026-12-30T02:38:56.189Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -814,12 +814,12 @@
   },
   {
    "name": "S'mores Raccoon",
-   "price": "46.36",
+   "price": "20",
    "on": true,
-   "usd": 0.95,
+   "usd": 0,
    "rank": 139,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=19ce632afc2eb3fbb77cd0ebeff0c0e9a3820bb2d021bdff5051e8756da8b8dd"
   },
   {
