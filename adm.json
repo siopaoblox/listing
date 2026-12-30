@@ -1,6 +1,6 @@
 {
- "rev": 792,
- "saved": "2026-12-30T02:38:58.829Z",
+ "rev": 793,
+ "saved": "2026-12-30T02:39:01.476Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -964,22 +964,22 @@
   },
   {
    "name": "Blue Dog",
-   "price": "355.752",
+   "price": "200",
    "on": true,
-   "usd": 7.29,
+   "usd": 0,
    "rank": 166,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=149bb134091ed77e6af8fedb2cd533a983dc5f34d7ebb4236bd45adcf196ef26"
   },
   {
    "name": "Golden Penguin",
-   "price": "42.944",
+   "price": "20",
    "on": true,
-   "usd": 0.88,
+   "usd": 0,
    "rank": 167,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=269eb407b6b2ef8e576c580631c132d929725ccc5455cffae5aefaec916d264d"
   },
   {
