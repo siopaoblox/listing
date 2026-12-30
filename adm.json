@@ -1,6 +1,6 @@
 {
- "rev": 827,
- "saved": "2026-12-30T02:41:34.159Z",
+ "rev": 828,
+ "saved": "2026-12-30T02:48:55.675Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1211,16 +1211,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=9cf1467a21f8fa40feffaa395d7e24bb90d2e56b049ddd6830467a967c832dd0"
-  },
-  {
-   "name": "Happy Duckling",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 211,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=c482ba9e98ae20bf9eb4d60faee7a880893f86f9ab81b1a3af4e2b8eeba888bf"
   },
   {
    "name": "Hyena",
