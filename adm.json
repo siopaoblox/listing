@@ -1,6 +1,6 @@
 {
- "rev": 726,
- "saved": "2026-12-29T23:59:03.938Z",
+ "rev": 727,
+ "saved": "2026-12-30T00:00:13.517Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -24,9 +24,9 @@
   },
   {
    "name": "Strawberry Hatchlings",
-   "price": "190.32",
+   "price": "200.08",
    "on": true,
-   "usd": 3.9,
+   "usd": 4.1,
    "rank": 5,
    "own": true,
    "hand": false,
@@ -115,7 +115,7 @@
   {
    "name": "Lebkuchilla",
    "price": "36.6",
-   "on": true,
+   "on": false,
    "usd": 0.75,
    "rank": 20,
    "own": true,
@@ -125,7 +125,7 @@
   {
    "name": "Haetyphoon",
    "price": "47.824",
-   "on": true,
+   "on": false,
    "usd": 0.98,
    "rank": 21,
    "own": true,
@@ -254,9 +254,9 @@
   },
   {
    "name": "Siamese Cat",
-   "price": "696.376",
+   "price": "698.816",
    "on": true,
-   "usd": 14.27,
+   "usd": 14.32,
    "rank": 46,
    "own": true,
    "hand": false,
@@ -315,7 +315,7 @@
   {
    "name": "T-Rex",
    "price": "40.016",
-   "on": true,
+   "on": false,
    "usd": 0.82,
    "rank": 53,
    "own": true,
@@ -335,7 +335,7 @@
   {
    "name": "Kitsune",
    "price": "28.304",
-   "on": true,
+   "on": false,
    "usd": 0.58,
    "rank": 55,
    "own": true,
@@ -355,7 +355,7 @@
   {
    "name": "Snow Owl",
    "price": "23.424",
-   "on": true,
+   "on": false,
    "usd": 0.48,
    "rank": 57,
    "own": true,
@@ -365,7 +365,7 @@
   {
    "name": "Dodo",
    "price": "43.432",
-   "on": true,
+   "on": false,
    "usd": 0.89,
    "rank": 59,
    "own": true,
@@ -385,7 +385,7 @@
   {
    "name": "Sushi Penguin",
    "price": "36.112",
-   "on": true,
+   "on": false,
    "usd": 0.74,
    "rank": 61,
    "own": true,
@@ -394,9 +394,9 @@
   },
   {
    "name": "Flash Weasel",
-   "price": "48.312",
+   "price": "43.92",
    "on": true,
-   "usd": 0.99,
+   "usd": 0.9,
    "rank": 63,
    "own": true,
    "hand": false,
@@ -485,7 +485,7 @@
   {
    "name": "Burger Bear",
    "price": "45.872",
-   "on": true,
+   "on": false,
    "usd": 0.94,
    "rank": 77,
    "own": true,
@@ -515,7 +515,7 @@
   {
    "name": "Kitty Bat",
    "price": "19.52",
-   "on": true,
+   "on": false,
    "usd": 0.4,
    "rank": 80,
    "own": true,
@@ -545,7 +545,7 @@
   {
    "name": "Skele-Rex",
    "price": "57.096",
-   "on": true,
+   "on": false,
    "usd": 1.17,
    "rank": 84,
    "own": true,
@@ -614,9 +614,9 @@
   },
   {
    "name": "Alley Cat",
-   "price": "91.744",
+   "price": "95.16",
    "on": true,
-   "usd": 1.88,
+   "usd": 1.95,
    "rank": 98,
    "own": true,
    "hand": false,
@@ -625,7 +625,7 @@
   {
    "name": "Chocolate Dutch Guinea Pig",
    "price": "42.456",
-   "on": true,
+   "on": false,
    "usd": 0.87,
    "rank": 102,
    "own": true,
@@ -665,7 +665,7 @@
   {
    "name": "Phoenix",
    "price": "31.232",
-   "on": true,
+   "on": false,
    "usd": 0.64,
    "rank": 109,
    "own": true,
@@ -675,7 +675,7 @@
   {
    "name": "Axolotl",
    "price": "33.672",
-   "on": true,
+   "on": false,
    "usd": 0.69,
    "rank": 111,
    "own": true,
@@ -695,7 +695,7 @@
   {
    "name": "Strawberry Shortcake Ducky",
    "price": "19.032",
-   "on": true,
+   "on": false,
    "usd": 0.39,
    "rank": 117,
    "own": true,
@@ -714,9 +714,9 @@
   },
   {
    "name": "Arctic Dusk Dragon",
-   "price": "97.6",
+   "price": "99.552",
    "on": true,
-   "usd": 2,
+   "usd": 2.04,
    "rank": 120,
    "own": true,
    "hand": false,
@@ -735,7 +735,7 @@
   {
    "name": "Pupcicle",
    "price": "16.592",
-   "on": true,
+   "on": false,
    "usd": 0.34,
    "rank": 124,
    "own": true,
@@ -745,7 +745,7 @@
   {
    "name": "Shark",
    "price": "36.6",
-   "on": true,
+   "on": false,
    "usd": 0.75,
    "rank": 125,
    "own": true,
@@ -755,7 +755,7 @@
   {
    "name": "Ghost Bunny",
    "price": "47.824",
-   "on": true,
+   "on": false,
    "usd": 0.98,
    "rank": 126,
    "own": true,
@@ -765,7 +765,7 @@
   {
    "name": "Ninja Monkey",
    "price": "54.168",
-   "on": true,
+   "on": false,
    "usd": 1.11,
    "rank": 127,
    "own": true,
@@ -774,9 +774,9 @@
   },
   {
    "name": "Cupid Dragon",
-   "price": "237.656",
+   "price": "239.12",
    "on": true,
-   "usd": 4.87,
+   "usd": 4.9,
    "rank": 130,
    "own": true,
    "hand": false,
@@ -815,7 +815,7 @@
   {
    "name": "Snow Monkey",
    "price": "101.016",
-   "on": true,
+   "on": false,
    "usd": 2.07,
    "rank": 137,
    "own": true,
@@ -824,9 +824,9 @@
   },
   {
    "name": "S'mores Raccoon",
-   "price": "46.848",
+   "price": "46.36",
    "on": true,
-   "usd": 0.96,
+   "usd": 0.95,
    "rank": 139,
    "own": true,
    "hand": false,
@@ -875,7 +875,7 @@
   {
    "name": "Silly Duck",
    "price": "48.8",
-   "on": true,
+   "on": false,
    "usd": 1,
    "rank": 149,
    "own": true,
@@ -945,7 +945,7 @@
   {
    "name": "Horse",
    "price": "24.4",
-   "on": true,
+   "on": false,
    "usd": 0.5,
    "rank": 162,
    "own": true,
@@ -955,7 +955,7 @@
   {
    "name": "Black Panther",
    "price": "75.152",
-   "on": true,
+   "on": false,
    "usd": 1.54,
    "rank": 163,
    "own": true,
@@ -974,9 +974,9 @@
   },
   {
    "name": "Blue Dog",
-   "price": "355.264",
+   "price": "355.752",
    "on": true,
-   "usd": 7.28,
+   "usd": 7.29,
    "rank": 166,
    "own": true,
    "hand": false,
@@ -995,7 +995,7 @@
   {
    "name": "Swan",
    "price": "53.192",
-   "on": true,
+   "on": false,
    "usd": 1.09,
    "rank": 168,
    "own": true,
@@ -1015,7 +1015,7 @@
   {
    "name": "Winged Horse",
    "price": "19.52",
-   "on": true,
+   "on": false,
    "usd": 0.4,
    "rank": 171,
    "own": true,
@@ -1024,9 +1024,9 @@
   },
   {
    "name": "Giraffe",
-   "price": "6870.552",
+   "price": "6865.184",
    "on": true,
-   "usd": 140.79,
+   "usd": 140.68,
    "rank": 172,
    "own": true,
    "hand": false,
@@ -1034,9 +1034,9 @@
   },
   {
    "name": "Meerkat",
-   "price": "113.216",
+   "price": "109.8",
    "on": true,
-   "usd": 2.32,
+   "usd": 2.25,
    "rank": 173,
    "own": true,
    "hand": false,
@@ -1075,7 +1075,7 @@
   {
    "name": "Monkey King",
    "price": "585.6",
-   "on": true,
+   "on": false,
    "usd": 12,
    "rank": 183,
    "own": true,
@@ -1085,7 +1085,7 @@
   {
    "name": "Solaris",
    "price": "48.312",
-   "on": true,
+   "on": false,
    "usd": 0.99,
    "rank": 184,
    "own": true,
@@ -1095,7 +1095,7 @@
   {
    "name": "Candy Hare",
    "price": "87.84",
-   "on": true,
+   "on": false,
    "usd": 1.8,
    "rank": 185,
    "own": true,
@@ -1135,7 +1135,7 @@
   {
    "name": "Halloween White Ghost Dragon",
    "price": "67.832",
-   "on": true,
+   "on": false,
    "usd": 1.39,
    "rank": 193,
    "own": true,
@@ -1145,7 +1145,7 @@
   {
    "name": "Hare",
    "price": "62.952",
-   "on": true,
+   "on": false,
    "usd": 1.29,
    "rank": 194,
    "own": true,
@@ -1155,7 +1155,7 @@
   {
    "name": "Hot Doggo",
    "price": "841.8",
-   "on": true,
+   "on": false,
    "usd": 17.25,
    "rank": 195,
    "own": true,
@@ -1163,9 +1163,19 @@
    "img": "/api/saved/pic?h=1182db08382e8bec6df201f2a1b0568b13dd26ab5c277ba72ab0733a831e23d8"
   },
   {
+   "name": "Super Age-Up Potion",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 196,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
    "name": "2D Kitty",
    "price": "126.392",
-   "on": true,
+   "on": false,
    "usd": 2.59,
    "rank": 199,
    "own": true,
@@ -1185,7 +1195,7 @@
   {
    "name": "Capricorn",
    "price": "30.256",
-   "on": true,
+   "on": false,
    "usd": 0.62,
    "rank": 204,
    "own": true,
@@ -1215,7 +1225,7 @@
   {
    "name": "Turkey",
    "price": "52.216",
-   "on": true,
+   "on": false,
    "usd": 1.07,
    "rank": 209,
    "own": true,
@@ -1225,7 +1235,7 @@
   {
    "name": "Happy Duckling",
    "price": "17.568",
-   "on": true,
+   "on": false,
    "usd": 0.36,
    "rank": 211,
    "own": true,
@@ -1245,7 +1255,7 @@
   {
    "name": "Puptune",
    "price": "22.936",
-   "on": true,
+   "on": false,
    "usd": 0.47,
    "rank": 213,
    "own": true,
@@ -1275,7 +1285,7 @@
   {
    "name": "Lynx",
    "price": "20.984",
-   "on": true,
+   "on": false,
    "usd": 0.43,
    "rank": 218,
    "own": true,
@@ -1285,7 +1295,7 @@
   {
    "name": "Nessie",
    "price": "157.136",
-   "on": true,
+   "on": false,
    "usd": 3.22,
    "rank": 219,
    "own": true,
@@ -1295,7 +1305,7 @@
   {
    "name": "Scarebear",
    "price": "28.304",
-   "on": true,
+   "on": false,
    "usd": 0.58,
    "rank": 220,
    "own": true,
@@ -1305,7 +1315,7 @@
   {
    "name": "Zombie Wolf",
    "price": "27.816",
-   "on": true,
+   "on": false,
    "usd": 0.57,
    "rank": 221,
    "own": true,
@@ -1315,7 +1325,7 @@
   {
    "name": "Lamb",
    "price": "63.928",
-   "on": true,
+   "on": false,
    "usd": 1.31,
    "rank": 224,
    "own": true,
@@ -1335,7 +1345,7 @@
   {
    "name": "Bush Elephant",
    "price": "280.112",
-   "on": true,
+   "on": false,
    "usd": 5.74,
    "rank": 229,
    "own": true,
@@ -1345,7 +1355,7 @@
   {
    "name": "Queen Bee",
    "price": "44.408",
-   "on": true,
+   "on": false,
    "usd": 0.91,
    "rank": 233,
    "own": true,
@@ -1355,7 +1365,7 @@
   {
    "name": "Ram",
    "price": "55.632",
-   "on": true,
+   "on": false,
    "usd": 1.14,
    "rank": 234,
    "own": true,
@@ -1365,7 +1375,7 @@
   {
    "name": "Jellyfish",
    "price": "339.648",
-   "on": true,
+   "on": false,
    "usd": 6.96,
    "rank": 237,
    "own": true,
@@ -1394,9 +1404,9 @@
   },
   {
    "name": "Tilcayo",
-   "price": "254.736",
+   "price": "255.224",
    "on": true,
-   "usd": 5.22,
+   "usd": 5.23,
    "rank": 260,
    "own": true,
    "hand": false,
