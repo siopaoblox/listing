@@ -1,6 +1,6 @@
 {
- "rev": 770,
- "saved": "2026-12-30T02:37:04.526Z",
+ "rev": 771,
+ "saved": "2026-12-30T02:37:07.391Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -504,22 +504,22 @@
   },
   {
    "name": "Peppermint Penguin",
-   "price": "584.136",
+   "price": "450",
    "on": true,
-   "usd": 11.97,
+   "usd": 0,
    "rank": 79,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4eec44ebc9836f24c8d2dfb4c9cb72f263cbf66498406e15fb3eab28d66b4d2e"
   },
   {
    "name": "Kitty Bat",
-   "price": "19.52",
+   "price": "20",
    "on": true,
-   "usd": 0.4,
+   "usd": 0,
    "rank": 80,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d1ac5e4a9f4fd5e05b38b160ef59ac30e99f90462c94cb0feabd32f6f47a1eba"
   },
   {
