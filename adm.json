@@ -1,6 +1,6 @@
 {
- "rev": 814,
- "saved": "2026-12-30T02:40:47.605Z",
+ "rev": 815,
+ "saved": "2026-12-30T02:40:50.250Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1164,22 +1164,22 @@
   },
   {
    "name": "Owlbear",
-   "price": "92.72",
+   "price": "40",
    "on": true,
-   "usd": 1.9,
+   "usd": 0,
    "rank": 202,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e9d2a653ae0d4012d2381cf0725f836fd2252c707a2a4778f1aa4dd3ad20f3d8"
   },
   {
    "name": "Capricorn",
-   "price": "30.256",
+   "price": "10",
    "on": true,
-   "usd": 0.62,
+   "usd": 0,
    "rank": 204,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4b35487a3cd8c5095f289c143ee0f7512fb53a1b79b864c450675b9423b6ccd3"
   },
   {
