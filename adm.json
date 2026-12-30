@@ -1,6 +1,6 @@
 {
- "rev": 794,
- "saved": "2026-12-30T02:39:03.974Z",
+ "rev": 795,
+ "saved": "2026-12-30T02:39:41.261Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -934,22 +934,22 @@
   },
   {
    "name": "Horse",
-   "price": "24.4",
+   "price": "10",
    "on": true,
-   "usd": 0.5,
+   "usd": 0,
    "rank": 162,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=6f7a59d0d355d0414a867cbe8c32b9d3c9aee4fb502aef9c0f455221e231866d"
   },
   {
    "name": "Black Panther",
-   "price": "75.152",
+   "price": "30",
    "on": true,
-   "usd": 1.54,
+   "usd": 0,
    "rank": 163,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=989facb38ec693e332f6f2ee54160092cc07ab6c1380b776a4123b62a26f5073"
   },
   {
