@@ -1,6 +1,6 @@
 {
- "rev": 812,
- "saved": "2026-12-30T02:40:40.054Z",
+ "rev": 813,
+ "saved": "2026-12-30T02:40:44.563Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1194,32 +1194,32 @@
   },
   {
    "name": "Rose Dragon",
-   "price": "144.448",
+   "price": "7",
    "on": true,
-   "usd": 2.96,
+   "usd": 0,
    "rank": 208,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=340096dc93f1e70d1ee4105a1256ec5ab04e481059588987efe20136322aeb53"
   },
   {
    "name": "Turkey",
-   "price": "52.216",
+   "price": "20",
    "on": true,
-   "usd": 1.07,
+   "usd": 0,
    "rank": 209,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9cf1467a21f8fa40feffaa395d7e24bb90d2e56b049ddd6830467a967c832dd0"
   },
   {
    "name": "Happy Duckling",
-   "price": "17.568",
+   "price": "10",
    "on": true,
-   "usd": 0.36,
+   "usd": 0,
    "rank": 211,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c482ba9e98ae20bf9eb4d60faee7a880893f86f9ab81b1a3af4e2b8eeba888bf"
   },
   {
