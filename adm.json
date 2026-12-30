@@ -1,6 +1,6 @@
 {
- "rev": 729,
- "saved": "2026-12-30T00:03:11.401Z",
+ "rev": 730,
+ "saved": "2026-12-30T00:03:14.420Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -335,7 +335,7 @@
   {
    "name": "Kitsune",
    "price": "28.304",
-   "on": false,
+   "on": true,
    "usd": 0.58,
    "rank": 55,
    "own": true,
@@ -355,7 +355,7 @@
   {
    "name": "Snow Owl",
    "price": "23.424",
-   "on": false,
+   "on": true,
    "usd": 0.48,
    "rank": 57,
    "own": true,
