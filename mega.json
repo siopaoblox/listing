@@ -1,6 +1,6 @@
 {
- "rev": 20,
- "saved": "2026-12-30T02:32:04.862Z",
+ "rev": 21,
+ "saved": "2026-12-30T02:32:07.558Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -104,12 +104,12 @@
   },
   {
    "name": "Pupcake",
-   "price": "351",
+   "price": "150",
    "on": true,
-   "usd": 7.2,
+   "usd": 0,
    "rank": 50,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=36bf6c76afcc4d05ec121b4a28f9ab6c0a7c59882ad80717ce4535050d957410"
   },
   {
