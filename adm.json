@@ -1,6 +1,6 @@
 {
- "rev": 783,
- "saved": "2026-12-30T02:38:13.940Z",
+ "rev": 784,
+ "saved": "2026-12-30T02:38:16.540Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -564,17 +564,17 @@
   },
   {
    "name": "Dalmatian",
-   "price": "1150.704",
+   "price": "900",
    "on": true,
-   "usd": 23.58,
+   "usd": 0,
    "rank": 89,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=0de2bfc1bdc03032caaf47c7a58bdeaf515eb3f7002a9c99b7205f03cd9b2a5e"
   },
   {
    "name": "Matcha Cat",
-   "price": "1",
+   "price": "100",
    "on": true,
    "usd": 0,
    "rank": 90,
