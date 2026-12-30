@@ -1,6 +1,6 @@
 {
- "rev": 826,
- "saved": "2026-12-30T02:41:29.705Z",
+ "rev": 827,
+ "saved": "2026-12-30T02:41:34.159Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1374,22 +1374,22 @@
   },
   {
    "name": "Strawberry Penguin",
-   "price": "121.512",
+   "price": "100",
    "on": true,
-   "usd": 2.49,
+   "usd": 0,
    "rank": 259,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c68a3a95ef2fe7fbf03547fcacb40cc04f7c228666b9dead3e3180d527ec0868"
   },
   {
    "name": "Tilcayo",
-   "price": "255.224",
+   "price": "150",
    "on": true,
-   "usd": 5.23,
+   "usd": 0,
    "rank": 260,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9297bc91935a7c5f1c6002171420a044e83d27365047af8497ef406f3256c117"
   }
  ],
