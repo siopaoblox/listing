@@ -1,6 +1,6 @@
 {
- "rev": 15,
- "saved": "2026-12-30T02:31:48.256Z",
+ "rev": 16,
+ "saved": "2026-12-30T02:31:52.134Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -124,12 +124,12 @@
   },
   {
    "name": "Bunny Swirl",
-   "price": "419",
+   "price": "2",
    "on": true,
-   "usd": 8.59,
+   "usd": 0,
    "rank": 52,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d15077f494394ea13338f0dd014ea1fa6e01ef6d45577a3310a420ab77aa2fa2"
   },
   {
