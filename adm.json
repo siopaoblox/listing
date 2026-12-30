@@ -1,6 +1,6 @@
 {
- "rev": 728,
- "saved": "2026-12-30T00:03:05.652Z",
+ "rev": 729,
+ "saved": "2026-12-30T00:03:11.401Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -315,7 +315,7 @@
   {
    "name": "T-Rex",
    "price": "40.016",
-   "on": false,
+   "on": true,
    "usd": 0.82,
    "rank": 53,
    "own": true,
