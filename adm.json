@@ -1,6 +1,6 @@
 {
- "rev": 742,
- "saved": "2026-12-30T00:04:02.827Z",
+ "rev": 743,
+ "saved": "2026-12-30T00:04:29.438Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1161,16 +1161,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=1182db08382e8bec6df201f2a1b0568b13dd26ab5c277ba72ab0733a831e23d8"
-  },
-  {
-   "name": "Super Age-Up Potion",
-   "price": "",
-   "on": true,
-   "usd": 0,
-   "rank": 196,
-   "own": false,
-   "hand": false,
-   "img": ""
   },
   {
    "name": "2D Kitty",
