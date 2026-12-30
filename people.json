@@ -1,0 +1,10 @@
+{
+ "people": [
+  {
+   "id": "u1",
+   "name": "Daniel",
+   "salt": "8a3c08ef297843eaefe2cdf38c403a97",
+   "hash": "3c2b29b7c82c0bdbd5f5d8f0fa28385f897c5e0304d6409af98106c8675ace14"
+  }
+ ]
+}

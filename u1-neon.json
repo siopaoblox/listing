@@ -1,0 +1,87 @@
+{
+ "rev": 4,
+ "saved": "2026-12-29T18:51:03.538Z",
+ "items": [
+  {
+   "name": "Strawberry Hatchlings",
+   "price": "500",
+   "on": true,
+   "usd": 0,
+   "rank": 5,
+   "own": true,
+   "hand": true,
+   "img": "/api/saved/pic?h=dc2d6e2129e751c1a24d1e8356156c4ec36a8b394ab9d24431fd9cc7df28b79e"
+  },
+  {
+   "name": "Unicorn",
+   "price": "100",
+   "on": true,
+   "usd": 0,
+   "rank": 6,
+   "own": true,
+   "hand": true,
+   "img": "/api/saved/pic?h=0f2c114565faabc72afca76d55f90070eb3c9e5067f3c75688c3c8b3acf4e4ac"
+  },
+  {
+   "name": "Turtle",
+   "price": "973",
+   "on": true,
+   "usd": 19.95,
+   "rank": 14,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=227bfad1dba3bd37ad3699f7afe09950362c9ec989f721e47b3266c36e3d6a08"
+  },
+  {
+   "name": "Strawberry Shortcake Bat Dragon",
+   "price": "1949",
+   "on": true,
+   "usd": 39.95,
+   "rank": 15,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=9a5dec424508fb281e1c618bcdcea86994742609875893d3ded8f69bbedaa780"
+  },
+  {
+   "name": "Kangaroo",
+   "price": "802",
+   "on": true,
+   "usd": 16.44,
+   "rank": 18,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=52d1302c83f5ac64bf0604f208af31551bd0187ab31b7022d0d246fedc0b393c"
+  },
+  {
+   "name": "Cow",
+   "price": "1512",
+   "on": true,
+   "usd": 30.99,
+   "rank": 19,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=d907fb78ecc5395d483da25088f275cc5b492680be671d37b754e821ca5774bd"
+  },
+  {
+   "name": "Candicorn",
+   "price": "926",
+   "on": true,
+   "usd": 18.99,
+   "rank": 24,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=e0a349e4b202a73f26d34d38c99d70d35edf1763930cd166ef1ab73f8de08538"
+  },
+  {
+   "name": "Munchkin Cat",
+   "price": "780",
+   "on": true,
+   "usd": 15.99,
+   "rank": 51,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=a5c5b950680884db03e6efc2a220d308153832ae82cae3d49fea4f67adbcdb7d"
+  }
+ ],
+ "mine": ""
+}
