@@ -1,6 +1,6 @@
 {
- "rev": 760,
- "saved": "2026-12-30T02:35:09.196Z",
+ "rev": 761,
+ "saved": "2026-12-30T02:35:12.336Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -384,32 +384,32 @@
   },
   {
    "name": "Sushi Penguin",
-   "price": "36.112",
+   "price": "10",
    "on": true,
-   "usd": 0.74,
+   "usd": 0,
    "rank": 61,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ef334c4b9bd6f07c684a2a9ffb16760e245e08ee96878c695ae6da026e56c2fe"
   },
   {
    "name": "Flash Weasel",
-   "price": "43.92",
+   "price": "20",
    "on": true,
-   "usd": 0.9,
+   "usd": 0,
    "rank": 63,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9c08f35f401d1f1c95fd9f7e219b9e389f67e49829dedca1d712ee5296cd589a"
   },
   {
    "name": "Copycat",
-   "price": "123.464",
+   "price": "70",
    "on": true,
-   "usd": 2.53,
+   "usd": 0,
    "rank": 64,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=22e607b1288628aa52ac4072f45141a14082fd1016350de9965710a2dc703a37"
   },
   {
