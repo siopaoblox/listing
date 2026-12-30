@@ -1,6 +1,6 @@
 {
- "rev": 822,
- "saved": "2026-12-30T02:41:17.928Z",
+ "rev": 823,
+ "saved": "2026-12-30T02:41:20.965Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1314,22 +1314,22 @@
   },
   {
    "name": "Llama",
-   "price": "69.296",
+   "price": "20",
    "on": true,
-   "usd": 1.42,
+   "usd": 0,
    "rank": 225,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ccdec75edd2361a7500371572ff4c917f21cffc7200a03d489c10a4ba4e64237"
   },
   {
    "name": "Bush Elephant",
-   "price": "280.112",
+   "price": "20",
    "on": true,
-   "usd": 5.74,
+   "usd": 0,
    "rank": 229,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=285dd910ec689f7ec3c1f390e8819efeb16fe1c5a7c141b51218f9414bb8556b"
   },
   {
