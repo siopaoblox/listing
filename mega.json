@@ -1,6 +1,6 @@
 {
- "rev": 21,
- "saved": "2026-12-30T02:32:07.558Z",
+ "rev": 22,
+ "saved": "2026-12-30T02:32:10.078Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -94,12 +94,12 @@
   },
   {
    "name": "Mochi Meow",
-   "price": "191",
+   "price": "100",
    "on": true,
-   "usd": 3.93,
+   "usd": 0,
    "rank": 45,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8f4c6941267f1f5c8e43b109595a0c9e4d235f6c2f6f92f58e5dd7ae27bbf582"
   },
   {
