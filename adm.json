@@ -1,6 +1,6 @@
 {
- "rev": 766,
- "saved": "2026-12-30T02:36:27.150Z",
+ "rev": 767,
+ "saved": "2026-12-30T02:36:30.013Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -424,32 +424,32 @@
   },
   {
    "name": "Panda",
-   "price": "34.648",
+   "price": "10",
    "on": true,
-   "usd": 0.71,
+   "usd": 0,
    "rank": 68,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dd60887526d38dda69fb862628c2e63d5dc0951a318b968bd4344f548baad3f2"
   },
   {
    "name": "Crocodile",
-   "price": "290.36",
+   "price": "200",
    "on": true,
-   "usd": 5.95,
+   "usd": 0,
    "rank": 69,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2fea0111b014d064ff0b80d089e59f1d851cb7a9c353d5054f2b27df430f8f65"
   },
   {
    "name": "Evil Unicorn",
-   "price": "1853.912",
+   "price": "1500",
    "on": true,
-   "usd": 37.99,
+   "usd": 0,
    "rank": 70,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e1de225f51a3c5eb0bcc7ef3c282bebe48ce3659bd8ef47a9422334803bd8e60"
   },
   {
