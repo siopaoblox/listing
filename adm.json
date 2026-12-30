@@ -1,6 +1,6 @@
 {
- "rev": 799,
- "saved": "2026-12-30T02:39:58.275Z",
+ "rev": 800,
+ "saved": "2026-12-30T02:40:01.129Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -854,32 +854,32 @@
   },
   {
    "name": "Midnight Dragon",
-   "price": "162.016",
+   "price": "100",
    "on": true,
-   "usd": 3.32,
+   "usd": 0,
    "rank": 147,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=b4fa2811bc02c58e4040727741248420179fb03d7cc775fb86ed2823a46f696f"
   },
   {
    "name": "Silly Duck",
-   "price": "48.8",
+   "price": "20",
    "on": true,
-   "usd": 1,
+   "usd": 0,
    "rank": 149,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f9353188c0a7e4b9de75d0fc7fdf5eac7d325863c809d8dd6882ecd625297a77"
   },
   {
    "name": "Border Collie",
-   "price": "352.336",
+   "price": "200",
    "on": true,
-   "usd": 7.22,
+   "usd": 0,
    "rank": 151,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d3c5c68d76b2dc6b7a173c77024cc1f1c4fbb94c7293821dba9cd9d3033a628f"
   },
   {
