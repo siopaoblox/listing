@@ -1,6 +1,6 @@
 {
- "rev": 745,
- "saved": "2026-12-30T02:34:13.724Z",
+ "rev": 746,
+ "saved": "2026-12-30T02:34:16.815Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -54,22 +54,22 @@
   },
   {
    "name": "Turtle",
-   "price": "509.96",
+   "price": "400",
    "on": true,
-   "usd": 10.45,
+   "usd": 0,
    "rank": 14,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=227bfad1dba3bd37ad3699f7afe09950362c9ec989f721e47b3266c36e3d6a08"
   },
   {
    "name": "Strawberry Shortcake Bat Dragon",
-   "price": "805.2",
+   "price": "700",
    "on": true,
-   "usd": 16.5,
+   "usd": 0,
    "rank": 15,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9a5dec424508fb281e1c618bcdcea86994742609875893d3ded8f69bbedaa780"
   },
   {
