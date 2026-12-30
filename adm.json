@@ -1,6 +1,6 @@
 {
- "rev": 737,
- "saved": "2026-12-30T00:03:40.274Z",
+ "rev": 738,
+ "saved": "2026-12-30T00:03:43.145Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -995,7 +995,7 @@
   {
    "name": "Swan",
    "price": "53.192",
-   "on": false,
+   "on": true,
    "usd": 1.09,
    "rank": 168,
    "own": true,
@@ -1015,7 +1015,7 @@
   {
    "name": "Winged Horse",
    "price": "19.52",
-   "on": false,
+   "on": true,
    "usd": 0.4,
    "rank": 171,
    "own": true,
