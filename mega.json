@@ -1,6 +1,6 @@
 {
- "rev": 4,
- "saved": "2026-12-30T02:21:28.272Z",
+ "rev": 5,
+ "saved": "2026-12-30T02:21:31.002Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -21,6 +21,16 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=0f2c114565faabc72afca76d55f90070eb3c9e5067f3c75688c3c8b3acf4e4ac"
+  },
+  {
+   "name": "Alicorn",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 8,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=6599fc271b310628443a5adb1b13a8e58b2aa2caf921bcd6827248ac43c4e010"
   },
   {
    "name": "Dango Penguins",
@@ -74,9 +84,9 @@
   },
   {
    "name": "Dragon",
-   "price": "",
+   "price": "192",
    "on": true,
-   "usd": 0,
+   "usd": 3.94,
    "rank": 28,
    "own": true,
    "hand": false,
