@@ -1,6 +1,6 @@
 {
- "rev": 784,
- "saved": "2026-12-30T02:38:16.540Z",
+ "rev": 785,
+ "saved": "2026-12-30T02:38:22.628Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -704,22 +704,22 @@
   },
   {
    "name": "Sugar Glider",
-   "price": "694.912",
+   "price": "500",
    "on": true,
-   "usd": 14.24,
+   "usd": 0,
    "rank": 118,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7c875205559a1e86d863b166a0c46e2a97379403d7eb68a010c8d35102fb89ad"
   },
   {
    "name": "Arctic Dusk Dragon",
-   "price": "99.552",
+   "price": "60",
    "on": true,
-   "usd": 2.04,
+   "usd": 0,
    "rank": 120,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a3183574f724666dc854ab400f07047ea05f65211b9b8e72d06d11c0f0308e00"
   },
   {
