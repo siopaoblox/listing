@@ -1,6 +1,6 @@
 {
- "rev": 741,
- "saved": "2026-12-30T00:03:59.988Z",
+ "rev": 742,
+ "saved": "2026-12-30T00:04:02.827Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1325,7 +1325,7 @@
   {
    "name": "Lamb",
    "price": "63.928",
-   "on": false,
+   "on": true,
    "usd": 1.31,
    "rank": 224,
    "own": true,
@@ -1345,7 +1345,7 @@
   {
    "name": "Bush Elephant",
    "price": "280.112",
-   "on": false,
+   "on": true,
    "usd": 5.74,
    "rank": 229,
    "own": true,
@@ -1355,7 +1355,7 @@
   {
    "name": "Queen Bee",
    "price": "44.408",
-   "on": false,
+   "on": true,
    "usd": 0.91,
    "rank": 233,
    "own": true,
@@ -1365,7 +1365,7 @@
   {
    "name": "Ram",
    "price": "55.632",
-   "on": false,
+   "on": true,
    "usd": 1.14,
    "rank": 234,
    "own": true,
