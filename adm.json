@@ -1,6 +1,6 @@
 {
- "rev": 802,
- "saved": "2026-12-30T02:40:06.957Z",
+ "rev": 803,
+ "saved": "2026-12-30T02:40:11.493Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1004,7 +1004,7 @@
   },
   {
    "name": "Winged Horse",
-   "price": "1",
+   "price": "10",
    "on": true,
    "usd": 0,
    "rank": 171,
@@ -1014,12 +1014,12 @@
   },
   {
    "name": "Giraffe",
-   "price": "6865.184",
+   "price": "5000",
    "on": true,
-   "usd": 140.68,
+   "usd": 0,
    "rank": 172,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5a592ded824f885750c7f71b6c6b71d31321b4a4448becd6b4fa9c7d69a4201e"
   },
   {
