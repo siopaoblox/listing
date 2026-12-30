@@ -1,6 +1,6 @@
 {
- "rev": 733,
- "saved": "2026-12-30T00:03:23.046Z",
+ "rev": 734,
+ "saved": "2026-12-30T00:03:31.464Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -625,7 +625,7 @@
   {
    "name": "Chocolate Dutch Guinea Pig",
    "price": "42.456",
-   "on": false,
+   "on": true,
    "usd": 0.87,
    "rank": 102,
    "own": true,
@@ -675,7 +675,7 @@
   {
    "name": "Axolotl",
    "price": "33.672",
-   "on": false,
+   "on": true,
    "usd": 0.69,
    "rank": 111,
    "own": true,
@@ -695,7 +695,7 @@
   {
    "name": "Strawberry Shortcake Ducky",
    "price": "19.032",
-   "on": false,
+   "on": true,
    "usd": 0.39,
    "rank": 117,
    "own": true,
@@ -735,7 +735,7 @@
   {
    "name": "Pupcicle",
    "price": "16.592",
-   "on": false,
+   "on": true,
    "usd": 0.34,
    "rank": 124,
    "own": true,
@@ -745,7 +745,7 @@
   {
    "name": "Shark",
    "price": "36.6",
-   "on": false,
+   "on": true,
    "usd": 0.75,
    "rank": 125,
    "own": true,
@@ -755,7 +755,7 @@
   {
    "name": "Ghost Bunny",
    "price": "47.824",
-   "on": false,
+   "on": true,
    "usd": 0.98,
    "rank": 126,
    "own": true,
@@ -765,7 +765,7 @@
   {
    "name": "Ninja Monkey",
    "price": "54.168",
-   "on": false,
+   "on": true,
    "usd": 1.11,
    "rank": 127,
    "own": true,
