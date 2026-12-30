@@ -1,6 +1,6 @@
 {
- "rev": 780,
- "saved": "2026-12-30T02:37:55.196Z",
+ "rev": 781,
+ "saved": "2026-12-30T02:37:57.716Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -614,12 +614,12 @@
   },
   {
    "name": "Alley Cat",
-   "price": "95.16",
+   "price": "40",
    "on": true,
-   "usd": 1.95,
+   "usd": 0,
    "rank": 98,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=596fa6f178233ac93a1c52e036926bbd70caa62704d16269719ecc1ba37476a7"
   },
   {
