@@ -1,6 +1,6 @@
 {
- "rev": 821,
- "saved": "2026-12-30T02:41:10.194Z",
+ "rev": 822,
+ "saved": "2026-12-30T02:41:17.928Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1284,7 +1284,7 @@
   },
   {
    "name": "Scarebear",
-   "price": "20",
+   "price": "10",
    "on": true,
    "usd": 0,
    "rank": 220,
@@ -1294,22 +1294,22 @@
   },
   {
    "name": "Zombie Wolf",
-   "price": "27.816",
+   "price": "10",
    "on": true,
-   "usd": 0.57,
+   "usd": 0,
    "rank": 221,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8f6aa14703058ad8669fae045f56dd6bc0b05d4659d2d9cbe9fb873d089995e3"
   },
   {
    "name": "Lamb",
-   "price": "63.928",
+   "price": "20",
    "on": true,
-   "usd": 1.31,
+   "usd": 0,
    "rank": 224,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fbc2d565828789049f37153351896776108e384b0acca24ee4541228fc9e5130"
   },
   {
