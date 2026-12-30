@@ -1,6 +1,6 @@
 {
- "rev": 13,
- "saved": "2026-12-30T02:31:37.801Z",
+ "rev": 14,
+ "saved": "2026-12-30T02:31:45.855Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -64,12 +64,12 @@
   },
   {
    "name": "Candicorn",
-   "price": "3122",
+   "price": "2000",
    "on": true,
-   "usd": 63.98,
+   "usd": 0,
    "rank": 24,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e0a349e4b202a73f26d34d38c99d70d35edf1763930cd166ef1ab73f8de08538"
   },
   {
