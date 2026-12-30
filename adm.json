@@ -1,6 +1,6 @@
 {
- "rev": 774,
- "saved": "2026-12-30T02:37:37.190Z",
+ "rev": 775,
+ "saved": "2026-12-30T02:37:39.989Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -554,12 +554,12 @@
   },
   {
    "name": "Vampire Dragon",
-   "price": "217.648",
+   "price": "150",
    "on": true,
-   "usd": 4.46,
+   "usd": 0,
    "rank": 88,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=da0afca9d945ae6a34694d34aa90ae6b5fe31c25af197edc9725a194a3a9b2bf"
   },
   {
@@ -694,12 +694,12 @@
   },
   {
    "name": "Strawberry Shortcake Ducky",
-   "price": "19.032",
+   "price": "10",
    "on": true,
-   "usd": 0.39,
+   "usd": 0,
    "rank": 117,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e108899ed4fd616380402861fa7e218a715611a1f67fe119f1aaedb152cb0f14"
   },
   {
