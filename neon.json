@@ -1,6 +1,6 @@
 {
- "rev": 5,
- "saved": "2026-12-30T02:21:33.167Z",
+ "rev": 6,
+ "saved": "2026-12-30T02:21:37.592Z",
  "items": [
   {
    "name": "Strawberry Hatchlings",
@@ -43,6 +43,16 @@
    "img": "/api/saved/pic?h=9a5dec424508fb281e1c618bcdcea86994742609875893d3ded8f69bbedaa780"
   },
   {
+   "name": "Frost Fury",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 17,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=7fd6ac0e485169d26889ba7176757ea0221f70eec7bb053f50f36294d1474edf"
+  },
+  {
    "name": "Kangaroo",
    "price": "802",
    "on": true,
@@ -64,9 +74,9 @@
   },
   {
    "name": "Aurelicorn",
-   "price": "",
+   "price": "976",
    "on": true,
-   "usd": 0,
+   "usd": 20,
    "rank": 20,
    "own": true,
    "hand": false,
