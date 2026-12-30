@@ -1,6 +1,6 @@
 {
- "rev": 782,
- "saved": "2026-12-30T02:38:04.363Z",
+ "rev": 783,
+ "saved": "2026-12-30T02:38:13.940Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -574,32 +574,32 @@
   },
   {
    "name": "Matcha Cat",
-   "price": "157.136",
+   "price": "1",
    "on": true,
-   "usd": 3.22,
+   "usd": 0,
    "rank": 90,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fff8d4e3bae4767dca4c776ec6fa800a7e980add0a88bae31055ff78e7e59d17"
   },
   {
    "name": "Shark Puppy",
-   "price": "301.584",
+   "price": "200",
    "on": true,
-   "usd": 6.18,
+   "usd": 0,
    "rank": 91,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e6c57dad8ed445ccaed774bdbfd3a26e62fbd02f753ab477e540f42f01017342"
   },
   {
    "name": "Owl",
-   "price": "3644.872",
+   "price": "3000",
    "on": true,
-   "usd": 74.69,
+   "usd": 0,
    "rank": 93,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=639c191e93d358d4d4825f69971a8b7e5dc31ef960021d422a10b84874ca11f4"
   },
   {
