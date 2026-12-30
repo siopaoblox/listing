@@ -1,6 +1,6 @@
 {
- "rev": 8,
- "saved": "2026-12-30T02:28:14.328Z",
+ "rev": 9,
+ "saved": "2026-12-30T02:28:20.449Z",
  "items": [
   {
    "name": "Strawberry Hatchlings",
@@ -14,12 +14,12 @@
   },
   {
    "name": "Unicorn",
-   "price": "161",
+   "price": "100",
    "on": true,
-   "usd": 3.3,
+   "usd": 0,
    "rank": 6,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=0f2c114565faabc72afca76d55f90070eb3c9e5067f3c75688c3c8b3acf4e4ac"
   },
   {
