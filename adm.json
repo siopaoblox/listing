@@ -1,6 +1,6 @@
 {
- "rev": 730,
- "saved": "2026-12-30T00:03:14.420Z",
+ "rev": 731,
+ "saved": "2026-12-30T00:03:17.367Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -365,7 +365,7 @@
   {
    "name": "Dodo",
    "price": "43.432",
-   "on": false,
+   "on": true,
    "usd": 0.89,
    "rank": 59,
    "own": true,
@@ -385,7 +385,7 @@
   {
    "name": "Sushi Penguin",
    "price": "36.112",
-   "on": false,
+   "on": true,
    "usd": 0.74,
    "rank": 61,
    "own": true,
