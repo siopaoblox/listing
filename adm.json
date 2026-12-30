@@ -1,6 +1,6 @@
 {
- "rev": 824,
- "saved": "2026-12-30T02:41:23.958Z",
+ "rev": 825,
+ "saved": "2026-12-30T02:41:26.921Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1354,12 +1354,12 @@
   },
   {
    "name": "Jellyfish",
-   "price": "339.648",
+   "price": "250",
    "on": true,
-   "usd": 6.96,
+   "usd": 0,
    "rank": 237,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=faa7ab3ff38bb746b8e43f6c36c1b94e5fc79dd67f0ef28c1af76a47ed5a8ed3"
   },
   {
