@@ -1,6 +1,6 @@
 {
- "rev": 740,
- "saved": "2026-12-30T00:03:51.176Z",
+ "rev": 741,
+ "saved": "2026-12-30T00:03:59.988Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1225,7 +1225,7 @@
   {
    "name": "Turkey",
    "price": "52.216",
-   "on": false,
+   "on": true,
    "usd": 1.07,
    "rank": 209,
    "own": true,
@@ -1235,7 +1235,7 @@
   {
    "name": "Happy Duckling",
    "price": "17.568",
-   "on": false,
+   "on": true,
    "usd": 0.36,
    "rank": 211,
    "own": true,
@@ -1255,7 +1255,7 @@
   {
    "name": "Puptune",
    "price": "22.936",
-   "on": false,
+   "on": true,
    "usd": 0.47,
    "rank": 213,
    "own": true,
@@ -1285,7 +1285,7 @@
   {
    "name": "Lynx",
    "price": "20.984",
-   "on": false,
+   "on": true,
    "usd": 0.43,
    "rank": 218,
    "own": true,
@@ -1295,7 +1295,7 @@
   {
    "name": "Nessie",
    "price": "157.136",
-   "on": false,
+   "on": true,
    "usd": 3.22,
    "rank": 219,
    "own": true,
@@ -1305,7 +1305,7 @@
   {
    "name": "Scarebear",
    "price": "28.304",
-   "on": false,
+   "on": true,
    "usd": 0.58,
    "rank": 220,
    "own": true,
@@ -1315,7 +1315,7 @@
   {
    "name": "Zombie Wolf",
    "price": "27.816",
-   "on": false,
+   "on": true,
    "usd": 0.57,
    "rank": 221,
    "own": true,
@@ -1375,7 +1375,7 @@
   {
    "name": "Jellyfish",
    "price": "339.648",
-   "on": false,
+   "on": true,
    "usd": 6.96,
    "rank": 237,
    "own": true,
