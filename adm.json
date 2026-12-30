@@ -1,6 +1,6 @@
 {
- "rev": 732,
- "saved": "2026-12-30T00:03:20.276Z",
+ "rev": 733,
+ "saved": "2026-12-30T00:03:23.046Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -545,7 +545,7 @@
   {
    "name": "Skele-Rex",
    "price": "57.096",
-   "on": false,
+   "on": true,
    "usd": 1.17,
    "rank": 84,
    "own": true,
