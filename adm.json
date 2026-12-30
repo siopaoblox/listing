@@ -1,6 +1,6 @@
 {
- "rev": 816,
- "saved": "2026-12-30T02:40:54.622Z",
+ "rev": 817,
+ "saved": "2026-12-30T02:40:57.207Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1154,7 +1154,7 @@
   },
   {
    "name": "2D Kitty",
-   "price": "6",
+   "price": "60",
    "on": true,
    "usd": 0,
    "rank": 199,
