@@ -1,6 +1,6 @@
 {
- "rev": 787,
- "saved": "2026-12-30T02:38:35.891Z",
+ "rev": 788,
+ "saved": "2026-12-30T02:38:45.522Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -744,42 +744,42 @@
   },
   {
    "name": "Ghost Bunny",
-   "price": "47.824",
+   "price": "20",
    "on": true,
-   "usd": 0.98,
+   "usd": 0,
    "rank": 126,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=b6ababfc4b031e034be524c13e191b70678ea5401433f435651df5b9750fac08"
   },
   {
    "name": "Ninja Monkey",
-   "price": "54.168",
+   "price": "20",
    "on": true,
-   "usd": 1.11,
+   "usd": 0,
    "rank": 127,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a094ac1d706e307fcb59be4ca612ebf176a9b1d9dbf9beba4be4a81b2bc55d23"
   },
   {
    "name": "Cupid Dragon",
-   "price": "239.12",
+   "price": "150",
    "on": true,
-   "usd": 4.9,
+   "usd": 0,
    "rank": 130,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=bd16d559f40b0c2232207da5267f3351201b19a58099b914fe59f216dfa114c9"
   },
   {
    "name": "Lava Dragon",
-   "price": "97.6",
+   "price": "5",
    "on": true,
-   "usd": 2,
+   "usd": 0,
    "rank": 131,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8577cdd4b1792a75dab797326bb9811d4b89e781b344621b0dd686d463b22816"
   },
   {
