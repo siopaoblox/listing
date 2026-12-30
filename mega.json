@@ -1,6 +1,6 @@
 {
- "rev": 24,
- "saved": "2026-12-30T02:32:14.866Z",
+ "rev": 25,
+ "saved": "2026-12-30T02:32:19.748Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -144,12 +144,12 @@
   },
   {
    "name": "Chocolate Dutch Guinea Pig",
-   "price": "668",
+   "price": "250",
    "on": true,
-   "usd": 13.7,
+   "usd": 0,
    "rank": 101,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=b305bf4ec6481c28edc9a4873455cdcdb4de5d9074087c73a812407f0cc2928e"
   }
  ],
