@@ -1,6 +1,6 @@
 {
- "rev": 739,
- "saved": "2026-12-30T00:03:48.220Z",
+ "rev": 740,
+ "saved": "2026-12-30T00:03:51.176Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1135,7 +1135,7 @@
   {
    "name": "Halloween White Ghost Dragon",
    "price": "67.832",
-   "on": false,
+   "on": true,
    "usd": 1.39,
    "rank": 193,
    "own": true,
@@ -1145,7 +1145,7 @@
   {
    "name": "Hare",
    "price": "62.952",
-   "on": false,
+   "on": true,
    "usd": 1.29,
    "rank": 194,
    "own": true,
@@ -1175,7 +1175,7 @@
   {
    "name": "2D Kitty",
    "price": "126.392",
-   "on": false,
+   "on": true,
    "usd": 2.59,
    "rank": 199,
    "own": true,
