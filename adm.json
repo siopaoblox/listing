@@ -1,6 +1,6 @@
 {
- "rev": 731,
- "saved": "2026-12-30T00:03:17.367Z",
+ "rev": 732,
+ "saved": "2026-12-30T00:03:20.276Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -485,7 +485,7 @@
   {
    "name": "Burger Bear",
    "price": "45.872",
-   "on": false,
+   "on": true,
    "usd": 0.94,
    "rank": 77,
    "own": true,
@@ -515,7 +515,7 @@
   {
    "name": "Kitty Bat",
    "price": "19.52",
-   "on": false,
+   "on": true,
    "usd": 0.4,
    "rank": 80,
    "own": true,
