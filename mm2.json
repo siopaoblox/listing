@@ -1,6 +1,6 @@
 {
- "rev": 141,
- "saved": "2026-12-29T22:44:47.791Z",
+ "rev": 142,
+ "saved": "2026-12-30T02:44:01.720Z",
  "items": [
   {
    "name": "Icewing (2018)",
@@ -584,12 +584,12 @@
   },
   {
    "name": "Pixel",
-   "price": "29.768",
+   "price": "15",
    "on": true,
-   "usd": 0.61,
+   "usd": 0,
    "rank": 70,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2baa75fdffd2c9711eed0acfa0abd2abe8852fabd2b8fe64890bef86344de620"
   },
   {
