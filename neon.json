@@ -1,6 +1,6 @@
 {
- "rev": 13,
- "saved": "2026-12-30T02:30:27.079Z",
+ "rev": 14,
+ "saved": "2026-12-30T02:30:32.702Z",
  "items": [
   {
    "name": "Strawberry Hatchlings",
@@ -54,12 +54,12 @@
   },
   {
    "name": "Kangaroo",
-   "price": "780",
+   "price": "500",
    "on": true,
-   "usd": 15.99,
+   "usd": 0,
    "rank": 18,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=52d1302c83f5ac64bf0604f208af31551bd0187ab31b7022d0d246fedc0b393c"
   },
   {
