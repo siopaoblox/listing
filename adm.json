@@ -1,6 +1,6 @@
 {
- "rev": 820,
- "saved": "2026-12-30T02:41:07.802Z",
+ "rev": 821,
+ "saved": "2026-12-30T02:41:10.194Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1274,22 +1274,22 @@
   },
   {
    "name": "Nessie",
-   "price": "157.136",
+   "price": "70",
    "on": true,
-   "usd": 3.22,
+   "usd": 0,
    "rank": 219,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dbff56e801bf0338381da42e6bb6b151822393dbd65415901aac0e338054dc50"
   },
   {
    "name": "Scarebear",
-   "price": "28.304",
+   "price": "20",
    "on": true,
-   "usd": 0.58,
+   "usd": 0,
    "rank": 220,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a1fbe0298dd1c0bbab46e06c4fc2774f89b7bcf9dd41a56f1cee922379c289d4"
   },
   {
