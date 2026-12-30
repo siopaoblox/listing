@@ -1,6 +1,6 @@
 {
- "rev": 12,
- "saved": "2026-12-30T02:31:35.386Z",
+ "rev": 13,
+ "saved": "2026-12-30T02:31:37.801Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -54,12 +54,12 @@
   },
   {
    "name": "Kangaroo",
-   "price": "1764",
+   "price": "1000",
    "on": true,
-   "usd": 36.15,
+   "usd": 0,
    "rank": 18,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=52d1302c83f5ac64bf0604f208af31551bd0187ab31b7022d0d246fedc0b393c"
   },
   {
