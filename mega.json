@@ -1,6 +1,6 @@
 {
- "rev": 5,
- "saved": "2026-12-30T02:21:31.002Z",
+ "rev": 6,
+ "saved": "2026-12-30T02:21:35.488Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -24,9 +24,9 @@
   },
   {
    "name": "Alicorn",
-   "price": "",
+   "price": "188",
    "on": true,
-   "usd": 0,
+   "usd": 3.87,
    "rank": 8,
    "own": true,
    "hand": false,
@@ -91,6 +91,16 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=5713352ad42d8dc6192990d5357f33f9f7497093fa1befaf1f2a05026972c083"
+  },
+  {
+   "name": "Mochi Meow",
+   "price": "",
+   "on": true,
+   "usd": 0,
+   "rank": 45,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=8f4c6941267f1f5c8e43b109595a0c9e4d235f6c2f6f92f58e5dd7ae27bbf582"
   },
   {
    "name": "Munchkin Cat",
