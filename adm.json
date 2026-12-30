@@ -1,6 +1,6 @@
 {
- "rev": 764,
- "saved": "2026-12-30T02:35:22.768Z",
+ "rev": 765,
+ "saved": "2026-12-30T02:36:23.745Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -294,42 +294,42 @@
   },
   {
    "name": "Frost Dragon",
-   "price": "4800.944",
+   "price": "4000",
    "on": true,
-   "usd": 98.38,
+   "usd": 0,
    "rank": 51,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4c50f806f3feb3f0de4b4e05d09642828b9e61d9912894f4643802fb9e3249e0"
   },
   {
    "name": "Pupcake",
-   "price": "32.696",
+   "price": "15",
    "on": true,
-   "usd": 0.67,
+   "usd": 0,
    "rank": 52,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=36bf6c76afcc4d05ec121b4a28f9ab6c0a7c59882ad80717ce4535050d957410"
   },
   {
    "name": "T-Rex",
-   "price": "40.016",
+   "price": "20",
    "on": true,
-   "usd": 0.82,
+   "usd": 0,
    "rank": 53,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=cffee311cb91a86b31eea95f11f80040d2cb4b16e681b68553ced6ce269fdbf3"
   },
   {
    "name": "Polar Bear",
-   "price": "48.8",
+   "price": "25",
    "on": true,
-   "usd": 1,
+   "usd": 0,
    "rank": 54,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=df7a3d2e22ca65e0c7f98a576e7f9d262f27b33a14370aff04ab0383c9693893"
   },
   {
