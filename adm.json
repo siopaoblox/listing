@@ -1,6 +1,6 @@
 {
- "rev": 775,
- "saved": "2026-12-30T02:37:39.989Z",
+ "rev": 776,
+ "saved": "2026-12-30T02:37:42.622Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -684,12 +684,12 @@
   },
   {
    "name": "Grim Dragon",
-   "price": "306.464",
+   "price": "250",
    "on": true,
-   "usd": 6.28,
+   "usd": 0,
    "rank": 114,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5ecfcb9d72b43ed79c28da0fc4cbe78dc937c813ebddfd4e7f665962a3095b53"
   },
   {
