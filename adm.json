@@ -1,6 +1,6 @@
 {
- "rev": 738,
- "saved": "2026-12-30T00:03:43.145Z",
+ "rev": 739,
+ "saved": "2026-12-30T00:03:48.220Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1075,7 +1075,7 @@
   {
    "name": "Monkey King",
    "price": "585.6",
-   "on": false,
+   "on": true,
    "usd": 12,
    "rank": 183,
    "own": true,
@@ -1085,7 +1085,7 @@
   {
    "name": "Solaris",
    "price": "48.312",
-   "on": false,
+   "on": true,
    "usd": 0.99,
    "rank": 184,
    "own": true,
@@ -1095,7 +1095,7 @@
   {
    "name": "Candy Hare",
    "price": "87.84",
-   "on": false,
+   "on": true,
    "usd": 1.8,
    "rank": 185,
    "own": true,
@@ -1155,7 +1155,7 @@
   {
    "name": "Hot Doggo",
    "price": "841.8",
-   "on": false,
+   "on": true,
    "usd": 17.25,
    "rank": 195,
    "own": true,
@@ -1195,7 +1195,7 @@
   {
    "name": "Capricorn",
    "price": "30.256",
-   "on": false,
+   "on": true,
    "usd": 0.62,
    "rank": 204,
    "own": true,
