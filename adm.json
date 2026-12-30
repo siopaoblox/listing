@@ -1,6 +1,6 @@
 {
- "rev": 810,
- "saved": "2026-12-30T02:40:35.159Z",
+ "rev": 811,
+ "saved": "2026-12-30T02:40:37.645Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1234,22 +1234,22 @@
   },
   {
    "name": "Puptune",
-   "price": "22.936",
+   "price": "10",
    "on": true,
-   "usd": 0.47,
+   "usd": 0,
    "rank": 213,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=1235461a4207d274be9ce4957adbd8d9553c00af716f77a0819cd5064c9f701c"
   },
   {
    "name": "Frost Unicorn",
-   "price": "341.112",
+   "price": "250",
    "on": true,
-   "usd": 6.99,
+   "usd": 0,
    "rank": 216,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c861cb3241bdb83c99b1ffd546919696554328fb9eb0d3ed6e48d3da17fad8d0"
   },
   {
