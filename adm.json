@@ -1,6 +1,6 @@
 {
- "rev": 791,
- "saved": "2026-12-30T02:38:56.189Z",
+ "rev": 792,
+ "saved": "2026-12-30T02:38:58.829Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -824,22 +824,22 @@
   },
   {
    "name": "Latte Kitsune",
-   "price": "66.368",
+   "price": "20",
    "on": true,
-   "usd": 1.36,
+   "usd": 0,
    "rank": 141,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f5a7fb7ab3dee16a70c4d4c20fe703fa55c7517ccebe85a508395348006d1f86"
   },
   {
    "name": "Corn Doggo",
-   "price": "84.912",
+   "price": "40",
    "on": true,
-   "usd": 1.74,
+   "usd": 0,
    "rank": 142,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=998e5370cdb5561039e71313c2e38b77601d27f2905af895f4ba0f5b3009faeb"
   },
   {
