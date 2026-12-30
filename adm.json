@@ -1,6 +1,6 @@
 {
- "rev": 779,
- "saved": "2026-12-30T02:37:52.713Z",
+ "rev": 780,
+ "saved": "2026-12-30T02:37:55.196Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -624,12 +624,12 @@
   },
   {
    "name": "Chocolate Dutch Guinea Pig",
-   "price": "42.456",
+   "price": "20",
    "on": true,
-   "usd": 0.87,
+   "usd": 0,
    "rank": 102,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=11dfc20e779e48b65f9d0bb9d13cc73bf73dd0522e5078d7b4079119c34e8d5c"
   },
   {
