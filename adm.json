@@ -1,6 +1,6 @@
 {
- "rev": 795,
- "saved": "2026-12-30T02:39:41.261Z",
+ "rev": 796,
+ "saved": "2026-12-30T02:39:44.789Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -914,22 +914,22 @@
   },
   {
    "name": "Bat Dragon",
-   "price": "12932",
+   "price": "10000",
    "on": true,
-   "usd": 265,
+   "usd": 0,
    "rank": 159,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=15cbe360d8fe2e15d3dbcd1e489dd60e807213a426a31557726ba4c93a7e05f5"
   },
   {
    "name": "German Shepherd",
-   "price": "58.56",
+   "price": "20",
    "on": true,
-   "usd": 1.2,
+   "usd": 0,
    "rank": 161,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f981276e7ee7943f167e482a025197e698124eb8809c8098aa6e0ea5d9b38ebd"
   },
   {
