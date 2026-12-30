@@ -1,6 +1,6 @@
 {
- "rev": 727,
- "saved": "2026-12-30T00:00:13.517Z",
+ "rev": 728,
+ "saved": "2026-12-30T00:03:05.652Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -115,7 +115,7 @@
   {
    "name": "Lebkuchilla",
    "price": "36.6",
-   "on": false,
+   "on": true,
    "usd": 0.75,
    "rank": 20,
    "own": true,
@@ -125,7 +125,7 @@
   {
    "name": "Haetyphoon",
    "price": "47.824",
-   "on": false,
+   "on": true,
    "usd": 0.98,
    "rank": 21,
    "own": true,
