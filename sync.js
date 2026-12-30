@@ -158,7 +158,7 @@
     try { localStorage.setItem(PAGE === 'adm' ? 'maker3del' : PAGE + 'del', JSON.stringify(gone)); } catch (e) {}
     known = new Set(keyed(pets).keys());
     setLast(web.rev, sigs, web.mine);
-    saveHere(); list(); draw(); priceNew();
+    saveHere(); document.dispatchEvent(new Event('fromweb')); list(); draw(); priceNew();   // fromweb: not your own change, so Undo leaves it alone
   }
   // Items that just arrived need an Eldorado price; wait for the running price check first.
   function priceNew() { const t = setInterval(() => { if (busy) return; clearInterval(t); if (typeof missing === 'undefined' || pets.some(needs)) getEldorado(); }, 1000); }
@@ -174,7 +174,7 @@
       sigs[k] = sig({ ...was, img: url || was.img });
     });
     gone1.forEach(k => del.delete(k)); put(BASEKEY + '-del', [...del]);
-    saveHere(); setLast(j.rev, sigs, text);
+    saveHere(); document.dispatchEvent(new Event('fromweb')); setLast(j.rev, sigs, text);
   }
 
   // While you type in the item list it is not rebuilt, so nothing moves or closes under your cursor. It is brought up to date when you leave it.

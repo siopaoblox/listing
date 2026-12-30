@@ -421,3 +421,73 @@ form#ap{border:1px solid #2f6f69}.st-panel{border:1px solid #3d3d5c}
     say(f.length ? 'Which one? Tap its photo.' : 'Nothing on Eldorado is called "' + q + '". Check the spelling.');
   };
 }
+
+// ---------- Undo and Redo: ticks, prices, names, photos, added and deleted items. Kept until this tab is closed ----------
+{
+  const PAGE = document.querySelector('script[data-page]').dataset.page, KEY = 'undo|' + WHO + '|' + PAGE, MAX = 30, WORD = ['adm', 'neon', 'mega'].includes(PAGE) ? 'pet' : 'item';
+  const undo = document.createElement('button'), redo = document.createElement('button');
+  undo.type = redo.type = 'button'; undo.id = 'un-do'; redo.id = 're-do'; undo.textContent = '\u21b6 Undo'; redo.textContent = 'Redo \u21b7'; undo.title = 'Take back your last change'; redo.title = 'Do it again';
+  $('none').after(undo, redo);
+  let back = [], forth = [], held = false, run = null;
+  try { back = JSON.parse(sessionStorage.getItem(KEY)) || []; } catch (e) {}
+  const FIELDS = ['name', 'price', 'on', 'hand', 'img'], val = (p, f) => f === 'on' || f === 'hand' ? !!p[f] : String(p[f] || '');
+  const snap = () => new Map(pets.map((p, i) => [p.id, { ...p, at: i }]));
+  let cur = snap();
+  const paint = () => { undo.disabled = !back.length; redo.hidden = !forth.length; };
+  const keep = () => { back = back.slice(-MAX); for (;;) { try { sessionStorage.setItem(KEY, JSON.stringify(back)); break; } catch (e) { if (!back.length) break; back = back.slice(Math.ceil(back.length / 2)); } } paint(); };
+
+  // How to get from "now" back to "old": set = old values, put = deleted items, cut = added items.
+  function compare(old, now, all) {
+    const e = { t: Date.now(), set: [], put: [], cut: [] };
+    old.forEach((p, id) => {
+      const q = now.get(id); if (!q) return e.put.push(p);
+      let f = FIELDS.filter(k => val(p, k) !== val(q, k));
+      if (!all && !val(p, 'price') && !q.hand) f = f.filter(k => k !== 'price' && k !== 'hand');   // the first price or photo came by itself
+      if (!all && !val(p, 'img')) f = f.filter(k => k !== 'img');
+      if (!f.length) return;
+      const was = {}; f.forEach(k => { was[k] = p[k]; }); if ('price' in was || 'hand' in was) Object.assign(was, { price: p.price, usd: p.usd, hand: p.hand }); if ('img' in was) was.own = p.own;
+      e.set.push([id, q.name, was]);
+    });
+    now.forEach((q, id) => { if (!old.has(id)) e.cut.push([id, q.name]); });
+    return e.set.length || e.put.length || e.cut.length ? e : null;
+  }
+  // One click can save many times (a price update): keep that as one step.
+  function join(a, b) {
+    b.set.forEach(([id, name, was]) => { if (a.cut.some(c => c[0] === id)) return; const s = a.set.find(x => x[0] === id); if (s) { s[1] = name; s[2] = { ...was, ...s[2] }; } else a.set.push([id, name, was]); });
+    b.put.forEach(p => { const c = a.cut.findIndex(x => x[0] === p.id); if (c >= 0) return a.cut.splice(c, 1); const s = a.set.find(x => x[0] === p.id); a.set = a.set.filter(x => x !== s); a.put.push({ ...p, ...(s ? s[2] : {}) }); });
+    a.cut.push(...b.cut); a.t = b.t;
+  }
+  function record() {
+    if (held) return;
+    const now = snap(), e = compare(cur, now); cur = now; if (!e) return;
+    const last = back[back.length - 1], one = x => x && x.set.length === 1 && !x.put.length && !x.cut.length ? x.set[0][0] + Object.keys(x.set[0][2]).sort().join() : '';
+    const update = busy && !e.put.length && !e.cut.length && e.set.every(([id, , was]) => !now.get(id).hand && Object.keys(was).every(k => ['price', 'usd', 'hand'].includes(k)));   // the running price update, not you
+    if (update && run && back.includes(run)) { join(run, e); return keep(); }
+    if (update) { back.push(run = e); const w = setInterval(() => { if (!busy) { clearInterval(w); run = null; } }, 300); return keep(); }
+    if (last && one(last) && one(last) === one(e) && !('on' in e.set[0][2]) && e.t - last.t < 2000) join(last, e);   // still typing
+    else back.push(e);
+    forth = []; keep();
+  }
+  function apply(e) {
+    const old = snap(), same = (id, name) => pets.find(p => p.id === id && norm(p.name) === norm(name)) || pets.find(p => norm(p.name) === norm(name)) || pets.find(p => p.id === id);
+    const out = new Set(e.cut.map(([id, name]) => same(id, name))); pets = pets.filter(p => !out.has(p)); out.forEach(p => { if (p) { delete imgs[p.id]; if (p.id < BASE.length) gone.push(p.id); } });
+    [...e.put].sort((a, b) => a.at - b.at).forEach(({ at, ...p }) => { if (pets.some(q => q.id === p.id)) p.id = nid(); delete imgs[p.id]; gone = gone.filter(i => i !== p.id); pets.splice(at, 0, p); });
+    e.set.forEach(([id, name, was]) => { const p = same(id, name); if (!p) return; Object.assign(p, was); if ('img' in was) delete imgs[p.id]; });
+    try { localStorage.setItem(PAGE === 'adm' ? 'maker3del' : PAGE + 'del', JSON.stringify(gone)); } catch (x) {}
+    $('q').value = ''; held = true; try { save(); list(); draw(); } finally { held = false; }
+    cur = snap(); return compare(old, cur, true);
+  }
+  const say = (first, e) => {
+    const n = (x, one, many) => x ? x + ' ' + (x === 1 ? one : many) : '', on = e.set.filter(s => 'on' in s[2]), pr = e.set.filter(s => 'price' in s[2]), other = e.set.filter(s => !('on' in s[2]) && !('price' in s[2]));
+    $('m').textContent = first + [n(e.put.length, WORD + ' put back', WORD + 's put back'), n(e.cut.length, WORD + ' taken out', WORD + 's taken out'), n(on.length, 'tick changed back', 'ticks changed back'), n(pr.length, 'price changed back', 'prices changed back'), n(other.length, WORD + ' changed back', WORD + 's changed back')].filter(Boolean).join(', ') + '.';
+  };
+  const step = (from, to, first) => {
+    if (busy && run && from[from.length - 1] === run) { $('m').textContent = 'Prices are still loading. Try again when they are done.'; return; }
+    const e = from.pop(); if (!e) return; const other = apply(e); if (other) to.push(other); say(first, e); keep();
+  };
+  undo.onclick = () => step(back, forth, 'Undone: '); redo.onclick = () => step(forth, back, 'Done again: ');
+  document.addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'z' && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) { e.preventDefault(); undo.click(); } });
+  document.addEventListener('fromweb', () => { cur = snap(); });
+  const saved = save; save = function () { saved(); record(); };
+  paint();
+}
