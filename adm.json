@@ -1,6 +1,6 @@
 {
- "rev": 803,
- "saved": "2026-12-30T02:40:11.493Z",
+ "rev": 804,
+ "saved": "2026-12-30T02:40:14.571Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1024,32 +1024,32 @@
   },
   {
    "name": "Meerkat",
-   "price": "109.8",
+   "price": "60",
    "on": true,
-   "usd": 2.25,
+   "usd": 0,
    "rank": 173,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=553e32455cfeb3443ae9add692faad1af59a1743247204b4d36d5bb65ec58fc8"
   },
   {
    "name": "Shrew",
-   "price": "96.624",
+   "price": "60",
    "on": true,
-   "usd": 1.98,
+   "usd": 0,
    "rank": 174,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3b63f8eb9106ad72ac92d671fcc376e8d317e8c1d5370a7720868bc49eea6b8c"
   },
   {
    "name": "Lion Cub",
-   "price": "162.016",
+   "price": "100",
    "on": true,
-   "usd": 3.32,
+   "usd": 0,
    "rank": 180,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=da56cb33f3a41a68b2b75ab5d72d5a0a4ebbdc3237d81d06eecd5b8f73f75132"
   },
   {
