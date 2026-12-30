@@ -1,6 +1,6 @@
 {
- "rev": 14,
- "saved": "2026-12-30T02:30:32.702Z",
+ "rev": 15,
+ "saved": "2026-12-30T02:30:38.897Z",
  "items": [
   {
    "name": "Strawberry Hatchlings",
@@ -64,12 +64,12 @@
   },
   {
    "name": "Cow",
-   "price": "1463",
+   "price": "1000",
    "on": true,
-   "usd": 29.99,
+   "usd": 0,
    "rank": 19,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d907fb78ecc5395d483da25088f275cc5b492680be671d37b754e821ca5774bd"
   },
   {
