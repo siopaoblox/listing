@@ -1,6 +1,6 @@
 {
- "rev": 340,
- "saved": "2026-12-31T05:27:55.206Z",
+ "rev": 341,
+ "saved": "2026-12-31T05:27:58.065Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1411,16 +1411,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=571c86a40ffc6e1fe6aceb3dc006a29d6638aa59e6203188b3b2667916036cf8"
-  },
-  {
-   "name": "Orange Seer",
-   "price": "15",
-   "on": true,
-   "usd": 0,
-   "rank": 147,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=fdb3750bde2c534a1b636fbef5811691764b464387a4639f1d3aaeb2c164d646"
   },
   {
    "name": "Winter's Edge (2017)",
