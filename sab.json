@@ -1,6 +1,6 @@
 {
- "rev": 107,
- "saved": "2026-12-31T05:02:38.455Z",
+ "rev": 108,
+ "saved": "2026-12-31T05:02:41.005Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -54,12 +54,12 @@
   },
   {
    "name": "Burguro And Fryuro",
-   "price": "87.352",
+   "price": "70",
    "on": true,
-   "usd": 1.79,
+   "usd": 0,
    "rank": 6,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a4f5c024b098b80d34758e6b1209b13f0495c03b9f56eb8266aef3cbfb44d624"
   },
   {
