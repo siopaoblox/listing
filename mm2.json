@@ -1,6 +1,6 @@
 {
- "rev": 284,
- "saved": "2026-12-31T04:04:18.426Z",
+ "rev": 285,
+ "saved": "2026-12-31T04:04:22.505Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1721,16 +1721,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=1f9d1532242a746ee901b420bdc3c345adb010469357009b74bd853e1c5a372a"
-  },
-  {
-   "name": "Energized (2025)",
-   "price": "13.664",
-   "on": true,
-   "usd": 0.28,
-   "rank": 190,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=394ba326dbfbb801007e3cbce7d2e741ea465908773e5dbd312223b561d2c8f5"
   },
   {
    "name": "Gifts (2026)",
