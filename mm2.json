@@ -1,6 +1,6 @@
 {
- "rev": 272,
- "saved": "2026-12-31T04:03:34.512Z",
+ "rev": 273,
+ "saved": "2026-12-31T04:03:40.122Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1614,22 +1614,22 @@
   },
   {
    "name": "Cowboy",
-   "price": "17.08",
+   "price": "5",
    "on": true,
-   "usd": 0.35,
+   "usd": 0,
    "rank": 170,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=54d80842d9dbdc147a17c8c8157e413e5a07e4b5cb340ecb506bcc1fd77f5ba2"
   },
   {
    "name": "JD",
-   "price": "48.8",
+   "price": "10",
    "on": true,
-   "usd": 1,
+   "usd": 0,
    "rank": 171,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=19e4e63f3b8ca689baf467f6c7c7ba26efb0e4e4845299a35ea4e273aee7b41b"
   },
   {
