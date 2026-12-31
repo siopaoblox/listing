@@ -1,6 +1,6 @@
 {
- "rev": 111,
- "saved": "2026-12-31T05:02:53.193Z",
+ "rev": 112,
+ "saved": "2026-12-31T05:02:55.725Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -124,12 +124,12 @@
   },
   {
    "name": "Money Money Puggy",
-   "price": "17.08",
+   "price": "10",
    "on": true,
-   "usd": 0.35,
+   "usd": 0,
    "rank": 13,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=0e186af16f5268197339f148c839b87f9fd715e6de4542ef2ef3f9cf5332b8ef"
   },
   {
