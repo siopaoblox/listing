@@ -1,6 +1,6 @@
 {
- "rev": 128,
- "saved": "2026-12-31T05:03:51.754Z",
+ "rev": 129,
+ "saved": "2026-12-31T05:03:54.521Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -464,17 +464,17 @@
   },
   {
    "name": "Sammyni Fattini",
-   "price": "78.08",
+   "price": "40",
    "on": true,
-   "usd": 1.6,
+   "usd": 0,
    "rank": 48,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=05d575bb70473678d06254db67acccb2d6a9607407bc0780516950ed331ad186"
   },
   {
    "name": "X-Mas Spirit",
-   "price": "1",
+   "price": "100",
    "on": true,
    "usd": 0,
    "rank": 49,
