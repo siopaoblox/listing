@@ -1,6 +1,6 @@
 {
- "rev": 342,
- "saved": "2026-12-31T05:28:07.163Z",
+ "rev": 343,
+ "saved": "2026-12-31T05:28:17.399Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1321,36 +1321,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=bffbbcfc6a05350204ad3d838fb4eae41307613aa8181df1e22e0c593f721570"
-  },
-  {
-   "name": "Cookieblade (2020)",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 139,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=e2a24dfb080fd62ec65d766e1216f44d9b30acfef2decb832794ccab2b929a7c"
-  },
-  {
-   "name": "Flames",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 140,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=0da3e56b9817b51cc93ba5c81a84b7bf8bebbf61f5d993eddf1863b3121dd14c"
-  },
-  {
-   "name": "Spider (2015)",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 141,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=a803cf1ea567d9c7de6b967cca0f637ec6c056eca64aca49e3f802dff2c6415e"
   },
   {
    "name": "Darkgun (2023)",
