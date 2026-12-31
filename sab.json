@@ -1,6 +1,6 @@
 {
- "rev": 110,
- "saved": "2026-12-31T05:02:50.463Z",
+ "rev": 111,
+ "saved": "2026-12-31T05:02:53.193Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -84,12 +84,12 @@
   },
   {
    "name": "Pizza and Ranch",
-   "price": "87.84",
+   "price": "60",
    "on": true,
-   "usd": 1.8,
+   "usd": 0,
    "rank": 9,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4ca68f4733e1e7b425529525d338fe601e247c4aa9b19ec5950a8eebca32fd48"
   },
   {
