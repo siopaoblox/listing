@@ -1,6 +1,6 @@
 {
- "rev": 200,
- "saved": "2026-12-31T03:57:54.722Z",
+ "rev": 201,
+ "saved": "2026-12-31T03:57:57.946Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -554,7 +554,7 @@
   },
   {
    "name": "Flowerwood Gun",
-   "price": "2",
+   "price": "220",
    "on": true,
    "usd": 0,
    "rank": 57,
@@ -564,12 +564,12 @@
   },
   {
    "name": "Bloom",
-   "price": "432.856",
+   "price": "1",
    "on": true,
-   "usd": 8.87,
+   "usd": 0,
    "rank": 58,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3f0debe61b648ef02e325a9c61086d762b37e4d4c984ca616120b4298bd694a9"
   },
   {
