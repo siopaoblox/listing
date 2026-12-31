@@ -1,6 +1,6 @@
 {
- "rev": 123,
- "saved": "2026-12-31T05:03:36.106Z",
+ "rev": 124,
+ "saved": "2026-12-31T05:03:38.860Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -274,7 +274,7 @@
   },
   {
    "name": "Reinito Sleighito",
-   "price": "12",
+   "price": "130",
    "on": true,
    "usd": 0,
    "rank": 29,
