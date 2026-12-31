@@ -1,6 +1,6 @@
 {
- "rev": 278,
- "saved": "2026-12-31T04:03:59.418Z",
+ "rev": 279,
+ "saved": "2026-12-31T04:04:02.943Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1683,16 +1683,6 @@
    "img": "/api/saved/pic?h=3ec30b14136d187c5506d406ad5da4613cc8421df4fbbf07119962e2d33d9e26"
   },
   {
-   "name": "Lovely",
-   "price": "0.976",
-   "on": true,
-   "usd": 0.02,
-   "rank": 180,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=206c48d9b9ef2848173905d9b0f4bd23d162a1ca7dfd26da47f57e3f694b386e"
-  },
-  {
    "name": "Ice Phoenix",
    "price": "5",
    "on": true,
@@ -1701,16 +1691,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=33c3f0372492941b223612c6c3eafb4b88399960bf5207697f4f424b7e29bc6a"
-  },
-  {
-   "name": "Bubbles (2026)",
-   "price": "8.784",
-   "on": true,
-   "usd": 0.18,
-   "rank": 183,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=f70a53a0ed6e5188386d785c1910b5f4e7b391d39f5224f821aaced85573e1f0"
   },
   {
    "name": "Prism",
