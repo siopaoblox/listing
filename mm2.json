@@ -1,6 +1,6 @@
 {
- "rev": 216,
- "saved": "2026-12-31T03:58:55.702Z",
+ "rev": 217,
+ "saved": "2026-12-31T03:58:58.258Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -814,12 +814,12 @@
   },
   {
    "name": "Waves",
-   "price": "212.28",
+   "price": "150",
    "on": true,
-   "usd": 4.35,
+   "usd": 0,
    "rank": 84,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=bce8231ae457e3bac449368e68274015476918ecd8f97285363779e6103b44d8"
   },
   {
