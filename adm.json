@@ -1,6 +1,6 @@
 {
- "rev": 852,
- "saved": "2026-12-31T04:30:08.957Z",
+ "rev": 853,
+ "saved": "2026-12-31T04:30:12.108Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -324,7 +324,7 @@
   },
   {
    "name": "Pupcake",
-   "price": "1",
+   "price": "15",
    "on": true,
    "usd": 0,
    "rank": 54,
@@ -334,22 +334,22 @@
   },
   {
    "name": "Polar Bear",
-   "price": "84.912",
+   "price": "40",
    "on": true,
-   "usd": 1.74,
+   "usd": 0,
    "rank": 56,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=df7a3d2e22ca65e0c7f98a576e7f9d262f27b33a14370aff04ab0383c9693893"
   },
   {
    "name": "Bunny Swirl",
-   "price": "48.8",
+   "price": "20",
    "on": true,
-   "usd": 1,
+   "usd": 0,
    "rank": 57,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d15077f494394ea13338f0dd014ea1fa6e01ef6d45577a3310a420ab77aa2fa2"
   },
   {
