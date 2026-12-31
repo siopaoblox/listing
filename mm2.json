@@ -1,6 +1,6 @@
 {
- "rev": 224,
- "saved": "2026-12-31T03:59:43.704Z",
+ "rev": 225,
+ "saved": "2026-12-31T03:59:46.834Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -894,7 +894,7 @@
   },
   {
    "name": "Celestial (2024)",
-   "price": "1",
+   "price": "1800",
    "on": true,
    "usd": 0,
    "rank": 92,
