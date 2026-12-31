@@ -1,6 +1,6 @@
 {
- "rev": 283,
- "saved": "2026-12-31T04:04:15.745Z",
+ "rev": 284,
+ "saved": "2026-12-31T04:04:18.426Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1714,12 +1714,12 @@
   },
   {
    "name": "Sparkle6",
-   "price": "40.504",
+   "price": "10",
    "on": true,
-   "usd": 0.83,
+   "usd": 0,
    "rank": 189,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=1f9d1532242a746ee901b420bdc3c345adb010469357009b74bd853e1c5a372a"
   },
   {
