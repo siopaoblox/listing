@@ -1,6 +1,6 @@
 {
- "rev": 334,
- "saved": "2026-12-31T05:27:27.229Z",
+ "rev": 335,
+ "saved": "2026-12-31T05:27:30.364Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1691,16 +1691,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=54403b22ee28965c720c12f4102300b1eb4e8aa1c81ce3a98a71437b590aac2a"
-  },
-  {
-   "name": "Deathspeaker",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 200,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=692822ef5b8fbe34d6d9ffec10f4ec5a6fecb37eb1ebff0f93bad1b13681b8f1"
   },
   {
    "name": "Sparkle7",
