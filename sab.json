@@ -1,6 +1,6 @@
 {
- "rev": 124,
- "saved": "2026-12-31T05:03:38.860Z",
+ "rev": 125,
+ "saved": "2026-12-31T05:03:41.491Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -404,22 +404,22 @@
   },
   {
    "name": "La Ginger Sekolah",
-   "price": "48.312",
+   "price": "2",
    "on": true,
-   "usd": 0.99,
+   "usd": 0,
    "rank": 42,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ef05843d80274d502eaba046875e0ae805a9718e8eb184c1eddcbddd585ea686"
   },
   {
    "name": "Flying Dutchman",
-   "price": "112.24",
+   "price": "70",
    "on": true,
-   "usd": 2.3,
+   "usd": 0,
    "rank": 43,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=1b5cd2c7b793165bd18553f83202100af40262190010d357d0b399e5b4092bdf"
   },
   {
