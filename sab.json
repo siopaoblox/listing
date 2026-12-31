@@ -1,6 +1,6 @@
 {
- "rev": 132,
- "saved": "2026-12-31T05:04:07.159Z",
+ "rev": 133,
+ "saved": "2026-12-31T05:04:09.676Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -564,12 +564,12 @@
   },
   {
    "name": "Rosey and Teddy",
-   "price": "360.144",
+   "price": "30",
    "on": true,
-   "usd": 7.38,
+   "usd": 0,
    "rank": 58,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f1c5a1cbc84c3e2693b9541194a0d8af3f320002fca701ae28b5e63f85dd1edc"
   },
   {
@@ -594,12 +594,12 @@
   },
   {
    "name": "Steakini Fattini",
-   "price": "70.272",
+   "price": "40",
    "on": true,
-   "usd": 1.44,
+   "usd": 0,
    "rank": 62,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c7922541272d32f679bd05b7d8b5c2037078912023446dfa2ac80fddf574d9ec"
   },
   {
