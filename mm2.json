@@ -1,6 +1,6 @@
 {
- "rev": 211,
- "saved": "2026-12-31T03:58:31.407Z",
+ "rev": 212,
+ "saved": "2026-12-31T03:58:34.258Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -724,7 +724,7 @@
   },
   {
    "name": "Lugercane (2019)",
-   "price": "1",
+   "price": "15",
    "on": true,
    "usd": 0,
    "rank": 75,
