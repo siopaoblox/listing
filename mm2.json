@@ -1,6 +1,6 @@
 {
- "rev": 323,
- "saved": "2026-12-31T05:25:49.976Z",
+ "rev": 324,
+ "saved": "2026-12-31T05:26:04.860Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1581,16 +1581,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=97913da2d9bfdd1403231bba861d278320efaf6efb828f4a520c7d335eebf25b"
-  },
-  {
-   "name": "Ice Dragon (2016)",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 167,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=1c69c3a80e1c05b5c09ec0b4b56e9aaa09a1b4b87653e34e3dace223e9d60e94"
   },
   {
    "name": "Latte",
