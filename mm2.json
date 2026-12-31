@@ -1,6 +1,6 @@
 {
- "rev": 367,
- "saved": "2026-12-31T05:39:59.176Z",
+ "rev": 368,
+ "saved": "2026-12-31T05:40:15.011Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -441,16 +441,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=8900593b734d6e1c1c79ab76915fbb0a28ad792002c3845f536591fb5368a4c2"
-  },
-  {
-   "name": "Seer",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 46,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=5f14725dd3a514fa63b782f46a18cb913333041f28d54fdb3cd0c9204ea24871"
   },
   {
    "name": "Sunset (2025)",
