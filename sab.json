@@ -1,6 +1,6 @@
 {
- "rev": 133,
- "saved": "2026-12-31T05:04:09.676Z",
+ "rev": 134,
+ "saved": "2026-12-31T05:04:12.134Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -564,7 +564,7 @@
   },
   {
    "name": "Rosey and Teddy",
-   "price": "30",
+   "price": "300",
    "on": true,
    "usd": 0,
    "rank": 58,
