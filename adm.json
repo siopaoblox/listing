@@ -1,6 +1,6 @@
 {
- "rev": 854,
- "saved": "2026-12-31T04:30:14.928Z",
+ "rev": 855,
+ "saved": "2026-12-31T04:36:39.751Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -374,12 +374,12 @@
   },
   {
    "name": "Elephant",
-   "price": "380.152",
+   "price": "250",
    "on": true,
-   "usd": 7.79,
+   "usd": 0,
    "rank": 60,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=623dd25d62b209b180873306a583934059d3fefa32bdc5f693033d2fd72d3e0f"
   },
   {
