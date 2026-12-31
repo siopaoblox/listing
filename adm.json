@@ -1,6 +1,6 @@
 {
- "rev": 911,
- "saved": "2026-12-31T04:43:33.907Z",
+ "rev": 912,
+ "saved": "2026-12-31T04:43:36.721Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1304,18 +1304,18 @@
   },
   {
    "name": "Nessie",
-   "price": "145.424",
+   "price": "70",
    "on": true,
-   "usd": 2.98,
+   "usd": 0,
    "rank": 232,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dbff56e801bf0338381da42e6bb6b151822393dbd65415901aac0e338054dc50"
   },
   {
    "name": "Zombie Wolf",
-   "price": "1",
-   "on": true,
+   "price": "10",
+   "on": false,
    "usd": 0,
    "rank": 245,
    "own": true,
