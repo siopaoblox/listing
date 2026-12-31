@@ -1,6 +1,6 @@
 {
- "rev": 305,
- "saved": "2026-12-31T04:06:00.014Z",
+ "rev": 306,
+ "saved": "2026-12-31T04:06:03.735Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1844,12 +1844,12 @@
   },
   {
    "name": "Aurora (2021)",
-   "price": "28.792",
+   "price": "10",
    "on": true,
-   "usd": 0.59,
+   "usd": 0,
    "rank": 215,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=36509f1c0c07d59659d276fcd3a6ad981954a3b75771d4911a64ad1e2e9d6a61"
   },
   {
@@ -1891,16 +1891,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=d0d29270e25fc36239abf537acccbf55b79ca7fb3853b74a03473b00ef128bf9"
-  },
-  {
-   "name": "Santa Dog",
-   "price": "10.736",
-   "on": true,
-   "usd": 0.22,
-   "rank": 224,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=6ba4ebf3059f3829b621a652f46f62a19ddc4784f2219654e7a22c2dfdb17c92"
   },
   {
    "name": "Aquarium (2025)",
