@@ -1,6 +1,6 @@
 {
- "rev": 317,
- "saved": "2026-12-31T04:08:14.940Z",
+ "rev": 318,
+ "saved": "2026-12-31T04:08:17.661Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1494,22 +1494,22 @@
   },
   {
    "name": "Sparkle4",
-   "price": "41.48",
+   "price": "10",
    "on": true,
-   "usd": 0.85,
+   "usd": 0,
    "rank": 156,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e7f5ee032039296b3e9f6ca18eef5d88d14082d27a876a7d9d38e45b0facc126"
   },
   {
    "name": "Virtual",
-   "price": "18.544",
+   "price": "10",
    "on": true,
-   "usd": 0.38,
+   "usd": 0,
    "rank": 157,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=133a7795901339f9cec69f8cc29cb89483c290a1769c87e26ebc9a7302d53fab"
   },
   {
