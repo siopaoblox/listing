@@ -1,6 +1,6 @@
 {
- "rev": 244,
- "saved": "2026-12-31T04:00:51.193Z",
+ "rev": 245,
+ "saved": "2026-12-31T04:00:53.897Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1124,22 +1124,22 @@
   },
   {
    "name": "Pumpking (2017)",
-   "price": "19.032",
+   "price": "01",
    "on": true,
-   "usd": 0.39,
+   "usd": 0,
    "rank": 115,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4d5049a9c03fb0a936f7718a2a45115223a693bc20093c2de83dd1ac410419d6"
   },
   {
    "name": "Purple Seer",
-   "price": "16.592",
+   "price": "10",
    "on": true,
-   "usd": 0.34,
+   "usd": 0,
    "rank": 116,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a41a517ad28ddecb6b0948bbf6d7e78fcdd83606669faca4ababd495af30f239"
   },
   {
