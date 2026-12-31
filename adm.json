@@ -1,6 +1,6 @@
 {
- "rev": 908,
- "saved": "2026-12-31T04:43:17.127Z",
+ "rev": 909,
+ "saved": "2026-12-31T04:43:19.804Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1244,22 +1244,22 @@
   },
   {
    "name": "Giant Panda",
-   "price": "2976.312",
+   "price": "2200",
    "on": true,
-   "usd": 60.99,
+   "usd": 0,
    "rank": 213,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8ad50f804f0fbd8a1a96014b7798767ab362e8fe3e6307fcc0b8a964d29787e8"
   },
   {
    "name": "Ram",
-   "price": "45.384",
+   "price": "20",
    "on": true,
-   "usd": 0.93,
+   "usd": 0,
    "rank": 215,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f008aca1a3f44bbba8ba2f144989921b15bb3b11620764fa995ab2abc6d27327"
   },
   {
