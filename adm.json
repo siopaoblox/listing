@@ -1,6 +1,6 @@
 {
- "rev": 853,
- "saved": "2026-12-31T04:30:12.108Z",
+ "rev": 854,
+ "saved": "2026-12-31T04:30:14.928Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -354,12 +354,12 @@
   },
   {
    "name": "Munchkin Cat",
-   "price": "314.76",
+   "price": "200",
    "on": true,
-   "usd": 6.45,
+   "usd": 0,
    "rank": 58,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a5c5b950680884db03e6efc2a220d308153832ae82cae3d49fea4f67adbcdb7d"
   },
   {
