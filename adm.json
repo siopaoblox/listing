@@ -1,6 +1,6 @@
 {
- "rev": 859,
- "saved": "2026-12-31T04:36:59.282Z",
+ "rev": 860,
+ "saved": "2026-12-31T04:37:02.121Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -484,22 +484,22 @@
   },
   {
    "name": "Harp Seal",
-   "price": "73.2",
+   "price": "20",
    "on": true,
-   "usd": 1.5,
+   "usd": 0,
    "rank": 75,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=34880cf2045d27e3c41df3b99f35d15244020a24e81bfd42810d12f248e290fc"
   },
   {
    "name": "Pink Cat",
-   "price": "227.896",
+   "price": "10096",
    "on": true,
-   "usd": 4.67,
+   "usd": 0,
    "rank": 76,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ce735ee3e7fa523776fed404ffbd11b7f69d0d3de04b2efe3c262ddd1a0ed6ed"
   },
   {
