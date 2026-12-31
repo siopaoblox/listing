@@ -1,6 +1,6 @@
 {
- "rev": 194,
- "saved": "2026-12-31T03:55:49.790Z",
+ "rev": 195,
+ "saved": "2026-12-31T03:55:55.350Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -494,22 +494,22 @@
   },
   {
    "name": "Blizzard (2025)",
-   "price": "293.288",
+   "price": "200",
    "on": true,
-   "usd": 6.01,
+   "usd": 0,
    "rank": 51,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=6c1ae887c28d4e1840f7fa4338581492a281090062caeccdb05a498bef8ad5aa"
   },
   {
    "name": "Flora",
-   "price": "411.872",
+   "price": "300",
    "on": true,
-   "usd": 8.44,
+   "usd": 0,
    "rank": 52,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2e0d8f3b511261dc82a3427a3458fa20737559e6f43e07fdbfa0a67b3a0cac82"
   },
   {
