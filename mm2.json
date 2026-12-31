@@ -1,6 +1,6 @@
 {
- "rev": 261,
- "saved": "2026-12-31T04:02:04.866Z",
+ "rev": 262,
+ "saved": "2026-12-31T04:02:08.781Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1444,23 +1444,13 @@
   },
   {
    "name": "Sparkle10",
-   "price": "59.536",
+   "price": "20",
    "on": true,
-   "usd": 1.22,
+   "usd": 0,
    "rank": 150,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=1e90b01f9c2ee0a955a62e2c46ceb50388d08384658c9605e7c2dfaa25f9c21f"
-  },
-  {
-   "name": "Paws (2026)",
-   "price": "7.32",
-   "on": true,
-   "usd": 0.15,
-   "rank": 151,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=883d9b5075abfd6cb2a59e1bbd0cae30c2b5f2c7d529e5242c822b5b9c2e3ddb"
   },
   {
    "name": "Eternal",
