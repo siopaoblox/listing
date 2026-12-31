@@ -1,6 +1,6 @@
 {
- "rev": 166,
- "saved": "2026-12-31T03:52:51.998Z",
+ "rev": 167,
+ "saved": "2026-12-31T03:52:54.776Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -114,22 +114,22 @@
   },
   {
    "name": "Icing (2026)",
-   "price": "174.216",
+   "price": "120",
    "on": true,
-   "usd": 3.57,
+   "usd": 0,
    "rank": 12,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=b98fc0d602b295b56ad2731059b996d966dee11e83f947a23a8746cfe4295f43"
   },
   {
    "name": "Cookiegun (2026)",
-   "price": "223.992",
+   "price": "1",
    "on": true,
-   "usd": 4.59,
+   "usd": 0,
    "rank": 13,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ab9ac149199d5dc45762f4a0ad72249d6d215089d8dc579f6d6530693e8e0351"
   },
   {
