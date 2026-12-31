@@ -1,6 +1,6 @@
 {
- "rev": 32,
- "saved": "2026-12-31T04:54:24.496Z",
+ "rev": 33,
+ "saved": "2026-12-31T04:54:38.000Z",
  "items": [
   {
    "name": "Strawberry Hatchlings",
@@ -104,32 +104,32 @@
   },
   {
    "name": "Kitsune",
-   "price": "125",
+   "price": "70",
    "on": true,
-   "usd": 2.57,
+   "usd": 0,
    "rank": 48,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f5b8f263573f2bf1be6dc5138dd3aceb9123a51e9c8be35b50f72320d3dd067c"
   },
   {
    "name": "Snow Owl",
-   "price": "146",
+   "price": "80",
    "on": true,
-   "usd": 3,
+   "usd": 0,
    "rank": 50,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=cde5ed1dcc012be32cf4885ccba068c1caea4ebb6eae06c3873ee44bf9a5e6d7"
   },
   {
    "name": "Munchkin Cat",
-   "price": "1043",
+   "price": "500",
    "on": true,
-   "usd": 21.38,
+   "usd": 0,
    "rank": 58,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a5c5b950680884db03e6efc2a220d308153832ae82cae3d49fea4f67adbcdb7d"
   }
  ],
