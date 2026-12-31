@@ -1,6 +1,6 @@
 {
- "rev": 878,
- "saved": "2026-12-31T04:41:14.598Z",
+ "rev": 879,
+ "saved": "2026-12-31T04:41:17.413Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -774,22 +774,22 @@
   },
   {
    "name": "German Shepherd",
-   "price": "76.616",
+   "price": "30",
    "on": true,
-   "usd": 1.57,
+   "usd": 0,
    "rank": 131,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f981276e7ee7943f167e482a025197e698124eb8809c8098aa6e0ea5d9b38ebd"
   },
   {
    "name": "Lion",
-   "price": "306.952",
+   "price": "200",
    "on": true,
-   "usd": 6.29,
+   "usd": 0,
    "rank": 132,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=08ece40295a38178a47144319de328c9e0e6fe660df4cfdc4d53f92b9792f2a7"
   },
   {
