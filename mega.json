@@ -1,6 +1,6 @@
 {
- "rev": 35,
- "saved": "2026-12-31T04:55:14.111Z",
+ "rev": 36,
+ "saved": "2026-12-31T04:55:16.721Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -84,7 +84,7 @@
   },
   {
    "name": "Skelicorn",
-   "price": "10",
+   "price": "100",
    "on": true,
    "usd": 0,
    "rank": 26,
