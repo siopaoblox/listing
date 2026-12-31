@@ -1,6 +1,6 @@
 {
- "rev": 324,
- "saved": "2026-12-31T05:26:04.860Z",
+ "rev": 325,
+ "saved": "2026-12-31T05:26:07.648Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1541,16 +1541,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=68040ebba52faf6e68a955ab7cdc0c00be9da11e1f6467a5935bcde87d87c061"
-  },
-  {
-   "name": "Peppermint (2020)",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 162,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=fd3ad6867b18717dbe46afc1b46f5b061c27f9e0dfc4f82d1dc267b556bb6239"
   },
   {
    "name": "Shadow",
