@@ -1,6 +1,6 @@
 {
- "rev": 290,
- "saved": "2026-12-31T04:04:51.194Z",
+ "rev": 291,
+ "saved": "2026-12-31T04:04:54.259Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1731,16 +1731,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=dbfe9a7b93e2323541faca6ad937bdc05e6da4b6540e6bb7cfd13863db4ed2dd"
-  },
-  {
-   "name": "Nightstar (2024)",
-   "price": "14.64",
-   "on": true,
-   "usd": 0.3,
-   "rank": 198,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=6f9646acf51233e4bcb59d48b9b760d9bb18e3070148179b827a165ae16aa83a"
   },
   {
    "name": "Sparkle5",
