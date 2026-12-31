@@ -1,6 +1,6 @@
 {
- "rev": 307,
- "saved": "2026-12-31T04:06:07.885Z",
+ "rev": 308,
+ "saved": "2026-12-31T04:06:10.572Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1951,16 +1951,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=177e34be329f6b912cca2f93c9605d349b00f2463f34a7904c4e779d40e0f8c3"
-  },
-  {
-   "name": "Box of Ultra Wrapping Paper (2017)",
-   "price": "36.112",
-   "on": true,
-   "usd": 0.74,
-   "rank": 232,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=67941938c2f4a5a16b2798184797d86d460b450ad234af4ca56dbdb24b41e79f"
   },
   {
    "name": "Teddy",
