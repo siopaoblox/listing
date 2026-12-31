@@ -1,6 +1,6 @@
 {
- "rev": 892,
- "saved": "2026-12-31T04:42:00.657Z",
+ "rev": 893,
+ "saved": "2026-12-31T04:42:05.212Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -974,12 +974,12 @@
   },
   {
    "name": "Shadow Dragon",
-   "price": "9369.6",
+   "price": "8000",
    "on": true,
-   "usd": 192,
+   "usd": 0,
    "rank": 170,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7a6ce7f3092fcabb2ccf985caaf9efb1860ef9dcc16fa01d603cd5dca49b0a97"
   },
   {
