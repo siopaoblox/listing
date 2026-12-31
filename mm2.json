@@ -1,6 +1,6 @@
 {
- "rev": 358,
- "saved": "2026-12-31T05:39:05.522Z",
+ "rev": 359,
+ "saved": "2026-12-31T05:39:08.546Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1161,16 +1161,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=64711432227a0b7a28d3c56ee92be7e284e5a18ff6d9b0b9136b719be501744b"
-  },
-  {
-   "name": "Winter's Edge (2017)",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 148,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=50b6553cb02d9f29da998c8733b2a314f189ad9b4da2f785632e57b508cb89c8"
   },
   {
    "name": "Sparkle10",
