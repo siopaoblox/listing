@@ -1,6 +1,6 @@
 {
- "rev": 253,
- "saved": "2026-12-31T04:01:32.892Z",
+ "rev": 254,
+ "saved": "2026-12-31T04:01:38.749Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1334,22 +1334,22 @@
   },
   {
    "name": "Cookieblade (2020)",
-   "price": "14.64",
+   "price": "5",
    "on": true,
-   "usd": 0.3,
+   "usd": 0,
    "rank": 139,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e2a24dfb080fd62ec65d766e1216f44d9b30acfef2decb832794ccab2b929a7c"
   },
   {
    "name": "Flames",
-   "price": "17.08",
+   "price": "5",
    "on": true,
-   "usd": 0.35,
+   "usd": 0,
    "rank": 140,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=0da3e56b9817b51cc93ba5c81a84b7bf8bebbf61f5d993eddf1863b3121dd14c"
   },
   {
