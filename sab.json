@@ -1,6 +1,6 @@
 {
- "rev": 106,
- "saved": "2026-12-31T05:02:35.678Z",
+ "rev": 107,
+ "saved": "2026-12-31T05:02:38.455Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -44,12 +44,12 @@
   },
   {
    "name": "Capitano Moby",
-   "price": "135.176",
+   "price": "100",
    "on": true,
-   "usd": 2.77,
+   "usd": 0,
    "rank": 5,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=62242e592769cb7b3254e01abaf15e0121833d44bf053794e1dab5dd4300ec66"
   },
   {
