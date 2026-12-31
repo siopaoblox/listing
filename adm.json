@@ -1,6 +1,6 @@
 {
- "rev": 907,
- "saved": "2026-12-31T04:43:12.571Z",
+ "rev": 908,
+ "saved": "2026-12-31T04:43:17.127Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1234,12 +1234,12 @@
   },
   {
    "name": "Turkey",
-   "price": "57.584",
+   "price": "20",
    "on": true,
-   "usd": 1.18,
+   "usd": 0,
    "rank": 212,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9cf1467a21f8fa40feffaa395d7e24bb90d2e56b049ddd6830467a967c832dd0"
   },
   {
