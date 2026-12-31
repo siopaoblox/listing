@@ -1,6 +1,6 @@
 {
- "rev": 263,
- "saved": "2026-12-31T04:02:16.153Z",
+ "rev": 264,
+ "saved": "2026-12-31T04:02:24.270Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1534,12 +1534,12 @@
   },
   {
    "name": "Traveler's Gun (2023)",
-   "price": "4176.792",
+   "price": "3",
    "on": true,
-   "usd": 85.59,
+   "usd": 0,
    "rank": 160,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=0c395f0e64b577b0062251144dc7f26b75e6176be3669fb4ec8d36b3352960a6"
   },
   {
