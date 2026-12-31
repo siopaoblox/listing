@@ -1,6 +1,6 @@
 {
- "rev": 207,
- "saved": "2026-12-31T03:58:18.142Z",
+ "rev": 208,
+ "saved": "2026-12-31T03:58:21.125Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -654,17 +654,17 @@
   },
   {
    "name": "Predator",
-   "price": "24.4",
+   "price": "10",
    "on": true,
-   "usd": 0.5,
+   "usd": 0,
    "rank": 68,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5687a439a479fe52a9b1374ddb49866890e65953485d8302df60688c793e4a92"
   },
   {
    "name": "Vampire's Axe (2024)",
-   "price": "100",
+   "price": "1000",
    "on": true,
    "usd": 0,
    "rank": 69,
