@@ -1,6 +1,6 @@
 {
- "rev": 270,
- "saved": "2026-12-31T04:02:56.649Z",
+ "rev": 271,
+ "saved": "2026-12-31T04:03:00.645Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1564,12 +1564,12 @@
   },
   {
    "name": "Shadow",
-   "price": "19.52",
+   "price": "10",
    "on": true,
-   "usd": 0.4,
+   "usd": 0,
    "rank": 163,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=56321325f3567f57cd23f67014b058e93e3e466b93afc426a7693a491d05f549"
   },
   {
@@ -1584,12 +1584,12 @@
   },
   {
    "name": "Skelly",
-   "price": "19.032",
+   "price": "10",
    "on": true,
-   "usd": 0.39,
+   "usd": 0,
    "rank": 165,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=97913da2d9bfdd1403231bba861d278320efaf6efb828f4a520c7d335eebf25b"
   },
   {
