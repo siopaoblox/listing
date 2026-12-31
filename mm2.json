@@ -1,6 +1,6 @@
 {
- "rev": 235,
- "saved": "2026-12-31T04:00:20.198Z",
+ "rev": 236,
+ "saved": "2026-12-31T04:00:25.010Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1014,12 +1014,12 @@
   },
   {
    "name": "Pearlshine",
-   "price": "87.84",
+   "price": "50",
    "on": true,
-   "usd": 1.8,
+   "usd": 0,
    "rank": 104,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e885d8311af16095a8499b2dbd305448bf10ac9dff724888eddf161066b0c27e"
   },
   {
