@@ -1,6 +1,6 @@
 {
- "rev": 320,
- "saved": "2026-12-31T04:08:31.261Z",
+ "rev": 321,
+ "saved": "2026-12-31T05:19:58.171Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1534,7 +1534,7 @@
   },
   {
    "name": "Hallow's Edge (2016)",
-   "price": "110",
+   "price": "10",
    "on": true,
    "usd": 0,
    "rank": 161,
