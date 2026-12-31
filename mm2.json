@@ -1,6 +1,6 @@
 {
- "rev": 312,
- "saved": "2026-12-31T04:06:24.078Z",
+ "rev": 313,
+ "saved": "2026-12-31T04:06:26.679Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1954,12 +1954,12 @@
   },
   {
    "name": "Black Cat",
-   "price": "122",
+   "price": "50",
    "on": true,
-   "usd": 2.5,
+   "usd": 0,
    "rank": 237,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7cf8dc7753296da8f38e7aee52f48a0b2b83850de43f5fccbe8f9f058720de9f"
   },
   {
