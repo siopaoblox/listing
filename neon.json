@@ -1,25 +1,25 @@
 {
- "rev": 24,
- "saved": "2026-12-31T04:52:15.218Z",
+ "rev": 25,
+ "saved": "2026-12-31T04:52:32.350Z",
  "items": [
   {
    "name": "Strawberry Hatchlings",
-   "price": "877",
+   "price": "500",
    "on": true,
-   "usd": 17.98,
+   "usd": 0,
    "rank": 5,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dc2d6e2129e751c1a24d1e8356156c4ec36a8b394ab9d24431fd9cc7df28b79e"
   },
   {
    "name": "Unicorn",
-   "price": "187",
+   "price": "100",
    "on": true,
-   "usd": 3.84,
+   "usd": 0,
    "rank": 6,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=0f2c114565faabc72afca76d55f90070eb3c9e5067f3c75688c3c8b3acf4e4ac"
   },
   {
