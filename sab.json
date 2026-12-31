@@ -1,6 +1,6 @@
 {
- "rev": 113,
- "saved": "2026-12-31T05:03:03.901Z",
+ "rev": 114,
+ "saved": "2026-12-31T05:03:06.681Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -144,7 +144,7 @@
   },
   {
    "name": "Hydra Serpent",
-   "price": "2",
+   "price": "280",
    "on": true,
    "usd": 0,
    "rank": 15,
