@@ -1,6 +1,6 @@
 {
- "rev": 303,
- "saved": "2026-12-31T04:05:54.754Z",
+ "rev": 304,
+ "saved": "2026-12-31T04:05:57.306Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1871,16 +1871,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=bae7631f147fbdc7cd24b7b01ce34ebae6e0118d90f81bc62275f963c4651564"
-  },
-  {
-   "name": "Pengy",
-   "price": "13.176",
-   "on": true,
-   "usd": 0.27,
-   "rank": 218,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=3ab5fd2dcf02ff6f793c9343cb80890c33a95c751a62c4d17c1d5025db70fa39"
   },
   {
    "name": "Golden (2026)",
