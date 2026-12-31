@@ -1,6 +1,6 @@
 {
- "rev": 314,
- "saved": "2026-12-31T04:06:30.139Z",
+ "rev": 315,
+ "saved": "2026-12-31T04:06:46.086Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1873,16 +1873,6 @@
    "img": "/api/saved/pic?h=d6cab2a732175be0f9892070ede0c42395e4fd348bf41a7f4b651c598f6c500d"
   },
   {
-   "name": "Squire",
-   "price": "3.904",
-   "on": true,
-   "usd": 0.08,
-   "rank": 221,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=50cade59a80179f5308fb6f8777067800238967647c73376b88515fb4a8e9dc2"
-  },
-  {
    "name": "Aquarium (2025)",
    "price": "2.928",
    "on": true,
@@ -1904,33 +1894,13 @@
   },
   {
    "name": "Sparkle3",
-   "price": "44.408",
+   "price": "10",
    "on": true,
-   "usd": 0.91,
+   "usd": 0,
    "rank": 230,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=01faba29e0c2bca809eba03ef2eaab5e83301a3a5e70fab85f63a98f2c508412"
-  },
-  {
-   "name": "Yummy (2026)",
-   "price": "3.416",
-   "on": true,
-   "usd": 0.07,
-   "rank": 231,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=177e34be329f6b912cca2f93c9605d349b00f2463f34a7904c4e779d40e0f8c3"
-  },
-  {
-   "name": "Teddy",
-   "price": "7.32",
-   "on": true,
-   "usd": 0.15,
-   "rank": 233,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=6abaf44c95edfd196b3b11804cb1f88e9d0a5c0293fca990885e59343b901e91"
   },
   {
    "name": "Black Cat",
@@ -1941,26 +1911,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=7cf8dc7753296da8f38e7aee52f48a0b2b83850de43f5fccbe8f9f058720de9f"
-  },
-  {
-   "name": "Frostbird",
-   "price": "8.296",
-   "on": true,
-   "usd": 0.17,
-   "rank": 238,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=e77bace6c2cf6c388ad9d791b8f196b8c4428afa6deb537c0b4c202b973b94d2"
-  },
-  {
-   "name": "Phoenix",
-   "price": "7.32",
-   "on": true,
-   "usd": 0.15,
-   "rank": 239,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=0ba58a6a18666aab509e9a6d15bfa425407a16d3dbb8d582900b71105c0a72ed"
   }
  ],
  "mine": "Harvester\nLollipop (2026)\nGingerspray (2026)\nIcing (2026)\nFrosting (2026)\nCookiegun (2026)\nPeppermint Hammer (2026)\nPixel\nEmberbow (2026)\nEmbersickle (2026)\nIcewing (2018)\nHarvester (2021)\nIcepiercer (2022)\nCandy (2015)\nIcecream (2026)\nBat (2022)\nSnowcannon (2025)\nBatwing (2018)\nSands (2026)\nBeachy (2026)\nRaygun (2025)\nDarkbringer\nTreat (2026)\nSugar (2015)\nLatte"
