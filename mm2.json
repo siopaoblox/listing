@@ -1,6 +1,6 @@
 {
- "rev": 281,
- "saved": "2026-12-31T04:04:10.496Z",
+ "rev": 282,
+ "saved": "2026-12-31T04:04:13.225Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1711,16 +1711,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=d2f0c50c6932faf6a299f1356fbd4396f145830cb5858f3dff7197bbe53c8c2e"
-  },
-  {
-   "name": "Elitey",
-   "price": "2.928",
-   "on": true,
-   "usd": 0.06,
-   "rank": 187,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=3c78fe1ae69ea2e89f6a9a1aab6f2bd9994cd30c085d51a4c9c123a3ce3a5b0d"
   },
   {
    "name": "Skool",
