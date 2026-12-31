@@ -1,6 +1,6 @@
 {
- "rev": 29,
- "saved": "2026-12-31T04:54:53.815Z",
+ "rev": 30,
+ "saved": "2026-12-31T04:54:56.408Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -34,12 +34,12 @@
   },
   {
    "name": "Dango Penguins",
-   "price": "768",
+   "price": "400",
    "on": true,
-   "usd": 15.75,
+   "usd": 0,
    "rank": 12,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3ab1237e54b488c7c177a7d106be41dae5f4e64133b3b5887ac4e77cbe02ac8c"
   },
   {
