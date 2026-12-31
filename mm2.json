@@ -1,6 +1,6 @@
 {
- "rev": 240,
- "saved": "2026-12-31T04:00:36.037Z",
+ "rev": 241,
+ "saved": "2026-12-31T04:00:42.887Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1084,42 +1084,42 @@
   },
   {
    "name": "Pearl",
-   "price": "83.936",
+   "price": "40",
    "on": true,
-   "usd": 1.72,
+   "usd": 0,
    "rank": 111,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5974ea6f82d753777770d1693884085ba12c42d33e79065316cd4fc523f15500"
   },
   {
    "name": "Makeshift (2022)",
-   "price": "40.992",
+   "price": "10",
    "on": true,
-   "usd": 0.84,
+   "usd": 0,
    "rank": 112,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=89f8a2caed2d0a9391554187d4051122ba49b742f5bf49be03b19110c76ea91e"
   },
   {
    "name": "Saw",
-   "price": "17.568",
+   "price": "10",
    "on": true,
-   "usd": 0.36,
+   "usd": 0,
    "rank": 113,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=542d403fdf2fc6ed1e4ea9a32c0967c23a7527e031c691fc392f84638c74a0bd"
   },
   {
    "name": "Gingerscope (2023)",
-   "price": "15811.2",
+   "price": "12000",
    "on": true,
-   "usd": 324,
+   "usd": 0,
    "rank": 114,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=916313b55cdda30b44913bf382206d2f4cbb97e580a3edb15057a261ff4240ee"
   },
   {
@@ -1184,12 +1184,12 @@
   },
   {
    "name": "Minty (2019)",
-   "price": "23.424",
+   "price": "10",
    "on": true,
-   "usd": 0.48,
+   "usd": 0,
    "rank": 121,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a76d7fcf22c8df93e9acdb1d0bc09279c32bc6270e0033f99f50accdc298ed34"
   },
   {
