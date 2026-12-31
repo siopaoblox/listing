@@ -1,6 +1,6 @@
 {
- "rev": 301,
- "saved": "2026-12-31T04:05:40.864Z",
+ "rev": 302,
+ "saved": "2026-12-31T04:05:52.103Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1883,16 +1883,6 @@
    "img": "/api/saved/pic?h=3ab5fd2dcf02ff6f793c9343cb80890c33a95c751a62c4d17c1d5025db70fa39"
   },
   {
-   "name": "Fade",
-   "price": "4.88",
-   "on": true,
-   "usd": 0.1,
-   "rank": 219,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=c1712e49eb8e9af9d03694d1d777b49c07e72e22dd69592a4ac191b83f65e84e"
-  },
-  {
    "name": "Golden (2026)",
    "price": "30.744",
    "on": true,
@@ -1921,16 +1911,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=d0d29270e25fc36239abf537acccbf55b79ca7fb3853b74a03473b00ef128bf9"
-  },
-  {
-   "name": "Lil' Alien",
-   "price": "10.736",
-   "on": true,
-   "usd": 0.22,
-   "rank": 223,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=4e638a91c68a38d35d2ff174aec157be8eada0397eac3284e984da0f5a2842fb"
   },
   {
    "name": "Santa Dog",
