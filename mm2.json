@@ -1,6 +1,6 @@
 {
- "rev": 286,
- "saved": "2026-12-31T04:04:25.144Z",
+ "rev": 287,
+ "saved": "2026-12-31T04:04:27.982Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1734,23 +1734,13 @@
   },
   {
    "name": "Glitch2",
-   "price": "40",
+   "price": "30",
    "on": true,
    "usd": 0,
    "rank": 192,
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=dbfe9a7b93e2323541faca6ad937bdc05e6da4b6540e6bb7cfd13863db4ed2dd"
-  },
-  {
-   "name": "Rune",
-   "price": "7.32",
-   "on": true,
-   "usd": 0.15,
-   "rank": 193,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=c6f1fc5059d1599dbd203103122a933fd04b818616de9d00427b966d17e8ae4a"
   },
   {
    "name": "Shiny",
