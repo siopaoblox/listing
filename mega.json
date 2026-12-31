@@ -1,6 +1,6 @@
 {
- "rev": 41,
- "saved": "2026-12-31T04:55:33.959Z",
+ "rev": 42,
+ "saved": "2026-12-31T04:55:36.778Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -134,12 +134,12 @@
   },
   {
    "name": "Harp Seal",
-   "price": "777",
+   "price": "350",
    "on": true,
-   "usd": 15.93,
+   "usd": 0,
    "rank": 75,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=34880cf2045d27e3c41df3b99f35d15244020a24e81bfd42810d12f248e290fc"
   },
   {
