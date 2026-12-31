@@ -1,6 +1,6 @@
 {
- "rev": 872,
- "saved": "2026-12-31T04:38:12.191Z",
+ "rev": 873,
+ "saved": "2026-12-31T04:41:00.301Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -744,12 +744,12 @@
   },
   {
    "name": "Sugar Glider",
-   "price": "719.312",
+   "price": "450",
    "on": true,
-   "usd": 14.74,
+   "usd": 0,
    "rank": 122,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7c875205559a1e86d863b166a0c46e2a97379403d7eb68a010c8d35102fb89ad"
   },
   {
