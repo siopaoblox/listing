@@ -1,6 +1,6 @@
 {
- "rev": 362,
- "saved": "2026-12-31T05:39:18.909Z",
+ "rev": 363,
+ "saved": "2026-12-31T05:39:26.512Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1153,26 +1153,6 @@
    "img": "/api/saved/pic?h=f3eb6c275db6d8f12e9bf380e9d3b7e5caeca3c6f563fd7cdffb5fb5aa1209ba"
   },
   {
-   "name": "Gingermint (2022)",
-   "price": "15",
-   "on": true,
-   "usd": 0,
-   "rank": 144,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=64711432227a0b7a28d3c56ee92be7e284e5a18ff6d9b0b9136b719be501744b"
-  },
-  {
-   "name": "Sparkle10",
-   "price": "20",
-   "on": true,
-   "usd": 0,
-   "rank": 150,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=1e90b01f9c2ee0a955a62e2c46ceb50388d08384658c9605e7c2dfaa25f9c21f"
-  },
-  {
    "name": "Traveler's Gun (2023)",
    "price": "3700",
    "on": true,
@@ -1221,16 +1201,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=5d603dc43c6f0d38701cfcc633a5306bb297b06c13216f583bf33f8c4ec7fdf3"
-  },
-  {
-   "name": "Frostsaber (2017)",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 175,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=e24c2ad7cd5adbc4db559a2c0251b22bfa84b120b242419fef3d8a043cac1242"
   },
   {
    "name": "Carrot Bunny",
