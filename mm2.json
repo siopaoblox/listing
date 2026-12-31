@@ -1,6 +1,6 @@
 {
- "rev": 258,
- "saved": "2026-12-31T04:01:53.032Z",
+ "rev": 259,
+ "saved": "2026-12-31T04:01:58.373Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1414,12 +1414,12 @@
   },
   {
    "name": "Orange Seer",
-   "price": "15.616",
+   "price": "15",
    "on": true,
-   "usd": 0.32,
+   "usd": 0,
    "rank": 147,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fdb3750bde2c534a1b636fbef5811691764b464387a4639f1d3aaeb2c164d646"
   },
   {
