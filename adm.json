@@ -1,6 +1,6 @@
 {
- "rev": 843,
- "saved": "2026-12-31T04:28:21.689Z",
+ "rev": 844,
+ "saved": "2026-12-31T04:28:24.554Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -224,22 +224,22 @@
   },
   {
    "name": "Cerberus",
-   "price": "59.048",
+   "price": "20",
    "on": true,
-   "usd": 1.21,
+   "usd": 0,
    "rank": 37,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=bbc78036b88eed3ba6e492b5527d1aa75a6c441c426f7fd6b52b1b577473205d"
   },
   {
    "name": "Arctic Reindeer",
-   "price": "963.312",
+   "price": "2",
    "on": true,
-   "usd": 19.74,
+   "usd": 0,
    "rank": 40,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dfb6095267fec469e99146d2e19d3d40ac28123ca9b816697e0de85307277cd2"
   },
   {
