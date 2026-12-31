@@ -1,6 +1,6 @@
 {
- "rev": 155,
- "saved": "2026-12-31T03:44:59.306Z",
+ "rev": 156,
+ "saved": "2026-12-31T03:45:02.162Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -164,12 +164,12 @@
   },
   {
    "name": "Treat (2026)",
-   "price": "228.872",
+   "price": "170",
    "on": true,
-   "usd": 4.69,
+   "usd": 0,
    "rank": 17,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e42c3ccf7a7a2bfedcea89aa2fafea9ef7861efc19b4d66957d386ea49f2d4b2"
   },
   {
