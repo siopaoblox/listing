@@ -1,6 +1,6 @@
 {
- "rev": 228,
- "saved": "2026-12-31T03:59:57.872Z",
+ "rev": 229,
+ "saved": "2026-12-31T04:00:00.420Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -934,22 +934,22 @@
   },
   {
    "name": "Heat",
-   "price": "18.544",
+   "price": "10",
    "on": true,
-   "usd": 0.38,
+   "usd": 0,
    "rank": 96,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=620312b4ace711c48e690d2c2067e7926a3aee1e06252d8a9fb70a534a9cede5"
   },
   {
    "name": "sakura",
-   "price": "1147.288",
+   "price": "100",
    "on": true,
-   "usd": 23.51,
+   "usd": 0,
    "rank": 97,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=b8440589528697c678253d778f5db1fa848163315a87c43507aeea4b5a0c419a"
   },
   {
