@@ -1,6 +1,6 @@
 {
- "rev": 152,
- "saved": "2026-12-31T03:44:39.571Z",
+ "rev": 153,
+ "saved": "2026-12-31T03:44:50.001Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -64,57 +64,57 @@
   },
   {
    "name": "Icecream (2026)",
-   "price": "106.872",
+   "price": "80",
    "on": true,
-   "usd": 2.19,
+   "usd": 0,
    "rank": 7,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=283b7ef66cabcb678cdcc352ca20fc508041b979900f23c4b74b8ba1b6cacc94"
   },
   {
    "name": "Luger",
-   "price": "40.016",
+   "price": "20",
    "on": true,
-   "usd": 0.82,
+   "usd": 0,
    "rank": 8,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e6b49cf5d474e703f2d3f8949ef49257ce4003c9bc3708d7602d041cb2d9085e"
   },
   {
    "name": "Bat (2022)",
-   "price": "168.36",
+   "price": "110",
    "on": true,
-   "usd": 3.45,
+   "usd": 0,
    "rank": 9,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=eda8530f90139e3fa7ea023a3e6074b60f18dbdbb8f9c18a5d61ad8be2e39654"
   },
   {
    "name": "Batwing (2018)",
-   "price": "67.344",
+   "price": "40",
    "on": true,
-   "usd": 1.38,
+   "usd": 0,
    "rank": 10,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8e74574093975119012789c99a2c257ea44e969c5ce0c9a6e2b8e5420c298fdd"
   },
   {
    "name": "Sands (2026)",
-   "price": "81.984",
+   "price": "50",
    "on": true,
-   "usd": 1.68,
+   "usd": 0,
    "rank": 11,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=929bdc1db679b127527cf5f468214ac8e85168bb28ca4b1b258f9f01a60e323d"
   },
   {
    "name": "Icing (2026)",
-   "price": "150",
+   "price": "100",
    "on": true,
    "usd": 0,
    "rank": 12,
