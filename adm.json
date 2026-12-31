@@ -1,6 +1,6 @@
 {
- "rev": 913,
- "saved": "2026-12-31T04:43:39.647Z",
+ "rev": 914,
+ "saved": "2026-12-31T04:43:42.495Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1274,22 +1274,22 @@
   },
   {
    "name": "2D Kitty",
-   "price": "119.56",
+   "price": "60",
    "on": true,
-   "usd": 2.45,
+   "usd": 0,
    "rank": 222,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=094003c7cd603cd53a7c715d1333efda5dbaecfd13f55d4a1ff760edc7c6a5e7"
   },
   {
    "name": "Bush Elephant",
-   "price": "277.672",
+   "price": "200",
    "on": true,
-   "usd": 5.69,
+   "usd": 0,
    "rank": 227,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=285dd910ec689f7ec3c1f390e8819efeb16fe1c5a7c141b51218f9414bb8556b"
   },
   {
