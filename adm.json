@@ -1,6 +1,6 @@
 {
- "rev": 904,
- "saved": "2026-12-31T04:43:03.924Z",
+ "rev": 905,
+ "saved": "2026-12-31T04:43:06.806Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1184,7 +1184,7 @@
   },
   {
    "name": "Candyfloss Chick",
-   "price": "4",
+   "price": "400",
    "on": true,
    "usd": 0,
    "rank": 205,
@@ -1194,12 +1194,12 @@
   },
   {
    "name": "Halloween White Ghost Dragon",
-   "price": "78.08",
+   "price": "40",
    "on": true,
-   "usd": 1.6,
+   "usd": 0,
    "rank": 207,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=0f3ddf3950f6b3b94ce76087b6d990458ead2d34f268a0c8a6e8ae44f86d503f"
   },
   {
