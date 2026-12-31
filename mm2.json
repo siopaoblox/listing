@@ -1,6 +1,6 @@
 {
- "rev": 347,
- "saved": "2026-12-31T05:37:57.266Z",
+ "rev": 348,
+ "saved": "2026-12-31T05:38:07.772Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -983,16 +983,6 @@
    "img": "/api/saved/pic?h=60096f2c65b56fa59f613d721b8f10baa0f11bd75d3caa63e1f3f1580816ab29"
   },
   {
-   "name": "Sketch",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 102,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=bcfb6192e5ba92ab7b70d0485107fa4e7c97bcdd9404d554686aaeed1aa1ef83"
-  },
-  {
    "name": "Xenoshot (2025)",
    "price": "300",
    "on": true,
@@ -1011,16 +1001,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=e885d8311af16095a8499b2dbd305448bf10ac9dff724888eddf161066b0c27e"
-  },
-  {
-   "name": "Ghostblade (2019)",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 105,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=1e58336b1b02b2c2d9de78290994fea31fb78dd83dd01ac5eba3937ce935ab3e"
   },
   {
    "name": "Amerilaser",
