@@ -1,6 +1,6 @@
 {
- "rev": 860,
- "saved": "2026-12-31T04:37:02.121Z",
+ "rev": 861,
+ "saved": "2026-12-31T04:37:06.523Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -494,7 +494,7 @@
   },
   {
    "name": "Pink Cat",
-   "price": "10096",
+   "price": "100",
    "on": true,
    "usd": 0,
    "rank": 76,
@@ -504,22 +504,22 @@
   },
   {
    "name": "Chicken",
-   "price": "63.44",
+   "price": "30",
    "on": true,
-   "usd": 1.3,
+   "usd": 0,
    "rank": 78,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=78def11976c7a228fb86dfa0be20e7a008cbd4dd66fcb7212f599807a925f76e"
   },
   {
    "name": "Parrot",
-   "price": "2879.2",
+   "price": "2",
    "on": true,
-   "usd": 59,
+   "usd": 0,
    "rank": 79,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=803784087ed1ca9dd10860672fc6a518a74796874b334769295c000ba1ef591f"
   },
   {
