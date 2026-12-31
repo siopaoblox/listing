@@ -1,6 +1,6 @@
 {
- "rev": 855,
- "saved": "2026-12-31T04:36:39.751Z",
+ "rev": 856,
+ "saved": "2026-12-31T04:36:50.578Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -364,12 +364,12 @@
   },
   {
    "name": "Dodo",
-   "price": "37.576",
+   "price": "20",
    "on": true,
-   "usd": 0.77,
+   "usd": 0,
    "rank": 59,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=aaf19d0b31d22b88fba3b18989a7358cf26bad04d041e7301f00a748dfa01782"
   },
   {
@@ -384,42 +384,42 @@
   },
   {
    "name": "Sushi Penguin",
-   "price": "26.84",
+   "price": "10",
    "on": true,
-   "usd": 0.55,
+   "usd": 0,
    "rank": 61,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ef334c4b9bd6f07c684a2a9ffb16760e245e08ee96878c695ae6da026e56c2fe"
   },
   {
    "name": "Panda",
-   "price": "38.552",
+   "price": "10",
    "on": true,
-   "usd": 0.79,
+   "usd": 0,
    "rank": 62,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dd60887526d38dda69fb862628c2e63d5dc0951a318b968bd4344f548baad3f2"
   },
   {
    "name": "Evil Unicorn",
-   "price": "1854.4",
+   "price": "1500",
    "on": true,
-   "usd": 38,
+   "usd": 0,
    "rank": 64,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e1de225f51a3c5eb0bcc7ef3c282bebe48ce3659bd8ef47a9422334803bd8e60"
   },
   {
    "name": "Copycat",
-   "price": "115.656",
+   "price": "70",
    "on": true,
-   "usd": 2.37,
+   "usd": 0,
    "rank": 66,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=22e607b1288628aa52ac4072f45141a14082fd1016350de9965710a2dc703a37"
   },
   {
