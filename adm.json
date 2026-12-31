@@ -1,6 +1,6 @@
 {
- "rev": 916,
- "saved": "2026-12-31T04:44:34.762Z",
+ "rev": 917,
+ "saved": "2026-12-31T09:22:22.565Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1174,7 +1174,7 @@
   },
   {
    "name": "Rose Dragon",
-   "price": "170",
+   "price": "70",
    "on": true,
    "usd": 0,
    "rank": 202,
