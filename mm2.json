@@ -1,6 +1,6 @@
 {
- "rev": 289,
- "saved": "2026-12-31T04:04:47.535Z",
+ "rev": 290,
+ "saved": "2026-12-31T04:04:51.194Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1731,26 +1731,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=dbfe9a7b93e2323541faca6ad937bdc05e6da4b6540e6bb7cfd13863db4ed2dd"
-  },
-  {
-   "name": "Butterflies",
-   "price": "9.76",
-   "on": true,
-   "usd": 0.2,
-   "rank": 196,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=b47b98cb7ad43b204b5cb561ca0f216ecdfc1c6d4d1280486f0fe265f5c06fe0"
-  },
-  {
-   "name": "Embergun (2026)",
-   "price": "1.952",
-   "on": true,
-   "usd": 0.04,
-   "rank": 197,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=b173fef626289d005d2ad4edb3a9b2626c9f2cd37c11b3bbf30be8d77d4f9fed"
   },
   {
    "name": "Nightstar (2024)",
