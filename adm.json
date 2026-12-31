@@ -1,6 +1,6 @@
 {
- "rev": 879,
- "saved": "2026-12-31T04:41:17.413Z",
+ "rev": 880,
+ "saved": "2026-12-31T04:41:21.675Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -754,12 +754,12 @@
   },
   {
    "name": "Lava Dragon",
-   "price": "98.576",
+   "price": "60",
    "on": true,
-   "usd": 2.02,
+   "usd": 0,
    "rank": 124,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8577cdd4b1792a75dab797326bb9811d4b89e781b344621b0dd686d463b22816"
   },
   {
