@@ -1,6 +1,6 @@
 {
- "rev": 851,
- "saved": "2026-12-31T04:30:05.666Z",
+ "rev": 852,
+ "saved": "2026-12-31T04:30:08.957Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -314,7 +314,7 @@
   },
   {
    "name": "Frost Dragon",
-   "price": "4",
+   "price": "4000",
    "on": true,
    "usd": 0,
    "rank": 52,
@@ -324,12 +324,12 @@
   },
   {
    "name": "Pupcake",
-   "price": "29.28",
+   "price": "1",
    "on": true,
-   "usd": 0.6,
+   "usd": 0,
    "rank": 54,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=36bf6c76afcc4d05ec121b4a28f9ab6c0a7c59882ad80717ce4535050d957410"
   },
   {
