@@ -1,6 +1,6 @@
 {
- "rev": 297,
- "saved": "2026-12-31T04:05:24.951Z",
+ "rev": 298,
+ "saved": "2026-12-31T04:05:27.941Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1804,12 +1804,12 @@
   },
   {
    "name": "Ginger (2018)",
-   "price": "23.912",
+   "price": "5",
    "on": true,
-   "usd": 0.49,
+   "usd": 0,
    "rank": 208,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=617ee0e6ebb7a1d5086e98a1d3340cf3f575f80f2f07ba462d62a3e260d8a745"
   },
   {
