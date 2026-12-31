@@ -1,6 +1,6 @@
 {
- "rev": 368,
- "saved": "2026-12-31T05:40:15.011Z",
+ "rev": 369,
+ "saved": "2026-12-31T05:40:24.204Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -511,26 +511,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=5ebd346096e0e43d5fa829b5bcd2a29344a4df50b33b5e21faacfa4a849d5aac"
-  },
-  {
-   "name": "Fang",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 54,
-   "own": false,
-   "hand": true,
-   "img": "/api/saved/pic?h=f6b3a704ca438ec2f35e6f2431705611682d1879de4c0b6ede9a973eb84c5b10"
-  },
-  {
-   "name": "Tides",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 55,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=6f7792b98a1b4eb66ef8a3295d53ebf91fbfcef4faf7cd57d143db8cbecfefe8"
   },
   {
    "name": "Ginger Luger (2018)",
