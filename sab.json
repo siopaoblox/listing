@@ -1,6 +1,6 @@
 {
- "rev": 105,
- "saved": "2026-12-31T05:02:33.028Z",
+ "rev": 106,
+ "saved": "2026-12-31T05:02:35.678Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -24,12 +24,12 @@
   },
   {
    "name": "Cerberus",
-   "price": "185.44",
+   "price": "140",
    "on": true,
-   "usd": 3.8,
+   "usd": 0,
    "rank": 3,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d248b80ebb42d4a1cd33bc4e45db5063440f72700680d28c2586881abe33c48a"
   },
   {
