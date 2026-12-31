@@ -1,6 +1,6 @@
 {
- "rev": 833,
- "saved": "2026-12-31T04:21:09.306Z",
+ "rev": 834,
+ "saved": "2026-12-31T04:21:11.811Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -114,12 +114,12 @@
   },
   {
    "name": "Frost Fury",
-   "price": "152.256",
+   "price": "120",
    "on": true,
-   "usd": 3.12,
+   "usd": 0,
    "rank": 20,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=12e0b083b73c01c2d9f3651423a497a3a5a8eaabbaff8d637ee23a2ddda2d179"
   },
   {
