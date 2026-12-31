@@ -1,6 +1,6 @@
 {
- "rev": 895,
- "saved": "2026-12-31T04:42:26.341Z",
+ "rev": 896,
+ "saved": "2026-12-31T04:42:29.623Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1084,18 +1084,18 @@
   },
   {
    "name": "Bat Dragon",
-   "price": "12932",
+   "price": "11",
    "on": true,
-   "usd": 265,
+   "usd": 0,
    "rank": 185,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=15cbe360d8fe2e15d3dbcd1e489dd60e807213a426a31557726ba4c93a7e05f5"
   },
   {
    "name": "Puptune",
    "price": "13.664",
-   "on": true,
+   "on": false,
    "usd": 0.28,
    "rank": 187,
    "own": true,
