@@ -1,6 +1,6 @@
 {
- "rev": 226,
- "saved": "2026-12-31T03:59:49.406Z",
+ "rev": 227,
+ "saved": "2026-12-31T03:59:52.058Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -864,7 +864,7 @@
   },
   {
    "name": "Vampire's Edge (2020)",
-   "price": "15",
+   "price": "10",
    "on": true,
    "usd": 0,
    "rank": 89,
