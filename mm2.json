@@ -1,6 +1,6 @@
 {
- "rev": 243,
- "saved": "2026-12-31T04:00:48.266Z",
+ "rev": 244,
+ "saved": "2026-12-31T04:00:51.193Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1144,12 +1144,12 @@
   },
   {
    "name": "Ghost",
-   "price": "21.472",
+   "price": "10",
    "on": true,
-   "usd": 0.44,
+   "usd": 0,
    "rank": 117,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e890104ae042ef3ead966daadeefde81f1efedf2da86005883d7ace4ab4b5d70"
   },
   {
