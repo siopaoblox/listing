@@ -1,6 +1,6 @@
 {
- "rev": 181,
- "saved": "2026-12-31T03:54:30.152Z",
+ "rev": 182,
+ "saved": "2026-12-31T03:54:32.858Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -344,12 +344,12 @@
   },
   {
    "name": "Elderwood Revolver (2019)",
-   "price": "42.944",
+   "price": "20",
    "on": true,
-   "usd": 0.88,
+   "usd": 0,
    "rank": 35,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=6b9781af4023794de3ce7e20a8ad5d72401c9087b25f8cadf2b28b1abca7f886"
   },
   {
