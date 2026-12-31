@@ -1,6 +1,6 @@
 {
- "rev": 245,
- "saved": "2026-12-31T04:00:53.897Z",
+ "rev": 246,
+ "saved": "2026-12-31T04:01:03.767Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1124,7 +1124,7 @@
   },
   {
    "name": "Pumpking (2017)",
-   "price": "01",
+   "price": "10",
    "on": true,
    "usd": 0,
    "rank": 115,
@@ -1204,42 +1204,42 @@
   },
   {
    "name": "Evergreen (2023)",
-   "price": "2769.888",
+   "price": "2500",
    "on": true,
-   "usd": 56.76,
+   "usd": 0,
    "rank": 123,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=76d37ce2a4aa592ae7ebcd4de45e211a0509f2a13a468410991a3b9a98e8da22"
   },
   {
    "name": "Turkey",
-   "price": "1952.488",
+   "price": "1800",
    "on": true,
-   "usd": 40.01,
+   "usd": 0,
    "rank": 124,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f64b1cedd71f1023906eb606b915c0b6034433eea5de04e51f75bde6ec73430e"
   },
   {
    "name": "Eternalcane (2019)",
-   "price": "18.056",
+   "price": "10",
    "on": true,
-   "usd": 0.37,
+   "usd": 0,
    "rank": 125,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=b538a88b21137263a537e13932f11e6d149b4370b0123ae2e82bbdfddcf21b78"
   },
   {
    "name": "Constellation (2024)",
-   "price": "2403.4",
+   "price": "2200",
    "on": true,
-   "usd": 49.25,
+   "usd": 0,
    "rank": 126,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=b6503199add054579ac29ee5352d80a94a4d0bb8730263cf23c468480847b978"
   },
   {
