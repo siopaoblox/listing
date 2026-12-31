@@ -1,6 +1,6 @@
 {
- "rev": 308,
- "saved": "2026-12-31T04:06:10.572Z",
+ "rev": 309,
+ "saved": "2026-12-31T04:06:13.155Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1891,16 +1891,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=5b25473b96958ce43c8aa597b4fc3221d0ab3accdd813850a46d6c681a7a61d6"
-  },
-  {
-   "name": "Candy (2026)",
-   "price": "8.296",
-   "on": true,
-   "usd": 0.17,
-   "rank": 226,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=4e9e08152e6cd42325e56bb8bccc3e6c9cedf5530a4aea6934b72c02352357fb"
   },
   {
    "name": "Darkknife (2023)",
