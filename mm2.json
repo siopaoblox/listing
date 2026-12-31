@@ -1,6 +1,6 @@
 {
- "rev": 250,
- "saved": "2026-12-31T04:01:16.729Z",
+ "rev": 251,
+ "saved": "2026-12-31T04:01:23.538Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1274,12 +1274,12 @@
   },
   {
    "name": "Vampire's Gun (2024)",
-   "price": "1466.928",
+   "price": "1300",
    "on": true,
-   "usd": 30.06,
+   "usd": 0,
    "rank": 130,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ae858050796b825f1323a4566579dd2112068f718f3b1e202507a07178e1e8f5"
   },
   {
@@ -1311,16 +1311,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=ed72e8746074d31c7224214d30ae764bca9e1713f172a861cd28c89b211cb6db"
-  },
-  {
-   "name": "Whiteout",
-   "price": "11.712",
-   "on": true,
-   "usd": 0.24,
-   "rank": 134,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=001c624f33312e0146692d1c19361d0e3be3a58c7b1e7587713e4ed9d12d1e43"
   },
   {
    "name": "Yellow Seer",
