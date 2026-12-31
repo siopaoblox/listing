@@ -1,6 +1,6 @@
 {
- "rev": 208,
- "saved": "2026-12-31T03:58:21.125Z",
+ "rev": 209,
+ "saved": "2026-12-31T03:58:24.090Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -634,22 +634,22 @@
   },
   {
    "name": "Spectre (2022)",
-   "price": "45.872",
+   "price": "20",
    "on": true,
-   "usd": 0.94,
+   "usd": 0,
    "rank": 66,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fcfab73af8f5a96769d844aed5956bf4ded81164a935d30e059fde06e4eb6177"
   },
   {
    "name": "Pixel",
-   "price": "31.72",
+   "price": "15",
    "on": true,
-   "usd": 0.65,
+   "usd": 0,
    "rank": 67,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2baa75fdffd2c9711eed0acfa0abd2abe8852fabd2b8fe64890bef86344de620"
   },
   {
