@@ -1,6 +1,6 @@
 {
- "rev": 302,
- "saved": "2026-12-31T04:05:52.103Z",
+ "rev": 303,
+ "saved": "2026-12-31T04:05:54.754Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1884,12 +1884,12 @@
   },
   {
    "name": "Golden (2026)",
-   "price": "30.744",
+   "price": "10",
    "on": true,
-   "usd": 0.63,
+   "usd": 0,
    "rank": 220,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d6cab2a732175be0f9892070ede0c42395e4fd348bf41a7f4b651c598f6c500d"
   },
   {
