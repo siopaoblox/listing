@@ -1,6 +1,6 @@
 {
- "rev": 886,
- "saved": "2026-12-31T04:41:39.523Z",
+ "rev": 887,
+ "saved": "2026-12-31T04:41:41.983Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -894,12 +894,12 @@
   },
   {
    "name": "Giraffe",
-   "price": "6824.68",
+   "price": "500",
    "on": true,
-   "usd": 139.85,
+   "usd": 0,
    "rank": 157,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5a592ded824f885750c7f71b6c6b71d31321b4a4448becd6b4fa9c7d69a4201e"
   },
   {
