@@ -1,6 +1,6 @@
 {
- "rev": 352,
- "saved": "2026-12-31T05:38:27.663Z",
+ "rev": 353,
+ "saved": "2026-12-31T05:38:31.440Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1063,16 +1063,6 @@
    "img": "/api/saved/pic?h=4478b7728aaacaaac74c551cedb7e7a830eae1484d248fe1e718476418682407"
   },
   {
-   "name": "Red Seer",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 120,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=323b0951caf6a5ab7e6b9f0c4ad3e02e6d1e06dad47a86757f6fed7b5ac3afbb"
-  },
-  {
    "name": "Minty (2019)",
    "price": "10",
    "on": true,
@@ -1081,16 +1071,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=a76d7fcf22c8df93e9acdb1d0bc09279c32bc6270e0033f99f50accdc298ed34"
-  },
-  {
-   "name": "Chill (2015)",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 122,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=1846d03758e08eb10fd68aeb24a27138c901782fd1da5b86e7664ac62e78643b"
   },
   {
    "name": "Evergreen (2023)",
