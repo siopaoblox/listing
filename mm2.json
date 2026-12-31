@@ -1,6 +1,6 @@
 {
- "rev": 232,
- "saved": "2026-12-31T04:00:09.482Z",
+ "rev": 233,
+ "saved": "2026-12-31T04:00:13.988Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -994,12 +994,12 @@
   },
   {
    "name": "Sketch",
-   "price": "21.96",
+   "price": "10",
    "on": true,
-   "usd": 0.45,
+   "usd": 0,
    "rank": 102,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=bcfb6192e5ba92ab7b70d0485107fa4e7c97bcdd9404d554686aaeed1aa1ef83"
   },
   {
@@ -1034,12 +1034,12 @@
   },
   {
    "name": "Amerilaser",
-   "price": "28.304",
+   "price": "10",
    "on": true,
-   "usd": 0.58,
+   "usd": 0,
    "rank": 106,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4510bf2600ff2efe833efd4db45ed3d3b81b2d8ce2fa4a35c11af154d834bc35"
   },
   {
