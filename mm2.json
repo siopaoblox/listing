@@ -1,6 +1,6 @@
 {
- "rev": 273,
- "saved": "2026-12-31T04:03:40.122Z",
+ "rev": 274,
+ "saved": "2026-12-31T04:03:42.780Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1634,12 +1634,12 @@
   },
   {
    "name": "Snowflake (2017)",
-   "price": "19.032",
+   "price": "5",
    "on": true,
-   "usd": 0.39,
+   "usd": 0,
    "rank": 172,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=28f49663621b507db30139a3ede63ab7c29b52af2ccb89a9018e50f9ef3bc3af"
   },
   {
