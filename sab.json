@@ -1,6 +1,6 @@
 {
- "rev": 121,
- "saved": "2026-12-31T05:03:31.119Z",
+ "rev": 122,
+ "saved": "2026-12-31T05:03:33.651Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -264,12 +264,12 @@
   },
   {
    "name": "Celestial Pegasus",
-   "price": "186.904",
+   "price": "130",
    "on": true,
-   "usd": 3.83,
+   "usd": 0,
    "rank": 28,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4f401907374ae3ec985d8b202bcf83199a11ecbbf9f1029a210b44fa96b9a87d"
   },
   {
