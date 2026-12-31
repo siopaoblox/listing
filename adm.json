@@ -1,6 +1,6 @@
 {
- "rev": 910,
- "saved": "2026-12-31T04:43:31.103Z",
+ "rev": 911,
+ "saved": "2026-12-31T04:43:33.907Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1314,28 +1314,28 @@
   },
   {
    "name": "Zombie Wolf",
-   "price": "23.424",
+   "price": "1",
    "on": true,
-   "usd": 0.48,
+   "usd": 0,
    "rank": 245,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8f6aa14703058ad8669fae045f56dd6bc0b05d4659d2d9cbe9fb873d089995e3"
   },
   {
    "name": "Frost Phoenix",
-   "price": "42.944",
+   "price": "20",
    "on": true,
-   "usd": 0.88,
+   "usd": 0,
    "rank": 248,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=09b8f82a9d4141676e2999eeaa2835076b939cacface723cffe6a32304a1a878"
   },
   {
    "name": "Frost Unicorn",
    "price": "340.136",
-   "on": true,
+   "on": false,
    "usd": 6.97,
    "rank": 249,
    "own": true,
