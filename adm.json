@@ -1,6 +1,6 @@
 {
- "rev": 903,
- "saved": "2026-12-31T04:42:53.337Z",
+ "rev": 904,
+ "saved": "2026-12-31T04:43:03.924Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1124,12 +1124,12 @@
   },
   {
    "name": "Hyena",
-   "price": "115.168",
+   "price": "50",
    "on": true,
-   "usd": 2.36,
+   "usd": 0,
    "rank": 194,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=67b658b20b0966c0bc0ec5d72cac8a0b9537c71acbfacbbbc9afa2ae25ea127f"
   },
   {
@@ -1144,52 +1144,52 @@
   },
   {
    "name": "Dancing Dragon",
-   "price": "97.112",
+   "price": "40",
    "on": true,
-   "usd": 1.99,
+   "usd": 0,
    "rank": 199,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=186d197e3a01fac7d7ebfb6b45ac33b4c39c60f95d19ffab7ec2b8e01f328949"
   },
   {
    "name": "Golden Penguin",
-   "price": "40.016",
+   "price": "10",
    "on": true,
-   "usd": 0.82,
+   "usd": 0,
    "rank": 200,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=269eb407b6b2ef8e576c580631c132d929725ccc5455cffae5aefaec916d264d"
   },
   {
    "name": "Llama",
-   "price": "73.2",
+   "price": "30",
    "on": true,
-   "usd": 1.5,
+   "usd": 0,
    "rank": 201,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ccdec75edd2361a7500371572ff4c917f21cffc7200a03d489c10a4ba4e64237"
   },
   {
    "name": "Rose Dragon",
-   "price": "142.984",
+   "price": "170",
    "on": true,
-   "usd": 2.93,
+   "usd": 0,
    "rank": 202,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=340096dc93f1e70d1ee4105a1256ec5ab04e481059588987efe20136322aeb53"
   },
   {
    "name": "Candyfloss Chick",
-   "price": "580.72",
+   "price": "4",
    "on": true,
-   "usd": 11.9,
+   "usd": 0,
    "rank": 205,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fc1461edd556d6fab50df6a85f723c88e2b1416e93333b7fe3750ef710dcda26"
   },
   {
