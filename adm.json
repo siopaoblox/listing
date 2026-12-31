@@ -1,6 +1,6 @@
 {
- "rev": 838,
- "saved": "2026-12-31T04:27:51.770Z",
+ "rev": 839,
+ "saved": "2026-12-31T04:28:05.785Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -144,32 +144,32 @@
   },
   {
    "name": "Aussie Egg",
-   "price": "136.152",
+   "price": "80",
    "on": true,
-   "usd": 2.79,
+   "usd": 0,
    "rank": 23,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7d22a53d039486e1515b3ec55229c93907dc0f8e7a470ca1119557c7a62ec7a7"
   },
   {
    "name": "Haetyphoon",
-   "price": "47.824",
+   "price": "20",
    "on": true,
-   "usd": 0.98,
+   "usd": 0,
    "rank": 24,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5e330d5c6e09088600f85306a87cb6229be4cb7dbba6295cbd1024902a604cc4"
   },
   {
    "name": "Strawberry Tortle",
-   "price": "318.664",
+   "price": "1",
    "on": true,
-   "usd": 6.53,
+   "usd": 0,
    "rank": 27,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a3a9976226a1a3fc0b15ebe710127b3b66ea2c8d603e80e5a3f35decf33d12b7"
   },
   {
