@@ -1,6 +1,6 @@
 {
- "rev": 125,
- "saved": "2026-12-31T05:03:41.491Z",
+ "rev": 126,
+ "saved": "2026-12-31T05:03:45.597Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -384,12 +384,12 @@
   },
   {
    "name": "Caylusaurus",
-   "price": "87.352",
+   "price": "50",
    "on": true,
-   "usd": 1.79,
+   "usd": 0,
    "rank": 40,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=97b98b6d60438c33365d9bfc0944faa32ffe92a394a41e96b0a6a5bc9231eabc"
   },
   {
@@ -404,7 +404,7 @@
   },
   {
    "name": "La Ginger Sekolah",
-   "price": "2",
+   "price": "20",
    "on": true,
    "usd": 0,
    "rank": 42,
@@ -494,12 +494,12 @@
   },
   {
    "name": "Scorpi Bros",
-   "price": "192.272",
+   "price": "1",
    "on": true,
-   "usd": 3.94,
+   "usd": 0,
    "rank": 51,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=385c6601528ec291451e591355749ac951e958c1bef0f84292a9eb2587fbbdc9"
   },
   {
