@@ -1,6 +1,6 @@
 {
- "rev": 315,
- "saved": "2026-12-31T04:06:46.086Z",
+ "rev": 316,
+ "saved": "2026-12-31T04:06:48.693Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1871,16 +1871,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=d6cab2a732175be0f9892070ede0c42395e4fd348bf41a7f4b651c598f6c500d"
-  },
-  {
-   "name": "Aquarium (2025)",
-   "price": "2.928",
-   "on": true,
-   "usd": 0.06,
-   "rank": 225,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=5b25473b96958ce43c8aa597b4fc3221d0ab3accdd813850a46d6c681a7a61d6"
   },
   {
    "name": "Darkknife (2023)",
