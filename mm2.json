@@ -1,6 +1,6 @@
 {
- "rev": 239,
- "saved": "2026-12-31T04:00:33.300Z",
+ "rev": 240,
+ "saved": "2026-12-31T04:00:36.037Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1064,7 +1064,7 @@
   },
   {
    "name": "Bioblade",
-   "price": "1",
+   "price": "10",
    "on": true,
    "usd": 0,
    "rank": 109,
@@ -1074,12 +1074,12 @@
   },
   {
    "name": "Blaster",
-   "price": "30.256",
+   "price": "10",
    "on": true,
-   "usd": 0.62,
+   "usd": 0,
    "rank": 110,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ebda1b0fc230ca5857c6d927f10f6634e70556f23d19e38abde6098011ec0c51"
   },
   {
