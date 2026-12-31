@@ -1,6 +1,6 @@
 {
- "rev": 168,
- "saved": "2026-12-31T03:52:57.362Z",
+ "rev": 169,
+ "saved": "2026-12-31T03:53:12.520Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -144,22 +144,22 @@
   },
   {
    "name": "Beachy (2026)",
-   "price": "88.816",
+   "price": "50",
    "on": true,
-   "usd": 1.82,
+   "usd": 0,
    "rank": 15,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=85980d9fda553f177acc155cfc6aeb68543af40ed722b9b9399d0356841e839a"
   },
   {
    "name": "Frosting (2026)",
-   "price": "164.456",
+   "price": "110",
    "on": true,
-   "usd": 3.37,
+   "usd": 0,
    "rank": 16,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2b7ab2a85a58f6a4869c6b78210135b792006b34263fbdb79fe575e39392623b"
   },
   {
