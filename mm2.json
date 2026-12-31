@@ -1,6 +1,6 @@
 {
- "rev": 337,
- "saved": "2026-12-31T05:27:35.920Z",
+ "rev": 338,
+ "saved": "2026-12-31T05:27:38.613Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1551,16 +1551,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=bf0cde60132933b8718b100fa85ed82888686ea88ff749d409eb8ffe8370bcfb"
-  },
-  {
-   "name": "Skelly",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 165,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=97913da2d9bfdd1403231bba861d278320efaf6efb828f4a520c7d335eebf25b"
   },
   {
    "name": "Latte",
