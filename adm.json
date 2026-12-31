@@ -1,6 +1,6 @@
 {
- "rev": 901,
- "saved": "2026-12-31T04:42:47.729Z",
+ "rev": 902,
+ "saved": "2026-12-31T04:42:50.475Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -984,12 +984,12 @@
   },
   {
    "name": "Silly Duck",
-   "price": "46.848",
+   "price": "20",
    "on": true,
-   "usd": 0.96,
+   "usd": 0,
    "rank": 171,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f9353188c0a7e4b9de75d0fc7fdf5eac7d325863c809d8dd6882ecd625297a77"
   },
   {
