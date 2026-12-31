@@ -1,6 +1,6 @@
 {
- "rev": 108,
- "saved": "2026-12-31T05:02:41.005Z",
+ "rev": 109,
+ "saved": "2026-12-31T05:02:43.515Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -64,12 +64,12 @@
   },
   {
    "name": "La Secret Combinasion",
-   "price": "48.312",
+   "price": "30",
    "on": true,
-   "usd": 0.99,
+   "usd": 0,
    "rank": 7,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e3a2c9f999ff81ee51bbca0aaa562e6d54cf59e40013ce0b9af64ccd5ae9a48c"
   },
   {
