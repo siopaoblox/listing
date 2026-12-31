@@ -1,6 +1,6 @@
 {
- "rev": 198,
- "saved": "2026-12-31T03:56:03.445Z",
+ "rev": 199,
+ "saved": "2026-12-31T03:57:47.687Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -384,12 +384,12 @@
   },
   {
    "name": "Hallowscythe (2020)",
-   "price": "40.016",
+   "price": "20",
    "on": true,
-   "usd": 0.82,
+   "usd": 0,
    "rank": 39,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d96268dd494b64c7f013effb50ee33ad71fe6bd0ef5880f2847b7226673a5c09"
   },
   {
