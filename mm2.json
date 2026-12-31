@@ -1,6 +1,6 @@
 {
- "rev": 251,
- "saved": "2026-12-31T04:01:23.538Z",
+ "rev": 252,
+ "saved": "2026-12-31T04:01:26.849Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1314,23 +1314,13 @@
   },
   {
    "name": "Yellow Seer",
-   "price": "14.64",
+   "price": "5",
    "on": true,
-   "usd": 0.3,
+   "usd": 0,
    "rank": 135,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=1bb2c9181f81a573338e56a5f36a60f1d6b40b7a434eab13eef2dcf10a5a940b"
-  },
-  {
-   "name": "Fire Bunny",
-   "price": "4.392",
-   "on": true,
-   "usd": 0.09,
-   "rank": 136,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=86ce566e073dfe67fe5ceceab6aa1396dfd384b7f32549d6259a0cefc2eb9fe7"
   },
   {
    "name": "Jinglegun (2020)",
