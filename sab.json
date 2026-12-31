@@ -1,25 +1,25 @@
 {
- "rev": 104,
- "saved": "2026-12-31T05:01:31.891Z",
+ "rev": 105,
+ "saved": "2026-12-31T05:02:33.028Z",
  "items": [
   {
    "name": "Garama and Madundung",
-   "price": "43.92",
+   "price": "300",
    "on": true,
-   "usd": 0.9,
+   "usd": 0,
    "rank": 1,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a7fc045bfd8edb0c216c94ef5f6eee74ffa092b87b75e93e37f0a4106e7f2213"
   },
   {
    "name": "Dragon Cannelloni",
-   "price": "672.464",
+   "price": "600",
    "on": true,
-   "usd": 13.78,
+   "usd": 0,
    "rank": 2,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=823fb4102511e0e06d4a028187949ff8d70bbd47aee87bbc294b4785823b466f"
   },
   {
