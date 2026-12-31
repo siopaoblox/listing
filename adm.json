@@ -1,6 +1,6 @@
 {
- "rev": 866,
- "saved": "2026-12-31T04:37:43.595Z",
+ "rev": 867,
+ "saved": "2026-12-31T04:37:56.223Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -624,62 +624,62 @@
   },
   {
    "name": "Owl",
-   "price": "3633.16",
+   "price": "3000",
    "on": true,
-   "usd": 74.45,
+   "usd": 0,
    "rank": 99,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=639c191e93d358d4d4825f69971a8b7e5dc31ef960021d422a10b84874ca11f4"
   },
   {
    "name": "Vampire Dragon",
-   "price": "233.752",
+   "price": "150",
    "on": true,
-   "usd": 4.79,
+   "usd": 0,
    "rank": 100,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=da0afca9d945ae6a34694d34aa90ae6b5fe31c25af197edc9725a194a3a9b2bf"
   },
   {
    "name": "Axolotl",
-   "price": "43.92",
+   "price": "20",
    "on": true,
-   "usd": 0.9,
+   "usd": 0,
    "rank": 102,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=71064876304b7c30144566454bafafdba85928e89c5b8211d7a0b0c6d2be7c60"
   },
   {
    "name": "Brown Bear",
-   "price": "92.232",
+   "price": "40",
    "on": true,
-   "usd": 1.89,
+   "usd": 0,
    "rank": 103,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9849d2de9f9e8d3be863b8fa1c1c7bc55a7347c68bafb67787a83e22f21cc4d1"
   },
   {
    "name": "Grim Dragon",
-   "price": "388.936",
+   "price": "250",
    "on": true,
-   "usd": 7.97,
+   "usd": 0,
    "rank": 107,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5ecfcb9d72b43ed79c28da0fc4cbe78dc937c813ebddfd4e7f665962a3095b53"
   },
   {
    "name": "Crow",
-   "price": "2927.512",
+   "price": "2",
    "on": true,
-   "usd": 59.99,
+   "usd": 0,
    "rank": 109,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dc666bb831ea4c7601ab33c8d0e63f3471dbabe701b7e745e056c9f5409ef7ec"
   },
   {
