@@ -1,6 +1,6 @@
 {
- "rev": 327,
- "saved": "2026-12-31T05:26:22.880Z",
+ "rev": 328,
+ "saved": "2026-12-31T05:26:25.581Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1801,16 +1801,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=36509f1c0c07d59659d276fcd3a6ad981954a3b75771d4911a64ad1e2e9d6a61"
-  },
-  {
-   "name": "Green Elite (2015)",
-   "price": "20",
-   "on": true,
-   "usd": 0,
-   "rank": 217,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=bae7631f147fbdc7cd24b7b01ce34ebae6e0118d90f81bc62275f963c4651564"
   },
   {
    "name": "Darkknife (2023)",
