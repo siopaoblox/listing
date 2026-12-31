@@ -1,6 +1,6 @@
 {
- "rev": 834,
- "saved": "2026-12-31T04:21:11.811Z",
+ "rev": 835,
+ "saved": "2026-12-31T04:21:16.398Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -104,12 +104,12 @@
   },
   {
    "name": "Cow",
-   "price": "649.04",
+   "price": "550",
    "on": true,
-   "usd": 13.3,
+   "usd": 0,
    "rank": 19,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d907fb78ecc5395d483da25088f275cc5b492680be671d37b754e821ca5774bd"
   },
   {
