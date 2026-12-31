@@ -1,6 +1,6 @@
 {
- "rev": 837,
- "saved": "2026-12-31T04:27:48.363Z",
+ "rev": 838,
+ "saved": "2026-12-31T04:27:51.770Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -84,12 +84,12 @@
   },
   {
    "name": "Dragonfruit Fox",
-   "price": "38.552",
+   "price": "20",
    "on": true,
-   "usd": 0.79,
+   "usd": 0,
    "rank": 17,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9393bcf15742f5227f5e311494d00127fc43129dab07a1d596d7f0ff2b7d9b8a"
   },
   {
