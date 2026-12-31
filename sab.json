@@ -1,6 +1,6 @@
 {
- "rev": 131,
- "saved": "2026-12-31T05:04:03.976Z",
+ "rev": 132,
+ "saved": "2026-12-31T05:04:07.159Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -604,12 +604,12 @@
   },
   {
    "name": "Venuspino",
-   "price": "487.512",
+   "price": "400",
    "on": true,
-   "usd": 9.99,
+   "usd": 0,
    "rank": 63,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=05c8e05c4373ad87074b6a18f89ebe50e950c63d3f9136b6fe9e0cf2f7150dbf"
   }
  ],
