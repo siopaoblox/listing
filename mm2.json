@@ -1,6 +1,6 @@
 {
- "rev": 277,
- "saved": "2026-12-31T04:03:56.426Z",
+ "rev": 278,
+ "saved": "2026-12-31T04:03:59.418Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1693,23 +1693,13 @@
    "img": "/api/saved/pic?h=206c48d9b9ef2848173905d9b0f4bd23d162a1ca7dfd26da47f57e3f694b386e"
   },
   {
-   "name": "Fire Cat",
-   "price": "4.392",
-   "on": true,
-   "usd": 0.09,
-   "rank": 181,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=61ced53704293056b7a3ca2ef1a62b04f1f9dd859afc6d2f947c5d25f5c2ead2"
-  },
-  {
    "name": "Ice Phoenix",
-   "price": "16.592",
+   "price": "5",
    "on": true,
-   "usd": 0.34,
+   "usd": 0,
    "rank": 182,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=33c3f0372492941b223612c6c3eafb4b88399960bf5207697f4f424b7e29bc6a"
   },
   {
