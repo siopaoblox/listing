@@ -1,6 +1,6 @@
 {
- "rev": 279,
- "saved": "2026-12-31T04:04:02.943Z",
+ "rev": 280,
+ "saved": "2026-12-31T04:04:07.898Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1694,12 +1694,12 @@
   },
   {
    "name": "Prism",
-   "price": "145.424",
+   "price": "70",
    "on": true,
-   "usd": 2.98,
+   "usd": 0,
    "rank": 184,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8565dc7a5da69924d155289738dbd5dfe977a067dbca19e0de39a96293fbdd3c"
   },
   {
