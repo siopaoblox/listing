@@ -1,6 +1,6 @@
 {
- "rev": 116,
- "saved": "2026-12-31T05:03:14.840Z",
+ "rev": 117,
+ "saved": "2026-12-31T05:03:17.529Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -184,12 +184,12 @@
   },
   {
    "name": "Popcuru and Fizzuru",
-   "price": "94.672",
+   "price": "70",
    "on": true,
-   "usd": 1.94,
+   "usd": 0,
    "rank": 19,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a8dbb556f4353f100e0a04c1b91f714c1560a18e1095538536dd450343ed841c"
   },
   {
