@@ -1,6 +1,6 @@
 {
- "rev": 890,
- "saved": "2026-12-31T04:41:54.987Z",
+ "rev": 891,
+ "saved": "2026-12-31T04:41:57.785Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -944,22 +944,22 @@
   },
   {
    "name": "Alpaca",
-   "price": "852.048",
+   "price": "700",
    "on": true,
-   "usd": 17.46,
+   "usd": 0,
    "rank": 166,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a0c66e60713af680fb13f39b431aff970a190079aa843a9e89f1d83b4f132721"
   },
   {
    "name": "Candy Hare",
-   "price": "104.92",
+   "price": "50",
    "on": true,
-   "usd": 2.15,
+   "usd": 0,
    "rank": 167,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=632639a92ccd4ff6855d23d05e5d0ea947eec1f3f98a345183521c47496b50e6"
   },
   {
