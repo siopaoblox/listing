@@ -1,6 +1,6 @@
 {
- "rev": 248,
- "saved": "2026-12-31T04:01:09.999Z",
+ "rev": 249,
+ "saved": "2026-12-31T04:01:13.463Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1264,12 +1264,12 @@
   },
   {
    "name": "Hallow's Blade (2017)",
-   "price": "17.08",
+   "price": "10",
    "on": true,
-   "usd": 0.35,
+   "usd": 0,
    "rank": 129,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=138476b9fd41c2763007f6a38d0f026101456b43d853752fc39d5aaa1cc8edd3"
   },
   {
@@ -1284,12 +1284,12 @@
   },
   {
    "name": "Old Glory",
-   "price": "24.4",
+   "price": "10",
    "on": true,
-   "usd": 0.5,
+   "usd": 0,
    "rank": 131,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=386e733a92b6daa4f44e3e1e23110d10764dba82c855bec79ac1fe590c4ee7ee"
   },
   {
