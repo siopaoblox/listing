@@ -1,6 +1,6 @@
 {
- "rev": 881,
- "saved": "2026-12-31T04:41:24.152Z",
+ "rev": 882,
+ "saved": "2026-12-31T04:41:26.670Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -844,7 +844,7 @@
   },
   {
    "name": "Border Collie",
-   "price": "200",
+   "price": "220",
    "on": true,
    "usd": 0,
    "rank": 147,
