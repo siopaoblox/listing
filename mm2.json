@@ -1,6 +1,6 @@
 {
- "rev": 262,
- "saved": "2026-12-31T04:02:08.781Z",
+ "rev": 263,
+ "saved": "2026-12-31T04:02:16.153Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1454,22 +1454,22 @@
   },
   {
    "name": "Eternal",
-   "price": "17.08",
+   "price": "5",
    "on": true,
-   "usd": 0.35,
+   "usd": 0,
    "rank": 152,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a29c6b789f80bdfd6ef93cc42e5f740043a5a6fc87fee22e37cd1fd9e0660e0c"
   },
   {
    "name": "Clockwork",
-   "price": "17.568",
+   "price": "5",
    "on": true,
-   "usd": 0.36,
+   "usd": 0,
    "rank": 153,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3e3bd10c831997f84ac3d29d5a308fb422d6b7fada8933b7550b30015ec7efae"
   },
   {
