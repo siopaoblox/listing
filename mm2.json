@@ -1,6 +1,6 @@
 {
- "rev": 255,
- "saved": "2026-12-31T04:01:42.077Z",
+ "rev": 256,
+ "saved": "2026-12-31T04:01:46.771Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1374,12 +1374,12 @@
   },
   {
    "name": "Evergun (2023)",
-   "price": "3077.328",
+   "price": "28",
    "on": true,
-   "usd": 63.06,
+   "usd": 0,
    "rank": 143,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f3eb6c275db6d8f12e9bf380e9d3b7e5caeca3c6f563fd7cdffb5fb5aa1209ba"
   },
   {
