@@ -1,45 +1,45 @@
 {
- "rev": 27,
- "saved": "2026-12-31T04:52:42.139Z",
+ "rev": 28,
+ "saved": "2026-12-31T04:53:46.373Z",
  "items": [
   {
    "name": "Strawberry Hatchlings",
-   "price": "500",
+   "price": "877",
    "on": true,
-   "usd": 0,
+   "usd": 17.98,
    "rank": 5,
    "own": true,
-   "hand": true,
+   "hand": false,
    "img": "/api/saved/pic?h=dc2d6e2129e751c1a24d1e8356156c4ec36a8b394ab9d24431fd9cc7df28b79e"
   },
   {
    "name": "Unicorn",
-   "price": "100",
+   "price": "187",
    "on": true,
-   "usd": 0,
+   "usd": 3.84,
    "rank": 6,
    "own": true,
-   "hand": true,
+   "hand": false,
    "img": "/api/saved/pic?h=0f2c114565faabc72afca76d55f90070eb3c9e5067f3c75688c3c8b3acf4e4ac"
   },
   {
    "name": "Aurelicorn",
-   "price": "500",
+   "price": "972",
    "on": true,
-   "usd": 0,
+   "usd": 19.92,
    "rank": 11,
    "own": true,
-   "hand": true,
+   "hand": false,
    "img": "/api/saved/pic?h=4ce52f4ce612afe11b7c6e5c9bb75c3826cdfcf4327ea98fe2b8274dba639ce3"
   },
   {
    "name": "Strawberry Shortcake Bat Dragon",
-   "price": "1600",
+   "price": "2044",
    "on": true,
-   "usd": 0,
+   "usd": 41.9,
    "rank": 14,
    "own": true,
-   "hand": true,
+   "hand": false,
    "img": "/api/saved/pic?h=9a5dec424508fb281e1c618bcdcea86994742609875893d3ded8f69bbedaa780"
   },
   {
