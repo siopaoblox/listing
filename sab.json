@@ -1,6 +1,6 @@
 {
- "rev": 120,
- "saved": "2026-12-31T05:03:26.668Z",
+ "rev": 121,
+ "saved": "2026-12-31T05:03:31.119Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -234,12 +234,12 @@
   },
   {
    "name": "Fragrama and Chocrama",
-   "price": "97.6",
+   "price": "70",
    "on": true,
-   "usd": 2,
+   "usd": 0,
    "rank": 24,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=725742b21164d44bf2c8f6741738989e7c0a9c64cc42cae9c5dbb92304bf4328"
   },
   {
