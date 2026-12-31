@@ -1,6 +1,6 @@
 {
- "rev": 32,
- "saved": "2026-12-31T04:55:04.595Z",
+ "rev": 33,
+ "saved": "2026-12-31T04:55:07.153Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -54,7 +54,7 @@
   },
   {
    "name": "Kangaroo",
-   "price": "1",
+   "price": "1200",
    "on": true,
    "usd": 0,
    "rank": 18,
