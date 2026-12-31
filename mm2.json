@@ -1,6 +1,6 @@
 {
- "rev": 348,
- "saved": "2026-12-31T05:38:07.772Z",
+ "rev": 349,
+ "saved": "2026-12-31T05:38:11.529Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1021,26 +1021,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=cd8ccb075bfbc8d2d945bdc168966260c805853d7cc2f4edf067b917757c22f8"
-  },
-  {
-   "name": "Prismatic",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 108,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=d4dfec015d50ff1ca3de1479177ea4f5ebb8323590f5d5c854da8093f37c9ba6"
-  },
-  {
-   "name": "Bioblade",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 109,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=f67594afc2575194158755ac6ff2db14ca05fa461e1b28241088ad145d0984bf"
   },
   {
    "name": "Blaster",
