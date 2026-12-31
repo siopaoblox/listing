@@ -1,6 +1,6 @@
 {
- "rev": 271,
- "saved": "2026-12-31T04:03:00.645Z",
+ "rev": 272,
+ "saved": "2026-12-31T04:03:34.512Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1544,22 +1544,22 @@
   },
   {
    "name": "Hallow's Edge (2016)",
-   "price": "19.032",
+   "price": "110",
    "on": true,
-   "usd": 0.39,
+   "usd": 0,
    "rank": 161,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=68040ebba52faf6e68a955ab7cdc0c00be9da11e1f6467a5935bcde87d87c061"
   },
   {
    "name": "Peppermint (2020)",
-   "price": "19.032",
+   "price": "10",
    "on": true,
-   "usd": 0.39,
+   "usd": 0,
    "rank": 162,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fd3ad6867b18717dbe46afc1b46f5b061c27f9e0dfc4f82d1dc267b556bb6239"
   },
   {
@@ -1611,16 +1611,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=5d603dc43c6f0d38701cfcc633a5306bb297b06c13216f583bf33f8c4ec7fdf3"
-  },
-  {
-   "name": "Splitter",
-   "price": "13.664",
-   "on": true,
-   "usd": 0.28,
-   "rank": 169,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=af5eab00381efc0573db2cd7de76d911ba1cd6727a3d5de2719c4228ae00b094"
   },
   {
    "name": "Cowboy",
