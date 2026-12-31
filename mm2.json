@@ -1,6 +1,6 @@
 {
- "rev": 292,
- "saved": "2026-12-31T04:04:57.052Z",
+ "rev": 293,
+ "saved": "2026-12-31T04:05:02.111Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1744,22 +1744,22 @@
   },
   {
    "name": "Deathspeaker",
-   "price": "14.152",
+   "price": "5",
    "on": true,
-   "usd": 0.29,
+   "usd": 0,
    "rank": 200,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=692822ef5b8fbe34d6d9ffec10f4ec5a6fecb37eb1ebff0f93bad1b13681b8f1"
   },
   {
    "name": "Icey",
-   "price": "13.176",
+   "price": "5",
    "on": true,
-   "usd": 0.27,
+   "usd": 0,
    "rank": 201,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4f81aef9beb59cfe01bfe402eec54806c11cf12e7839d44312655c938aab3d57"
   },
   {
