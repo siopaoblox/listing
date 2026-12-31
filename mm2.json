@@ -1,6 +1,6 @@
 {
- "rev": 325,
- "saved": "2026-12-31T05:26:07.648Z",
+ "rev": 326,
+ "saved": "2026-12-31T05:26:10.454Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1731,16 +1731,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=4f81aef9beb59cfe01bfe402eec54806c11cf12e7839d44312655c938aab3d57"
-  },
-  {
-   "name": "Nightsky (2024)",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 202,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=d052f6a95e9e52952af173e548cdea4721d2d77cf0c88528266365bf393c4f81"
   },
   {
    "name": "Sparkle7",
