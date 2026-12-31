@@ -1,6 +1,6 @@
 {
- "rev": 160,
- "saved": "2026-12-31T03:52:31.112Z",
+ "rev": 161,
+ "saved": "2026-12-31T03:52:35.927Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -34,7 +34,7 @@
   },
   {
    "name": "Harvester (2021)",
-   "price": "2",
+   "price": "349.896",
    "on": true,
    "usd": 0,
    "rank": 4,
