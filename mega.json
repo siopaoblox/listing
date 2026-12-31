@@ -1,6 +1,6 @@
 {
- "rev": 30,
- "saved": "2026-12-31T04:54:56.408Z",
+ "rev": 31,
+ "saved": "2026-12-31T04:54:59.188Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -44,12 +44,12 @@
   },
   {
    "name": "Dragonfruit Fox",
-   "price": "959",
+   "price": "300",
    "on": true,
-   "usd": 19.66,
+   "usd": 0,
    "rank": 17,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9393bcf15742f5227f5e311494d00127fc43129dab07a1d596d7f0ff2b7d9b8a"
   },
   {
