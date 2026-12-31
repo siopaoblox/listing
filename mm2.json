@@ -1,6 +1,6 @@
 {
- "rev": 357,
- "saved": "2026-12-31T05:38:57.292Z",
+ "rev": 358,
+ "saved": "2026-12-31T05:39:05.522Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1161,26 +1161,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=64711432227a0b7a28d3c56ee92be7e284e5a18ff6d9b0b9136b719be501744b"
-  },
-  {
-   "name": "Blood",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 145,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=d2326133b69b4d0589e85da701216dfc065a3602de9f6a1d415b3df8df894573"
-  },
-  {
-   "name": "Prince",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 146,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=571c86a40ffc6e1fe6aceb3dc006a29d6638aa59e6203188b3b2667916036cf8"
   },
   {
    "name": "Winter's Edge (2017)",
