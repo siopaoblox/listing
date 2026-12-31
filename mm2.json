@@ -1,6 +1,6 @@
 {
- "rev": 338,
- "saved": "2026-12-31T05:27:38.613Z",
+ "rev": 339,
+ "saved": "2026-12-31T05:27:46.269Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1561,36 +1561,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=5d603dc43c6f0d38701cfcc633a5306bb297b06c13216f583bf33f8c4ec7fdf3"
-  },
-  {
-   "name": "Cowboy",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 170,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=54d80842d9dbdc147a17c8c8157e413e5a07e4b5cb340ecb506bcc1fd77f5ba2"
-  },
-  {
-   "name": "JD",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 171,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=19e4e63f3b8ca689baf467f6c7c7ba26efb0e4e4845299a35ea4e273aee7b41b"
-  },
-  {
-   "name": "Snowflake (2017)",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 172,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=28f49663621b507db30139a3ede63ab7c29b52af2ccb89a9018e50f9ef3bc3af"
   },
   {
    "name": "Frostsaber (2017)",
