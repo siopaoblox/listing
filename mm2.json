@@ -1,6 +1,6 @@
 {
- "rev": 341,
- "saved": "2026-12-31T05:27:58.065Z",
+ "rev": 342,
+ "saved": "2026-12-31T05:28:07.163Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1301,16 +1301,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=57daf74a0a7dc5e798c657883e6950c52a83b7b762845cf346edec6bfc97cd62"
-  },
-  {
-   "name": "Yellow Seer",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 135,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=1bb2c9181f81a573338e56a5f36a60f1d6b40b7a434eab13eef2dcf10a5a940b"
   },
   {
    "name": "Jinglegun (2020)",
