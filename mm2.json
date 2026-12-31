@@ -1,6 +1,6 @@
 {
- "rev": 223,
- "saved": "2026-12-31T03:59:41.033Z",
+ "rev": 224,
+ "saved": "2026-12-31T03:59:43.704Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -884,22 +884,22 @@
   },
   {
    "name": "BattleAxe (2017)",
-   "price": "37.088",
+   "price": "15",
    "on": true,
-   "usd": 0.76,
+   "usd": 0,
    "rank": 91,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d0056b723cffe32d2e40382254bd1ab33e2b13f14f9377169757619a0086e015"
   },
   {
    "name": "Celestial (2024)",
-   "price": "2070.096",
+   "price": "1",
    "on": true,
-   "usd": 42.42,
+   "usd": 0,
    "rank": 92,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=1062d1496d7b135fbb093dbda934f4887a10b821aab6dd1cd1d7323af31eaff1"
   },
   {
