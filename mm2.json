@@ -1,6 +1,6 @@
 {
- "rev": 218,
- "saved": "2026-12-31T03:59:00.979Z",
+ "rev": 219,
+ "saved": "2026-12-31T03:59:28.202Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -784,22 +784,22 @@
   },
   {
    "name": "Rainbow Gun",
-   "price": "396.744",
+   "price": "300",
    "on": true,
-   "usd": 8.13,
+   "usd": 0,
    "rank": 81,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=32bafff347157463ad907468411ff133afe99ebb92c1aeeed8631f3dbccf2f27"
   },
   {
    "name": "Logchopper (2019)",
-   "price": "32.208",
+   "price": "15",
    "on": true,
-   "usd": 0.66,
+   "usd": 0,
    "rank": 82,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e591156bc54007dab72ffb80ee1e61569bfee583373c4c3b85cd5c75956d8caa"
   },
   {
