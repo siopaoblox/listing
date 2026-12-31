@@ -1,6 +1,6 @@
 {
- "rev": 899,
- "saved": "2026-12-31T04:42:41.682Z",
+ "rev": 900,
+ "saved": "2026-12-31T04:42:44.543Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1024,22 +1024,22 @@
   },
   {
    "name": "Blue Dog",
-   "price": "354.288",
+   "price": "200",
    "on": true,
-   "usd": 7.26,
+   "usd": 0,
    "rank": 176,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=149bb134091ed77e6af8fedb2cd533a983dc5f34d7ebb4236bd45adcf196ef26"
   },
   {
    "name": "Monkey King",
-   "price": "630.496",
+   "price": "500",
    "on": true,
-   "usd": 12.92,
+   "usd": 0,
    "rank": 178,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4f0d5b88f437ff4ca971acbec71c3670c03a616e2297ea0fd34bda976910d0f5"
   },
   {
