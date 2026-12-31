@@ -1,6 +1,6 @@
 {
- "rev": 316,
- "saved": "2026-12-31T04:06:48.693Z",
+ "rev": 317,
+ "saved": "2026-12-31T04:08:14.940Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1514,22 +1514,22 @@
   },
   {
    "name": "Ice Shard (2017)",
-   "price": "18.056",
+   "price": "5",
    "on": true,
-   "usd": 0.37,
+   "usd": 0,
    "rank": 158,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5b28907fc944a65a0caefabdf45275bb8087dad2232f43e8017b2217dc11550f"
   },
   {
    "name": "Cotton Candy",
-   "price": "64.904",
+   "price": "20",
    "on": true,
-   "usd": 1.33,
+   "usd": 0,
    "rank": 159,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f1a7ac0c0c1062ee1fa7b570b8a1aa2104a2f26307e177fa533cc8b488aeb9aa"
   },
   {
