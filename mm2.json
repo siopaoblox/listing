@@ -1,6 +1,6 @@
 {
- "rev": 186,
- "saved": "2026-12-31T03:55:05.822Z",
+ "rev": 187,
+ "saved": "2026-12-31T03:55:09.089Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -414,12 +414,12 @@
   },
   {
    "name": "Snow Dagger (2025)",
-   "price": "259.616",
+   "price": "200",
    "on": true,
-   "usd": 5.32,
+   "usd": 0,
    "rank": 42,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9c6073593444a01f44e25537ef37a9bac3e88a6f8dc4ba8af70253653ae22c51"
   },
   {
