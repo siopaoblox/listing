@@ -1,6 +1,6 @@
 {
- "rev": 333,
- "saved": "2026-12-31T05:27:05.838Z",
+ "rev": 334,
+ "saved": "2026-12-31T05:27:27.229Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1703,16 +1703,6 @@
    "img": "/api/saved/pic?h=692822ef5b8fbe34d6d9ffec10f4ec5a6fecb37eb1ebff0f93bad1b13681b8f1"
   },
   {
-   "name": "Icey",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 201,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=4f81aef9beb59cfe01bfe402eec54806c11cf12e7839d44312655c938aab3d57"
-  },
-  {
    "name": "Sparkle7",
    "price": "15",
    "on": true,
@@ -1721,26 +1711,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=6a17ae75879cbd4ddad53758a8f22bf38e4d0272e859425e275fd6c902c38604"
-  },
-  {
-   "name": "Sparkle8",
-   "price": "20",
-   "on": true,
-   "usd": 0,
-   "rank": 205,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=53850bad7d54b2f758110f397a0fcb9682be8b8cde7f545d7e0bc97da2c3b674"
-  },
-  {
-   "name": "Ginger (2018)",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 208,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=617ee0e6ebb7a1d5086e98a1d3340cf3f575f80f2f07ba462d62a3e260d8a745"
   },
   {
    "name": "Sparkle9",
