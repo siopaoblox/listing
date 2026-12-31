@@ -1,6 +1,6 @@
 {
- "rev": 339,
- "saved": "2026-12-31T05:27:46.269Z",
+ "rev": 340,
+ "saved": "2026-12-31T05:27:55.206Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1581,26 +1581,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=560ba50e845e1356ffa8d9bd5a13b0af12119742b65fcdad4750480eb0f1df63"
-  },
-  {
-   "name": "Blue Elite (2017)",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 179,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=3ec30b14136d187c5506d406ad5da4613cc8421df4fbbf07119962e2d33d9e26"
-  },
-  {
-   "name": "Ice Phoenix",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 182,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=33c3f0372492941b223612c6c3eafb4b88399960bf5207697f4f424b7e29bc6a"
   },
   {
    "name": "Prism",
