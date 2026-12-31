@@ -1,6 +1,6 @@
 {
- "rev": 328,
- "saved": "2026-12-31T05:26:25.581Z",
+ "rev": 329,
+ "saved": "2026-12-31T05:26:33.097Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1511,16 +1511,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=5b28907fc944a65a0caefabdf45275bb8087dad2232f43e8017b2217dc11550f"
-  },
-  {
-   "name": "Cotton Candy",
-   "price": "20",
-   "on": true,
-   "usd": 0,
-   "rank": 159,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=f1a7ac0c0c1062ee1fa7b570b8a1aa2104a2f26307e177fa533cc8b488aeb9aa"
   },
   {
    "name": "Traveler's Gun (2023)",
