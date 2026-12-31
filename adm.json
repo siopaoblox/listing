@@ -1,6 +1,6 @@
 {
- "rev": 894,
- "saved": "2026-12-31T04:42:21.208Z",
+ "rev": 895,
+ "saved": "2026-12-31T04:42:26.341Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1104,12 +1104,12 @@
   },
   {
    "name": "Shrew",
-   "price": "96.624",
+   "price": "40",
    "on": true,
-   "usd": 1.98,
+   "usd": 0,
    "rank": 190,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3b63f8eb9106ad72ac92d671fcc376e8d317e8c1d5370a7720868bc49eea6b8c"
   },
   {
