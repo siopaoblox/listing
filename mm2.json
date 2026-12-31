@@ -1,6 +1,6 @@
 {
- "rev": 288,
- "saved": "2026-12-31T04:04:44.648Z",
+ "rev": 289,
+ "saved": "2026-12-31T04:04:47.535Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1731,16 +1731,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=dbfe9a7b93e2323541faca6ad937bdc05e6da4b6540e6bb7cfd13863db4ed2dd"
-  },
-  {
-   "name": "Gifts 2015 (2015)",
-   "price": "36.112",
-   "on": true,
-   "usd": 0.74,
-   "rank": 195,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=d7484606e30910adc773d3acc9d8f4e66d73b5ab82526e46560f8d650a85dbae"
   },
   {
    "name": "Butterflies",
