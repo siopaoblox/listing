@@ -1,6 +1,6 @@
 {
- "rev": 178,
- "saved": "2026-12-31T03:54:03.898Z",
+ "rev": 179,
+ "saved": "2026-12-31T03:54:10.232Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -284,22 +284,22 @@
   },
   {
    "name": "Iceblaster (2020)",
-   "price": "53.192",
+   "price": "20",
    "on": true,
-   "usd": 1.09,
+   "usd": 0,
    "rank": 29,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9a290d699506bbf2949ad2cd46930b335c064ccd4bf31b77f97a0862be639909"
   },
   {
    "name": "Elderwood Scythe (2019)",
-   "price": "60.024",
+   "price": "30",
    "on": true,
-   "usd": 1.23,
+   "usd": 0,
    "rank": 30,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=621c9c53bc9377df05fcb4eb424a5090dae7ba83ccc484599b084184879f6383"
   },
   {
