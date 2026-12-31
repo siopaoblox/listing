@@ -1,6 +1,6 @@
 {
- "rev": 345,
- "saved": "2026-12-31T05:28:32.346Z",
+ "rev": 346,
+ "saved": "2026-12-31T05:28:36.707Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1521,26 +1521,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=8565dc7a5da69924d155289738dbd5dfe977a067dbca19e0de39a96293fbdd3c"
-  },
-  {
-   "name": "Skool",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 188,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=1868a821462de9e6f97289b51d3d51ad722117efa2eb9d7266a8404946c2cf1b"
-  },
-  {
-   "name": "Sparkle6",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 189,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=1f9d1532242a746ee901b420bdc3c345adb010469357009b74bd853e1c5a372a"
   },
   {
    "name": "Glitch2",
