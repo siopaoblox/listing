@@ -1,6 +1,6 @@
 {
- "rev": 293,
- "saved": "2026-12-31T04:05:02.111Z",
+ "rev": 294,
+ "saved": "2026-12-31T04:05:05.304Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1764,23 +1764,13 @@
   },
   {
    "name": "Nightsky (2024)",
-   "price": "31.232",
+   "price": "10",
    "on": true,
-   "usd": 0.64,
+   "usd": 0,
    "rank": 202,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d052f6a95e9e52952af173e548cdea4721d2d77cf0c88528266365bf393c4f81"
-  },
-  {
-   "name": "Elite",
-   "price": "8.296",
-   "on": true,
-   "usd": 0.17,
-   "rank": 203,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=b30cb0c4a76be43087bfe1f269bc8c50f6b90d17a8722278832b983b2c013075"
   },
   {
    "name": "Sparkle7",
