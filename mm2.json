@@ -1,6 +1,6 @@
 {
- "rev": 175,
- "saved": "2026-12-31T03:53:37.917Z",
+ "rev": 176,
+ "saved": "2026-12-31T03:53:58.695Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -234,32 +234,32 @@
   },
   {
    "name": "Lightbringer",
-   "price": "44.896",
+   "price": "20",
    "on": true,
-   "usd": 0.92,
+   "usd": 0,
    "rank": 24,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f4e7f9b8e0a42e468c91e8cb0c5edd98877528e38ad1046fb8649dbe3f4835f0"
   },
   {
    "name": "Icebreaker (2020)",
-   "price": "80.52",
+   "price": "50",
    "on": true,
-   "usd": 1.65,
+   "usd": 0,
    "rank": 25,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d373dbeb476fbb51d747fa1728ee5a3df14450d3d4efaab47f5fd68e2327b79d"
   },
   {
    "name": "Heartblade",
-   "price": "81.496",
+   "price": "50",
    "on": true,
-   "usd": 1.67,
+   "usd": 0,
    "rank": 26,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c0a6cfb5391c8dd3c83226bde303718eb065a2ec7df395e9af1261b15b917ee4"
   },
   {
