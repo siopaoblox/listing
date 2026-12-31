@@ -1,6 +1,6 @@
 {
- "rev": 346,
- "saved": "2026-12-31T05:28:36.707Z",
+ "rev": 347,
+ "saved": "2026-12-31T05:37:57.266Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -851,16 +851,6 @@
    "own": false,
    "hand": true,
    "img": "/api/saved/pic?h=d9ae0f0040dc698b26d329b3f0fef42fda9f79e2d18032c621588d12620915b6"
-  },
-  {
-   "name": "Boneblade (2018)",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 88,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=294b244c820be068543f47b8c26b0645f954864ded58e9900543fbb3c02144fa"
   },
   {
    "name": "Vampire's Edge (2020)",
