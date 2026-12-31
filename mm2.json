@@ -1,6 +1,6 @@
 {
- "rev": 167,
- "saved": "2026-12-31T03:52:54.776Z",
+ "rev": 168,
+ "saved": "2026-12-31T03:52:57.362Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -124,7 +124,7 @@
   },
   {
    "name": "Cookiegun (2026)",
-   "price": "1",
+   "price": "170",
    "on": true,
    "usd": 0,
    "rank": 13,
@@ -134,12 +134,12 @@
   },
   {
    "name": "Snowcannon (2025)",
-   "price": "898.896",
+   "price": "800",
    "on": true,
-   "usd": 18.42,
+   "usd": 0,
    "rank": 14,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8e163906ebab65fb568654a101eba5105c66ce547035af22c39dab2ee75cad84"
   },
   {
