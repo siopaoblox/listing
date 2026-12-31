@@ -1,6 +1,6 @@
 {
- "rev": 260,
- "saved": "2026-12-31T04:02:01.648Z",
+ "rev": 261,
+ "saved": "2026-12-31T04:02:04.866Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1434,12 +1434,12 @@
   },
   {
    "name": "Eternal III",
-   "price": "17.08",
+   "price": "5",
    "on": true,
-   "usd": 0.35,
+   "usd": 0,
    "rank": 149,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a334cbc4d8a98af22f47f8744f23794ebb01c0aa05a1f22afd354b191a74aaef"
   },
   {
