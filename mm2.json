@@ -1,6 +1,6 @@
 {
- "rev": 222,
- "saved": "2026-12-31T03:59:36.318Z",
+ "rev": 223,
+ "saved": "2026-12-31T03:59:41.033Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -874,12 +874,12 @@
   },
   {
    "name": "Blossom",
-   "price": "1155.584",
+   "price": "1000",
    "on": true,
-   "usd": 23.68,
+   "usd": 0,
    "rank": 90,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e8aad182c74915dc69b4040f78f0b805b0b49f1a94721e0b6c260828851f9d8b"
   },
   {
