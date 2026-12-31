@@ -1,6 +1,6 @@
 {
- "rev": 313,
- "saved": "2026-12-31T04:06:26.679Z",
+ "rev": 314,
+ "saved": "2026-12-31T04:06:30.139Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1931,26 +1931,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=6abaf44c95edfd196b3b11804cb1f88e9d0a5c0293fca990885e59343b901e91"
-  },
-  {
-   "name": "Broken",
-   "price": "10.248",
-   "on": true,
-   "usd": 0.21,
-   "rank": 235,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=aba1c6515ecbc8693835ee6e9e636289795e09a14b783f749e2cc2b490ae6d7f"
-  },
-  {
-   "name": "Palms",
-   "price": "2.44",
-   "on": true,
-   "usd": 0.05,
-   "rank": 236,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=a3db18c5dd20691fb073f4df503f8bb0f863854d6b097c555c959a5a5e3e3723"
   },
   {
    "name": "Black Cat",
