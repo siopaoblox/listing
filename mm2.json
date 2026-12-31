@@ -1,6 +1,6 @@
 {
- "rev": 246,
- "saved": "2026-12-31T04:01:03.767Z",
+ "rev": 247,
+ "saved": "2026-12-31T04:01:06.925Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1244,22 +1244,22 @@
   },
   {
    "name": "Swirly Blade (2021)",
-   "price": "18.544",
+   "price": "10",
    "on": true,
-   "usd": 0.38,
+   "usd": 0,
    "rank": 127,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=517e78085b2cd9762fae0c6e4af7372cd54b0793589cf8bd67137bd7c5263c69"
   },
   {
    "name": "Eternal IV",
-   "price": "17.08",
+   "price": "5",
    "on": true,
-   "usd": 0.35,
+   "usd": 0,
    "rank": 128,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ac9c864508b6ef605ec91e553716ebfbee8dad1f80189fb7318b2520dfeffdc5"
   },
   {
