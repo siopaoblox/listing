@@ -1,6 +1,6 @@
 {
- "rev": 230,
- "saved": "2026-12-31T04:00:03.869Z",
+ "rev": 231,
+ "saved": "2026-12-31T04:00:06.758Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -964,22 +964,22 @@
   },
   {
    "name": "Darkshot (2023)",
-   "price": "1443.016",
+   "price": "1300",
    "on": true,
-   "usd": 29.57,
+   "usd": 0,
    "rank": 99,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d80654c5f3516e39465daf760f00f178e489ff3352169f925f6aaa9df98a130d"
   },
   {
    "name": "Phantom (2022)",
-   "price": "43.92",
+   "price": "20",
    "on": true,
-   "usd": 0.9,
+   "usd": 0,
    "rank": 100,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4da0967c202f60b8c172483d504f369c89d6cc5c1371a30482af890a515fa229"
   },
   {
