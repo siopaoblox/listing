@@ -1,6 +1,6 @@
 {
- "rev": 40,
- "saved": "2026-12-31T04:55:31.225Z",
+ "rev": 41,
+ "saved": "2026-12-31T04:55:33.959Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -124,7 +124,7 @@
   },
   {
    "name": "Munchkin Cat",
-   "price": "1",
+   "price": "1200",
    "on": true,
    "usd": 0,
    "rank": 58,
