@@ -1,6 +1,6 @@
 {
- "rev": 206,
- "saved": "2026-12-31T03:58:15.206Z",
+ "rev": 207,
+ "saved": "2026-12-31T03:58:18.142Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -664,22 +664,22 @@
   },
   {
    "name": "Vampire's Axe (2024)",
-   "price": "1118.008",
+   "price": "100",
    "on": true,
-   "usd": 22.91,
+   "usd": 0,
    "rank": 69,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=01dd707b78361a1183831ec924d1855524287972560bee7b2fd9324e3bff5626"
   },
   {
    "name": "Flowerwood",
-   "price": "273.28",
+   "price": "200",
    "on": true,
-   "usd": 5.6,
+   "usd": 0,
    "rank": 70,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c0f4574f649ea24d297dd045453e1658d87a74624e6a243a446e4d532f582e74"
   },
   {
