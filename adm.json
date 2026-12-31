@@ -1,6 +1,6 @@
 {
- "rev": 884,
- "saved": "2026-12-31T04:41:31.847Z",
+ "rev": 885,
+ "saved": "2026-12-31T04:41:37.045Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -865,7 +865,7 @@
   {
    "name": "Cupid Dragon",
    "price": "150",
-   "on": true,
+   "on": false,
    "usd": 0,
    "rank": 152,
    "own": true,
@@ -874,12 +874,12 @@
   },
   {
    "name": "Horse",
-   "price": "26.84",
+   "price": "10",
    "on": true,
-   "usd": 0.55,
+   "usd": 0,
    "rank": 153,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=6f7a59d0d355d0414a867cbe8c32b9d3c9aee4fb502aef9c0f455221e231866d"
   },
   {
