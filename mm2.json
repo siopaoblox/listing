@@ -1,6 +1,6 @@
 {
- "rev": 229,
- "saved": "2026-12-31T04:00:00.420Z",
+ "rev": 230,
+ "saved": "2026-12-31T04:00:03.869Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -944,7 +944,7 @@
   },
   {
    "name": "sakura",
-   "price": "100",
+   "price": "1000",
    "on": true,
    "usd": 0,
    "rank": 97,
@@ -954,12 +954,12 @@
   },
   {
    "name": "Plasmablade",
-   "price": "20.008",
+   "price": "10",
    "on": true,
-   "usd": 0.41,
+   "usd": 0,
    "rank": 98,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a1555d04bf93c017432035c2793c667eee14742f66593cf17b3898264b8ed6b3"
   },
   {
