@@ -1,6 +1,6 @@
 {
- "rev": 114,
- "saved": "2026-12-31T05:03:06.681Z",
+ "rev": 115,
+ "saved": "2026-12-31T05:03:09.110Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -154,12 +154,12 @@
   },
   {
    "name": "Rudo Frigo",
-   "price": "388.448",
+   "price": "330",
    "on": true,
-   "usd": 7.96,
+   "usd": 0,
    "rank": 16,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=009b51a498d8a23a8bc490d368178bcfc6cdb6b9b3493871f6072844a74ecd0c"
   },
   {
