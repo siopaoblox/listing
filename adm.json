@@ -1,6 +1,6 @@
 {
- "rev": 906,
- "saved": "2026-12-31T04:43:09.745Z",
+ "rev": 907,
+ "saved": "2026-12-31T04:43:12.571Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1214,22 +1214,22 @@
   },
   {
    "name": "Owlbear",
-   "price": "98.088",
+   "price": "40",
    "on": true,
-   "usd": 2.01,
+   "usd": 0,
    "rank": 209,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e9d2a653ae0d4012d2381cf0725f836fd2252c707a2a4778f1aa4dd3ad20f3d8"
   },
   {
    "name": "Solaris",
-   "price": "61.976",
+   "price": "30",
    "on": true,
-   "usd": 1.27,
+   "usd": 0,
    "rank": 211,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2855cece1eeb846b7f3e3276bc2bf1086a8740cfc587ffd71d9cfcccd79cb7a8"
   },
   {
