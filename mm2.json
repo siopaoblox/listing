@@ -1,6 +1,6 @@
 {
- "rev": 363,
- "saved": "2026-12-31T05:39:26.512Z",
+ "rev": 364,
+ "saved": "2026-12-31T05:39:45.098Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1173,16 +1173,6 @@
    "img": "/api/saved/pic?h=68040ebba52faf6e68a955ab7cdc0c00be9da11e1f6467a5935bcde87d87c061"
   },
   {
-   "name": "Shadow",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 163,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=56321325f3567f57cd23f67014b058e93e3e466b93afc426a7693a491d05f549"
-  },
-  {
    "name": "Traveler's Axe (2023)",
    "price": "5200",
    "on": true,
@@ -1221,16 +1211,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=8565dc7a5da69924d155289738dbd5dfe977a067dbca19e0de39a96293fbdd3c"
-  },
-  {
-   "name": "Glitch2",
-   "price": "30",
-   "on": true,
-   "usd": 0,
-   "rank": 192,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=dbfe9a7b93e2323541faca6ad937bdc05e6da4b6540e6bb7cfd13863db4ed2dd"
   },
   {
    "name": "Sparkle9",
