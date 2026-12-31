@@ -1,6 +1,6 @@
 {
- "rev": 361,
- "saved": "2026-12-31T05:39:15.142Z",
+ "rev": 362,
+ "saved": "2026-12-31T05:39:18.909Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1171,26 +1171,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=1e90b01f9c2ee0a955a62e2c46ceb50388d08384658c9605e7c2dfaa25f9c21f"
-  },
-  {
-   "name": "Sparkle4",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 156,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=e7f5ee032039296b3e9f6ca18eef5d88d14082d27a876a7d9d38e45b0facc126"
-  },
-  {
-   "name": "Ice Shard (2017)",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 158,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=5b28907fc944a65a0caefabdf45275bb8087dad2232f43e8017b2217dc11550f"
   },
   {
    "name": "Traveler's Gun (2023)",
