@@ -1,6 +1,6 @@
 {
- "rev": 306,
- "saved": "2026-12-31T04:06:03.735Z",
+ "rev": 307,
+ "saved": "2026-12-31T04:06:07.885Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1881,16 +1881,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=50cade59a80179f5308fb6f8777067800238967647c73376b88515fb4a8e9dc2"
-  },
-  {
-   "name": "Fire Bat",
-   "price": "13.176",
-   "on": true,
-   "usd": 0.27,
-   "rank": 222,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=d0d29270e25fc36239abf537acccbf55b79ca7fb3853b74a03473b00ef128bf9"
   },
   {
    "name": "Aquarium (2025)",
