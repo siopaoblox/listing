@@ -1,6 +1,6 @@
 {
- "rev": 135,
- "saved": "2026-12-31T05:04:36.477Z",
+ "rev": 136,
+ "saved": "2026-12-31T05:04:49.080Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -334,12 +334,12 @@
   },
   {
    "name": "Foxini Lanternini",
-   "price": "267.912",
+   "price": "200",
    "on": true,
-   "usd": 5.49,
+   "usd": 0,
    "rank": 35,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d05753c857685feb96b419f69b98bcfe4fe507e92002c1b58bb714358931a769"
   },
   {
