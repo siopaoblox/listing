@@ -1,6 +1,6 @@
 {
- "rev": 285,
- "saved": "2026-12-31T04:04:22.505Z",
+ "rev": 286,
+ "saved": "2026-12-31T04:04:25.144Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1734,12 +1734,12 @@
   },
   {
    "name": "Glitch2",
-   "price": "77.592",
+   "price": "40",
    "on": true,
-   "usd": 1.59,
+   "usd": 0,
    "rank": 192,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dbfe9a7b93e2323541faca6ad937bdc05e6da4b6540e6bb7cfd13863db4ed2dd"
   },
   {
