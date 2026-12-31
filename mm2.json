@@ -1,6 +1,6 @@
 {
- "rev": 241,
- "saved": "2026-12-31T04:00:42.887Z",
+ "rev": 242,
+ "saved": "2026-12-31T04:00:45.593Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1174,12 +1174,12 @@
   },
   {
    "name": "Red Seer",
-   "price": "18.544",
+   "price": "5",
    "on": true,
-   "usd": 0.38,
+   "usd": 0,
    "rank": 120,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=323b0951caf6a5ab7e6b9f0c4ad3e02e6d1e06dad47a86757f6fed7b5ac3afbb"
   },
   {
