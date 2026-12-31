@@ -1,6 +1,6 @@
 {
- "rev": 847,
- "saved": "2026-12-31T04:28:34.739Z",
+ "rev": 848,
+ "saved": "2026-12-31T04:28:42.369Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -274,12 +274,12 @@
   },
   {
    "name": "Cabbit",
-   "price": "761.28",
+   "price": "600",
    "on": true,
-   "usd": 15.6,
+   "usd": 0,
    "rank": 47,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=907d236bab25470ceee7370e1a8d7e7dee1fd932db68ee756784aa26b433707d"
   },
   {
