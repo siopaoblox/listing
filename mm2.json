@@ -1,6 +1,6 @@
 {
- "rev": 353,
- "saved": "2026-12-31T05:38:31.440Z",
+ "rev": 354,
+ "saved": "2026-12-31T05:38:41.698Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1093,16 +1093,6 @@
    "img": "/api/saved/pic?h=f64b1cedd71f1023906eb606b915c0b6034433eea5de04e51f75bde6ec73430e"
   },
   {
-   "name": "Eternalcane (2019)",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 125,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=b538a88b21137263a537e13932f11e6d149b4370b0123ae2e82bbdfddcf21b78"
-  },
-  {
    "name": "Constellation (2024)",
    "price": "2200",
    "on": true,
@@ -1111,26 +1101,6 @@
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=b6503199add054579ac29ee5352d80a94a4d0bb8730263cf23c468480847b978"
-  },
-  {
-   "name": "Swirly Blade (2021)",
-   "price": "10",
-   "on": true,
-   "usd": 0,
-   "rank": 127,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=517e78085b2cd9762fae0c6e4af7372cd54b0793589cf8bd67137bd7c5263c69"
-  },
-  {
-   "name": "Eternal IV",
-   "price": "5",
-   "on": true,
-   "usd": 0,
-   "rank": 128,
-   "own": true,
-   "hand": true,
-   "img": "/api/saved/pic?h=ac9c864508b6ef605ec91e553716ebfbee8dad1f80189fb7318b2520dfeffdc5"
   },
   {
    "name": "Hallow's Blade (2017)",
