@@ -1,6 +1,6 @@
 {
- "rev": 180,
- "saved": "2026-12-31T03:54:27.655Z",
+ "rev": 181,
+ "saved": "2026-12-31T03:54:30.152Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -324,22 +324,22 @@
   },
   {
    "name": "Corrupt",
-   "price": "275.72",
+   "price": "200",
    "on": true,
-   "usd": 5.65,
+   "usd": 0,
    "rank": 33,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=35745b9372fd2b7b7d419b5a700844a6cd54a2b64c5dfd7c02077bf50480250f"
   },
   {
    "name": "Raygun (2025)",
-   "price": "1867.576",
+   "price": "1700",
    "on": true,
-   "usd": 38.27,
+   "usd": 0,
    "rank": 34,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=6a30abe43fb9e061273227c99128892e290b80a66a96e5c29ecfad1cc8736081"
   },
   {
