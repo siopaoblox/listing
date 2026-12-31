@@ -1,6 +1,6 @@
 {
- "rev": 869,
- "saved": "2026-12-31T04:38:01.739Z",
+ "rev": 870,
+ "saved": "2026-12-31T04:38:04.645Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -824,12 +824,12 @@
   },
   {
    "name": "Snow Monkey",
-   "price": "96.624",
+   "price": "40",
    "on": true,
-   "usd": 1.98,
+   "usd": 0,
    "rank": 145,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5f1db67f55e77e9e71d0ff2de33c16e16c8d2a3771ea3ea73f8ca93bfa8c0c87"
   },
   {
