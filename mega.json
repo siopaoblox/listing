@@ -1,15 +1,15 @@
 {
- "rev": 26,
- "saved": "2026-12-31T04:52:17.299Z",
+ "rev": 27,
+ "saved": "2026-12-31T04:54:48.349Z",
  "items": [
   {
    "name": "Reindeer Dragon",
-   "price": "187",
+   "price": "90",
    "on": true,
-   "usd": 3.84,
+   "usd": 0,
    "rank": 3,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=72c38be5d608b15233b8a03bb43908c27275fa0bd20fde2321153ebab978bbbd"
   },
   {
