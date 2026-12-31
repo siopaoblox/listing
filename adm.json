@@ -1,6 +1,6 @@
 {
- "rev": 909,
- "saved": "2026-12-31T04:43:19.804Z",
+ "rev": 910,
+ "saved": "2026-12-31T04:43:31.103Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1344,42 +1344,42 @@
   },
   {
    "name": "Queen Bee",
-   "price": "44.408",
+   "price": "20",
    "on": true,
-   "usd": 0.91,
+   "usd": 0,
    "rank": 252,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c3939f774fb74f4a91758e0cf80ae8ff6389058fd3b599f9fcc015f1ea14ed71"
   },
   {
    "name": "Strawberry Penguin",
-   "price": "151.28",
+   "price": "70",
    "on": true,
-   "usd": 3.1,
+   "usd": 0,
    "rank": 264,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c68a3a95ef2fe7fbf03547fcacb40cc04f7c228666b9dead3e3180d527ec0868"
   },
   {
    "name": "Lamb",
-   "price": "58.56",
+   "price": "20",
    "on": true,
-   "usd": 1.2,
+   "usd": 0,
    "rank": 271,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fbc2d565828789049f37153351896776108e384b0acca24ee4541228fc9e5130"
   },
   {
    "name": "Tilcayo",
-   "price": "243.512",
+   "price": "150",
    "on": true,
-   "usd": 4.99,
+   "usd": 0,
    "rank": 300,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9297bc91935a7c5f1c6002171420a044e83d27365047af8497ef406f3256c117"
   }
  ],
