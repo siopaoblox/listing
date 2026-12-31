@@ -1,6 +1,6 @@
 {
- "rev": 298,
- "saved": "2026-12-31T04:05:27.941Z",
+ "rev": 299,
+ "saved": "2026-12-31T04:05:31.694Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1814,12 +1814,12 @@
   },
   {
    "name": "Sparkle2",
-   "price": "29.768",
+   "price": "5",
    "on": true,
-   "usd": 0.61,
+   "usd": 0,
    "rank": 209,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=0a1313751d6b8846b7fd6d255038650395e322a2135c80578c2a800df3c47620"
   },
   {
@@ -1841,16 +1841,6 @@
    "own": true,
    "hand": false,
    "img": "/api/saved/pic?h=0e8fbba9cb6f2a4fc313a3b2a2e284ef769f2a1d10016beaec93744b7f032f3a"
-  },
-  {
-   "name": "Candies (2017)",
-   "price": "3.904",
-   "on": true,
-   "usd": 0.08,
-   "rank": 212,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=ff3f5a8bee1a1875e009b2674984fcd4d93e174fc38709c6daf3af5d3b43b057"
   },
   {
    "name": "Pea",
