@@ -1,6 +1,6 @@
 {
- "rev": 231,
- "saved": "2026-12-31T04:00:06.758Z",
+ "rev": 232,
+ "saved": "2026-12-31T04:00:09.482Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -914,12 +914,12 @@
   },
   {
    "name": "Alienbeam (2025)",
-   "price": "1850.496",
+   "price": "1700",
    "on": true,
-   "usd": 37.92,
+   "usd": 0,
    "rank": 94,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8878b682a5e97367272526b59b3d529b3391c0b6039506e9635a9df2015c3e05"
   },
   {
