@@ -1,6 +1,6 @@
 {
- "rev": 126,
- "saved": "2026-12-31T05:03:45.597Z",
+ "rev": 127,
+ "saved": "2026-12-31T05:03:48.209Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -484,17 +484,17 @@
   },
   {
    "name": "Globa Steppa",
-   "price": "58.072",
+   "price": "20",
    "on": true,
-   "usd": 1.19,
+   "usd": 0,
    "rank": 50,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a4bfeb1864bf57097fff7a08dda25d41ded48d90caf016d8bb7fc2804014af1b"
   },
   {
    "name": "Scorpi Bros",
-   "price": "1",
+   "price": "140",
    "on": true,
    "usd": 0,
    "rank": 51,
