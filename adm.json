@@ -1,6 +1,6 @@
 {
- "rev": 863,
- "saved": "2026-12-31T04:37:20.051Z",
+ "rev": 864,
+ "saved": "2026-12-31T04:37:38.628Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -564,42 +564,42 @@
   },
   {
    "name": "Balloon Unicorn",
-   "price": "2922.144",
+   "price": "2500",
    "on": true,
-   "usd": 59.88,
+   "usd": 0,
    "rank": 90,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3e999d27847370107010a84fb3d3fb7f02b5a545e2bf75a739aae1a9e49175d6"
   },
   {
    "name": "Matcha Cat",
-   "price": "165.432",
+   "price": "90",
    "on": true,
-   "usd": 3.39,
+   "usd": 0,
    "rank": 91,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fff8d4e3bae4767dca4c776ec6fa800a7e980add0a88bae31055ff78e7e59d17"
   },
   {
    "name": "Peppermint Penguin",
-   "price": "580.232",
+   "price": "450",
    "on": true,
-   "usd": 11.89,
+   "usd": 0,
    "rank": 93,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4eec44ebc9836f24c8d2dfb4c9cb72f263cbf66498406e15fb3eab28d66b4d2e"
   },
   {
    "name": "Burger Bear",
-   "price": "46.36",
+   "price": "2",
    "on": true,
-   "usd": 0.95,
+   "usd": 0,
    "rank": 95,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ce6bd79b699c229777d66ce25e85dbebdabfafac5feb3f1e9a639c78ce5686c3"
   },
   {
