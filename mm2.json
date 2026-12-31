@@ -1,6 +1,6 @@
 {
- "rev": 310,
- "saved": "2026-12-31T04:06:15.847Z",
+ "rev": 311,
+ "saved": "2026-12-31T04:06:19.239Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1894,23 +1894,13 @@
   },
   {
    "name": "Darkknife (2023)",
-   "price": "10",
+   "price": "70",
    "on": true,
    "usd": 0,
    "rank": 227,
    "own": true,
    "hand": true,
    "img": "/api/saved/pic?h=98d51bd4cea8f343e6877efb0c99b8044be8b6fb7e03c8a88c3785c28f379bc2"
-  },
-  {
-   "name": "Red",
-   "price": "1.952",
-   "on": true,
-   "usd": 0.04,
-   "rank": 228,
-   "own": true,
-   "hand": false,
-   "img": "/api/saved/pic?h=a42a7ab2e84ea8bad78f391a2d51ddb382aaafb2db398638fd0967e9f4b9babf"
   },
   {
    "name": "Sparkle1",
