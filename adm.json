@@ -1,6 +1,6 @@
 {
- "rev": 887,
- "saved": "2026-12-31T04:41:41.983Z",
+ "rev": 888,
+ "saved": "2026-12-31T04:41:49.237Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -894,7 +894,7 @@
   },
   {
    "name": "Giraffe",
-   "price": "500",
+   "price": "5500",
    "on": true,
    "usd": 0,
    "rank": 157,
@@ -904,22 +904,22 @@
   },
   {
    "name": "Lion Cub",
-   "price": "155.184",
+   "price": "100",
    "on": true,
-   "usd": 3.18,
+   "usd": 0,
    "rank": 158,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=da56cb33f3a41a68b2b75ab5d72d5a0a4ebbdc3237d81d06eecd5b8f73f75132"
   },
   {
    "name": "Midnight Dragon",
-   "price": "162.016",
+   "price": "100",
    "on": true,
-   "usd": 3.32,
+   "usd": 0,
    "rank": 159,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=b4fa2811bc02c58e4040727741248420179fb03d7cc775fb86ed2823a46f696f"
   },
   {
