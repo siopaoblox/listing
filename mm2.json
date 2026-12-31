@@ -1,6 +1,6 @@
 {
- "rev": 191,
- "saved": "2026-12-31T03:55:42.146Z",
+ "rev": 192,
+ "saved": "2026-12-31T03:55:44.734Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -464,12 +464,12 @@
   },
   {
    "name": "Spirit (2024)",
-   "price": "520.696",
+   "price": "400",
    "on": true,
-   "usd": 10.67,
+   "usd": 0,
    "rank": 48,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=13b97213aa788d54bcd8d530ee48723bee6479a99b7514234bcfee189ddb36f3"
   },
   {
