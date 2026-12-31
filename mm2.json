@@ -1,6 +1,6 @@
 {
- "rev": 257,
- "saved": "2026-12-31T04:01:49.815Z",
+ "rev": 258,
+ "saved": "2026-12-31T04:01:53.032Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1364,12 +1364,12 @@
   },
   {
    "name": "Darkgun (2023)",
-   "price": "33.672",
+   "price": "15",
    "on": true,
-   "usd": 0.69,
+   "usd": 0,
    "rank": 142,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c48c2487d050a7de53228f51f3c3f40c85d51e0bd47273e0f906ec91c5f7f62a"
   },
   {
