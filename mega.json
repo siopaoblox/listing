@@ -1,6 +1,6 @@
 {
- "rev": 28,
- "saved": "2026-12-31T04:54:51.029Z",
+ "rev": 29,
+ "saved": "2026-12-31T04:54:53.815Z",
  "items": [
   {
    "name": "Reindeer Dragon",
@@ -24,12 +24,12 @@
   },
   {
    "name": "Alicorn",
-   "price": "192",
+   "price": "100",
    "on": true,
-   "usd": 3.95,
+   "usd": 0,
    "rank": 7,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=6599fc271b310628443a5adb1b13a8e58b2aa2caf921bcd6827248ac43c4e010"
   },
   {
