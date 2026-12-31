@@ -1,6 +1,6 @@
 {
- "rev": 119,
- "saved": "2026-12-31T05:03:22.619Z",
+ "rev": 120,
+ "saved": "2026-12-31T05:03:26.668Z",
  "items": [
   {
    "name": "Garama and Madundung",
@@ -224,7 +224,7 @@
   },
   {
    "name": "Cooki and Milki",
-   "price": "1",
+   "price": "130",
    "on": true,
    "usd": 0,
    "rank": 23,
