@@ -1,6 +1,6 @@
 {
- "rev": 319,
- "saved": "2026-12-31T04:08:20.612Z",
+ "rev": 320,
+ "saved": "2026-12-31T04:08:31.261Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1314,22 +1314,22 @@
   },
   {
    "name": "Jinglegun (2020)",
-   "price": "26.84",
+   "price": "10",
    "on": true,
-   "usd": 0.55,
+   "usd": 0,
    "rank": 137,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3c8b8c0ad25e5542257a541344c07b06fdf3341f7822527cc144a611f5ce4fbb"
   },
   {
    "name": "Bauble (2024)",
-   "price": "863.272",
+   "price": "700",
    "on": true,
-   "usd": 17.69,
+   "usd": 0,
    "rank": 138,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=bffbbcfc6a05350204ad3d838fb4eae41307613aa8181df1e22e0c593f721570"
   },
   {
