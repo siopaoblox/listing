@@ -1,6 +1,6 @@
 {
- "rev": 189,
- "saved": "2026-12-31T03:55:32.084Z",
+ "rev": 190,
+ "saved": "2026-12-31T03:55:39.502Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -444,12 +444,12 @@
   },
   {
    "name": "Seer",
-   "price": "18.544",
+   "price": "10",
    "on": true,
-   "usd": 0.38,
+   "usd": 0,
    "rank": 46,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5f14725dd3a514fa63b782f46a18cb913333041f28d54fdb3cd0c9204ea24871"
   },
   {
