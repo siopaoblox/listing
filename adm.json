@@ -1,6 +1,6 @@
 {
- "rev": 841,
- "saved": "2026-12-31T04:28:15.749Z",
+ "rev": 842,
+ "saved": "2026-12-31T04:28:18.732Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -194,12 +194,12 @@
   },
   {
    "name": "Fairy Bat Dragon",
-   "price": "420.656",
+   "price": "300",
    "on": true,
-   "usd": 8.62,
+   "usd": 0,
    "rank": 33,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=cb6a0ed98d576bbe11f6989fc3353e713c09f3bd155a1d4e70874cd7ef11dea3"
   },
   {
