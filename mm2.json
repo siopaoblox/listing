@@ -1,6 +1,6 @@
 {
- "rev": 190,
- "saved": "2026-12-31T03:55:39.502Z",
+ "rev": 191,
+ "saved": "2026-12-31T03:55:42.146Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -454,12 +454,12 @@
   },
   {
    "name": "Sunset (2025)",
-   "price": "732",
+   "price": "600",
    "on": true,
-   "usd": 15,
+   "usd": 0,
    "rank": 47,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a3b1b3db6bb0a0b46997250c457446203c512320aaada0a23f2fb1698c337199"
   },
   {
