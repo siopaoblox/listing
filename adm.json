@@ -1,6 +1,6 @@
 {
- "rev": 940,
- "saved": "2027-01-01T15:22:12.838Z",
+ "rev": 941,
+ "saved": "2027-01-01T15:22:19.528Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -234,22 +234,22 @@
   },
   {
    "name": "Cerberus",
-   "price": "53.192",
+   "price": "25",
    "on": true,
-   "usd": 1.09,
+   "usd": 0,
    "rank": 38,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=bbc78036b88eed3ba6e492b5527d1aa75a6c441c426f7fd6b52b1b577473205d"
   },
   {
    "name": "Arctic Fox",
-   "price": "168.848",
+   "price": "120",
    "on": true,
-   "usd": 3.46,
+   "usd": 0,
    "rank": 41,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4c4efe8f1241f14c1df2e11048be5f912847eeac5f29a1a8ced7b97cc1acf2b4"
   },
   {
