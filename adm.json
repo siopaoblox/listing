@@ -1,6 +1,6 @@
 {
- "rev": 994,
- "saved": "2027-01-01T15:33:16.832Z",
+ "rev": 995,
+ "saved": "2027-01-01T15:33:19.904Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1234,7 +1234,7 @@
   },
   {
    "name": "Rose Dragon",
-   "price": "100",
+   "price": "90",
    "on": true,
    "usd": 0,
    "rank": 226,
@@ -1244,12 +1244,12 @@
   },
   {
    "name": "Mermicorn",
-   "price": "628.056",
+   "price": "550",
    "on": true,
-   "usd": 12.87,
+   "usd": 0,
    "rank": 229,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=aa552a4c7e470a54d451311122f28c68c8a6c507932ac4c16fd8cd354800f1e8"
   },
   {
