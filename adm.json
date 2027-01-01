@@ -1,6 +1,6 @@
 {
- "rev": 989,
- "saved": "2027-01-01T15:33:00.130Z",
+ "rev": 990,
+ "saved": "2027-01-01T15:33:03.115Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1174,22 +1174,22 @@
   },
   {
    "name": "Golden Penguin",
-   "price": "44.896",
+   "price": "10",
    "on": true,
-   "usd": 0.92,
+   "usd": 0,
    "rank": 211,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=269eb407b6b2ef8e576c580631c132d929725ccc5455cffae5aefaec916d264d"
   },
   {
    "name": "Dancing Dragon",
-   "price": "92.232",
+   "price": "40",
    "on": true,
-   "usd": 1.89,
+   "usd": 0,
    "rank": 214,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=186d197e3a01fac7d7ebfb6b45ac33b4c39c60f95d19ffab7ec2b8e01f328949"
   },
   {
