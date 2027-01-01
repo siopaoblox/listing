@@ -1,6 +1,6 @@
 {
- "rev": 395,
- "saved": "2027-01-01T02:19:42.655Z",
+ "rev": 396,
+ "saved": "2027-01-01T02:19:45.324Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -374,12 +374,12 @@
   },
   {
    "name": "Gemstone",
-   "price": "26.352",
+   "price": "10",
    "on": true,
-   "usd": 0.54,
+   "usd": 0,
    "rank": 38,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ff51a706857fab3fe2e3bf21efc3f6619468878b958ce4d8e33917b04ee3b614"
   },
   {
