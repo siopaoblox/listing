@@ -1,6 +1,6 @@
 {
- "rev": 936,
- "saved": "2027-01-01T15:21:47.040Z",
+ "rev": 937,
+ "saved": "2027-01-01T15:21:49.619Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -104,22 +104,22 @@
   },
   {
    "name": "Kangaroo",
-   "price": "387.96",
+   "price": "300",
    "on": true,
-   "usd": 7.95,
+   "usd": 0,
    "rank": 19,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=52d1302c83f5ac64bf0604f208af31551bd0187ab31b7022d0d246fedc0b393c"
   },
   {
    "name": "Cow",
-   "price": "682.712",
+   "price": "600",
    "on": true,
-   "usd": 13.99,
+   "usd": 0,
    "rank": 20,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d907fb78ecc5395d483da25088f275cc5b492680be671d37b754e821ca5774bd"
   },
   {
