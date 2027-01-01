@@ -1,6 +1,6 @@
 {
- "rev": 460,
- "saved": "2027-01-01T02:23:36.750Z",
+ "rev": 461,
+ "saved": "2027-01-01T02:23:49.165Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1084,32 +1084,32 @@
   },
   {
    "name": "Traveler's Gun (2023)",
-   "price": "4244.136",
+   "price": "3900",
    "on": true,
-   "usd": 86.97,
+   "usd": 0,
    "rank": 163,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=0c395f0e64b577b0062251144dc7f26b75e6176be3669fb4ec8d36b3352960a6"
   },
   {
    "name": "Hallow's Edge (2016)",
-   "price": "18.544",
+   "price": "10",
    "on": true,
-   "usd": 0.38,
+   "usd": 0,
    "rank": 164,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=68040ebba52faf6e68a955ab7cdc0c00be9da11e1f6467a5935bcde87d87c061"
   },
   {
    "name": "Latte",
-   "price": "174.704",
+   "price": "120",
    "on": true,
-   "usd": 3.58,
+   "usd": 0,
    "rank": 167,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5d603dc43c6f0d38701cfcc633a5306bb297b06c13216f583bf33f8c4ec7fdf3"
   },
   {
