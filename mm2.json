@@ -1,6 +1,6 @@
 {
- "rev": 371,
- "saved": "2027-01-01T02:18:02.546Z",
+ "rev": 372,
+ "saved": "2027-01-01T02:18:08.588Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -14,32 +14,32 @@
   },
   {
    "name": "Gingerspray (2026)",
-   "price": "426.512",
+   "price": "300",
    "on": true,
-   "usd": 8.74,
+   "usd": 0,
    "rank": 2,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7110b173bc1248d44410272096f474a4464e783df3d7de739d8764c1b262e974"
   },
   {
    "name": "Icewing (2018)",
-   "price": "22.936",
+   "price": "15",
    "on": true,
-   "usd": 0.47,
+   "usd": 0,
    "rank": 3,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=875d9d78584a43a699a970494b3c98424bfdb1b96d198aa2ace7ef67511d6b09"
   },
   {
    "name": "Harvester (2021)",
-   "price": "347.456",
+   "price": "3",
    "on": true,
-   "usd": 7.12,
+   "usd": 0,
    "rank": 4,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=94ff76c0f1b1a34831b1a94ed0f528074051474002bfd1d15fe716e65047ce12"
   },
   {
