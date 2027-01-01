@@ -1,6 +1,6 @@
 {
- "rev": 410,
- "saved": "2027-01-01T02:20:38.478Z",
+ "rev": 411,
+ "saved": "2027-01-01T02:20:41.193Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -684,12 +684,12 @@
   },
   {
    "name": "Hallowgun (2020)",
-   "price": "27.328",
+   "price": "10",
    "on": true,
-   "usd": 0.56,
+   "usd": 0,
    "rank": 74,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=016f22daa1cdfe6f336f5b2c14a27890bf8fa9ce93eab25643a1164139056361"
   },
   {
