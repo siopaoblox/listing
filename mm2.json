@@ -1,6 +1,6 @@
 {
- "rev": 388,
- "saved": "2027-01-01T02:19:11.439Z",
+ "rev": 389,
+ "saved": "2027-01-01T02:19:14.164Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -254,22 +254,22 @@
   },
   {
    "name": "Icebreaker (2020)",
-   "price": "77.592",
+   "price": "50",
    "on": true,
-   "usd": 1.59,
+   "usd": 0,
    "rank": 26,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d373dbeb476fbb51d747fa1728ee5a3df14450d3d4efaab47f5fd68e2327b79d"
   },
   {
    "name": "Red Luger (2015)",
-   "price": "59.048",
+   "price": "3",
    "on": true,
-   "usd": 1.21,
+   "usd": 0,
    "rank": 27,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=370a04e1854b0e806ace4f8ea7fc877ee9eae62ad5455c011a6379c2cbc22c84"
   },
   {
