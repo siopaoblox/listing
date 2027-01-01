@@ -1,6 +1,6 @@
 {
- "rev": 412,
- "saved": "2027-01-01T02:20:44.045Z",
+ "rev": 413,
+ "saved": "2027-01-01T02:20:48.445Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -654,22 +654,22 @@
   },
   {
    "name": "Predator",
-   "price": "23.912",
+   "price": "10",
    "on": true,
-   "usd": 0.49,
+   "usd": 0,
    "rank": 71,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5687a439a479fe52a9b1374ddb49866890e65953485d8302df60688c793e4a92"
   },
   {
    "name": "Elderwood Blade (2022)",
-   "price": "39.528",
+   "price": "20",
    "on": true,
-   "usd": 0.81,
+   "usd": 0,
    "rank": 72,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=48760b033883af152460144c16f52c783b33f1eeae4241391035310503e758ed"
   },
   {
