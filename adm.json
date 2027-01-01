@@ -1,6 +1,6 @@
 {
- "rev": 979,
- "saved": "2027-01-01T15:32:15.068Z",
+ "rev": 980,
+ "saved": "2027-01-01T15:32:18.106Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -954,22 +954,22 @@
   },
   {
    "name": "Black Panther",
-   "price": "62.464",
+   "price": "30",
    "on": true,
-   "usd": 1.28,
+   "usd": 0,
    "rank": 169,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=989facb38ec693e332f6f2ee54160092cc07ab6c1380b776a4123b62a26f5073"
   },
   {
    "name": "Giraffe",
-   "price": "6587.512",
+   "price": "5000",
    "on": true,
-   "usd": 134.99,
+   "usd": 0,
    "rank": 170,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5a592ded824f885750c7f71b6c6b71d31321b4a4448becd6b4fa9c7d69a4201e"
   },
   {
