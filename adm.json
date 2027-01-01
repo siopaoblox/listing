@@ -1,6 +1,6 @@
 {
- "rev": 1009,
- "saved": "2027-01-01T15:35:50.015Z",
+ "rev": 1010,
+ "saved": "2027-01-01T15:35:52.691Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -464,27 +464,27 @@
   },
   {
    "name": "Chicken",
-   "price": "43.92",
+   "price": "302",
    "on": true,
-   "usd": 0.9,
+   "usd": 0,
    "rank": 73,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=78def11976c7a228fb86dfa0be20e7a008cbd4dd66fcb7212f599807a925f76e"
   },
   {
    "name": "Kitty Bat",
-   "price": "20.496",
+   "price": "10",
    "on": true,
-   "usd": 0.42,
+   "usd": 0,
    "rank": 74,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d1ac5e4a9f4fd5e05b38b160ef59ac30e99f90462c94cb0feabd32f6f47a1eba"
   },
   {
    "name": "Pink Cat",
-   "price": "12",
+   "price": "120",
    "on": true,
    "usd": 0,
    "rank": 76,
