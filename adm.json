@@ -1,6 +1,6 @@
 {
- "rev": 944,
- "saved": "2027-01-01T15:22:31.119Z",
+ "rev": 945,
+ "saved": "2027-01-01T15:22:34.127Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -174,27 +174,27 @@
   },
   {
    "name": "Pig",
-   "price": "233.264",
+   "price": "150",
    "on": true,
-   "usd": 4.78,
+   "usd": 0,
    "rank": 28,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=00c6a177dc21952319c3781186c90684192420b6e17698ba61426897353383a2"
   },
   {
    "name": "Fairy Bat Dragon",
-   "price": "425.048",
+   "price": "300",
    "on": true,
-   "usd": 8.71,
+   "usd": 0,
    "rank": 32,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=cb6a0ed98d576bbe11f6989fc3353e713c09f3bd155a1d4e70874cd7ef11dea3"
   },
   {
    "name": "Chocolate Chip Bat Dragon",
-   "price": "60",
+   "price": "600",
    "on": true,
    "usd": 0,
    "rank": 33,
