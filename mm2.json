@@ -1,6 +1,6 @@
 {
- "rev": 426,
- "saved": "2027-01-01T02:21:35.179Z",
+ "rev": 427,
+ "saved": "2027-01-01T02:21:40.200Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -734,22 +734,22 @@
   },
   {
    "name": "Flowerwood",
-   "price": "269.376",
+   "price": "210",
    "on": true,
-   "usd": 5.52,
+   "usd": 0,
    "rank": 80,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c0f4574f649ea24d297dd045453e1658d87a74624e6a243a446e4d532f582e74"
   },
   {
    "name": "Lugercane (2019)",
-   "price": "28.792",
+   "price": "15",
    "on": true,
-   "usd": 0.59,
+   "usd": 0,
    "rank": 81,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=cbe45baff59dc45cb0560e7bc2f3487fac881baca368f6474c0cdd256c51a24f"
   },
   {
