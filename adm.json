@@ -1,6 +1,6 @@
 {
- "rev": 923,
- "saved": "2027-01-01T15:16:17.756Z",
+ "rev": 924,
+ "saved": "2027-01-01T15:16:22.607Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -74,22 +74,22 @@
   },
   {
    "name": "Strawberry Shortcake Bat Dragon",
-   "price": "824.72",
+   "price": "700",
    "on": true,
-   "usd": 16.9,
+   "usd": 0,
    "rank": 15,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9a5dec424508fb281e1c618bcdcea86994742609875893d3ded8f69bbedaa780"
   },
   {
    "name": "Dragonfruit Fox",
-   "price": "36.6",
+   "price": "20",
    "on": true,
-   "usd": 0.75,
+   "usd": 0,
    "rank": 17,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9393bcf15742f5227f5e311494d00127fc43129dab07a1d596d7f0ff2b7d9b8a"
   },
   {
