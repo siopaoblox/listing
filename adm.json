@@ -1,6 +1,6 @@
 {
- "rev": 946,
- "saved": "2027-01-01T15:22:38.893Z",
+ "rev": 947,
+ "saved": "2027-01-01T15:22:41.417Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -144,22 +144,22 @@
   },
   {
    "name": "Aussie Egg",
-   "price": "134.2",
+   "price": "90",
    "on": true,
-   "usd": 2.75,
+   "usd": 0,
    "rank": 25,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7d22a53d039486e1515b3ec55229c93907dc0f8e7a470ca1119557c7a62ec7a7"
   },
   {
    "name": "Lebkuchilla",
-   "price": "28.792",
+   "price": "15",
    "on": true,
-   "usd": 0.59,
+   "usd": 0,
    "rank": 26,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=827d26d120a5d2001d250ccb7000f4f846dea230ce48145be526a68e9a3edfaf"
   },
   {
