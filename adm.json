@@ -1,6 +1,6 @@
 {
- "rev": 965,
- "saved": "2027-01-01T15:31:13.742Z",
+ "rev": 966,
+ "saved": "2027-01-01T15:31:16.794Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -744,12 +744,12 @@
   },
   {
    "name": "Shark",
-   "price": "34.16",
+   "price": "15",
    "on": true,
-   "usd": 0.7,
+   "usd": 0,
    "rank": 129,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=044512379862f7c811812758ae78923ae29d920e85ad85b64dd4d41371059dc6"
   },
   {
