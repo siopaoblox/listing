@@ -1,6 +1,6 @@
 {
- "rev": 967,
- "saved": "2027-01-01T15:31:19.601Z",
+ "rev": 968,
+ "saved": "2027-01-01T15:31:24.514Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -764,42 +764,42 @@
   },
   {
    "name": "Christmas Pudding Pup",
-   "price": "92.72",
+   "price": "40",
    "on": true,
-   "usd": 1.9,
+   "usd": 0,
    "rank": 131,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d3fbbbe7e9f42f234f467e835cb1996a4f7080bb86831294638f2bc76e0de759"
   },
   {
    "name": "Lava Dragon",
-   "price": "95.648",
+   "price": "50",
    "on": true,
-   "usd": 1.96,
+   "usd": 0,
    "rank": 133,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8577cdd4b1792a75dab797326bb9811d4b89e781b344621b0dd686d463b22816"
   },
   {
    "name": "Flamingo",
-   "price": "458.72",
+   "price": "300",
    "on": true,
-   "usd": 9.4,
+   "usd": 0,
    "rank": 135,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=74d0b00139efb8754a100b78296d9b799c6e14c0ac78a90dd9fd20922153ba9d"
   },
   {
    "name": "Snow Monkey",
-   "price": "85.888",
+   "price": "40",
    "on": true,
-   "usd": 1.76,
+   "usd": 0,
    "rank": 136,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5f1db67f55e77e9e71d0ff2de33c16e16c8d2a3771ea3ea73f8ca93bfa8c0c87"
   },
   {
