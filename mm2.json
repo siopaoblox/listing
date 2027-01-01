@@ -1,6 +1,6 @@
 {
- "rev": 404,
- "saved": "2027-01-01T02:20:14.630Z",
+ "rev": 405,
+ "saved": "2027-01-01T02:20:20.826Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -494,22 +494,22 @@
   },
   {
    "name": "Peppermint Hammer (2026)",
-   "price": "681.736",
+   "price": "550",
    "on": true,
-   "usd": 13.97,
+   "usd": 0,
    "rank": 53,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7768b81ddfb55ad129f49997d029b26bce6c69ae191aece9c904fa9b19aac0b1"
   },
   {
    "name": "Blizzard (2025)",
-   "price": "331.84",
+   "price": "250",
    "on": true,
-   "usd": 6.8,
+   "usd": 0,
    "rank": 54,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=6c1ae887c28d4e1840f7fa4338581492a281090062caeccdb05a498bef8ad5aa"
   },
   {
