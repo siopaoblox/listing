@@ -1,6 +1,6 @@
 {
- "rev": 934,
- "saved": "2027-01-01T15:21:41.792Z",
+ "rev": 935,
+ "saved": "2027-01-01T15:21:44.342Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -84,22 +84,22 @@
   },
   {
    "name": "Dragonfruit Fox",
-   "price": "36.112",
+   "price": "15",
    "on": true,
-   "usd": 0.74,
+   "usd": 0,
    "rank": 17,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9393bcf15742f5227f5e311494d00127fc43129dab07a1d596d7f0ff2b7d9b8a"
   },
   {
    "name": "Frost Fury",
-   "price": "148.84",
+   "price": "1",
    "on": true,
-   "usd": 3.05,
+   "usd": 0,
    "rank": 18,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=12e0b083b73c01c2d9f3651423a497a3a5a8eaabbaff8d637ee23a2ddda2d179"
   },
   {
