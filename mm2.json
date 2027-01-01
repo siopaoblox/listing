@@ -1,6 +1,6 @@
 {
- "rev": 381,
- "saved": "2027-01-01T02:18:41.822Z",
+ "rev": 382,
+ "saved": "2027-01-01T02:18:49.338Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -184,12 +184,12 @@
   },
   {
    "name": "Darkbringer",
-   "price": "51.24",
+   "price": "20",
    "on": true,
-   "usd": 1.05,
+   "usd": 0,
    "rank": 19,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d58a822ebcc2e78ae87a9a18eeecccd942db2740d2604ea07f393ccc48d87ae7"
   },
   {
