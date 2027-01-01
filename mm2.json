@@ -1,6 +1,6 @@
 {
- "rev": 427,
- "saved": "2027-01-01T02:21:40.200Z",
+ "rev": 428,
+ "saved": "2027-01-01T02:21:43.016Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -754,12 +754,12 @@
   },
   {
    "name": "Heat",
-   "price": "20.008",
+   "price": "10",
    "on": true,
-   "usd": 0.41,
+   "usd": 0,
    "rank": 82,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=620312b4ace711c48e690d2c2067e7926a3aee1e06252d8a9fb70a534a9cede5"
   },
   {
