@@ -1,6 +1,6 @@
 {
- "rev": 461,
- "saved": "2027-01-01T02:23:49.165Z",
+ "rev": 462,
+ "saved": "2027-01-01T02:23:54.874Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1114,12 +1114,12 @@
   },
   {
    "name": "Traveler's Axe (2023)",
-   "price": "5749.128",
+   "price": "5200",
    "on": true,
-   "usd": 117.81,
+   "usd": 0,
    "rank": 175,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=bf0cde60132933b8718b100fa85ed82888686ea88ff749d409eb8ffe8370bcfb"
   },
   {
