@@ -1,6 +1,6 @@
 {
- "rev": 1003,
- "saved": "2027-01-01T15:33:49.707Z",
+ "rev": 1004,
+ "saved": "2027-01-01T15:33:54.638Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1274,22 +1274,22 @@
   },
   {
    "name": "Turkey",
-   "price": "56.12",
+   "price": "25",
    "on": true,
-   "usd": 1.15,
+   "usd": 0,
    "rank": 238,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9cf1467a21f8fa40feffaa395d7e24bb90d2e56b049ddd6830467a967c832dd0"
   },
   {
    "name": "Candyfloss Chick",
-   "price": "574.376",
+   "price": "350",
    "on": true,
-   "usd": 11.77,
+   "usd": 0,
    "rank": 240,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fc1461edd556d6fab50df6a85f723c88e2b1416e93333b7fe3750ef710dcda26"
   },
   {
