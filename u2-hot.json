@@ -1,0 +1,1137 @@
+{
+ "rev": 38,
+ "saved": "2026-12-31T03:38:39.258Z",
+ "items": [
+  {
+   "name": "Whipped Cream Hat",
+   "price": "24",
+   "on": true,
+   "usd": 0.5,
+   "rank": 1,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Spring Bunny Hood",
+   "price": "117",
+   "on": true,
+   "usd": 2.4,
+   "rank": 2,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Cotton Candy Hat",
+   "price": "46",
+   "on": false,
+   "usd": 0.95,
+   "rank": 3,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Unicorn Horn",
+   "price": "544",
+   "on": true,
+   "usd": 11.15,
+   "rank": 4,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Bready Necklace",
+   "price": "33",
+   "on": true,
+   "usd": 0.69,
+   "rank": 5,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Chef Hat",
+   "price": "48",
+   "on": true,
+   "usd": 0.99,
+   "rank": 6,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Butter Knife",
+   "price": "33",
+   "on": false,
+   "usd": 0.68,
+   "rank": 7,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Tiny Wings",
+   "price": "308",
+   "on": true,
+   "usd": 6.32,
+   "rank": 8,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Cherry Blossom Glasses",
+   "price": "63",
+   "on": false,
+   "usd": 1.31,
+   "rank": 9,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Eaten Donut",
+   "price": "17",
+   "on": true,
+   "usd": 0.35,
+   "rank": 10,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Pancake Stack",
+   "price": "95",
+   "on": true,
+   "usd": 1.96,
+   "rank": 11,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Strawberry Shortcake Bow",
+   "price": "58",
+   "on": false,
+   "usd": 1.2,
+   "rank": 12,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Tutu",
+   "price": "58",
+   "on": true,
+   "usd": 1.2,
+   "rank": 13,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Love Letter",
+   "price": "19",
+   "on": false,
+   "usd": 0.4,
+   "rank": 14,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Ice Cream Cone Hat",
+   "price": "141",
+   "on": true,
+   "usd": 2.9,
+   "rank": 15,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Spring Bunny Feet",
+   "price": "48",
+   "on": true,
+   "usd": 1,
+   "rank": 16,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Chocolate Chip Bat Dragon Backpack",
+   "price": "34",
+   "on": true,
+   "usd": 0.7,
+   "rank": 17,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Pink Cat Ear Headphones",
+   "price": "16",
+   "on": true,
+   "usd": 0.34,
+   "rank": 18,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Thinking Hat",
+   "price": "92",
+   "on": true,
+   "usd": 1.9,
+   "rank": 19,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Gold Circle Glasses",
+   "price": "48",
+   "on": false,
+   "usd": 1,
+   "rank": 20,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Purple Heart Glasses",
+   "price": "13",
+   "on": false,
+   "usd": 0.27,
+   "rank": 21,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Pink Sneakers",
+   "price": "5",
+   "on": true,
+   "usd": 0.12,
+   "rank": 22,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Clout Goggles",
+   "price": "10",
+   "on": false,
+   "usd": 0.21,
+   "rank": 23,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Rain Cloud Hat",
+   "price": "388",
+   "on": true,
+   "usd": 7.96,
+   "rank": 24,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Spring Bunny Nose",
+   "price": "139",
+   "on": true,
+   "usd": 2.85,
+   "rank": 25,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Rainbow Maker",
+   "price": "1609",
+   "on": true,
+   "usd": 32.99,
+   "rank": 26,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Gold Tiara",
+   "price": "63",
+   "on": false,
+   "usd": 1.3,
+   "rank": 27,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Spike Collar",
+   "price": "63",
+   "on": true,
+   "usd": 1.3,
+   "rank": 28,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Elf Hat",
+   "price": "42",
+   "on": true,
+   "usd": 0.88,
+   "rank": 29,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Rain Hat",
+   "price": "5",
+   "on": false,
+   "usd": 0.12,
+   "rank": 30,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Reindeer Hood",
+   "price": "5",
+   "on": false,
+   "usd": 0.11,
+   "rank": 31,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Crayon Mohawk",
+   "price": "12",
+   "on": false,
+   "usd": 0.25,
+   "rank": 32,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Festive Striped Scarf",
+   "price": "175",
+   "on": false,
+   "usd": 3.59,
+   "rank": 33,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Santa Hat",
+   "price": "73",
+   "on": true,
+   "usd": 1.5,
+   "rank": 34,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Gummy Goggles",
+   "price": "4",
+   "on": false,
+   "usd": 0.09,
+   "rank": 35,
+   "own": true,
+   "hand": false,
+   "img": "/api/saved/pic?h=cb6f298c21e9e61d01dcede8dfb5bbd8360a7ab43831d0e576e223903af2d725"
+  },
+  {
+   "name": "Blue Cat Ear Headphones",
+   "price": "12",
+   "on": false,
+   "usd": 0.25,
+   "rank": 36,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Strawberry Clip",
+   "price": "166",
+   "on": true,
+   "usd": 3.41,
+   "rank": 37,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Pink Hightops",
+   "price": "5",
+   "on": false,
+   "usd": 0.12,
+   "rank": 38,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Chick Backpack",
+   "price": "3",
+   "on": false,
+   "usd": 0.08,
+   "rank": 39,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Banana Hat",
+   "price": "46",
+   "on": true,
+   "usd": 0.95,
+   "rank": 40,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Heart Bow",
+   "price": "46",
+   "on": true,
+   "usd": 0.95,
+   "rank": 41,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Flower Aura",
+   "price": "24",
+   "on": false,
+   "usd": 0.5,
+   "rank": 42,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Skull Bow",
+   "price": "16",
+   "on": false,
+   "usd": 0.33,
+   "rank": 43,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Yarn Beanie",
+   "price": "14",
+   "on": false,
+   "usd": 0.3,
+   "rank": 44,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Jiggly Shoes",
+   "price": "4",
+   "on": false,
+   "usd": 0.1,
+   "rank": 45,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Pink Heart Glasses",
+   "price": "66",
+   "on": false,
+   "usd": 1.36,
+   "rank": 46,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Egg Barrette",
+   "price": "19",
+   "on": false,
+   "usd": 0.4,
+   "rank": 47,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "2022 Birthday Cake",
+   "price": "580",
+   "on": true,
+   "usd": 11.9,
+   "rank": 48,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Toaster Hat",
+   "price": "213",
+   "on": true,
+   "usd": 4.37,
+   "rank": 49,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Pearl Necklace",
+   "price": "3",
+   "on": false,
+   "usd": 0.08,
+   "rank": 50,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Classic Trade Stand",
+   "price": "10",
+   "on": false,
+   "usd": 0.21,
+   "rank": 1001,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Magic House Door",
+   "price": "17",
+   "on": false,
+   "usd": 0.35,
+   "rank": 1006,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Camper's Tent",
+   "price": "8",
+   "on": false,
+   "usd": 0.18,
+   "rank": 1026,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Hotdog Stand",
+   "price": "9",
+   "on": false,
+   "usd": 0.2,
+   "rank": 1030,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Ice Cream Heels",
+   "price": "72",
+   "on": true,
+   "usd": 1.48,
+   "rank": 1047,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Sour Glider",
+   "price": "11",
+   "on": false,
+   "usd": 0.23,
+   "rank": 1049,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Propeller Hat",
+   "price": "77",
+   "on": true,
+   "usd": 1.58,
+   "rank": 1053,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Purple & Green Beads",
+   "price": "4",
+   "on": false,
+   "usd": 0.1,
+   "rank": 1072,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Waffle Coat",
+   "price": "63",
+   "on": false,
+   "usd": 1.3,
+   "rank": 1083,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Bunny Straw Hat",
+   "price": "5",
+   "on": false,
+   "usd": 0.12,
+   "rank": 1097,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Spiral Glasses",
+   "price": "9",
+   "on": false,
+   "usd": 0.19,
+   "rank": 1134,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "🐾 Adopt Me",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "🎩 Pet Wear",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "🧸 Toys",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "🔪 Murder Mystery",
+   "price": "2",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "🧠 Steal a Brainrot",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "📷 Adopt Me Picture",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "📷 Pet Wear + Toys Picture",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "📷 MM2 Picture",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "📷 Brainrot Picture",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "🎩 Pet Wear Price List",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Hot sale on StarPets · price from Eldorado · in PHP",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "How many items",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "30",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Discount %",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "20",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "PHP rate",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "61",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Hide below PHP",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "10",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Make listCopy",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "Showing 30 of 526 items. Hidden: 102 not on Eldorado, 63 too cheap.",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "#\tItem\tSold / week\tStarPets\tEldorado\tPHP",
+   "price": "",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "1\tWhipped Cream Hat\t944\t$0.21\t$0.46",
+   "price": "22",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "2\tSpring Bunny Hood\t865\t$3.30\t$2.24",
+   "price": "109",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "3\tCotton Candy Hat\t728\t$1.56\t$1.00",
+   "price": "48",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "4\tUnicorn Horn\t714\t$9.58\t$10.62",
+   "price": "518",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "5\tBready Necklace\t712\t$1.08\t$0.78",
+   "price": "38",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "6\tChef Hat\t496\t$0.11\t$0.50",
+   "price": "24",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "7\tButter Knife\t486\t$0.70\t$0.65",
+   "price": "31",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "8\tTiny Wings\t448\t$7.01\t$7.30",
+   "price": "356",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "9\tCherry Blossom Glasses\t435\t$0.09\t$1.25",
+   "price": "61",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "10\tEaten Donut\t414\t$0.08\t$0.30",
+   "price": "14",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "11\tPancake Stack\t384\t$1.25\t$1.98",
+   "price": "96",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "12\tStrawberry Shortcake Bow\t382\t$0.18\t$0.28",
+   "price": "13",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "13\tTutu\t365\t$0.57\t$1.09",
+   "price": "53",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "14\tLove Letter\t357\t$0.07\t$0.28",
+   "price": "13",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "15\tIce Cream Cone Hat\t343\t$2.78\t$2.76",
+   "price": "134",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "16\tSpring Bunny Feet\t342\t$1.17\t$0.98",
+   "price": "47",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "17\tChocolate Chip Bat Dragon Backpack\t310\t$0.36\t$0.94",
+   "price": "45",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "18\tPink Cat Ear Headphones\t283\t$0.99\t$1.27",
+   "price": "61",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "19\tThinking Hat\t282\t$0.99\t$1.20",
+   "price": "58",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "20\tGold Circle Glasses\t261\t$0.05\t$0.40",
+   "price": "19",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "21\tPurple Heart Glasses\t251\t$0.07\t$0.30",
+   "price": "14",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "22\tPink Sneakers\t250\t$0.05\t$0.63",
+   "price": "30",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "23\tClout Goggles\t234\t$0.08\t$0.28",
+   "price": "13",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "24\tRain Cloud Hat\t229\t$8.27\t$8.45",
+   "price": "412",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "25\tSpring Bunny Nose\t226\t$1.60\t$1.72",
+   "price": "83",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "26\tRainbow Maker\t216\t$34.80\t$26.30",
+   "price": "1283",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "27\tGold Tiara\t201\t$0.08\t$0.43",
+   "price": "20",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "28\tSpike Collar\t200\t$0.15\t$1.49",
+   "price": "72",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "29\tElf Hat\t191\t$0.54\t$0.95",
+   "price": "46",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  },
+  {
+   "name": "30\tRain Hat\t185\t$0.07\t$0.49",
+   "price": "23",
+   "on": false,
+   "usd": 0,
+   "rank": 0,
+   "own": false,
+   "hand": false,
+   "img": ""
+  }
+ ],
+ "mine": "Whipped Cream Hat 22\nSpring Bunny Hood 109\nCotton Candy Hat 53\nUnicorn Horn 518\nBready Necklace 38\nChef Hat 24\nButter Knife 34\nTiny Wings 356\nEaten Donut 14\nPancake Stack 96\nStrawberry Shortcake Bow 13\nTutu 58\nLove Letter 19\nIce Cream Cone Hat 134\nSpring Bunny Feet 47\nChocolate Chip Bat Dragon Backpack 45\nPink Cat Ear Headphones 61\nThinking Hat 68\nPurple Heart Glasses 14\nPink Sneakers 48\nClout Goggles 58\nRain Cloud Hat 412\nSpring Bunny Nose 83\nRainbow Maker 1283\nSpike Collar 73\nElf Hat 46\nReindeer Hood 17\nRain Hat 24\nFestive Striped Scarf 19\nSanta Hat 109\nGummy Goggles 19\nChick Backpack 24\nBlue Cat Ear Headphones 13\nPink Hightops 19\nBanana Hat 48\nHeart Bow 48\nPink Heart Glasses 47\nSkull Bow 25\nFlower Aura 24\nYarn Beanie 19\nJiggly Shoes 19\nEgg Barrette 19\nToaster Hat 219\n2022 Birthday Cake 414\nPurple & Green Beads 61\nPropeller Hat 80\nIce Cream Heels 73\nWaffle Coat 19\nBunny Straw Hat 19\nSpiral Glasses 10"
+}

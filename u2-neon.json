@@ -1,0 +1,137 @@
+{
+ "rev": 33,
+ "saved": "2026-12-31T04:54:38.000Z",
+ "items": [
+  {
+   "name": "Strawberry Hatchlings",
+   "price": "500",
+   "on": true,
+   "usd": 0,
+   "rank": 5,
+   "own": true,
+   "hand": true,
+   "img": "/api/saved/pic?h=dc2d6e2129e751c1a24d1e8356156c4ec36a8b394ab9d24431fd9cc7df28b79e"
+  },
+  {
+   "name": "Unicorn",
+   "price": "100",
+   "on": true,
+   "usd": 0,
+   "rank": 6,
+   "own": true,
+   "hand": true,
+   "img": "/api/saved/pic?h=0f2c114565faabc72afca76d55f90070eb3c9e5067f3c75688c3c8b3acf4e4ac"
+  },
+  {
+   "name": "Aurelicorn",
+   "price": "500",
+   "on": true,
+   "usd": 0,
+   "rank": 11,
+   "own": true,
+   "hand": true,
+   "img": "/api/saved/pic?h=4ce52f4ce612afe11b7c6e5c9bb75c3826cdfcf4327ea98fe2b8274dba639ce3"
+  },
+  {
+   "name": "Strawberry Shortcake Bat Dragon",
+   "price": "1600",
+   "on": true,
+   "usd": 0,
+   "rank": 14,
+   "own": true,
+   "hand": true,
+   "img": "/api/saved/pic?h=9a5dec424508fb281e1c618bcdcea86994742609875893d3ded8f69bbedaa780"
+  },
+  {
+   "name": "Turtle",
+   "price": "600",
+   "on": true,
+   "usd": 0,
+   "rank": 15,
+   "own": true,
+   "hand": true,
+   "img": "/api/saved/pic?h=227bfad1dba3bd37ad3699f7afe09950362c9ec989f721e47b3266c36e3d6a08"
+  },
+  {
+   "name": "Kangaroo",
+   "price": "500",
+   "on": true,
+   "usd": 0,
+   "rank": 18,
+   "own": true,
+   "hand": true,
+   "img": "/api/saved/pic?h=52d1302c83f5ac64bf0604f208af31551bd0187ab31b7022d0d246fedc0b393c"
+  },
+  {
+   "name": "Cow",
+   "price": "1000",
+   "on": true,
+   "usd": 0,
+   "rank": 19,
+   "own": true,
+   "hand": true,
+   "img": "/api/saved/pic?h=d907fb78ecc5395d483da25088f275cc5b492680be671d37b754e821ca5774bd"
+  },
+  {
+   "name": "Frost Fury",
+   "price": "280",
+   "on": true,
+   "usd": 0,
+   "rank": 20,
+   "own": true,
+   "hand": true,
+   "img": "/api/saved/pic?h=7fd6ac0e485169d26889ba7176757ea0221f70eec7bb053f50f36294d1474edf"
+  },
+  {
+   "name": "Candicorn",
+   "price": "600",
+   "on": true,
+   "usd": 0,
+   "rank": 22,
+   "own": true,
+   "hand": true,
+   "img": "/api/saved/pic?h=e0a349e4b202a73f26d34d38c99d70d35edf1763930cd166ef1ab73f8de08538"
+  },
+  {
+   "name": "Dragon",
+   "price": "40",
+   "on": true,
+   "usd": 0,
+   "rank": 24,
+   "own": true,
+   "hand": true,
+   "img": "/api/saved/pic?h=5713352ad42d8dc6192990d5357f33f9f7497093fa1befaf1f2a05026972c083"
+  },
+  {
+   "name": "Kitsune",
+   "price": "70",
+   "on": true,
+   "usd": 0,
+   "rank": 48,
+   "own": true,
+   "hand": true,
+   "img": "/api/saved/pic?h=f5b8f263573f2bf1be6dc5138dd3aceb9123a51e9c8be35b50f72320d3dd067c"
+  },
+  {
+   "name": "Snow Owl",
+   "price": "80",
+   "on": true,
+   "usd": 0,
+   "rank": 50,
+   "own": true,
+   "hand": true,
+   "img": "/api/saved/pic?h=cde5ed1dcc012be32cf4885ccba068c1caea4ebb6eae06c3873ee44bf9a5e6d7"
+  },
+  {
+   "name": "Munchkin Cat",
+   "price": "500",
+   "on": true,
+   "usd": 0,
+   "rank": 58,
+   "own": true,
+   "hand": true,
+   "img": "/api/saved/pic?h=a5c5b950680884db03e6efc2a220d308153832ae82cae3d49fea4f67adbcdb7d"
+  }
+ ],
+ "mine": ""
+}

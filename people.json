@@ -5,6 +5,12 @@
    "name": "Daniel",
    "salt": "8a3c08ef297843eaefe2cdf38c403a97",
    "hash": "3c2b29b7c82c0bdbd5f5d8f0fa28385f897c5e0304d6409af98106c8675ace14"
+  },
+  {
+   "id": "u2",
+   "name": "Stephanie",
+   "salt": "a53aaf57fbd1bf325b3c9dc34c1bccfb",
+   "hash": "8dc1daabaa77536dc98f63e8df0c5bd06b71f604adc8f91451a3635282705d00"
   }
  ]
 }
