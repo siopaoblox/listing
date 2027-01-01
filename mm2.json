@@ -1,6 +1,6 @@
 {
- "rev": 398,
- "saved": "2027-01-01T02:19:50.898Z",
+ "rev": 399,
+ "saved": "2027-01-01T02:19:53.874Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -324,7 +324,7 @@
   },
   {
    "name": "Nightblade",
-   "price": "2",
+   "price": "20",
    "on": true,
    "usd": 0,
    "rank": 33,
