@@ -1,6 +1,6 @@
 {
- "rev": 985,
- "saved": "2027-01-01T15:32:45.020Z",
+ "rev": 986,
+ "saved": "2027-01-01T15:32:48.010Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -984,22 +984,22 @@
   },
   {
    "name": "Silly Duck",
-   "price": "46.848",
+   "price": "25",
    "on": true,
-   "usd": 0.96,
+   "usd": 0,
    "rank": 172,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f9353188c0a7e4b9de75d0fc7fdf5eac7d325863c809d8dd6882ecd625297a77"
   },
   {
    "name": "Meerkat",
-   "price": "120.536",
+   "price": "70",
    "on": true,
-   "usd": 2.47,
+   "usd": 0,
    "rank": 173,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=553e32455cfeb3443ae9add692faad1af59a1743247204b4d36d5bb65ec58fc8"
   },
   {
