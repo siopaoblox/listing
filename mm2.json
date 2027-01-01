@@ -1,6 +1,6 @@
 {
- "rev": 372,
- "saved": "2027-01-01T02:18:08.588Z",
+ "rev": 373,
+ "saved": "2027-01-01T02:18:10.976Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -34,7 +34,7 @@
   },
   {
    "name": "Harvester (2021)",
-   "price": "3",
+   "price": "300",
    "on": true,
    "usd": 0,
    "rank": 4,
@@ -44,12 +44,12 @@
   },
   {
    "name": "Icepiercer (2022)",
-   "price": "278.16",
+   "price": "220",
    "on": true,
-   "usd": 5.7,
+   "usd": 0,
    "rank": 5,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=961182eb45e9bf01e24b95913a2914e253067eeca0c755328a3ac70f8358e63f"
   },
   {
