@@ -1,6 +1,6 @@
 {
- "rev": 462,
- "saved": "2027-01-01T02:23:54.874Z",
+ "rev": 463,
+ "saved": "2027-01-01T02:23:57.658Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1154,22 +1154,22 @@
   },
   {
    "name": "Darkknife (2023)",
-   "price": "170.8",
+   "price": "100",
    "on": true,
-   "usd": 3.5,
+   "usd": 0,
    "rank": 223,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=98d51bd4cea8f343e6877efb0c99b8044be8b6fb7e03c8a88c3785c28f379bc2"
   },
   {
    "name": "Black Cat",
-   "price": "141.52",
+   "price": "100",
    "on": true,
-   "usd": 2.9,
+   "usd": 0,
    "rank": 275,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7cf8dc7753296da8f38e7aee52f48a0b2b83850de43f5fccbe8f9f058720de9f"
   }
  ],
