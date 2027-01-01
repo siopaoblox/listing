@@ -1,6 +1,6 @@
 {
- "rev": 954,
- "saved": "2027-01-01T15:30:12.495Z",
+ "rev": 955,
+ "saved": "2027-01-01T15:30:15.347Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -574,22 +574,22 @@
   },
   {
    "name": "Dalmatian",
-   "price": "1165.344",
+   "price": "900",
    "on": true,
-   "usd": 23.88,
+   "usd": 0,
    "rank": 89,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=0de2bfc1bdc03032caaf47c7a58bdeaf515eb3f7002a9c99b7205f03cd9b2a5e"
   },
   {
    "name": "Peppermint Penguin",
-   "price": "570.96",
+   "price": "450",
    "on": true,
-   "usd": 11.7,
+   "usd": 0,
    "rank": 93,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4eec44ebc9836f24c8d2dfb4c9cb72f263cbf66498406e15fb3eab28d66b4d2e"
   },
   {
