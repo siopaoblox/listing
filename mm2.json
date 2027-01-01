@@ -1,6 +1,6 @@
 {
- "rev": 421,
- "saved": "2027-01-01T02:21:17.726Z",
+ "rev": 422,
+ "saved": "2027-01-01T02:21:20.739Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -584,12 +584,12 @@
   },
   {
    "name": "Pixel",
-   "price": "33.672",
+   "price": "15",
    "on": true,
-   "usd": 0.69,
+   "usd": 0,
    "rank": 64,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2baa75fdffd2c9711eed0acfa0abd2abe8852fabd2b8fe64890bef86344de620"
   },
   {
