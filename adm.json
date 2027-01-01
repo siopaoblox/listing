@@ -1,6 +1,6 @@
 {
- "rev": 983,
- "saved": "2027-01-01T15:32:38.731Z",
+ "rev": 984,
+ "saved": "2027-01-01T15:32:41.739Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1024,12 +1024,12 @@
   },
   {
    "name": "Candy Hare",
-   "price": "101.504",
+   "price": "60",
    "on": true,
-   "usd": 2.08,
+   "usd": 0,
    "rank": 180,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=632639a92ccd4ff6855d23d05e5d0ea947eec1f3f98a345183521c47496b50e6"
   },
   {
