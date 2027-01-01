@@ -1,6 +1,6 @@
 {
- "rev": 373,
- "saved": "2027-01-01T02:18:10.976Z",
+ "rev": 374,
+ "saved": "2027-01-01T02:18:13.511Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -54,12 +54,12 @@
   },
   {
    "name": "Luger",
-   "price": "40.016",
+   "price": "20",
    "on": true,
-   "usd": 0.82,
+   "usd": 0,
    "rank": 6,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e6b49cf5d474e703f2d3f8949ef49257ce4003c9bc3708d7602d041cb2d9085e"
   },
   {
