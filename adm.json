@@ -1,6 +1,6 @@
 {
- "rev": 1008,
- "saved": "2027-01-01T15:35:45.357Z",
+ "rev": 1009,
+ "saved": "2027-01-01T15:35:50.015Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -484,22 +484,22 @@
   },
   {
    "name": "Pink Cat",
-   "price": "216.184",
+   "price": "12",
    "on": true,
-   "usd": 4.43,
+   "usd": 0,
    "rank": 76,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ce735ee3e7fa523776fed404ffbd11b7f69d0d3de04b2efe3c262ddd1a0ed6ed"
   },
   {
    "name": "Albino Monkey",
-   "price": "362.096",
+   "price": "270",
    "on": true,
-   "usd": 7.42,
+   "usd": 0,
    "rank": 77,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=27cdd10fd494f545313ef69bb4ce4fa39a9b898d892f9381d7d0db7885708193"
   },
   {
