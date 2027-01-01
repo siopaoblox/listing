@@ -1,6 +1,6 @@
 {
- "rev": 391,
- "saved": "2027-01-01T02:19:22.013Z",
+ "rev": 392,
+ "saved": "2027-01-01T02:19:24.842Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -404,7 +404,7 @@
   },
   {
    "name": "Watergun",
-   "price": "1",
+   "price": "100",
    "on": true,
    "usd": 0,
    "rank": 41,
