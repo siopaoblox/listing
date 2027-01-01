@@ -1,6 +1,6 @@
 {
- "rev": 420,
- "saved": "2027-01-01T02:21:14.933Z",
+ "rev": 421,
+ "saved": "2027-01-01T02:21:17.726Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -604,12 +604,12 @@
   },
   {
    "name": "Sunrise (2025)",
-   "price": "768.112",
+   "price": "650",
    "on": true,
-   "usd": 15.74,
+   "usd": 0,
    "rank": 66,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d315ca3c3b7d6e25e96a03cee9d03f91360e13cd8824726683fc0756d9c379f3"
   },
   {
