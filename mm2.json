@@ -1,6 +1,6 @@
 {
- "rev": 397,
- "saved": "2027-01-01T02:19:47.979Z",
+ "rev": 398,
+ "saved": "2027-01-01T02:19:50.898Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -324,22 +324,22 @@
   },
   {
    "name": "Nightblade",
-   "price": "44.896",
+   "price": "2",
    "on": true,
-   "usd": 0.92,
+   "usd": 0,
    "rank": 33,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=da6f6b3d0acc6bf343edafa0cc21b73903bb2e4b7a764d91b09620ac35fb2ab1"
   },
   {
    "name": "Elderwood Revolver (2019)",
-   "price": "42.944",
+   "price": "20",
    "on": true,
-   "usd": 0.88,
+   "usd": 0,
    "rank": 34,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=6b9781af4023794de3ce7e20a8ad5d72401c9087b25f8cadf2b28b1abca7f886"
   },
   {
