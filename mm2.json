@@ -1,6 +1,6 @@
 {
- "rev": 419,
- "saved": "2027-01-01T02:21:11.963Z",
+ "rev": 420,
+ "saved": "2027-01-01T02:21:14.933Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -594,7 +594,7 @@
   },
   {
    "name": "Snowstorm (2025)",
-   "price": "2",
+   "price": "250",
    "on": true,
    "usd": 0,
    "rank": 65,
