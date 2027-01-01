@@ -1,6 +1,6 @@
 {
- "rev": 390,
- "saved": "2027-01-01T02:19:16.886Z",
+ "rev": 391,
+ "saved": "2027-01-01T02:19:22.013Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -404,22 +404,22 @@
   },
   {
    "name": "Watergun",
-   "price": "141.032",
+   "price": "1",
    "on": true,
-   "usd": 2.89,
+   "usd": 0,
    "rank": 41,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5a81390ddbcc12cb95c1c7514cebcf350bbbaa6dfff64a36cd9a16d78cf3785b"
   },
   {
    "name": "Mortal (2026)",
-   "price": "118.096",
+   "price": "70",
    "on": true,
-   "usd": 2.42,
+   "usd": 0,
    "rank": 42,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9b2c9ff726f299b3f29e173e60ff1c24ac15ed9b48555449b3b2ec545ba24557"
   },
   {
