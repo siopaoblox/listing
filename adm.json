@@ -1,6 +1,6 @@
 {
- "rev": 924,
- "saved": "2027-01-01T15:16:22.607Z",
+ "rev": 925,
+ "saved": "2027-01-01T15:17:02.696Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -94,62 +94,62 @@
   },
   {
    "name": "Frost Fury",
-   "price": "148.352",
+   "price": "100",
    "on": true,
-   "usd": 3.04,
+   "usd": 0,
    "rank": 18,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=12e0b083b73c01c2d9f3651423a497a3a5a8eaabbaff8d637ee23a2ddda2d179"
   },
   {
    "name": "Kangaroo",
-   "price": "374.784",
+   "price": "300",
    "on": true,
-   "usd": 7.68,
+   "usd": 0,
    "rank": 19,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=52d1302c83f5ac64bf0604f208af31551bd0187ab31b7022d0d246fedc0b393c"
   },
   {
    "name": "Cow",
-   "price": "682.712",
+   "price": "600",
    "on": true,
-   "usd": 13.99,
+   "usd": 0,
    "rank": 20,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d907fb78ecc5395d483da25088f275cc5b492680be671d37b754e821ca5774bd"
   },
   {
    "name": "Candicorn",
-   "price": "414.8",
+   "price": "300",
    "on": true,
-   "usd": 8.5,
+   "usd": 0,
    "rank": 21,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e0a349e4b202a73f26d34d38c99d70d35edf1763930cd166ef1ab73f8de08538"
   },
   {
    "name": "Strawberry Tortle",
-   "price": "319.64",
+   "price": "200",
    "on": true,
-   "usd": 6.55,
+   "usd": 0,
    "rank": 24,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a3a9976226a1a3fc0b15ebe710127b3b66ea2c8d603e80e5a3f35decf33d12b7"
   },
   {
    "name": "Aussie Egg",
-   "price": "134.2",
+   "price": "10",
    "on": true,
-   "usd": 2.75,
+   "usd": 0,
    "rank": 25,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7d22a53d039486e1515b3ec55229c93907dc0f8e7a470ca1119557c7a62ec7a7"
   },
   {
