@@ -1,6 +1,6 @@
 {
- "rev": 444,
- "saved": "2027-01-01T02:22:39.846Z",
+ "rev": 445,
+ "saved": "2027-01-01T02:22:42.243Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -864,7 +864,7 @@
   },
   {
    "name": "Darksword (2023)",
-   "price": "1",
+   "price": "1100",
    "on": true,
    "usd": 0,
    "rank": 93,
