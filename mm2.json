@@ -1,6 +1,6 @@
 {
- "rev": 441,
- "saved": "2027-01-01T02:22:30.728Z",
+ "rev": 442,
+ "saved": "2027-01-01T02:22:33.368Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -884,12 +884,12 @@
   },
   {
    "name": "sakura",
-   "price": "1171.2",
+   "price": "1000",
    "on": true,
-   "usd": 24,
+   "usd": 0,
    "rank": 95,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=b8440589528697c678253d778f5db1fa848163315a87c43507aeea4b5a0c419a"
   },
   {
