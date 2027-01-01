@@ -1,6 +1,6 @@
 {
- "rev": 974,
- "saved": "2027-01-01T15:31:48.271Z",
+ "rev": 975,
+ "saved": "2027-01-01T15:31:54.752Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -904,12 +904,12 @@
   },
   {
    "name": "Arctic Dusk Dragon",
-   "price": "95.648",
+   "price": "50",
    "on": true,
-   "usd": 1.96,
+   "usd": 0,
    "rank": 159,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a3183574f724666dc854ab400f07047ea05f65211b9b8e72d06d11c0f0308e00"
   },
   {
