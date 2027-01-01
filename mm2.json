@@ -1,6 +1,6 @@
 {
- "rev": 451,
- "saved": "2027-01-01T02:23:09.435Z",
+ "rev": 452,
+ "saved": "2027-01-01T02:23:11.923Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1014,7 +1014,7 @@
   },
   {
    "name": "Hallow's Blade (2017)",
-   "price": "1",
+   "price": "10",
    "on": true,
    "usd": 0,
    "rank": 123,
