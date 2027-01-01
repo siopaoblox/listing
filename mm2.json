@@ -1,6 +1,6 @@
 {
- "rev": 415,
- "saved": "2027-01-01T02:20:57.452Z",
+ "rev": 416,
+ "saved": "2027-01-01T02:21:00.307Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -624,12 +624,12 @@
   },
   {
    "name": "Flowerwood Gun",
-   "price": "291.824",
+   "price": "220",
    "on": true,
-   "usd": 5.98,
+   "usd": 0,
    "rank": 68,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f698ead6868cfe25d3e79b4bb1a12b5c66fb9543c83488d73c04cd893236b81b"
   },
   {
