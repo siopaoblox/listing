@@ -1,6 +1,6 @@
 {
- "rev": 991,
- "saved": "2027-01-01T15:33:06.190Z",
+ "rev": 992,
+ "saved": "2027-01-01T15:33:09.334Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1214,22 +1214,22 @@
   },
   {
    "name": "Frost Phoenix",
-   "price": "51.24",
+   "price": "20",
    "on": true,
-   "usd": 1.05,
+   "usd": 0,
    "rank": 222,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=09b8f82a9d4141676e2999eeaa2835076b939cacface723cffe6a32304a1a878"
   },
   {
    "name": "Giant Panda",
-   "price": "3001.2",
+   "price": "2200",
    "on": true,
-   "usd": 61.5,
+   "usd": 0,
    "rank": 223,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8ad50f804f0fbd8a1a96014b7798767ab362e8fe3e6307fcc0b8a964d29787e8"
   },
   {
