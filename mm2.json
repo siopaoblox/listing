@@ -1,6 +1,6 @@
 {
- "rev": 402,
- "saved": "2027-01-01T02:20:08.387Z",
+ "rev": 403,
+ "saved": "2027-01-01T02:20:11.328Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -454,32 +454,32 @@
   },
   {
    "name": "Swirly Gun (2021)",
-   "price": "34.648",
+   "price": "15",
    "on": true,
-   "usd": 0.71,
+   "usd": 0,
    "rank": 48,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3cf552893f59d8a11a9f7059df213678a8399ad6b40957526c1ec000fd854f5d"
   },
   {
    "name": "Spirit (2024)",
-   "price": "515.816",
+   "price": "400",
    "on": true,
-   "usd": 10.57,
+   "usd": 0,
    "rank": 49,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=13b97213aa788d54bcd8d530ee48723bee6479a99b7514234bcfee189ddb36f3"
   },
   {
    "name": "Soul (2024)",
-   "price": "535.824",
+   "price": "40",
    "on": true,
-   "usd": 10.98,
+   "usd": 0,
    "rank": 50,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5ebd346096e0e43d5fa829b5bcd2a29344a4df50b33b5e21faacfa4a849d5aac"
   },
   {
