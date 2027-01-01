@@ -1,6 +1,6 @@
 {
- "rev": 437,
- "saved": "2027-01-01T02:22:16.679Z",
+ "rev": 438,
+ "saved": "2027-01-01T02:22:19.164Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -924,12 +924,12 @@
   },
   {
    "name": "Phantom (2022)",
-   "price": "41.968",
+   "price": "20",
    "on": true,
-   "usd": 0.86,
+   "usd": 0,
    "rank": 99,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4da0967c202f60b8c172483d504f369c89d6cc5c1371a30482af890a515fa229"
   },
   {
