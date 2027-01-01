@@ -1,6 +1,6 @@
 {
- "rev": 447,
- "saved": "2027-01-01T02:22:47.582Z",
+ "rev": 448,
+ "saved": "2027-01-01T02:22:53.094Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -984,12 +984,12 @@
   },
   {
    "name": "Xenoshot (2025)",
-   "price": "396.744",
+   "price": "300",
    "on": true,
-   "usd": 8.13,
+   "usd": 0,
    "rank": 111,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8e4185a64915d83425e284de0180ab7f0930e1e0a45a6a4c37491d84bf8b25ca"
   },
   {
