@@ -1,6 +1,6 @@
 {
- "rev": 922,
- "saved": "2027-01-01T15:16:15.079Z",
+ "rev": 923,
+ "saved": "2027-01-01T15:16:17.756Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -64,12 +64,12 @@
   },
   {
    "name": "Turtle",
-   "price": "475.8",
+   "price": "400",
    "on": true,
-   "usd": 9.75,
+   "usd": 0,
    "rank": 14,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=227bfad1dba3bd37ad3699f7afe09950362c9ec989f721e47b3266c36e3d6a08"
   },
   {
