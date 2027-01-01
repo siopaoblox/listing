@@ -1,6 +1,6 @@
 {
- "rev": 442,
- "saved": "2027-01-01T02:22:33.368Z",
+ "rev": 443,
+ "saved": "2027-01-01T02:22:35.890Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -874,12 +874,12 @@
   },
   {
    "name": "Logchopper (2019)",
-   "price": "27.816",
+   "price": "15",
    "on": true,
-   "usd": 0.57,
+   "usd": 0,
    "rank": 94,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e591156bc54007dab72ffb80ee1e61569bfee583373c4c3b85cd5c75956d8caa"
   },
   {
