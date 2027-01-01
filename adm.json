@@ -1,6 +1,6 @@
 {
- "rev": 949,
- "saved": "2027-01-01T15:22:46.766Z",
+ "rev": 950,
+ "saved": "2027-01-01T15:22:49.509Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -314,22 +314,22 @@
   },
   {
    "name": "T-Rex",
-   "price": "43.92",
+   "price": "20",
    "on": true,
-   "usd": 0.9,
+   "usd": 0,
    "rank": 52,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=cffee311cb91a86b31eea95f11f80040d2cb4b16e681b68553ced6ce269fdbf3"
   },
   {
    "name": "Cabbit",
-   "price": "820.328",
+   "price": "700",
    "on": true,
-   "usd": 16.81,
+   "usd": 0,
    "rank": 53,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=907d236bab25470ceee7370e1a8d7e7dee1fd932db68ee756784aa26b433707d"
   },
   {
