@@ -1,6 +1,6 @@
 {
- "rev": 403,
- "saved": "2027-01-01T02:20:11.328Z",
+ "rev": 404,
+ "saved": "2027-01-01T02:20:14.630Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -474,7 +474,7 @@
   },
   {
    "name": "Soul (2024)",
-   "price": "40",
+   "price": "400",
    "on": true,
    "usd": 0,
    "rank": 50,
@@ -484,12 +484,12 @@
   },
   {
    "name": "Emberscythe (2026)",
-   "price": "511.424",
+   "price": "400",
    "on": true,
-   "usd": 10.48,
+   "usd": 0,
    "rank": 51,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a8efc6f712f6e59f3de492d373cee5af8b951da3e9469b41e603968b561c1e97"
   },
   {
