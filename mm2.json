@@ -1,15 +1,15 @@
 {
- "rev": 370,
- "saved": "2027-01-01T02:15:47.699Z",
+ "rev": 371,
+ "saved": "2027-01-01T02:18:02.546Z",
  "items": [
   {
    "name": "Lollipop (2026)",
-   "price": "219.6",
+   "price": "150",
    "on": true,
-   "usd": 4.5,
+   "usd": 0,
    "rank": 1,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=77c0650d4daf8b5ae0a99c9c1818f3a1165107c3792b2a544575fab003de551b"
   },
   {
