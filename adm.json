@@ -1,6 +1,6 @@
 {
- "rev": 950,
- "saved": "2027-01-01T15:22:49.509Z",
+ "rev": 951,
+ "saved": "2027-01-01T15:23:01.485Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -334,72 +334,72 @@
   },
   {
    "name": "Polar Bear",
-   "price": "83.448",
+   "price": "40",
    "on": true,
-   "usd": 1.71,
+   "usd": 0,
    "rank": 57,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=df7a3d2e22ca65e0c7f98a576e7f9d262f27b33a14370aff04ab0383c9693893"
   },
   {
    "name": "Munchkin Cat",
-   "price": "333.792",
+   "price": "220",
    "on": true,
-   "usd": 6.84,
+   "usd": 0,
    "rank": 58,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a5c5b950680884db03e6efc2a220d308153832ae82cae3d49fea4f67adbcdb7d"
   },
   {
    "name": "Bunny Swirl",
-   "price": "40.992",
+   "price": "20",
    "on": true,
-   "usd": 0.84,
+   "usd": 0,
    "rank": 59,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d15077f494394ea13338f0dd014ea1fa6e01ef6d45577a3310a420ab77aa2fa2"
   },
   {
    "name": "Dodo",
-   "price": "33.672",
+   "price": "15",
    "on": true,
-   "usd": 0.69,
+   "usd": 0,
    "rank": 60,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=aaf19d0b31d22b88fba3b18989a7358cf26bad04d041e7301f00a748dfa01782"
   },
   {
    "name": "Flash Weasel",
-   "price": "43.92",
+   "price": "20",
    "on": true,
-   "usd": 0.9,
+   "usd": 0,
    "rank": 61,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9c08f35f401d1f1c95fd9f7e219b9e389f67e49829dedca1d712ee5296cd589a"
   },
   {
    "name": "Sushi Penguin",
-   "price": "28.304",
+   "price": "15",
    "on": true,
-   "usd": 0.58,
+   "usd": 0,
    "rank": 63,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ef334c4b9bd6f07c684a2a9ffb16760e245e08ee96878c695ae6da026e56c2fe"
   },
   {
    "name": "Panda",
-   "price": "38.064",
+   "price": "10",
    "on": true,
-   "usd": 0.78,
+   "usd": 0,
    "rank": 64,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dd60887526d38dda69fb862628c2e63d5dc0951a318b968bd4344f548baad3f2"
   },
   {
