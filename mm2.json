@@ -1,6 +1,6 @@
 {
- "rev": 399,
- "saved": "2027-01-01T02:19:53.874Z",
+ "rev": 400,
+ "saved": "2027-01-01T02:20:02.633Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -284,42 +284,42 @@
   },
   {
    "name": "Elderwood Scythe (2019)",
-   "price": "61",
+   "price": "30",
    "on": true,
-   "usd": 1.25,
+   "usd": 0,
    "rank": 29,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=621c9c53bc9377df05fcb4eb424a5090dae7ba83ccc484599b084184879f6383"
   },
   {
    "name": "Iceblaster (2020)",
-   "price": "50.752",
+   "price": "25",
    "on": true,
-   "usd": 1.04,
+   "usd": 0,
    "rank": 30,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9a290d699506bbf2949ad2cd46930b335c064ccd4bf31b77f97a0862be639909"
   },
   {
    "name": "Candleflame (2021)",
-   "price": "42.456",
+   "price": "20",
    "on": true,
-   "usd": 0.87,
+   "usd": 0,
    "rank": 31,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e7699609ae96e5c0b974d3015bc778aaee7a6a53a66ff8c0c6d8ac003f3c014e"
   },
   {
    "name": "Corrupt",
-   "price": "270.84",
+   "price": "220",
    "on": true,
-   "usd": 5.55,
+   "usd": 0,
    "rank": 32,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=35745b9372fd2b7b7d419b5a700844a6cd54a2b64c5dfd7c02077bf50480250f"
   },
   {
@@ -424,12 +424,12 @@
   },
   {
    "name": "Snow Dagger (2025)",
-   "price": "257.664",
+   "price": "20",
    "on": true,
-   "usd": 5.28,
+   "usd": 0,
    "rank": 43,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9c6073593444a01f44e25537ef37a9bac3e88a6f8dc4ba8af70253653ae22c51"
   },
   {
