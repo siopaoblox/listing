@@ -1,6 +1,6 @@
 {
- "rev": 380,
- "saved": "2027-01-01T02:18:39.438Z",
+ "rev": 381,
+ "saved": "2027-01-01T02:18:41.822Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -174,12 +174,12 @@
   },
   {
    "name": "Heart Wand (2026)",
-   "price": "354.288",
+   "price": "300",
    "on": true,
-   "usd": 7.26,
+   "usd": 0,
    "rank": 18,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=cf38a4099506a5c11e761593976afb862e6a0861d4781956e364c9506b8590e4"
   },
   {
