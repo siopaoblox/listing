@@ -1,6 +1,6 @@
 {
- "rev": 988,
- "saved": "2027-01-01T15:32:56.665Z",
+ "rev": 989,
+ "saved": "2027-01-01T15:33:00.130Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1154,22 +1154,22 @@
   },
   {
    "name": "Sakura Spirit",
-   "price": "228.384",
+   "price": "150",
    "on": true,
-   "usd": 4.68,
+   "usd": 0,
    "rank": 205,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d6cee65334f268850d4829f0afa7b583fb0acad222994785e7c81e8eeddf3fc6"
   },
   {
    "name": "Bush Elephant",
-   "price": "277.184",
+   "price": "200",
    "on": true,
-   "usd": 5.68,
+   "usd": 0,
    "rank": 209,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=285dd910ec689f7ec3c1f390e8819efeb16fe1c5a7c141b51218f9414bb8556b"
   },
   {
