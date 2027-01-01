@@ -1,6 +1,6 @@
 {
- "rev": 409,
- "saved": "2027-01-01T02:20:35.582Z",
+ "rev": 410,
+ "saved": "2027-01-01T02:20:38.478Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -694,12 +694,12 @@
   },
   {
    "name": "BattleAxe II (2018)",
-   "price": "30.744",
+   "price": "15",
    "on": true,
-   "usd": 0.63,
+   "usd": 0,
    "rank": 75,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4f24105905d1dece4a1f44b5787857e86efd15e2446140380c83e359180de162"
   },
   {
