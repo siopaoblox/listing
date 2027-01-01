@@ -1,6 +1,6 @@
 {
- "rev": 423,
- "saved": "2027-01-01T02:21:23.525Z",
+ "rev": 424,
+ "saved": "2027-01-01T02:21:29.327Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -564,12 +564,12 @@
   },
   {
    "name": "Spectre (2022)",
-   "price": "49.776",
+   "price": "25",
    "on": true,
-   "usd": 1.02,
+   "usd": 0,
    "rank": 61,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fcfab73af8f5a96769d844aed5956bf4ded81164a935d30e059fde06e4eb6177"
   },
   {
@@ -704,12 +704,12 @@
   },
   {
    "name": "Bunnies",
-   "price": "32.208",
+   "price": "15",
    "on": true,
-   "usd": 0.66,
+   "usd": 0,
    "rank": 76,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a03e445294efcd05da0b64701336b82c7e3706cda3c49bcd30ef03da8dc80215"
   },
   {
