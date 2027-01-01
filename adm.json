@@ -1,6 +1,6 @@
 {
- "rev": 981,
- "saved": "2027-01-01T15:32:21.003Z",
+ "rev": 982,
+ "saved": "2027-01-01T15:32:32.296Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1054,72 +1054,72 @@
   },
   {
    "name": "Lavender Dragon",
-   "price": "58.072",
+   "price": "30",
    "on": true,
-   "usd": 1.19,
+   "usd": 0,
    "rank": 187,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9ac926cdfd42dc0c2dc609d0f1a5d8930617c53d38277cab163ebeb602d0e63f"
   },
   {
    "name": "Lion Cub",
-   "price": "158.6",
+   "price": "100",
    "on": true,
-   "usd": 3.25,
+   "usd": 0,
    "rank": 188,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=da56cb33f3a41a68b2b75ab5d72d5a0a4ebbdc3237d81d06eecd5b8f73f75132"
   },
   {
    "name": "Solaris",
-   "price": "50.752",
+   "price": "20",
    "on": true,
-   "usd": 1.04,
+   "usd": 0,
    "rank": 191,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2855cece1eeb846b7f3e3276bc2bf1086a8740cfc587ffd71d9cfcccd79cb7a8"
   },
   {
    "name": "Bat Dragon",
-   "price": "12931.512",
+   "price": "12000",
    "on": true,
-   "usd": 264.99,
+   "usd": 0,
    "rank": 192,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=15cbe360d8fe2e15d3dbcd1e489dd60e807213a426a31557726ba4c93a7e05f5"
   },
   {
    "name": "Owlbear",
-   "price": "93.696",
+   "price": "406",
    "on": true,
-   "usd": 1.92,
+   "usd": 0,
    "rank": 194,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e9d2a653ae0d4012d2381cf0725f836fd2252c707a2a4778f1aa4dd3ad20f3d8"
   },
   {
    "name": "Scarebear",
-   "price": "24.4",
+   "price": "10",
    "on": true,
-   "usd": 0.5,
+   "usd": 0,
    "rank": 196,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a1fbe0298dd1c0bbab46e06c4fc2774f89b7bcf9dd41a56f1cee922379c289d4"
   },
   {
    "name": "Shrew",
-   "price": "91.744",
+   "price": "40",
    "on": true,
-   "usd": 1.88,
+   "usd": 0,
    "rank": 197,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3b63f8eb9106ad72ac92d671fcc376e8d317e8c1d5370a7720868bc49eea6b8c"
   },
   {
