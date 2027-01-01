@@ -1,6 +1,6 @@
 {
- "rev": 431,
- "saved": "2027-01-01T02:21:51.516Z",
+ "rev": 432,
+ "saved": "2027-01-01T02:21:56.538Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -814,22 +814,22 @@
   },
   {
    "name": "Ocean",
-   "price": "219.112",
+   "price": "150",
    "on": true,
-   "usd": 4.49,
+   "usd": 0,
    "rank": 88,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=24b727be2e88c4d0cbf60c0eba8fd4261bd7e90498474f41263d52323ba53f01"
   },
   {
    "name": "Rainbow Gun",
-   "price": "394.304",
+   "price": "300",
    "on": true,
-   "usd": 8.08,
+   "usd": 0,
    "rank": 89,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=32bafff347157463ad907468411ff133afe99ebb92c1aeeed8631f3dbccf2f27"
   },
   {
