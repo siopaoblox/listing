@@ -1,6 +1,6 @@
 {
- "rev": 999,
- "saved": "2027-01-01T15:33:37.815Z",
+ "rev": 1000,
+ "saved": "2027-01-01T15:33:40.852Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1324,12 +1324,12 @@
   },
   {
    "name": "Halloween White Ghost Dragon",
-   "price": "82.472",
+   "price": "30",
    "on": true,
-   "usd": 1.69,
+   "usd": 0,
    "rank": 253,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=0f3ddf3950f6b3b94ce76087b6d990458ead2d34f268a0c8a6e8ae44f86d503f"
   },
   {
