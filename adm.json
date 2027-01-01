@@ -1,6 +1,6 @@
 {
- "rev": 935,
- "saved": "2027-01-01T15:21:44.342Z",
+ "rev": 936,
+ "saved": "2027-01-01T15:21:47.040Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -94,7 +94,7 @@
   },
   {
    "name": "Frost Fury",
-   "price": "1",
+   "price": "110",
    "on": true,
    "usd": 0,
    "rank": 18,
