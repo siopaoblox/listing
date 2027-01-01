@@ -1,6 +1,6 @@
 {
- "rev": 374,
- "saved": "2027-01-01T02:18:13.511Z",
+ "rev": 375,
+ "saved": "2027-01-01T02:18:16.062Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -64,12 +64,12 @@
   },
   {
    "name": "Candy (2015)",
-   "price": "162.016",
+   "price": "110",
    "on": true,
-   "usd": 3.32,
+   "usd": 0,
    "rank": 7,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=58f45149b54366959df470121bcb939a1070a5e346e65fee08e5d1fcc42d5a16"
   },
   {
