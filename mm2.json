@@ -1,6 +1,6 @@
 {
- "rev": 450,
- "saved": "2027-01-01T02:22:57.999Z",
+ "rev": 451,
+ "saved": "2027-01-01T02:23:09.435Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -1004,22 +1004,22 @@
   },
   {
    "name": "Constellation (2024)",
-   "price": "2684",
+   "price": "2450",
    "on": true,
-   "usd": 55,
+   "usd": 0,
    "rank": 122,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=b6503199add054579ac29ee5352d80a94a4d0bb8730263cf23c468480847b978"
   },
   {
    "name": "Hallow's Blade (2017)",
-   "price": "18.544",
+   "price": "1",
    "on": true,
-   "usd": 0.38,
+   "usd": 0,
    "rank": 123,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=138476b9fd41c2763007f6a38d0f026101456b43d853752fc39d5aaa1cc8edd3"
   },
   {
