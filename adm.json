@@ -1,15 +1,15 @@
 {
- "rev": 929,
- "saved": "2027-01-01T15:19:05.390Z",
+ "rev": 930,
+ "saved": "2027-01-01T15:21:16.452Z",
  "items": [
   {
    "name": "Ride Potion",
-   "price": "18.544",
+   "price": "10",
    "on": true,
-   "usd": 0.38,
+   "usd": 0,
    "rank": 2,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fbeae8871325b86492bc7beab41724f9b6b8986b3ba1857c059fb62737b4b8ab"
   },
   {
