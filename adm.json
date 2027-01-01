@@ -1,6 +1,6 @@
 {
- "rev": 1000,
- "saved": "2027-01-01T15:33:40.852Z",
+ "rev": 1001,
+ "saved": "2027-01-01T15:33:43.856Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1314,12 +1314,12 @@
   },
   {
    "name": "Zombie Wolf",
-   "price": "35.624",
-   "on": false,
-   "usd": 0.73,
+   "price": "1",
+   "on": true,
+   "usd": 0,
    "rank": 250,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8f6aa14703058ad8669fae045f56dd6bc0b05d4659d2d9cbe9fb873d089995e3"
   },
   {
