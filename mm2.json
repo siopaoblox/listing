@@ -1,6 +1,6 @@
 {
- "rev": 400,
- "saved": "2027-01-01T02:20:02.633Z",
+ "rev": 401,
+ "saved": "2027-01-01T02:20:05.490Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -424,7 +424,7 @@
   },
   {
    "name": "Snow Dagger (2025)",
-   "price": "20",
+   "price": "200",
    "on": true,
    "usd": 0,
    "rank": 43,
@@ -434,12 +434,12 @@
   },
   {
    "name": "Gingerblade (2018)",
-   "price": "24.4",
+   "price": "10",
    "on": true,
-   "usd": 0.5,
+   "usd": 0,
    "rank": 46,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8900593b734d6e1c1c79ab76915fbb0a28ad792002c3845f536591fb5368a4c2"
   },
   {
