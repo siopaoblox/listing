@@ -1,6 +1,6 @@
 {
- "rev": 990,
- "saved": "2027-01-01T15:33:03.115Z",
+ "rev": 991,
+ "saved": "2027-01-01T15:33:06.190Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1194,22 +1194,22 @@
   },
   {
    "name": "Monkey King",
-   "price": "629.032",
+   "price": "500",
    "on": true,
-   "usd": 12.89,
+   "usd": 0,
    "rank": 217,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4f0d5b88f437ff4ca971acbec71c3670c03a616e2297ea0fd34bda976910d0f5"
   },
   {
    "name": "Ram",
-   "price": "42.456",
+   "price": "20",
    "on": true,
-   "usd": 0.87,
+   "usd": 0,
    "rank": 219,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=f008aca1a3f44bbba8ba2f144989921b15bb3b11620764fa995ab2abc6d27327"
   },
   {
