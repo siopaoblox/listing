@@ -1,6 +1,6 @@
 {
- "rev": 971,
- "saved": "2027-01-01T15:31:35.909Z",
+ "rev": 972,
+ "saved": "2027-01-01T15:31:38.510Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -854,7 +854,7 @@
   },
   {
    "name": "Horse",
-   "price": "1",
+   "price": "10",
    "on": true,
    "usd": 0,
    "rank": 151,
@@ -864,12 +864,12 @@
   },
   {
    "name": "Border Collie",
-   "price": "300.12",
+   "price": "200",
    "on": true,
-   "usd": 6.15,
+   "usd": 0,
    "rank": 152,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d3c5c68d76b2dc6b7a173c77024cc1f1c4fbb94c7293821dba9cd9d3033a628f"
   },
   {
