@@ -1,6 +1,6 @@
 {
- "rev": 956,
- "saved": "2027-01-01T15:30:18.491Z",
+ "rev": 957,
+ "saved": "2027-01-01T15:30:23.577Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -604,42 +604,42 @@
   },
   {
    "name": "Owl",
-   "price": "3635.6",
+   "price": "3000",
    "on": true,
-   "usd": 74.5,
+   "usd": 0,
    "rank": 100,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=639c191e93d358d4d4825f69971a8b7e5dc31ef960021d422a10b84874ca11f4"
   },
   {
    "name": "Alley Cat",
-   "price": "76.616",
+   "price": "40",
    "on": true,
-   "usd": 1.57,
+   "usd": 0,
    "rank": 102,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=596fa6f178233ac93a1c52e036926bbd70caa62704d16269719ecc1ba37476a7"
   },
   {
    "name": "Chocolate Dutch Guinea Pig",
-   "price": "40.992",
+   "price": "20",
    "on": true,
-   "usd": 0.84,
+   "usd": 0,
    "rank": 103,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=11dfc20e779e48b65f9d0bb9d13cc73bf73dd0522e5078d7b4079119c34e8d5c"
   },
   {
    "name": "Axolotl",
-   "price": "38.064",
+   "price": "20",
    "on": true,
-   "usd": 0.78,
+   "usd": 0,
    "rank": 104,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=71064876304b7c30144566454bafafdba85928e89c5b8211d7a0b0c6d2be7c60"
   },
   {
