@@ -1,6 +1,6 @@
 {
- "rev": 376,
- "saved": "2027-01-01T02:18:18.786Z",
+ "rev": 377,
+ "saved": "2027-01-01T02:18:26.806Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -84,52 +84,52 @@
   },
   {
    "name": "Bat (2022)",
-   "price": "185.44",
+   "price": "130",
    "on": true,
-   "usd": 3.8,
+   "usd": 0,
    "rank": 9,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=eda8530f90139e3fa7ea023a3e6074b60f18dbdbb8f9c18a5d61ad8be2e39654"
   },
   {
    "name": "Cookiegun (2026)",
-   "price": "190.32",
+   "price": "100",
    "on": true,
-   "usd": 3.9,
+   "usd": 0,
    "rank": 10,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ab9ac149199d5dc45762f4a0ad72249d6d215089d8dc579f6d6530693e8e0351"
   },
   {
    "name": "Batwing (2018)",
-   "price": "76.616",
+   "price": "40",
    "on": true,
-   "usd": 1.57,
+   "usd": 0,
    "rank": 11,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8e74574093975119012789c99a2c257ea44e969c5ce0c9a6e2b8e5420c298fdd"
   },
   {
    "name": "Icing (2026)",
-   "price": "218.624",
+   "price": "150",
    "on": true,
-   "usd": 4.48,
+   "usd": 0,
    "rank": 12,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=b98fc0d602b295b56ad2731059b996d966dee11e83f947a23a8746cfe4295f43"
   },
   {
    "name": "Sands (2026)",
-   "price": "86.864",
+   "price": "50",
    "on": true,
-   "usd": 1.78,
+   "usd": 0,
    "rank": 13,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=929bdc1db679b127527cf5f468214ac8e85168bb28ca4b1b258f9f01a60e323d"
   },
   {
