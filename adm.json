@@ -1,6 +1,6 @@
 {
- "rev": 1001,
- "saved": "2027-01-01T15:33:43.856Z",
+ "rev": 1002,
+ "saved": "2027-01-01T15:33:46.782Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1304,17 +1304,17 @@
   },
   {
    "name": "Strawberry Penguin",
-   "price": "180.56",
+   "price": "100",
    "on": true,
-   "usd": 3.7,
+   "usd": 0,
    "rank": 247,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c68a3a95ef2fe7fbf03547fcacb40cc04f7c228666b9dead3e3180d527ec0868"
   },
   {
    "name": "Zombie Wolf",
-   "price": "1",
+   "price": "15",
    "on": true,
    "usd": 0,
    "rank": 250,
