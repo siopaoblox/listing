@@ -1,6 +1,6 @@
 {
- "rev": 959,
- "saved": "2027-01-01T15:30:33.241Z",
+ "rev": 960,
+ "saved": "2027-01-01T15:30:55.377Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -664,22 +664,22 @@
   },
   {
    "name": "Balloon Unicorn",
-   "price": "3215.92",
+   "price": "2500",
    "on": true,
-   "usd": 65.9,
+   "usd": 0,
    "rank": 108,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3e999d27847370107010a84fb3d3fb7f02b5a545e2bf75a739aae1a9e49175d6"
   },
   {
    "name": "Phoenix",
-   "price": "28.304",
+   "price": "10",
    "on": true,
-   "usd": 0.58,
+   "usd": 0,
    "rank": 109,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=226a125008c57fcaf0f39a9c923e4e91eccec50b54ee5a5b3f1cb5bc512b716c"
   },
   {
