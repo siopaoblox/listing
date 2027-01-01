@@ -1,6 +1,6 @@
 {
- "rev": 933,
- "saved": "2027-01-01T15:21:38.982Z",
+ "rev": 934,
+ "saved": "2027-01-01T15:21:41.792Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -54,32 +54,32 @@
   },
   {
    "name": "Dango Penguins",
-   "price": "26.352",
+   "price": "15",
    "on": true,
-   "usd": 0.54,
+   "usd": 0,
    "rank": 12,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3ab1237e54b488c7c177a7d106be41dae5f4e64133b3b5887ac4e77cbe02ac8c"
   },
   {
    "name": "Turtle",
-   "price": "475.8",
+   "price": "400",
    "on": true,
-   "usd": 9.75,
+   "usd": 0,
    "rank": 14,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=227bfad1dba3bd37ad3699f7afe09950362c9ec989f721e47b3266c36e3d6a08"
   },
   {
    "name": "Strawberry Shortcake Bat Dragon",
-   "price": "826.672",
+   "price": "700",
    "on": true,
-   "usd": 16.94,
+   "usd": 0,
    "rank": 15,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9a5dec424508fb281e1c618bcdcea86994742609875893d3ded8f69bbedaa780"
   },
   {
