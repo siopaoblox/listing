@@ -1,6 +1,6 @@
 {
- "rev": 424,
- "saved": "2027-01-01T02:21:29.327Z",
+ "rev": 425,
+ "saved": "2027-01-01T02:21:32.210Z",
  "items": [
   {
    "name": "Lollipop (2026)",
@@ -714,12 +714,12 @@
   },
   {
    "name": "Icebeam (2021)",
-   "price": "36.112",
+   "price": "15",
    "on": true,
-   "usd": 0.74,
+   "usd": 0,
    "rank": 77,
    "own": false,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e68d374993b15e9f344319f0250dc567bd5ad622d42e7c526e46a259678f76ad"
   },
   {
