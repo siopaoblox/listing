@@ -1,6 +1,6 @@
 {
- "rev": 1108,
- "saved": "2027-01-02T09:58:07.838Z",
+ "rev": 1109,
+ "saved": "2027-01-02T09:58:13.172Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -944,32 +944,32 @@
   },
   {
    "name": "Blue Dog",
-   "price": "364.536",
+   "price": "250",
    "on": true,
-   "usd": 7.47,
+   "usd": 0,
    "rank": 166,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=149bb134091ed77e6af8fedb2cd533a983dc5f34d7ebb4236bd45adcf196ef26"
   },
   {
    "name": "Lion Cub",
-   "price": "162.016",
+   "price": "100",
    "on": true,
-   "usd": 3.32,
+   "usd": 0,
    "rank": 167,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=da56cb33f3a41a68b2b75ab5d72d5a0a4ebbdc3237d81d06eecd5b8f73f75132"
   },
   {
    "name": "Shadow Dragon",
-   "price": "9749.752",
+   "price": "8500",
    "on": true,
-   "usd": 199.79,
+   "usd": 0,
    "rank": 169,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7a6ce7f3092fcabb2ccf985caaf9efb1860ef9dcc16fa01d603cd5dca49b0a97"
   },
   {
