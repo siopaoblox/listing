@@ -1,6 +1,6 @@
 {
- "rev": 1117,
- "saved": "2027-01-02T09:58:41.359Z",
+ "rev": 1118,
+ "saved": "2027-01-02T09:58:44.052Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1004,7 +1004,7 @@
   },
   {
    "name": "Hedgehog",
-   "price": "1",
+   "price": "1100",
    "on": true,
    "usd": 0,
    "rank": 176,
