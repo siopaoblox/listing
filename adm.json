@@ -1,6 +1,6 @@
 {
- "rev": 1059,
- "saved": "2027-01-02T09:54:39.205Z",
+ "rev": 1060,
+ "saved": "2027-01-02T09:54:41.728Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -384,7 +384,7 @@
   },
   {
    "name": "Dodo",
-   "price": "2",
+   "price": "20",
    "on": true,
    "usd": 0,
    "rank": 62,
@@ -394,12 +394,12 @@
   },
   {
    "name": "Evil Unicorn",
-   "price": "2022.76",
+   "price": "1600",
    "on": true,
-   "usd": 41.45,
+   "usd": 0,
    "rank": 65,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e1de225f51a3c5eb0bcc7ef3c282bebe48ce3659bd8ef47a9422334803bd8e60"
   },
   {
