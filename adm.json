@@ -1,6 +1,6 @@
 {
- "rev": 1091,
- "saved": "2027-01-02T09:57:05.412Z",
+ "rev": 1092,
+ "saved": "2027-01-02T09:57:08.127Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -764,12 +764,12 @@
   },
   {
    "name": "Christmas Pudding Pup",
-   "price": "99.064",
+   "price": "40",
    "on": true,
-   "usd": 2.03,
+   "usd": 0,
    "rank": 132,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d3fbbbe7e9f42f234f467e835cb1996a4f7080bb86831294638f2bc76e0de759"
   },
   {
