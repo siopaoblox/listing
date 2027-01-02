@@ -1,6 +1,6 @@
 {
- "rev": 1045,
- "saved": "2027-01-02T09:53:45.735Z",
+ "rev": 1046,
+ "saved": "2027-01-02T09:53:50.870Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -184,12 +184,12 @@
   },
   {
    "name": "Haetyphoon",
-   "price": "67.344",
+   "price": "20",
    "on": true,
-   "usd": 1.38,
+   "usd": 0,
    "rank": 31,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5e330d5c6e09088600f85306a87cb6229be4cb7dbba6295cbd1024902a604cc4"
   },
   {
