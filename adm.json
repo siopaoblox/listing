@@ -1,6 +1,6 @@
 {
- "rev": 1113,
- "saved": "2027-01-02T09:58:24.256Z",
+ "rev": 1114,
+ "saved": "2027-01-02T09:58:28.435Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1064,22 +1064,22 @@
   },
   {
    "name": "Candy Hare",
-   "price": "109.312",
+   "price": "5",
    "on": true,
-   "usd": 2.24,
+   "usd": 0,
    "rank": 186,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=632639a92ccd4ff6855d23d05e5d0ea947eec1f3f98a345183521c47496b50e6"
   },
   {
    "name": "Dancing Dragon",
-   "price": "122.488",
+   "price": "70",
    "on": true,
-   "usd": 2.51,
+   "usd": 0,
    "rank": 191,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=186d197e3a01fac7d7ebfb6b45ac33b4c39c60f95d19ffab7ec2b8e01f328949"
   },
   {
