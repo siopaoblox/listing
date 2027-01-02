@@ -1,6 +1,6 @@
 {
- "rev": 1031,
- "saved": "2027-01-02T09:51:34.746Z",
+ "rev": 1032,
+ "saved": "2027-01-02T09:51:37.569Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -64,7 +64,7 @@
   },
   {
    "name": "Turtle",
-   "price": "450",
+   "price": "46",
    "on": true,
    "usd": 0,
    "rank": 14,
@@ -104,7 +104,7 @@
   },
   {
    "name": "Frost Fury",
-   "price": "1",
+   "price": "125",
    "on": true,
    "usd": 0,
    "rank": 19,
