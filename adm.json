@@ -1,6 +1,6 @@
 {
- "rev": 1057,
- "saved": "2027-01-02T09:54:32.013Z",
+ "rev": 1058,
+ "saved": "2027-01-02T09:54:34.535Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -354,22 +354,22 @@
   },
   {
    "name": "Polar Bear",
-   "price": "97.6",
+   "price": "40",
    "on": true,
-   "usd": 2,
+   "usd": 0,
    "rank": 58,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=df7a3d2e22ca65e0c7f98a576e7f9d262f27b33a14370aff04ab0383c9693893"
   },
   {
    "name": "Sushi Penguin",
-   "price": "29.28",
+   "price": "10",
    "on": true,
-   "usd": 0.6,
+   "usd": 0,
    "rank": 59,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ef334c4b9bd6f07c684a2a9ffb16760e245e08ee96878c695ae6da026e56c2fe"
   },
   {
