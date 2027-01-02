@@ -1,6 +1,6 @@
 {
- "rev": 1036,
- "saved": "2027-01-02T09:52:12.899Z",
+ "rev": 1037,
+ "saved": "2027-01-02T09:52:15.622Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -154,7 +154,7 @@
   },
   {
    "name": "Lebkuchilla",
-   "price": "01",
+   "price": "10",
    "on": true,
    "usd": 0,
    "rank": 27,
