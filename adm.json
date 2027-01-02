@@ -1,6 +1,6 @@
 {
- "rev": 1042,
- "saved": "2027-01-02T09:53:37.593Z",
+ "rev": 1043,
+ "saved": "2027-01-02T09:53:40.337Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -214,12 +214,12 @@
   },
   {
    "name": "Jester Dragon",
-   "price": "109.312",
+   "price": "70",
    "on": true,
-   "usd": 2.24,
+   "usd": 0,
    "rank": 37,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c6f9d2151fad1ea38ab1efc8c7bef1b7b0eb83d5e3bd35382b4bced3fb2d81d3"
   },
   {
