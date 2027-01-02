@@ -1,6 +1,6 @@
 {
- "rev": 1038,
- "saved": "2027-01-02T09:53:23.315Z",
+ "rev": 1039,
+ "saved": "2027-01-02T09:53:26.100Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -244,17 +244,17 @@
   },
   {
    "name": "Frost Dragon",
-   "price": "4770.2",
+   "price": "400",
    "on": true,
-   "usd": 97.75,
+   "usd": 0,
    "rank": 41,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4c50f806f3feb3f0de4b4e05d09642828b9e61d9912894f4643802fb9e3249e0"
   },
   {
    "name": "Arctic Fox",
-   "price": "1",
+   "price": "180",
    "on": true,
    "usd": 0,
    "rank": 42,
