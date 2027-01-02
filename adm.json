@@ -1,6 +1,6 @@
 {
- "rev": 1099,
- "saved": "2027-01-02T09:57:40.149Z",
+ "rev": 1100,
+ "saved": "2027-01-02T09:57:44.328Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -864,12 +864,12 @@
   },
   {
    "name": "Werewolf",
-   "price": "263.032",
+   "price": "1",
    "on": true,
-   "usd": 5.39,
+   "usd": 0,
    "rank": 149,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2a5864564ae51e5872874d7176dfb6ffe82f5d576147df716c0e9f2a786b34e9"
   },
   {
