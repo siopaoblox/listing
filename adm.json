@@ -1,6 +1,6 @@
 {
- "rev": 1049,
- "saved": "2027-01-02T09:54:05.292Z",
+ "rev": 1050,
+ "saved": "2027-01-02T09:54:07.996Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -294,7 +294,7 @@
   },
   {
    "name": "Pupcake",
-   "price": "15",
+   "price": "40.992",
    "on": true,
    "usd": 0,
    "rank": 51,
