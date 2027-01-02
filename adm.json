@@ -1,6 +1,6 @@
 {
- "rev": 1077,
- "saved": "2027-01-02T09:56:03.865Z",
+ "rev": 1078,
+ "saved": "2027-01-02T09:56:20.439Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -624,12 +624,12 @@
   },
   {
    "name": "Phoenix",
-   "price": "29.28",
+   "price": "10",
    "on": true,
-   "usd": 0.6,
+   "usd": 0,
    "rank": 104,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=226a125008c57fcaf0f39a9c923e4e91eccec50b54ee5a5b3f1cb5bc512b716c"
   },
   {
