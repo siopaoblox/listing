@@ -1,6 +1,6 @@
 {
- "rev": 1017,
- "saved": "2027-01-02T09:49:48.696Z",
+ "rev": 1018,
+ "saved": "2027-01-02T09:49:57.590Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -24,42 +24,42 @@
   },
   {
    "name": "Strawberry Hatchlings",
-   "price": "204.96",
+   "price": "130",
    "on": true,
-   "usd": 4.2,
+   "usd": 0,
    "rank": 5,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dc2d6e2129e751c1a24d1e8356156c4ec36a8b394ab9d24431fd9cc7df28b79e"
   },
   {
    "name": "Unicorn",
-   "price": "22.448",
+   "price": "10",
    "on": true,
-   "usd": 0.46,
+   "usd": 0,
    "rank": 6,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=0f2c114565faabc72afca76d55f90070eb3c9e5067f3c75688c3c8b3acf4e4ac"
   },
   {
    "name": "Aurelicorn",
-   "price": "190.32",
+   "price": "130",
    "on": true,
-   "usd": 3.9,
+   "usd": 0,
    "rank": 7,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dfdf31aee60cc722226e5c1662c23633a89a9f43d700fce9d67b41c5c90b1200"
   },
   {
    "name": "Dango Penguins",
-   "price": "26.84",
+   "price": "10",
    "on": true,
-   "usd": 0.55,
+   "usd": 0,
    "rank": 12,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=3ab1237e54b488c7c177a7d106be41dae5f4e64133b3b5887ac4e77cbe02ac8c"
   },
   {
