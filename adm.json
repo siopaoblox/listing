@@ -1,6 +1,6 @@
 {
- "rev": 1110,
- "saved": "2027-01-02T09:58:16.031Z",
+ "rev": 1111,
+ "saved": "2027-01-02T09:58:18.855Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1114,12 +1114,12 @@
   },
   {
    "name": "Bush Elephant",
-   "price": "331.352",
+   "price": "230",
    "on": true,
-   "usd": 6.79,
+   "usd": 0,
    "rank": 201,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=285dd910ec689f7ec3c1f390e8819efeb16fe1c5a7c141b51218f9414bb8556b"
   },
   {
