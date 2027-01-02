@@ -1,6 +1,6 @@
 {
- "rev": 1096,
- "saved": "2027-01-02T09:57:31.946Z",
+ "rev": 1097,
+ "saved": "2027-01-02T09:57:34.708Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -714,12 +714,12 @@
   },
   {
    "name": "Ninja Monkey",
-   "price": "48.8",
+   "price": "20",
    "on": true,
-   "usd": 1,
+   "usd": 0,
    "rank": 122,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a094ac1d706e307fcb59be4ca612ebf176a9b1d9dbf9beba4be4a81b2bc55d23"
   },
   {
