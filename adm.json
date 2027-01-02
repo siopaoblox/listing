@@ -1,6 +1,6 @@
 {
- "rev": 1067,
- "saved": "2027-01-02T09:55:17.891Z",
+ "rev": 1068,
+ "saved": "2027-01-02T09:55:20.856Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -474,17 +474,17 @@
   },
   {
    "name": "Matcha Cat",
-   "price": "165.92",
+   "price": "100",
    "on": true,
-   "usd": 3.4,
+   "usd": 0,
    "rank": 75,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=fff8d4e3bae4767dca4c776ec6fa800a7e980add0a88bae31055ff78e7e59d17"
   },
   {
    "name": "Chicken",
-   "price": "2",
+   "price": "25",
    "on": true,
    "usd": 0,
    "rank": 76,
