@@ -1,6 +1,6 @@
 {
- "rev": 1118,
- "saved": "2027-01-02T09:58:44.052Z",
+ "rev": 1119,
+ "saved": "2027-01-02T09:58:51.434Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -984,22 +984,22 @@
   },
   {
    "name": "Horse",
-   "price": "39.04",
+   "price": "15",
    "on": true,
-   "usd": 0.8,
+   "usd": 0,
    "rank": 172,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=6f7a59d0d355d0414a867cbe8c32b9d3c9aee4fb502aef9c0f455221e231866d"
   },
   {
    "name": "Hare",
-   "price": "112.24",
+   "price": "40",
    "on": true,
-   "usd": 2.3,
+   "usd": 0,
    "rank": 175,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e45f92cb3b05f810b37a49512370fbf161afe974e6ccc251d42e32269d1148f8"
   },
   {
@@ -1124,12 +1124,12 @@
   },
   {
    "name": "Owlbear",
-   "price": "102.48",
+   "price": "50",
    "on": true,
-   "usd": 2.1,
+   "usd": 0,
    "rank": 202,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e9d2a653ae0d4012d2381cf0725f836fd2252c707a2a4778f1aa4dd3ad20f3d8"
   },
   {
