@@ -1,6 +1,6 @@
 {
- "rev": 1065,
- "saved": "2027-01-02T09:55:02.019Z",
+ "rev": 1066,
+ "saved": "2027-01-02T09:55:04.601Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -524,7 +524,7 @@
   },
   {
    "name": "Pink Cat",
-   "price": "1",
+   "price": "120",
    "on": true,
    "usd": 0,
    "rank": 82,
