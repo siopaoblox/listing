@@ -1,6 +1,6 @@
 {
- "rev": 1093,
- "saved": "2027-01-02T09:57:15.039Z",
+ "rev": 1094,
+ "saved": "2027-01-02T09:57:17.809Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -744,12 +744,12 @@
   },
   {
    "name": "Corn Doggo",
-   "price": "114.68",
+   "price": "50",
    "on": true,
-   "usd": 2.35,
+   "usd": 0,
    "rank": 128,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=998e5370cdb5561039e71313c2e38b77601d27f2905af895f4ba0f5b3009faeb"
   },
   {
