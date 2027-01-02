@@ -1,6 +1,6 @@
 {
- "rev": 1034,
- "saved": "2027-01-02T09:52:00.616Z",
+ "rev": 1035,
+ "saved": "2027-01-02T09:52:10.152Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -144,12 +144,12 @@
   },
   {
    "name": "Aussie Egg",
-   "price": "147.376",
+   "price": "100",
    "on": true,
-   "usd": 3.02,
+   "usd": 0,
    "rank": 25,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=7d22a53d039486e1515b3ec55229c93907dc0f8e7a470ca1119557c7a62ec7a7"
   },
   {
