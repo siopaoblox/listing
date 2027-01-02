@@ -1,6 +1,6 @@
 {
- "rev": 1028,
- "saved": "2027-01-02T09:51:12.329Z",
+ "rev": 1029,
+ "saved": "2027-01-02T09:51:26.510Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -14,7 +14,7 @@
   },
   {
    "name": "Fly Potion",
-   "price": "33",
+   "price": "35",
    "on": true,
    "usd": 0,
    "rank": 4,
@@ -64,7 +64,7 @@
   },
   {
    "name": "Turtle",
-   "price": "460",
+   "price": "450",
    "on": true,
    "usd": 0,
    "rank": 14,
@@ -104,7 +104,7 @@
   },
   {
    "name": "Frost Fury",
-   "price": "125",
+   "price": "110",
    "on": true,
    "usd": 0,
    "rank": 19,
@@ -124,7 +124,7 @@
   },
   {
    "name": "Candicorn",
-   "price": "350",
+   "price": "481.168",
    "on": true,
    "usd": 0,
    "rank": 22,
