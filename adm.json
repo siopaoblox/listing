@@ -1,6 +1,6 @@
 {
- "rev": 1070,
- "saved": "2027-01-02T09:55:26.569Z",
+ "rev": 1071,
+ "saved": "2027-01-02T09:55:29.515Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -444,12 +444,12 @@
   },
   {
    "name": "Goose",
-   "price": "919.88",
+   "price": "750",
    "on": true,
-   "usd": 18.85,
+   "usd": 0,
    "rank": 70,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ac8e2278688b40783b53315777f979b5677901a8b452a7f14bf28fb158c47475"
   },
   {
