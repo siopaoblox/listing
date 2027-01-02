@@ -1,6 +1,6 @@
 {
- "rev": 1085,
- "saved": "2027-01-02T09:56:45.029Z",
+ "rev": 1086,
+ "saved": "2027-01-02T09:56:47.874Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -834,7 +834,7 @@
   },
   {
    "name": "Cupid Dragon",
-   "price": "150",
+   "price": "160",
    "on": true,
    "usd": 0,
    "rank": 146,
