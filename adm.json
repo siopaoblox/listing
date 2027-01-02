@@ -1,6 +1,6 @@
 {
- "rev": 1048,
- "saved": "2027-01-02T09:53:58.197Z",
+ "rev": 1049,
+ "saved": "2027-01-02T09:54:05.292Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -284,22 +284,22 @@
   },
   {
    "name": "Kitsune",
-   "price": "38.552",
+   "price": "10",
    "on": true,
-   "usd": 0.79,
+   "usd": 0,
    "rank": 50,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=bb38019d78aaa5a7aeae5426c82f0d2f9bd7778f3ec6c6b39ed2ac721d18b651"
   },
   {
    "name": "Pupcake",
-   "price": "40.992",
+   "price": "15",
    "on": true,
-   "usd": 0.84,
+   "usd": 0,
    "rank": 51,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=36bf6c76afcc4d05ec121b4a28f9ab6c0a7c59882ad80717ce4535050d957410"
   },
   {
