@@ -1,6 +1,6 @@
 {
- "rev": 1089,
- "saved": "2027-01-02T09:56:56.206Z",
+ "rev": 1090,
+ "saved": "2027-01-02T09:57:02.680Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -784,22 +784,22 @@
   },
   {
    "name": "Arctic Dusk Dragon",
-   "price": "110.288",
+   "price": "60",
    "on": true,
-   "usd": 2.26,
+   "usd": 0,
    "rank": 137,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a3183574f724666dc854ab400f07047ea05f65211b9b8e72d06d11c0f0308e00"
   },
   {
    "name": "Ballet Swan",
-   "price": "121.024",
+   "price": "80",
    "on": true,
-   "usd": 2.48,
+   "usd": 0,
    "rank": 138,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=a3e47f87f2f35c838b09b06f15f8dffaef55a50df36a37caa296f2572f4d8ee7"
   },
   {
@@ -924,12 +924,12 @@
   },
   {
    "name": "Border Collie",
-   "price": "365.512",
+   "price": "200",
    "on": true,
-   "usd": 7.49,
+   "usd": 0,
    "rank": 162,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d3c5c68d76b2dc6b7a173c77024cc1f1c4fbb94c7293821dba9cd9d3033a628f"
   },
   {
