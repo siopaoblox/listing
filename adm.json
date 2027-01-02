@@ -1,6 +1,6 @@
 {
- "rev": 1052,
- "saved": "2027-01-02T09:54:13.443Z",
+ "rev": 1053,
+ "saved": "2027-01-02T09:54:18.847Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -314,22 +314,22 @@
   },
   {
    "name": "Snow Owl",
-   "price": "27.328",
+   "price": "10",
    "on": true,
-   "usd": 0.56,
+   "usd": 0,
    "rank": 53,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c0d29f411bac1f5fe25a23a5fe11397fc158192b54062d7c85578d76206dc9ff"
   },
   {
    "name": "Siamese Cat",
-   "price": "678.808",
+   "price": "55",
    "on": true,
-   "usd": 13.91,
+   "usd": 0,
    "rank": 54,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=6dc8d071144908ff809881e0cfac9ac7f45eabf96a51e79f8e3baf3beddef434"
   },
   {
