@@ -1,6 +1,6 @@
 {
- "rev": 1100,
- "saved": "2027-01-02T09:57:44.328Z",
+ "rev": 1101,
+ "saved": "2027-01-02T09:57:47.056Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -864,7 +864,7 @@
   },
   {
    "name": "Werewolf",
-   "price": "1",
+   "price": "180",
    "on": true,
    "usd": 0,
    "rank": 149,
@@ -874,12 +874,12 @@
   },
   {
    "name": "Winged Horse",
-   "price": "19.52",
+   "price": "10",
    "on": true,
-   "usd": 0.4,
+   "usd": 0,
    "rank": 150,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=27d5b4510594fb51a01a80314cb016b98d33e20137f87c0ad83a2c437ff99059"
   },
   {
