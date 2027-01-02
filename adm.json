@@ -1,6 +1,6 @@
 {
- "rev": 1102,
- "saved": "2027-01-02T09:57:49.935Z",
+ "rev": 1103,
+ "saved": "2027-01-02T09:57:52.564Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -894,12 +894,12 @@
   },
   {
    "name": "Ghost Bunny",
-   "price": "47.824",
+   "price": "20",
    "on": true,
-   "usd": 0.98,
+   "usd": 0,
    "rank": 153,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=b6ababfc4b031e034be524c13e191b70678ea5401433f435651df5b9750fac08"
   },
   {
