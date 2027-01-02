@@ -1,6 +1,6 @@
 {
- "rev": 1074,
- "saved": "2027-01-02T09:55:43.979Z",
+ "rev": 1075,
+ "saved": "2027-01-02T09:55:58.226Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -584,22 +584,22 @@
   },
   {
    "name": "Harp Seal",
-   "price": "68.32",
+   "price": "20",
    "on": true,
-   "usd": 1.4,
+   "usd": 0,
    "rank": 92,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=34880cf2045d27e3c41df3b99f35d15244020a24e81bfd42810d12f248e290fc"
   },
   {
    "name": "Peppermint Penguin",
-   "price": "570.472",
+   "price": "45",
    "on": true,
-   "usd": 11.69,
+   "usd": 0,
    "rank": 96,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4eec44ebc9836f24c8d2dfb4c9cb72f263cbf66498406e15fb3eab28d66b4d2e"
   },
   {
