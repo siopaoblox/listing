@@ -1,6 +1,6 @@
 {
- "rev": 1114,
- "saved": "2027-01-02T09:58:28.435Z",
+ "rev": 1115,
+ "saved": "2027-01-02T09:58:31.534Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1064,7 +1064,7 @@
   },
   {
    "name": "Candy Hare",
-   "price": "5",
+   "price": "50",
    "on": true,
    "usd": 0,
    "rank": 186,
@@ -1204,12 +1204,12 @@
   },
   {
    "name": "Zombie Wolf",
-   "price": "42.456",
+   "price": "20",
    "on": true,
-   "usd": 0.87,
+   "usd": 0,
    "rank": 224,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=8f6aa14703058ad8669fae045f56dd6bc0b05d4659d2d9cbe9fb873d089995e3"
   },
   {
