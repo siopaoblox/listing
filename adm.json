@@ -1,6 +1,6 @@
 {
- "rev": 1022,
- "saved": "2027-01-02T09:50:09.214Z",
+ "rev": 1023,
+ "saved": "2027-01-02T09:50:14.025Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -94,22 +94,22 @@
   },
   {
    "name": "Kangaroo",
-   "price": "419.68",
+   "price": "350",
    "on": true,
-   "usd": 8.6,
+   "usd": 0,
    "rank": 18,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=52d1302c83f5ac64bf0604f208af31551bd0187ab31b7022d0d246fedc0b393c"
   },
   {
    "name": "Frost Fury",
-   "price": "146.888",
+   "price": "110",
    "on": true,
-   "usd": 3.01,
+   "usd": 0,
    "rank": 19,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=12e0b083b73c01c2d9f3651423a497a3a5a8eaabbaff8d637ee23a2ddda2d179"
   },
   {
