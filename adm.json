@@ -1,6 +1,6 @@
 {
- "rev": 1097,
- "saved": "2027-01-02T09:57:34.708Z",
+ "rev": 1098,
+ "saved": "2027-01-02T09:57:37.413Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -844,22 +844,22 @@
   },
   {
    "name": "Swan",
-   "price": "69.296",
+   "price": "30",
    "on": true,
-   "usd": 1.42,
+   "usd": 0,
    "rank": 147,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ae6832e7ffe7d6039e06d33787ea9786c76dc7eb12a4b74590d8270ddb22cf89"
   },
   {
    "name": "Snow Monkey",
-   "price": "98.576",
+   "price": "4",
    "on": true,
-   "usd": 2.02,
+   "usd": 0,
    "rank": 148,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=5f1db67f55e77e9e71d0ff2de33c16e16c8d2a3771ea3ea73f8ca93bfa8c0c87"
   },
   {
