@@ -1,6 +1,6 @@
 {
- "rev": 1088,
- "saved": "2027-01-02T09:56:53.512Z",
+ "rev": 1089,
+ "saved": "2027-01-02T09:56:56.206Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -804,12 +804,12 @@
   },
   {
    "name": "Flamingo",
-   "price": "455.304",
+   "price": "300",
    "on": true,
-   "usd": 9.33,
+   "usd": 0,
    "rank": 140,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=74d0b00139efb8754a100b78296d9b799c6e14c0ac78a90dd9fd20922153ba9d"
   },
   {
