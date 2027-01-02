@@ -1,6 +1,6 @@
 {
- "rev": 1136,
- "saved": "2027-01-02T09:59:53.038Z",
+ "rev": 1137,
+ "saved": "2027-01-02T09:59:55.422Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1344,12 +1344,12 @@
   },
   {
    "name": "Nessie",
-   "price": "160.064",
+   "price": "80",
    "on": true,
-   "usd": 3.28,
+   "usd": 0,
    "rank": 268,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=dbff56e801bf0338381da42e6bb6b151822393dbd65415901aac0e338054dc50"
   },
   {
