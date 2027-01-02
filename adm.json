@@ -1,6 +1,6 @@
 {
- "rev": 1137,
- "saved": "2027-01-02T09:59:55.422Z",
+ "rev": 1138,
+ "saved": "2027-01-02T09:59:57.982Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1334,12 +1334,12 @@
   },
   {
    "name": "Queen Bee",
-   "price": "83.936",
+   "price": "40",
    "on": true,
-   "usd": 1.72,
+   "usd": 0,
    "rank": 261,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=c3939f774fb74f4a91758e0cf80ae8ff6389058fd3b599f9fcc015f1ea14ed71"
   },
   {
