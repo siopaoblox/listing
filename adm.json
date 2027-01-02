@@ -1,6 +1,6 @@
 {
- "rev": 1120,
- "saved": "2027-01-02T09:58:53.992Z",
+ "rev": 1121,
+ "saved": "2027-01-02T09:59:03.240Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1154,12 +1154,12 @@
   },
   {
    "name": "Monkey King",
-   "price": "629.52",
+   "price": "500",
    "on": true,
-   "usd": 12.9,
+   "usd": 0,
    "rank": 208,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=4f0d5b88f437ff4ca971acbec71c3670c03a616e2297ea0fd34bda976910d0f5"
   },
   {
