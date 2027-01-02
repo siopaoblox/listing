@@ -1,6 +1,6 @@
 {
- "rev": 1066,
- "saved": "2027-01-02T09:55:04.601Z",
+ "rev": 1067,
+ "saved": "2027-01-02T09:55:17.891Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -484,42 +484,42 @@
   },
   {
    "name": "Chicken",
-   "price": "45.384",
+   "price": "2",
    "on": true,
-   "usd": 0.93,
+   "usd": 0,
    "rank": 76,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=78def11976c7a228fb86dfa0be20e7a008cbd4dd66fcb7212f599807a925f76e"
   },
   {
    "name": "Albino Monkey",
-   "price": "365.024",
+   "price": "300",
    "on": true,
-   "usd": 7.48,
+   "usd": 0,
    "rank": 77,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=27cdd10fd494f545313ef69bb4ce4fa39a9b898d892f9381d7d0db7885708193"
   },
   {
    "name": "Kitty Bat",
-   "price": "19.52",
+   "price": "10",
    "on": true,
-   "usd": 0.4,
+   "usd": 0,
    "rank": 78,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=d1ac5e4a9f4fd5e05b38b160ef59ac30e99f90462c94cb0feabd32f6f47a1eba"
   },
   {
    "name": "Vampire Dragon",
-   "price": "273.768",
+   "price": "150",
    "on": true,
-   "usd": 5.61,
+   "usd": 0,
    "rank": 79,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=da0afca9d945ae6a34694d34aa90ae6b5fe31c25af197edc9725a194a3a9b2bf"
   },
   {
