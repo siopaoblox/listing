@@ -1,6 +1,6 @@
 {
- "rev": 1040,
- "saved": "2027-01-02T09:53:29.085Z",
+ "rev": 1041,
+ "saved": "2027-01-02T09:53:34.986Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -234,12 +234,12 @@
   },
   {
    "name": "Fallow Deer",
-   "price": "283.04",
+   "price": "160",
    "on": true,
-   "usd": 5.8,
+   "usd": 0,
    "rank": 39,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=2600d1996543d2403c73127f3881031bfe11edfd65e63f5de85f73f6144fc933"
   },
   {
