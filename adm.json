@@ -1,6 +1,6 @@
 {
- "rev": 1058,
- "saved": "2027-01-02T09:54:34.535Z",
+ "rev": 1059,
+ "saved": "2027-01-02T09:54:39.205Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -374,22 +374,22 @@
   },
   {
    "name": "Copycat",
-   "price": "145.424",
+   "price": "100",
    "on": true,
-   "usd": 2.98,
+   "usd": 0,
    "rank": 60,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=22e607b1288628aa52ac4072f45141a14082fd1016350de9965710a2dc703a37"
   },
   {
    "name": "Dodo",
-   "price": "39.528",
+   "price": "2",
    "on": true,
-   "usd": 0.81,
+   "usd": 0,
    "rank": 62,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=aaf19d0b31d22b88fba3b18989a7358cf26bad04d041e7301f00a748dfa01782"
   },
   {
