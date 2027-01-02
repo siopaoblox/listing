@@ -1,6 +1,6 @@
 {
- "rev": 1119,
- "saved": "2027-01-02T09:58:51.434Z",
+ "rev": 1120,
+ "saved": "2027-01-02T09:58:53.992Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1134,12 +1134,12 @@
   },
   {
    "name": "Bat Dragon",
-   "price": "14002.672",
+   "price": "12000",
    "on": true,
-   "usd": 286.94,
+   "usd": 0,
    "rank": 203,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=15cbe360d8fe2e15d3dbcd1e489dd60e807213a426a31557726ba4c93a7e05f5"
   },
   {
