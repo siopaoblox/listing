@@ -1,6 +1,6 @@
 {
- "rev": 1140,
- "saved": "2027-01-02T10:00:06.221Z",
+ "rev": 1141,
+ "saved": "2027-01-02T10:00:08.883Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -1284,27 +1284,27 @@
   },
   {
    "name": "Turkey",
-   "price": "55.632",
+   "price": "20",
    "on": true,
-   "usd": 1.14,
+   "usd": 0,
    "rank": 244,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=9cf1467a21f8fa40feffaa395d7e24bb90d2e56b049ddd6830467a967c832dd0"
   },
   {
    "name": "Llama",
-   "price": "73.2",
+   "price": "30",
    "on": true,
-   "usd": 1.5,
+   "usd": 0,
    "rank": 249,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ccdec75edd2361a7500371572ff4c917f21cffc7200a03d489c10a4ba4e64237"
   },
   {
    "name": "Sakura Spirit",
-   "price": "15",
+   "price": "150",
    "on": true,
    "usd": 0,
    "rank": 252,
