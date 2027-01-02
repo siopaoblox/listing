@@ -1,6 +1,6 @@
 {
- "rev": 1063,
- "saved": "2027-01-02T09:54:52.552Z",
+ "rev": 1064,
+ "saved": "2027-01-02T09:54:55.027Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -544,12 +544,12 @@
   },
   {
    "name": "Burger Bear",
-   "price": "45.872",
+   "price": "15",
    "on": true,
-   "usd": 0.94,
+   "usd": 0,
    "rank": 85,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=ce6bd79b699c229777d66ce25e85dbebdabfafac5feb3f1e9a639c78ce5686c3"
   },
   {
