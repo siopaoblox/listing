@@ -1,6 +1,6 @@
 {
- "rev": 1039,
- "saved": "2027-01-02T09:53:26.100Z",
+ "rev": 1040,
+ "saved": "2027-01-02T09:53:29.085Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -244,7 +244,7 @@
   },
   {
    "name": "Frost Dragon",
-   "price": "400",
+   "price": "4000",
    "on": true,
    "usd": 0,
    "rank": 41,
