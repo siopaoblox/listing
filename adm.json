@@ -1,6 +1,6 @@
 {
- "rev": 1075,
- "saved": "2027-01-02T09:55:58.226Z",
+ "rev": 1076,
+ "saved": "2027-01-02T09:56:01.026Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -594,7 +594,7 @@
   },
   {
    "name": "Peppermint Penguin",
-   "price": "45",
+   "price": "450",
    "on": true,
    "usd": 0,
    "rank": 96,
@@ -604,12 +604,12 @@
   },
   {
    "name": "Shark Puppy",
-   "price": "303.536",
+   "price": "200",
    "on": true,
-   "usd": 6.22,
+   "usd": 0,
    "rank": 97,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e6c57dad8ed445ccaed774bdbfd3a26e62fbd02f753ab477e540f42f01017342"
   },
   {
