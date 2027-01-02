@@ -1,6 +1,6 @@
 {
- "rev": 1083,
- "saved": "2027-01-02T09:56:36.492Z",
+ "rev": 1084,
+ "saved": "2027-01-02T09:56:39.389Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -694,7 +694,7 @@
   },
   {
    "name": "Latte Kitsune",
-   "price": "20",
+   "price": "15",
    "on": true,
    "usd": 0,
    "rank": 120,
@@ -835,7 +835,7 @@
   {
    "name": "Cupid Dragon",
    "price": "237.656",
-   "on": false,
+   "on": true,
    "usd": 4.87,
    "rank": 146,
    "own": true,
