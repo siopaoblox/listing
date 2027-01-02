@@ -1,6 +1,6 @@
 {
- "rev": 1079,
- "saved": "2027-01-02T09:56:23.243Z",
+ "rev": 1080,
+ "saved": "2027-01-02T09:56:26.070Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -644,22 +644,22 @@
   },
   {
    "name": "Chocolate Dutch Guinea Pig",
-   "price": "40.992",
+   "price": "20",
    "on": true,
-   "usd": 0.84,
+   "usd": 0,
    "rank": 106,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=11dfc20e779e48b65f9d0bb9d13cc73bf73dd0522e5078d7b4079119c34e8d5c"
   },
   {
    "name": "Strawberry Shortcake Ducky",
-   "price": "17.08",
+   "price": "10",
    "on": true,
-   "usd": 0.35,
+   "usd": 0,
    "rank": 110,
    "own": true,
-   "hand": false,
+   "hand": true,
    "img": "/api/saved/pic?h=e108899ed4fd616380402861fa7e218a715611a1f67fe119f1aaedb152cb0f14"
   },
   {
