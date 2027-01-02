@@ -1,6 +1,6 @@
 {
- "rev": 1030,
- "saved": "2027-01-02T09:51:32.381Z",
+ "rev": 1031,
+ "saved": "2027-01-02T09:51:34.746Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -104,7 +104,7 @@
   },
   {
    "name": "Frost Fury",
-   "price": "110",
+   "price": "1",
    "on": true,
    "usd": 0,
    "rank": 19,
@@ -124,7 +124,7 @@
   },
   {
    "name": "Candicorn",
-   "price": "38",
+   "price": "380",
    "on": true,
    "usd": 0,
    "rank": 22,
