@@ -1,6 +1,6 @@
 {
- "rev": 1098,
- "saved": "2027-01-02T09:57:37.413Z",
+ "rev": 1099,
+ "saved": "2027-01-02T09:57:40.149Z",
  "items": [
   {
    "name": "Ride Potion",
@@ -854,7 +854,7 @@
   },
   {
    "name": "Snow Monkey",
-   "price": "4",
+   "price": "40",
    "on": true,
    "usd": 0,
    "rank": 148,
